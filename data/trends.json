@@ -1,8 +1,14 @@
 {
   "window_days": 7,
-  "recent_articles": 60,
-  "previous_articles": 49,
+  "recent_articles": 64,
+  "previous_articles": 47,
   "rising": [
+    {
+      "term": "lagos",
+      "recent": 5,
+      "previous": 1,
+      "change": 4
+    },
     {
       "term": "firm",
       "recent": 4,
@@ -28,7 +34,7 @@
       "change": 3
     },
     {
-      "term": "lagos",
+      "term": "audit",
       "recent": 4,
       "previous": 1,
       "change": 3
@@ -46,19 +52,13 @@
       "change": 3
     },
     {
+      "term": "fccpc",
+      "recent": 3,
+      "previous": 0,
+      "change": 3
+    },
+    {
       "term": "issue",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "keystone",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "keystone bank",
       "recent": 3,
       "previous": 0,
       "change": 3
@@ -74,8 +74,8 @@
     {
       "term": "nnpc",
       "recent": 1,
-      "previous": 6,
-      "change": -5
+      "previous": 5,
+      "change": -4
     },
     {
       "term": "alleged",
@@ -129,25 +129,25 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 36,
+      "recent": 38,
       "previous": 28
     },
     {
       "category": "Company",
       "recent": 17,
-      "previous": 18
+      "previous": 16
     },
     {
       "category": "Legal",
-      "recent": 7,
+      "recent": 8,
       "previous": 2
     },
     {
       "category": "Other",
-      "recent": 0,
+      "recent": 1,
       "previous": 1
     }
   ],
   "social": [],
-  "generated": "2026-11-29 03:47:11"
+  "generated": "2026-11-29 16:18:47"
 }

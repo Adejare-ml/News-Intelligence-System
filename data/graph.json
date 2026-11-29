@@ -133,6 +133,18 @@
       "risk": "Low"
     },
     {
+      "id": "f6ea64bf1db3",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ef8ecd1eaec4",
+      "label": "Lagos State House of Assembly",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "6880425fa21a",
       "label": "Defence Headquarters",
       "type": "agency",
@@ -217,12 +229,6 @@
       "risk": "Low"
     },
     {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "c38419223e84",
       "label": "Delta State House of Assembly",
       "type": "agency",
@@ -231,12 +237,6 @@
     {
       "id": "ae1ea59d48a0",
       "label": "Fair Competition Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "b7c89aa2e0ee",
-      "label": "Lagos State Taskforce",
       "type": "agency",
       "risk": "Low"
     },
@@ -280,6 +280,42 @@
       "id": "1689d7309d96",
       "label": "Wisdom Etuk",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6617740c0c1a",
+      "label": "Femi Otedola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "3b13d9d7f0f9",
+      "label": "Amperion Power Distribution Company Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "71c058836854",
+      "label": "Gbeminiyi Shoda",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "79b900d59195",
+      "label": "MA'AM Energy Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "1bd843922803",
+      "label": "Prof Ubi",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "5a6c3a952148",
+      "label": "China-Africa knowledge platform",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -433,28 +469,10 @@
       "risk": "Low"
     },
     {
-      "id": "3445f576e511",
-      "label": "Emmanuel Ojomah",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "aeeeb5e56578",
-      "label": "Afolabi Olufunmilayo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "cf6a70333c22",
-      "label": "Governor of Anambra State",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "cc4a4d0f3e25",
-      "label": "Anambra State Government",
+      "id": "f101dbe3fd6a",
+      "label": "Geregu Power Plc",
       "type": "company",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "7726be4beb32",
@@ -705,6 +723,24 @@
       "label": "Appointed as Chief of Defence Logistics"
     },
     {
+      "id": "77ffef4485c4",
+      "from": "6617740c0c1a",
+      "to": "3b13d9d7f0f9",
+      "label": "Appointed as Former director and shareholder of Amperion Power Distribution Company Limited; former chairman of Geregu Power Plc"
+    },
+    {
+      "id": "c72f244332cf",
+      "from": "71c058836854",
+      "to": "79b900d59195",
+      "label": "Appointed as Company Secretary"
+    },
+    {
+      "id": "ff40212d168e",
+      "from": "1bd843922803",
+      "to": "5a6c3a952148",
+      "label": "Appointed as Consulting Expert"
+    },
+    {
       "id": "fd1604102e20",
       "from": "58c58351d674",
       "to": "4c7e8211e98f",
@@ -801,22 +837,16 @@
       "label": "Appointed as Managing Director/CEO"
     },
     {
-      "id": "dde911d6ba19",
-      "from": "3445f576e511",
-      "to": "3d09ecb6f818",
-      "label": "Appointed as Company Secretary"
+      "id": "72a094ae713d",
+      "from": "79b900d59195",
+      "to": "3b13d9d7f0f9",
+      "label": "PSC: 95%"
     },
     {
-      "id": "0075cba76c20",
-      "from": "aeeeb5e56578",
-      "to": "3d09ecb6f818",
-      "label": "Appointed as Head of Brand and Corporate Communications"
-    },
-    {
-      "id": "4b5d2a70d719",
-      "from": "cf6a70333c22",
-      "to": "cc4a4d0f3e25",
-      "label": "Appointed as Governor"
+      "id": "5baee8b102de",
+      "from": "79b900d59195",
+      "to": "f101dbe3fd6a",
+      "label": "PSC: 77%"
     },
     {
       "id": "28310c0ed538",
