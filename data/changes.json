@@ -1,40 +1,41 @@
 {
   "new_companies": [
-    "ADNOC Logistics & Services Plc",
-    "Barama Energy Resources",
-    "Belgian maritime firm (unnamed)",
-    "Exmar Offshore Ltd",
-    "Global Spectrum Energy Services Plc",
-    "Globestar Engineering Company Nigeria Limited",
-    "NNPC Retail Limited",
-    "Nigerian Pipelines and Storage Company",
-    "Springview International Logistics Limited",
-    "TotalEnergies E&P"
+    "Amperion Power Distribution Company Limited",
+    "Calvados Global Services Limited",
+    "Geregu Power Plc",
+    "MA'AM Energy Limited"
   ],
   "new_people": [
-    "Dipo Jimoh",
-    "Ibrahim Ahmed",
-    "Ismail Ahmed",
-    "Olufemi Oluyede",
-    "Wisdom Etuk"
+    "Femi Otedola",
+    "Gbeminiyi Shoda",
+    "Prof Ubi"
   ],
-  "psc_added": [],
+  "psc_added": [
+    {
+      "person": "MA'AM Energy Limited",
+      "company": "Amperion Power Distribution Company Limited"
+    },
+    {
+      "person": "MA'AM Energy Limited",
+      "company": "Geregu Power Plc"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [
     {
-      "title": "Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/928668-nigerian-investors-accuse-belgian-maritime-firm-of-180-million-vessel-fraud.html",
+      "title": "EXCLUSIVE: MA\u2019AM Energy, FCCPC \u2018clash in court\u2019 over Geregu \u2018transaction\u2019 probe",
+      "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
       "risk": 78.0
     }
   ],
   "counts": {
-    "new_companies": 10,
-    "new_people": 5,
-    "psc_added": 0,
+    "new_companies": 4,
+    "new_people": 3,
+    "psc_added": 2,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 1
   },
-  "generated": "2026-11-29 03:46:45"
+  "generated": "2026-11-29 16:18:38"
 }

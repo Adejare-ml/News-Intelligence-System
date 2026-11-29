@@ -1,15 +1,6 @@
 {
   "movers": [
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 30.0,
-      "previous_avg": 20.0,
-      "delta": 10.0,
-      "recent_mentions": 3,
-      "previous_mentions": 3
-    },
-    {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
       "recent_avg": 36.7,
@@ -17,6 +8,15 @@
       "delta": -5.0,
       "recent_mentions": 3,
       "previous_mentions": 3
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 30.0,
+      "previous_avg": 25.0,
+      "delta": 5.0,
+      "recent_mentions": 3,
+      "previous_mentions": 2
     },
     {
       "key": "central bank of",
@@ -35,6 +35,15 @@
       "delta": 3.3,
       "recent_mentions": 2,
       "previous_mentions": 3
+    },
+    {
+      "key": "federal competition and consumer protection commission",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "recent_avg": 39.3,
+      "previous_avg": 40.0,
+      "delta": -0.7,
+      "recent_mentions": 3,
+      "previous_mentions": 4
     },
     {
       "key": "house of representatives",
@@ -155,5 +164,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-11-29 03:47:12"
+  "generated": "2026-11-29 16:18:47"
 }

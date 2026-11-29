@@ -1,61 +1,61 @@
 {
-  "generated": "2026-11-29 03:47:07",
+  "generated": "2026-11-29 16:18:40",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6624,
-      "downloads": 177012
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1693,
-      "downloads": 3621301
+      "likes": 6695,
+      "downloads": 211843
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 741,
-      "downloads": 473980
+      "likes": 797,
+      "downloads": 554366
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "task": "image-text-to-text",
+      "likes": 1721,
+      "downloads": 3926671
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1459,
-      "downloads": 759937
+      "likes": 1484,
+      "downloads": 888085
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "task": "image-text-to-text",
-      "likes": 1106,
-      "downloads": 1297386
-    },
-    {
-      "id": "inworld/voice-isolator",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "task": "audio-to-audio",
-      "likes": 1055,
-      "downloads": 22810
+      "likes": 1124,
+      "downloads": 1470331
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "task": "image-to-video",
-      "likes": 13862,
-      "downloads": 3088512
+      "likes": 13921,
+      "downloads": 3063511
+    },
+    {
+      "id": "inworld/voice-isolator",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "task": "audio-to-audio",
+      "likes": 1063,
+      "downloads": 25148
     },
     {
       "id": "llamaindex/OCRia-nano-1",
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
       "task": "image-to-text",
-      "likes": 412,
-      "downloads": 9982
+      "likes": 427,
+      "downloads": 12632
     }
   ],
   "papers": [
@@ -67,7 +67,7 @@
     {
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
       "url": "https://huggingface.co/papers/2611.30025",
-      "upvotes": 2
+      "upvotes": 3
     },
     {
       "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
@@ -77,17 +77,17 @@
     {
       "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
       "url": "https://huggingface.co/papers/2611.27112",
-      "upvotes": 1
+      "upvotes": 2
     },
     {
       "title": "Revisiting LLMs as Context Engineers",
       "url": "https://huggingface.co/papers/2611.30494",
-      "upvotes": 6
+      "upvotes": 8
     },
     {
       "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
       "url": "https://huggingface.co/papers/2611.31516",
-      "upvotes": 1
+      "upvotes": 2
     }
   ]
 }

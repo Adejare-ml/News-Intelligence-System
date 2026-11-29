@@ -5,7 +5,6 @@ Person or holder
 Nigerian National Petroleum Company Limited owns 100% of Duke Oil Company Incorporated.
 
 - Holdings: 1
-- Recent stories: 1
 
 ## What they’re reported to control
 
@@ -13,10 +12,6 @@ Nigerian National Petroleum Company Limited owns 100% of Duke Oil Company Incorp
   Reported by [The Punch](https://punchng.com/duke-oil-nnpc-explains-2bn-crude-for-petrol-transactions/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
-
-## In the news
-
-- [Duke Oil: NNPC explains $2bn crude-for-petrol transactions](https://punchng.com/duke-oil-nnpc-explains-2bn-crude-for-petrol-transactions/) · The Punch · 24 Nov 2026
 
 ## Contracts in the news
 
