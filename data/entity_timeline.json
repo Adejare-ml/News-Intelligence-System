@@ -4168,6 +4168,31 @@
       ]
     },
     {
+      "key": "federal road safety corps",
+      "label": "Federal Road Safety Corps",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "firstbank",
       "label": "FirstBank",
       "total_mentions": 3,
@@ -5513,25 +5538,6 @@
         },
         {
           "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "federal road safety corps",
-      "label": "Federal Road Safety Corps",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-10-19",
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
@@ -7057,5 +7063,5 @@
       ]
     }
   ],
-  "generated": "2026-11-29 16:18:47"
+  "generated": "2026-11-29 17:09:00"
 }

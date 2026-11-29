@@ -1,47 +1,47 @@
 {
-  "generated": "2026-11-29 16:18:40",
+  "generated": "2026-11-29 17:08:51",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6695,
+      "likes": 6700,
       "downloads": 211843
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 797,
+      "likes": 802,
       "downloads": 554366
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "task": "image-text-to-text",
-      "likes": 1721,
+      "likes": 1722,
       "downloads": 3926671
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1484,
+      "likes": 1488,
       "downloads": 888085
-    },
-    {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1124,
-      "downloads": 1470331
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "task": "image-to-video",
-      "likes": 13921,
+      "likes": 13927,
       "downloads": 3063511
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "task": "image-text-to-text",
+      "likes": 1126,
+      "downloads": 1470331
     },
     {
       "id": "inworld/voice-isolator",
@@ -51,11 +51,11 @@
       "downloads": 25148
     },
     {
-      "id": "llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "task": "image-to-text",
-      "likes": 427,
-      "downloads": 12632
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "task": "text-generation",
+      "likes": 390,
+      "downloads": 139677
     }
   ],
   "papers": [
@@ -77,7 +77,7 @@
     {
       "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
       "url": "https://huggingface.co/papers/2611.27112",
-      "upvotes": 2
+      "upvotes": 3
     },
     {
       "title": "Revisiting LLMs as Context Engineers",

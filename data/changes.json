@@ -1,41 +1,17 @@
 {
-  "new_companies": [
-    "Amperion Power Distribution Company Limited",
-    "Calvados Global Services Limited",
-    "Geregu Power Plc",
-    "MA'AM Energy Limited"
-  ],
-  "new_people": [
-    "Femi Otedola",
-    "Gbeminiyi Shoda",
-    "Prof Ubi"
-  ],
-  "psc_added": [
-    {
-      "person": "MA'AM Energy Limited",
-      "company": "Amperion Power Distribution Company Limited"
-    },
-    {
-      "person": "MA'AM Energy Limited",
-      "company": "Geregu Power Plc"
-    }
-  ],
+  "new_companies": [],
+  "new_people": [],
+  "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [
-    {
-      "title": "EXCLUSIVE: MA\u2019AM Energy, FCCPC \u2018clash in court\u2019 over Geregu \u2018transaction\u2019 probe",
-      "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
-      "risk": 78.0
-    }
-  ],
+  "new_high_risk": [],
   "counts": {
-    "new_companies": 4,
-    "new_people": 3,
-    "psc_added": 2,
+    "new_companies": 0,
+    "new_people": 0,
+    "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 1
+    "new_high_risk": 0
   },
-  "generated": "2026-11-29 16:18:38"
+  "generated": "2026-11-29 17:08:49"
 }
