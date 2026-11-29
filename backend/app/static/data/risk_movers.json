@@ -3,10 +3,10 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 35.0,
+      "recent_avg": 30.0,
       "previous_avg": 20.0,
-      "delta": 15.0,
-      "recent_mentions": 2,
+      "delta": 10.0,
+      "recent_mentions": 3,
       "previous_mentions": 3
     },
     {
@@ -109,6 +109,33 @@
       "previous_mentions": 0
     },
     {
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "recent_avg": 20.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "customs service",
+      "label": "Nigeria Customs Service",
+      "recent_avg": 20.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "defence headquarters",
+      "label": "Defence Headquarters",
+      "recent_avg": 17.5,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
       "key": "maritime administration and safety agency",
       "label": "Nigerian Maritime Administration and Safety Agency",
       "recent_avg": 10.0,
@@ -128,5 +155,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-11-28 17:08:30"
+  "generated": "2026-11-29 03:47:12"
 }

@@ -1,38 +1,182 @@
 {
-  "edition": "20261128-12595-preview",
+  "edition": "20261129-12607-preview",
   "preview": true,
-  "built_at": "2026-11-28 17:08:30",
-  "date": "Saturday 28 November 2026",
-  "subject": "AURA · Sat 28 Nov · FCC lifts suspension of Customs recruitment training",
-  "preheader": "1 story, 0 risk alerts",
+  "built_at": "2026-11-29 03:47:13",
+  "date": "Sunday 29 November 2026",
+  "subject": "AURA alert · Sun 29 Nov · NNPCL, firm unveil CNG station at DHQ",
+  "preheader": "5 stories, 1 risk alert",
   "since": "Sat 28 Nov, 17:13 Lagos",
-  "through_id": 12595,
+  "through_id": 12607,
   "stats": {
-    "reports": 1,
-    "stories": 1,
-    "outlets": 1,
-    "risk_alerts": 0,
-    "public_money": 0,
+    "reports": 6,
+    "stories": 5,
+    "outlets": 4,
+    "risk_alerts": 1,
+    "public_money": 2,
     "appointments": 0,
     "ownership": 0
   },
   "nothing_in": [
-    "risk alerts",
-    "public-money decisions",
     "appointments",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "The Federal Character Commission has lifted the suspension of the Nigeria Customs Service recruitment training, according to a Guardian Nigeria headline.",
+      "text": "Premium Times reports: Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
       "card": 1,
-      "outlet": "The Guardian"
+      "outlet": "Premium Times"
+    },
+    {
+      "text": "Barama Energy Resources, in partnership with NNPC Limited, inaugurated a Compressed Natural Gas station at the Defence Headquarters in Abuja, marking the start of plans for similar facilities across military formations nationwide.",
+      "card": 2,
+      "outlet": "Punch"
+    },
+    {
+      "text": "A civil society organisation has alleged that the Akwa Ibom State Auditor-General's office is underfunded and unable to audit key state agencies.",
+      "card": 3,
+      "outlet": "Premium Times"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 78/100",
+      "headline": "Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
+      "byline": "Premium Times · Sat 28 Nov, 21:06 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Nigerian business partners claiming a collective 60 per cent equity interest in MV Wariboko, now renamed ADNOC AB03, have sued Belgian maritime firm Exmar Offshore Ltd at the Federal High Court in Port Harcourt over the vessel's disposal and over more than $180 million in alleged withheld revenue.",
+      "key_facts": [
+        "Petitioners allege more than $180 million in revenue was generated over a decade of operations.",
+        "Case FHC/PH/CP/02/2026 was adjourned for hearing on Tuesday, 24 November."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The dispute concerns the undisclosed transfer of a vessel with claimed Nigerian beneficial ownership, touching on cabotage ownership rules under the Coastal and Inland Shipping (Cabotage) Act 2003. The court has not yet determined the competing ownership claims.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "Ownership details as reported by Premium Times; not verified with CAC records.",
+      "named": [
+        "Exmar Offshore Ltd",
+        "Springview International Logistics Limited",
+        "ADNOC Logistics & Services Plc",
+        "Globestar Engineering Company Nigeria Limited",
+        "TotalEnergies E&P"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/south-south-regional/928668-nigerian-investors-accuse-belgian-maritime-firm-of-180-million-vessel-fraud.html"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "NNPCL, firm unveil CNG station at DHQ",
+      "byline": "Punch · Sat 28 Nov, 00:53 Lagos",
+      "outlet": "Punch",
+      "what_happened": "Barama Energy Resources, in partnership with NNPC Limited, inaugurated a Compressed Natural Gas station at the Defence Headquarters in Abuja, marking the start of plans for similar facilities across military formations nationwide. NNPC Retail Limited will operate and maintain the station. The Defence Headquarters also plans to acquire four CNG daughter stations as the first phase of the initiative.",
+      "key_facts": [
+        "The facility has a capacity of 1,500 standard cubic metres of gas and can serve 100 vehicles at full capacity.",
+        "NNPC Retail Limited will be responsible for the station's operations and maintenance.",
+        "The Defence Headquarters plans to acquire four CNG daughter stations as the first phase of the initiative."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The arrangement links a private oil firm and the national oil company to public military fuel supply, so future contract terms and procurement of the planned stations will bear on public spending on energy. The article does not disclose contract values or ownership details for Barama Energy Resources."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Barama Energy Resources",
+        "Nigerian National Petroleum Company Limited",
+        "NNPC Retail Limited",
+        "Nigerian Pipelines and Storage Company",
+        "Defence Headquarters"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [
+        "Allegation, not a finding"
+      ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Akwa Ibom Auditor-General’s office underfunded, unable to audit key agencies, CSO alleges",
+      "byline": "Premium Times · Sat 28 Nov, 22:29 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "A civil society organisation has alleged that the Akwa Ibom State Auditor-General's office is underfunded and unable to audit key state agencies. The claim points to weak public financial oversight in the state.",
+      "key_facts": [
+        "The CSO alleges the office is unable to audit key agencies in Akwa Ibom State."
+      ],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: If state audit bodies cannot examine key agencies, public spending and contracts with companies receive less independent scrutiny. The allegation is made by a CSO, as reported.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Akwa Ibom State Office of the Auditor-General"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWlUtTldWcEJzY01acElwM1R4aHFjMVVFY0EtcWpSRnROamRFNzJVUnlwT01HaXMzZjU2R3V0QzkxSlRwck4xaVRkZVdRXzZPazE1a05pdjZ6NllGaS0wWjZKem5HYk85eHBteDJNYk9rMFhNbExCTVlXWkx3cG9tbWlHczRBMHNwc0Q5WjZCU2hYUFFHQ25zZDd4dUxKRl9Ka2dUSlJEZUVhMFdJanZHbnAwcjJlLTZZSENrSDY2MmZtLURqNENOUVdrdUZ1RnRoU2NyUW5KM1Z5TFluc21FNE9Kbmc2LTZVUzV2UlJuVG0?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Diversion: Customs Transfers Two LPG Tankers to NMDPRA",
+      "byline": "Voice of Nigeria · Sat 28 Nov, 11:40 Lagos",
+      "outlet": "Voice of Nigeria",
+      "what_happened": "The Nigeria Customs Service has transferred two liquefied petroleum gas (LPG) tankers, seized following a diversion, to the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA).",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "As reported by Voice of Nigeria; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigeria Customs Service",
+        "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+      ],
+      "source": {
+        "outlet": "Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVFNuWFZfcUtqX3piTlQwYktYLUR4OG1GVDY5SVRRVGFwSkpPcjdxbnpOV3gyRS1IM3hNM2JsdzlDSnFnMzdiYl9NUHQwb21aZTBheFlxTG4tRzlUZURSWXM1Vkh1a3FVTmdZU1NqTkwxYUJXcjBrSGtWNm0tdw?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -66,7 +210,20 @@
   "psc": [],
   "psc_more": 0,
   "psc_keys": [],
-  "terms": [],
+  "terms": [
+    {
+      "term": "NMDPRA",
+      "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
   "engines": {
     "extraction": [
       "claude"

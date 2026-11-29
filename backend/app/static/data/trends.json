@@ -1,8 +1,20 @@
 {
   "window_days": 7,
-  "recent_articles": 55,
-  "previous_articles": 51,
+  "recent_articles": 60,
+  "previous_articles": 49,
   "rising": [
+    {
+      "term": "firm",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "fraud",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
     {
       "term": "insurance",
       "recent": 4,
@@ -47,18 +59,6 @@
     },
     {
       "term": "keystone bank",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "oando",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "rights",
       "recent": 3,
       "previous": 0,
       "change": 3
@@ -129,17 +129,17 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 34,
+      "recent": 36,
       "previous": 28
     },
     {
       "category": "Company",
-      "recent": 16,
-      "previous": 20
+      "recent": 17,
+      "previous": 18
     },
     {
       "category": "Legal",
-      "recent": 5,
+      "recent": 7,
       "previous": 2
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-11-28 17:08:30"
+  "generated": "2026-11-29 03:47:11"
 }

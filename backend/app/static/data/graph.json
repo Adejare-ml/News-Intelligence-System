@@ -121,6 +121,36 @@
       "risk": "Critical"
     },
     {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6880425fa21a",
+      "label": "Defence Headquarters",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3f467910f84b",
+      "label": "Akwa Ibom State Office of the Auditor-General",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "dd41c2b5f956",
+      "label": "Presidential Initiative on Compressed Natural Gas",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "4c7e8211e98f",
       "label": "Central Bank of Nigeria",
       "type": "agency",
@@ -129,12 +159,6 @@
     {
       "id": "0ea00150bb02",
       "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
       "type": "agency",
       "risk": "Low"
     },
@@ -165,12 +189,6 @@
     {
       "id": "2cdf9d9d97f2",
       "label": "Chartered Institute of Bankers of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a61e97dc06d8",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,21 +241,45 @@
       "risk": "Low"
     },
     {
-      "id": "e7f6ed9708d8",
-      "label": "National Biosafety Management Agency",
-      "type": "agency",
+      "id": "ce8617462388",
+      "label": "Dipo Jimoh",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "6880425fa21a",
-      "label": "Defence Headquarters",
-      "type": "agency",
+      "id": "c13ef94ebd13",
+      "label": "Barama Energy Resources",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "28f8dadd52f0",
-      "label": "Nigerian Electrical Regulatory Services Agency",
-      "type": "agency",
+      "id": "feeaf6262bf5",
+      "label": "Ibrahim Ahmed",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "8b58333d366b",
+      "label": "Nigerian Pipelines and Storage Company",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "85558cc3684d",
+      "label": "Ismail Ahmed",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fceabc0700ae",
+      "label": "Olufemi Oluyede",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "1689d7309d96",
+      "label": "Wisdom Etuk",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -411,48 +453,6 @@
     {
       "id": "cc4a4d0f3e25",
       "label": "Anambra State Government",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "8ddf0d9698a1",
-      "label": "Agunloye",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "98ed7735ceee",
-      "label": "Murtala Mohammed",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7713958d7913",
-      "label": "Keystone Bank Limited",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "4f3839031c8e",
-      "label": "Hassan Imam",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b67679a30898",
-      "label": "Michael Akuka",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1a17418ea885",
-      "label": "Bola Tinubu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
       "type": "company",
       "risk": "Low"
     },
@@ -671,21 +671,39 @@
       "label": "Yobe State Government",
       "type": "company",
       "risk": "Low"
-    },
-    {
-      "id": "a99d3740770f",
-      "label": "Enugu State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "36ac0a198e4e",
-      "label": "Humatrix",
-      "type": "company",
-      "risk": "Low"
     }
   ],
   "edges": [
+    {
+      "id": "3d7b40c44a76",
+      "from": "ce8617462388",
+      "to": "c13ef94ebd13",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
+      "id": "f6cb0d9ef01a",
+      "from": "feeaf6262bf5",
+      "to": "8b58333d366b",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "62289ff831b8",
+      "from": "85558cc3684d",
+      "to": "dd41c2b5f956",
+      "label": "Appointed as Chairman"
+    },
+    {
+      "id": "44368e057b6f",
+      "from": "fceabc0700ae",
+      "to": "6880425fa21a",
+      "label": "Appointed as Chief of Defence Staff"
+    },
+    {
+      "id": "64d65be56c0c",
+      "from": "1689d7309d96",
+      "to": "6880425fa21a",
+      "label": "Appointed as Chief of Defence Logistics"
+    },
     {
       "id": "fd1604102e20",
       "from": "58c58351d674",
@@ -801,30 +819,6 @@
       "label": "Appointed as Governor"
     },
     {
-      "id": "29f4e49fc72f",
-      "from": "98ed7735ceee",
-      "to": "7713958d7913",
-      "label": "Appointed as Acting Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "c8b4ded30d2d",
-      "from": "4f3839031c8e",
-      "to": "7713958d7913",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "5687f9554f3f",
-      "from": "b67679a30898",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Director of Corporate Communications and Investor Relations"
-    },
-    {
-      "id": "599ed5bc3174",
-      "from": "1a17418ea885",
-      "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
-    },
-    {
       "id": "28310c0ed538",
       "from": "7726be4beb32",
       "to": "7d890603e2a1",
@@ -891,6 +885,12 @@
       "label": "PSC: 6.5%"
     },
     {
+      "id": "c3dc7ff73d02",
+      "from": "c13ef94ebd13",
+      "to": "6880425fa21a",
+      "label": "Contract Awardee"
+    },
+    {
       "id": "42021f434852",
       "from": "a55e2b3aea7e",
       "to": "23d8905a6cbb",
@@ -948,12 +948,6 @@
       "id": "0b3de92242bb",
       "from": "7f50eb5ca259",
       "to": "1613f8dac921",
-      "label": "Contract Awardee"
-    },
-    {
-      "id": "0493c0641a9b",
-      "from": "36ac0a198e4e",
-      "to": "a99d3740770f",
       "label": "Contract Awardee"
     }
   ]
