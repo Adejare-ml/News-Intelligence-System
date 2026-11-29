@@ -2,13 +2,13 @@
   "sectors": [
     {
       "industry": "General",
-      "companies": 959,
-      "mentions": 1571,
+      "companies": 960,
+      "mentions": 1573,
       "risk": {
         "Low": 834,
         "Critical": 56,
         "Medium": 40,
-        "High": 29
+        "High": 30
       }
     },
     {
@@ -45,11 +45,21 @@
     {
       "industry": "Aviation",
       "companies": 12,
-      "mentions": 33,
+      "mentions": 35,
       "risk": {
         "Medium": 6,
         "Low": 5,
         "High": 1
+      }
+    },
+    {
+      "industry": "Energy",
+      "companies": 15,
+      "mentions": 23,
+      "risk": {
+        "Medium": 6,
+        "High": 4,
+        "Low": 5
       }
     },
     {
@@ -59,16 +69,6 @@
       "risk": {
         "Medium": 4,
         "Low": 8
-      }
-    },
-    {
-      "industry": "Energy",
-      "companies": 14,
-      "mentions": 22,
-      "risk": {
-        "Medium": 6,
-        "High": 3,
-        "Low": 5
       }
     },
     {
@@ -1012,6 +1012,14 @@
       }
     },
     {
+      "industry": "Power",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
+      }
+    },
+    {
       "industry": "Private Equity",
       "companies": 1,
       "mentions": 1,
@@ -1108,5 +1116,5 @@
       }
     }
   ],
-  "generated": "2026-11-29 03:47:12"
+  "generated": "2026-11-29 16:18:47"
 }
