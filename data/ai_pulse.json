@@ -1,60 +1,60 @@
 {
-  "generated": "2026-11-28 17:08:25",
+  "generated": "2026-11-29 03:47:07",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6554,
+      "likes": 6624,
       "downloads": 177012
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "task": "image-text-to-text",
-      "likes": 1652,
+      "likes": 1693,
       "downloads": 3621301
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 685,
+      "likes": 741,
       "downloads": 473980
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1419,
+      "likes": 1459,
       "downloads": 759937
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "task": "image-text-to-text",
-      "likes": 1064,
+      "likes": 1106,
       "downloads": 1297386
     },
     {
       "id": "inworld/voice-isolator",
       "url": "https://huggingface.co/inworld/voice-isolator",
       "task": "audio-to-audio",
-      "likes": 1024,
+      "likes": 1055,
       "downloads": 22810
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "task": "image-to-video",
-      "likes": 13798,
+      "likes": 13862,
       "downloads": 3088512
     },
     {
       "id": "llamaindex/OCRia-nano-1",
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
       "task": "image-to-text",
-      "likes": 381,
+      "likes": 412,
       "downloads": 9982
     }
   ],
@@ -72,7 +72,7 @@
     {
       "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
       "url": "https://huggingface.co/papers/2611.30723",
-      "upvotes": 2
+      "upvotes": 3
     },
     {
       "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
@@ -82,7 +82,7 @@
     {
       "title": "Revisiting LLMs as Context Engineers",
       "url": "https://huggingface.co/papers/2611.30494",
-      "upvotes": 5
+      "upvotes": 6
     },
     {
       "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",

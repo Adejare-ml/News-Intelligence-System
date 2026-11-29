@@ -13,13 +13,13 @@
     },
     {
       "industry": "Oil & Gas",
-      "companies": 64,
-      "mentions": 307,
+      "companies": 68,
+      "mentions": 312,
       "risk": {
         "Medium": 23,
-        "Low": 30,
+        "Low": 33,
         "Critical": 1,
-        "High": 10
+        "High": 11
       }
     },
     {
@@ -336,6 +336,15 @@
       }
     },
     {
+      "industry": "Maritime",
+      "companies": 4,
+      "mentions": 4,
+      "risk": {
+        "Low": 3,
+        "High": 1
+      }
+    },
+    {
       "industry": "Philanthropy",
       "companies": 3,
       "mentions": 4,
@@ -382,14 +391,6 @@
       "mentions": 3,
       "risk": {
         "Low": 1
-      }
-    },
-    {
-      "industry": "Maritime",
-      "companies": 3,
-      "mentions": 3,
-      "risk": {
-        "Low": 3
       }
     },
     {
@@ -715,6 +716,22 @@
       }
     },
     {
+      "industry": "Energy Services",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
+      }
+    },
+    {
+      "industry": "Engineering",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
+      }
+    },
+    {
       "industry": "Entertainment & Media",
       "companies": 1,
       "mentions": 1,
@@ -867,6 +884,22 @@
       }
     },
     {
+      "industry": "Maritime Logistics",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
+      }
+    },
+    {
+      "industry": "Maritime Shipping",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      }
+    },
+    {
       "industry": "Marketing/Advertising",
       "companies": 1,
       "mentions": 1,
@@ -928,6 +961,14 @@
       "mentions": 1,
       "risk": {
         "Low": 1
+      }
+    },
+    {
+      "industry": "Oil & Gas Services",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
       }
     },
     {
@@ -1067,5 +1108,5 @@
       }
     }
   ],
-  "generated": "2026-11-28 17:08:30"
+  "generated": "2026-11-29 03:47:12"
 }
