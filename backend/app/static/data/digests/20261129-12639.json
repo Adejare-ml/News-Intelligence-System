@@ -1,0 +1,315 @@
+{
+  "edition": "20261129-12639",
+  "preview": false,
+  "built_at": "2026-11-29 16:18:47",
+  "date": "Sunday 29 November 2026",
+  "subject": "AURA alert · Sun 29 Nov · 9 stories, 2 risk alerts",
+  "preheader": "9 stories, 2 risk alerts",
+  "since": "Sat 28 Nov, 17:13 Lagos",
+  "through_id": 12639,
+  "stats": {
+    "reports": 10,
+    "stories": 9,
+    "outlets": 6,
+    "risk_alerts": 2,
+    "public_money": 3,
+    "appointments": 1,
+    "ownership": 2
+  },
+  "nothing_in": [],
+  "overview": [
+    {
+      "text": "The FCCPC summoned Air Peace and United Nigeria Airlines over airfare increases during the festive season, according to The News.",
+      "card": 3,
+      "outlet": "The News"
+    },
+    {
+      "text": "Barama Energy Resources, in partnership with NNPC Limited, inaugurated a Compressed Natural Gas station at the Defence Headquarters in Abuja; NNPC Retail Limited will operate and maintain it.",
+      "card": 4,
+      "outlet": "Punch"
+    },
+    {
+      "text": "The Federal Character Commission has lifted the suspension of the Nigeria Customs Service recruitment training, per a Guardian Nigeria headline.",
+      "card": 8,
+      "outlet": "The Guardian"
+    },
+    {
+      "text": "Prof Ubi was appointed consulting expert on a China-Africa knowledge platform, The Guardian Nigeria reported.",
+      "card": 9,
+      "outlet": "The Guardian"
+    }
+  ],
+  "insights": [
+    {
+      "label": "What to watch",
+      "text": "The Defence Headquarters plans to acquire four CNG daughter stations as a first phase. Will further military formations be named for similar facilities?",
+      "cards": [
+        4
+      ],
+      "outlets": [
+        "Punch"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "theme": "Ownership & capital",
+      "event_type": "PSC Change",
+      "flags": [
+        "Alert",
+        "Allegation, not a finding"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 78/100",
+      "headline": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+      "byline": "Nairametrics · Sun 29 Nov, 10:37 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "MA'AM Energy Limited and the Federal Competition and Consumer Protection Commission (FCCPC) are in litigation before the Federal High Court, Abuja, over an FCCPC summons and investigation into MA'AM's acquisition of a 95% stake in Amperion Power Distribution Company Limited. The acquisition resulted in a change in the ultimate beneficial ownership of 77% of Geregu Power Plc's issued share capital.",
+      "key_facts": [
+        "The transaction changed the ultimate beneficial ownership of 77% of Geregu Power Plc's issued share capital.",
+        "The FCCPC summons, Notice to Produce and Notice of Commencement of Investigation are dated January 22, 2026."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The dispute centres on whether an indirect change in control of Geregu Power Plc, a major electricity generator, through an acquisition of its parent company is subject to merger review, bringing ultimate beneficial ownership transparency into question. The outcome will determine whether regulators can scrutinise…",
+        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
+      "named": [
+        "MA'AM Energy Limited",
+        "Geregu Power Plc",
+        "Amperion Power Distribution Company Limited",
+        "Federal Competition and Consumer Protection Commission",
+        "Calvados Global Services Limited"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 78/100",
+      "headline": "Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
+      "byline": "Premium Times · Sat 28 Nov, 21:06 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Nigerian business partners claiming a collective 60 per cent equity interest in MV Wariboko, now renamed ADNOC AB03, have sued Belgian maritime firm Exmar Offshore Ltd at the Federal High Court in Port Harcourt over the vessel's disposal and over more than $180 million in alleged withheld revenue.",
+      "key_facts": [
+        "Petitioners allege more than $180 million in revenue was generated over a decade of operations.",
+        "Case FHC/PH/CP/02/2026 was adjourned for hearing on Tuesday, 24 November."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The dispute concerns the undisclosed transfer of a vessel with claimed Nigerian beneficial ownership, touching on cabotage ownership rules under the Coastal and Inland Shipping (Cabotage) Act 2003. The court has not yet determined the competing ownership claims.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "Ownership details as reported by Premium Times; not verified with CAC records.",
+      "named": [
+        "Exmar Offshore Ltd",
+        "Springview International Logistics Limited",
+        "ADNOC Logistics & Services Plc",
+        "Globestar Engineering Company Nigeria Limited",
+        "TotalEnergies E&P"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/south-south-regional/928668-nigerian-investors-accuse-belgian-maritime-firm-of-180-million-vessel-fraud.html"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "FCCPC Summons Air Peace, United Nigeria Airlines Over Festive Season Airfare Hikes",
+      "byline": "The News · Sun 29 Nov, 17:00 Lagos",
+      "outlet": "The News",
+      "what_happened": "The Federal Competition and Consumer Protection Commission (FCCPC) has summoned Air Peace and United Nigeria Airlines over airfare increases during the festive season. The regulator's action concerns consumer pricing by the two airlines. No further details are provided in the available text.",
+      "key_facts": [
+        "The FCCPC summoned Air Peace and United Nigeria Airlines."
+      ],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: A regulator summoning airlines over fare increases signals scrutiny of consumer pricing practices in Nigeria's aviation sector."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Federal Competition and Consumer Protection Commission",
+        "Air Peace",
+        "United Nigeria Airlines"
+      ],
+      "source": {
+        "outlet": "The News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTFhLdG9ET1ZtZGFQVmRmT2VONG5sMGhzblNJUThYMHN5bkh3SUpDdFZDUEJFcldXOUFyQk1HVGVpeUxmcE5vTEtZZEFXVkFISWZfelgtTGw3Q2stWnVTclAyd3NhUWsydkNHU1UwR0I2cjhic21Fb2dMQ1hqMVJQdTVtNFZicmFjWDlzOVpjNEVkaEg4b1lNeS0yZ2tZOHNGSTc3UkU3VmM4bmpYTWptN2Q4WXlvN3RweV9lLVktMnU?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "NNPCL, firm unveil CNG station at DHQ",
+      "byline": "Punch · Sat 28 Nov, 00:53 Lagos",
+      "outlet": "Punch",
+      "what_happened": "Barama Energy Resources, in partnership with NNPC Limited, inaugurated a Compressed Natural Gas station at the Defence Headquarters in Abuja, marking the start of plans for similar facilities across military formations nationwide. NNPC Retail Limited will operate and maintain the station. The Defence Headquarters also plans to acquire four CNG daughter stations as the first phase of the initiative.",
+      "key_facts": [
+        "The facility has a capacity of 1,500 standard cubic metres of gas and can serve 100 vehicles at full capacity.",
+        "NNPC Retail Limited will be responsible for the station's operations and maintenance.",
+        "The Defence Headquarters plans to acquire four CNG daughter stations as the first phase of the initiative."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The arrangement links a private oil firm and the national oil company to public military fuel supply, so future contract terms and procurement of the planned stations will bear on public spending on energy. The article does not disclose contract values or ownership details for Barama Energy Resources."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Barama Energy Resources",
+        "Nigerian National Petroleum Company Limited",
+        "NNPC Retail Limited",
+        "Nigerian Pipelines and Storage Company",
+        "Defence Headquarters"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [
+        "Allegation, not a finding"
+      ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Akwa Ibom Auditor-General’s office underfunded, unable to audit key agencies, CSO alleges",
+      "byline": "Premium Times · Sat 28 Nov, 22:29 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "A civil society organisation has alleged that the Akwa Ibom State Auditor-General's office is underfunded and unable to audit key state agencies. The claim points to weak public financial oversight in the state.",
+      "key_facts": [
+        "The CSO alleges the office is unable to audit key agencies in Akwa Ibom State."
+      ],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: If state audit bodies cannot examine key agencies, public spending and contracts with companies receive less independent scrutiny. The allegation is made by a CSO, as reported.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Akwa Ibom State Office of the Auditor-General"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWlUtTldWcEJzY01acElwM1R4aHFjMVVFY0EtcWpSRnROamRFNzJVUnlwT01HaXMzZjU2R3V0QzkxSlRwck4xaVRkZVdRXzZPazE1a05pdjZ6NllGaS0wWjZKem5HYk85eHBteDJNYk9rMFhNbExCTVlXWkx3cG9tbWlHczRBMHNwc0Q5WjZCU2hYUFFHQ25zZDd4dUxKRl9Ka2dUSlJEZUVhMFdJanZHbnAwcjJlLTZZSENrSDY2MmZtLURqNENOUVdrdUZ1RnRoU2NyUW5KM1Z5TFluc21FNE9Kbmc2LTZVUzV2UlJuVG0?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    }
+  ],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Public money",
+      "text": "The Lagos State House of Assembly has begun a 2025 audit probe and queried government agencies over stalled projects.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEo5aWg3blBFT3ZoM1hjQ0hHdV8wOXZFT2Q1bWhEME1uT3B5SHdZMmg1NHZ6Z3BHa21lSkxGX19XNE0tOVdVb0JRcGpDZHFHcTMyOGVJM3luT2JueVNqWllRU2htUEh5NFNBZWNENTdHd3Y1eUw1aGZmWjgxWFh0N3d6dTBGaDVlVDRmanZSR2lzbGFYZFdNUTVrTE14NzNJOTFwUFQ1UHJGc2lCcGRlaQ?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Other",
+      "text": "Voice of Nigeria reports: Diversion: Customs Transfers Two LPG Tankers to NMDPRA",
+      "outlet": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVFNuWFZfcUtqX3piTlQwYktYLUR4OG1GVDY5SVRRVGFwSkpPcjdxbnpOV3gyRS1IM3hNM2JsdzlDSnFnMzdiYl9NUHQwb21aZTBheFlxTG4tRzlUZURSWXM1Vkh1a3FVTmdZU1NqTkwxYUJXcjBrSGtWNm0tdw?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Other",
+      "text": "The Federal Character Commission has lifted the suspension of the Nigeria Customs Service recruitment training, according to a Guardian Nigeria headline.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVZNWHVOUzFucmU3ci1HUEt1RE9SQXBZRFpQa1FES0tTbGkyNzliMWE1NlRVZmQtWk9FbE9qTWZNQkJrVlVVT1pUSU5TM3J6UTdWblVTN1d4MW85WVpSTFBwaXBrZmFBMlhkUTFqOF9zWjRpdGFJLVdqcExiSFhpS3FzU08?oc=5"
+    },
+    {
+      "n": 9,
+      "theme": "People",
+      "text": "Prof Ubi has been appointed as a consulting expert on a China-Africa knowledge platform.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa181UkdYYWY5Z0pyMjdHeDJFMXhzREJCbG9QWVhWUmdXbDlWajdjbWplZGJvMUh2bVRRR2Zha2x6MnlTYnFRdzJld01yWGd5WUZ5OXc4WUFQOHFkcXp5YU0teHM4MmxFVy1kRTB0NU1rYjdXcjZYblJmRW92cGZfSkNaNGtETFlTdm1TamJIVld6LTBIb1JfMWRFMl9EOEZVOThsbDcxY2g?oc=5"
+    }
+  ],
+  "also_more": 0,
+  "psc": [
+    {
+      "text": "MA'AM Energy Limited reported as holding 77% of Geregu Power Plc",
+      "outlet": "Nairametrics",
+      "date": "Sun 29 Nov",
+      "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "MA'AM Energy Limited reported as holding 95% of Amperion Power Distribution Company Limited; previous holder reported as Calvados Global Services Limited and Femi Otedola",
+      "outlet": "Nairametrics",
+      "date": "Sun 29 Nov",
+      "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
+      "confidence": "Full article"
+    }
+  ],
+  "psc_more": 0,
+  "psc_keys": [
+    "ma am energy limited|amperion power distribution|https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
+    "ma am energy limited|geregu power|https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/"
+  ],
+  "terms": [
+    {
+      "term": "PSC",
+      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
+    },
+    {
+      "term": "NMDPRA",
+      "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
+  "engines": {
+    "extraction": [
+      "claude"
+    ],
+    "digest": "claude"
+  },
+  "health": {
+    "overview_dropped": 0,
+    "insights_dropped": 1
+  },
+  "site": "https://auranews.pages.dev"
+}
