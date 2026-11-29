@@ -1,6 +1,22 @@
 {
   "alerts": [
     {
+      "date": "2026-11-29",
+      "title": "Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
+      "url": "https://www.premiumtimesng.com/regional/south-south-regional/928668-nigerian-investors-accuse-belgian-maritime-firm-of-180-million-vessel-fraud.html",
+      "source": "Premium Times",
+      "risk_score": 78,
+      "risk_level": "High",
+      "entities": [
+        "Exmar Offshore Ltd",
+        "Springview International Logistics Limited",
+        "ADNOC Logistics & Services Plc",
+        "Globestar Engineering Company Nigeria Limited",
+        "TotalEnergies E&P",
+        "Global Spectrum Energy Services Plc"
+      ]
+    },
+    {
       "date": "2026-11-27",
       "title": "Reps demand urgent repairs of failed East-West Road culverts",
       "url": "https://punchng.com/reps-demand-urgent-repairs-of-failed-east-west-road-culverts/",
@@ -1356,5 +1372,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2026-11-28 17:08:30"
+  "generated": "2026-11-29 03:47:12"
 }

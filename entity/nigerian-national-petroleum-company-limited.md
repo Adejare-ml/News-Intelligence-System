@@ -2,15 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 104 reports tracked by AURA.
+Mentioned in 105 reports tracked by AURA.
 
-- Mentions tracked: 104
+- Mentions tracked: 105
 - Holdings: 0
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [NNPCL, firm unveil CNG station at DHQ](https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/) · The Punch · 27 Nov 2026
 - [Duke Oil: NNPC explains $2bn crude-for-petrol transactions](https://punchng.com/duke-oil-nnpc-explains-2bn-crude-for-petrol-transactions/) · The Punch · 24 Nov 2026
 
 ## Appointments and departures

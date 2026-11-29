@@ -1,17 +1,40 @@
 {
-  "new_companies": [],
-  "new_people": [],
+  "new_companies": [
+    "ADNOC Logistics & Services Plc",
+    "Barama Energy Resources",
+    "Belgian maritime firm (unnamed)",
+    "Exmar Offshore Ltd",
+    "Global Spectrum Energy Services Plc",
+    "Globestar Engineering Company Nigeria Limited",
+    "NNPC Retail Limited",
+    "Nigerian Pipelines and Storage Company",
+    "Springview International Logistics Limited",
+    "TotalEnergies E&P"
+  ],
+  "new_people": [
+    "Dipo Jimoh",
+    "Ibrahim Ahmed",
+    "Ismail Ahmed",
+    "Olufemi Oluyede",
+    "Wisdom Etuk"
+  ],
   "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [],
+  "new_high_risk": [
+    {
+      "title": "Nigerian investors accuse Belgian maritime firm of $180 million vessel fraud",
+      "url": "https://www.premiumtimesng.com/regional/south-south-regional/928668-nigerian-investors-accuse-belgian-maritime-firm-of-180-million-vessel-fraud.html",
+      "risk": 78.0
+    }
+  ],
   "counts": {
-    "new_companies": 0,
-    "new_people": 0,
+    "new_companies": 10,
+    "new_people": 5,
     "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 0
+    "new_high_risk": 1
   },
-  "generated": "2026-11-28 17:08:24"
+  "generated": "2026-11-29 03:46:45"
 }
