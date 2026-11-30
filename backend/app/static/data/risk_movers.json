@@ -3,9 +3,18 @@
     {
       "key": "air peace",
       "label": "Air Peace Limited",
-      "recent_avg": 32.5,
+      "recent_avg": 33.3,
       "previous_avg": 5.0,
-      "delta": 27.5,
+      "delta": 28.3,
+      "recent_mentions": 3,
+      "previous_mentions": 1
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 13.5,
+      "previous_avg": 25.0,
+      "delta": -11.5,
       "recent_mentions": 2,
       "previous_mentions": 1
     },
@@ -28,15 +37,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "securities and exchange commission",
-      "label": "Securities and Exchange Commission",
-      "recent_avg": 45.0,
-      "previous_avg": 41.7,
-      "delta": 3.3,
-      "recent_mentions": 2,
-      "previous_mentions": 3
-    },
-    {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
       "recent_avg": 22.5,
@@ -48,11 +48,20 @@
     {
       "key": "federal competition and consumer protection commission",
       "label": "Federal Competition and Consumer Protection Commission",
-      "recent_avg": 39.5,
+      "recent_avg": 38.6,
       "previous_avg": 40.0,
-      "delta": -0.5,
-      "recent_mentions": 4,
+      "delta": -1.4,
+      "recent_mentions": 5,
       "previous_mentions": 4
+    },
+    {
+      "key": "securities and exchange commission",
+      "label": "Securities and Exchange Commission",
+      "recent_avg": 41.7,
+      "previous_avg": 41.7,
+      "delta": 0.0,
+      "recent_mentions": 3,
+      "previous_mentions": 3
     },
     {
       "key": "house of representatives",
@@ -118,6 +127,24 @@
       "previous_mentions": 0
     },
     {
+      "key": "united airlines",
+      "label": "United Nigeria Airlines",
+      "recent_avg": 30.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "afreximbank",
+      "label": "Afreximbank",
+      "recent_avg": 25.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
       "key": "oando",
       "label": "Oando Plc",
       "recent_avg": 25.0,
@@ -136,15 +163,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "customs service",
-      "label": "Nigeria Customs Service",
-      "recent_avg": 20.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
       "key": "defence headquarters",
       "label": "Defence Headquarters",
       "recent_avg": 17.5,
@@ -154,24 +172,15 @@
       "previous_mentions": 0
     },
     {
-      "key": "maritime administration and safety agency",
-      "label": "Nigerian Maritime Administration and Safety Agency",
-      "recent_avg": 10.0,
+      "key": "customs service",
+      "label": "Nigerian Customs Service",
+      "recent_avg": 17.3,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 3,
       "previous_mentions": 0
-    },
-    {
-      "key": "ups",
-      "label": "UPS",
-      "recent_avg": 10.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-11-30 04:14:32"
+  "generated": "2026-11-30 20:18:39"
 }

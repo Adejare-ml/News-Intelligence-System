@@ -1,24 +1,28 @@
 {
   "new_companies": [
-    "9Mobile",
-    "Air Peace Limited",
-    "Lekki Port",
-    "United Nigeria Airlines Company Limited"
+    "PVAC",
+    "Tantita"
   ],
   "new_people": [
-    "Bola Adeyinka"
+    "Alleged fake DG"
   ],
   "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [],
+  "new_high_risk": [
+    {
+      "title": "PFIPC fraud: Witness tells court how alleged fake DG collected \u20a6400 million for refurbishment contracts - Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeEp3UE5YTkRtWFFLMUZVSDlNSkNJV1E2bDV1cXFzQ2ZBSUlPVExQNWFTTXcwWlZSOExxekRNTVl0Nk5NNmVFM3hVRHBoeU9YUjdVZ2s1djFVaU9Qa1hKT2JrVUU4RlRWZ1JOMFNDWk1ZSUo4OElQUTIydWNodkRtRldVYjBXUk9KVm1WdjIzWHVOcThaV3lLamt6eFRPWWhidmt4UXBTbW5PN1BXSTlydXlfY1pVaDhzdk9uXzdkb042Nm0xdG0wYmVZeUlvMWJaUnFhMnloUU5qczlYeEhXbllZdkpLQXl3eTN5WlNjUkhOWDRoV3dPVU4wQQ?oc=5",
+      "risk": 78.0
+    }
+  ],
   "counts": {
-    "new_companies": 4,
+    "new_companies": 2,
     "new_people": 1,
     "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 0
+    "new_high_risk": 1
   },
-  "generated": "2026-11-30 04:13:50"
+  "generated": "2026-11-30 20:18:29"
 }
