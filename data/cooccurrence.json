@@ -10,6 +10,10 @@
       "label": "Adeniyi Adeyemi"
     },
     {
+      "key": "afreximbank",
+      "label": "Afreximbank"
+    },
+    {
       "key": "africa finance corporation",
       "label": "Africa Finance Corporation"
     },
@@ -99,7 +103,15 @@
     },
     {
       "key": "customs service",
-      "label": "Nigeria Customs Service"
+      "label": "Nigerian Customs Service"
+    },
+    {
+      "key": "dangote",
+      "label": "Dangote Group"
+    },
+    {
+      "key": "dangote petroleum refinery",
+      "label": "Dangote Petroleum Refinery"
     },
     {
       "key": "dangote refinery",
@@ -156,6 +168,10 @@
     {
       "key": "exchange",
       "label": "Nigerian Exchange Limited"
+    },
+    {
+      "key": "exchange ngx",
+      "label": "Nigerian Exchange (NGX)"
     },
     {
       "key": "extractive industries transparency initiative",
@@ -546,6 +562,10 @@
       "label": "UAC of Nigeria Plc"
     },
     {
+      "key": "united airlines",
+      "label": "United Nigeria Airlines"
+    },
+    {
       "key": "united bank for africa",
       "label": "United Bank for Africa"
     },
@@ -637,6 +657,11 @@
     {
       "a": "adeniyi adeyemi",
       "b": "independent corrupt practices and other related offences commission",
+      "weight": 3
+    },
+    {
+      "a": "air peace",
+      "b": "federal competition and consumer protection commission",
       "weight": 3
     },
     {
@@ -815,6 +840,11 @@
       "weight": 2
     },
     {
+      "a": "afreximbank",
+      "b": "dangote",
+      "weight": 2
+    },
+    {
       "a": "africa finance corporation",
       "b": "cardoso",
       "weight": 2
@@ -836,7 +866,7 @@
     },
     {
       "a": "air peace",
-      "b": "federal competition and consumer protection commission",
+      "b": "united airlines",
       "weight": 2
     },
     {
@@ -1015,6 +1045,11 @@
       "weight": 2
     },
     {
+      "a": "dangote petroleum refinery",
+      "b": "exchange ngx",
+      "weight": 2
+    },
+    {
       "a": "dangote refinery",
       "b": "exchange",
       "weight": 2
@@ -1137,6 +1172,11 @@
     {
       "a": "federal competition and consumer protection commission",
       "b": "sunbeth agro holdco",
+      "weight": 2
+    },
+    {
+      "a": "federal competition and consumer protection commission",
+      "b": "united airlines",
       "weight": 2
     },
     {
@@ -1400,5 +1440,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-11-30 04:14:32"
+  "generated": "2026-11-30 20:18:39"
 }
