@@ -1,12 +1,18 @@
 {
   "window_days": 7,
-  "recent_articles": 65,
-  "previous_articles": 47,
+  "recent_articles": 69,
+  "previous_articles": 45,
   "rising": [
     {
       "term": "lagos",
       "recent": 5,
       "previous": 1,
+      "change": 4
+    },
+    {
+      "term": "fccpc",
+      "recent": 4,
+      "previous": 0,
       "change": 4
     },
     {
@@ -34,6 +40,12 @@
       "change": 3
     },
     {
+      "term": "bank",
+      "recent": 5,
+      "previous": 2,
+      "change": 3
+    },
+    {
       "term": "audit",
       "recent": 4,
       "previous": 1,
@@ -47,18 +59,6 @@
     },
     {
       "term": "coronation insurance",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "fccpc",
-      "recent": 3,
-      "previous": 0,
-      "change": 3
-    },
-    {
-      "term": "issue",
       "recent": 3,
       "previous": 0,
       "change": 3
@@ -129,17 +129,17 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 39,
-      "previous": 28
+      "recent": 42,
+      "previous": 27
     },
     {
       "category": "Company",
       "recent": 17,
-      "previous": 16
+      "previous": 15
     },
     {
       "category": "Legal",
-      "recent": 8,
+      "recent": 9,
       "previous": 2
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-11-29 17:09:00"
+  "generated": "2026-11-30 04:14:32"
 }

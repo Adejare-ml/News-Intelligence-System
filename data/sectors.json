@@ -34,20 +34,20 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 16,
-      "mentions": 72,
+      "companies": 17,
+      "mentions": 73,
       "risk": {
-        "Medium": 4,
+        "Medium": 5,
         "Low": 11,
         "High": 1
       }
     },
     {
       "industry": "Aviation",
-      "companies": 12,
-      "mentions": 35,
+      "companies": 13,
+      "mentions": 37,
       "risk": {
-        "Medium": 6,
+        "Medium": 7,
         "Low": 5,
         "High": 1
       }
@@ -354,6 +354,14 @@
       }
     },
     {
+      "industry": "Ports & Logistics",
+      "companies": 4,
+      "mentions": 4,
+      "risk": {
+        "Low": 4
+      }
+    },
+    {
       "industry": "Power/Energy",
       "companies": 2,
       "mentions": 4,
@@ -391,14 +399,6 @@
       "mentions": 3,
       "risk": {
         "Low": 1
-      }
-    },
-    {
-      "industry": "Ports & Logistics",
-      "companies": 3,
-      "mentions": 3,
-      "risk": {
-        "Low": 3
       }
     },
     {
@@ -1116,5 +1116,5 @@
       }
     }
   ],
-  "generated": "2026-11-29 17:09:00"
+  "generated": "2026-11-30 04:14:32"
 }
