@@ -1,93 +1,93 @@
 {
-  "generated": "2026-11-29 17:08:51",
+  "generated": "2026-11-30 04:14:12",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6700,
+      "likes": 6788,
       "downloads": 211843
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 802,
+      "likes": 885,
       "downloads": 554366
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "task": "image-text-to-text",
-      "likes": 1722,
+      "likes": 1757,
       "downloads": 3926671
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1488,
+      "likes": 1525,
       "downloads": 888085
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "task": "image-to-video",
-      "likes": 13927,
+      "likes": 13987,
       "downloads": 3063511
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1126,
-      "downloads": 1470331
-    },
-    {
-      "id": "inworld/voice-isolator",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "task": "audio-to-audio",
-      "likes": 1063,
-      "downloads": 25148
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "task": "image-to-image",
+      "likes": 420,
+      "downloads": 1744
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "task": "text-generation",
-      "likes": 390,
+      "likes": 432,
       "downloads": 139677
+    },
+    {
+      "id": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "task": "image-to-text",
+      "likes": 462,
+      "downloads": 12632
     }
   ],
   "papers": [
     {
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "url": "https://huggingface.co/papers/2611.33885",
+      "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+      "url": "https://huggingface.co/papers/2611.35672",
+      "upvotes": 0
+    },
+    {
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "url": "https://huggingface.co/papers/2611.36564",
       "upvotes": 4
     },
     {
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "url": "https://huggingface.co/papers/2611.30025",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "url": "https://huggingface.co/papers/2611.34043",
+      "upvotes": 12
+    },
+    {
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "url": "https://huggingface.co/papers/2611.35782",
+      "upvotes": 1
+    },
+    {
+      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "url": "https://huggingface.co/papers/2611.30728",
       "upvotes": 3
     },
     {
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "url": "https://huggingface.co/papers/2611.30723",
-      "upvotes": 3
-    },
-    {
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "url": "https://huggingface.co/papers/2611.27112",
-      "upvotes": 3
-    },
-    {
-      "title": "Revisiting LLMs as Context Engineers",
-      "url": "https://huggingface.co/papers/2611.30494",
-      "upvotes": 8
-    },
-    {
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "url": "https://huggingface.co/papers/2611.31516",
-      "upvotes": 2
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "url": "https://huggingface.co/papers/2611.36088",
+      "upvotes": 10
     }
   ]
 }
