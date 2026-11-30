@@ -1,6 +1,15 @@
 {
   "movers": [
     {
+      "key": "air peace",
+      "label": "Air Peace Limited",
+      "recent_avg": 32.5,
+      "previous_avg": 5.0,
+      "delta": 27.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
       "recent_avg": 36.7,
@@ -19,15 +28,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 22.5,
-      "previous_avg": 19.0,
-      "delta": 3.5,
-      "recent_mentions": 8,
-      "previous_mentions": 5
-    },
-    {
       "key": "securities and exchange commission",
       "label": "Securities and Exchange Commission",
       "recent_avg": 45.0,
@@ -37,12 +37,21 @@
       "previous_mentions": 3
     },
     {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 22.5,
+      "previous_avg": 20.0,
+      "delta": 2.5,
+      "recent_mentions": 8,
+      "previous_mentions": 4
+    },
+    {
       "key": "federal competition and consumer protection commission",
       "label": "Federal Competition and Consumer Protection Commission",
-      "recent_avg": 39.3,
+      "recent_avg": 39.5,
       "previous_avg": 40.0,
-      "delta": -0.7,
-      "recent_mentions": 3,
+      "delta": -0.5,
+      "recent_mentions": 4,
       "previous_mentions": 4
     },
     {
@@ -164,5 +173,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-11-29 17:09:00"
+  "generated": "2026-11-30 04:14:32"
 }

@@ -1223,6 +1223,55 @@
       ]
     },
     {
+      "key": "ports authority",
+      "label": "Nigerian Ports Authority",
+      "total_mentions": 12,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 18.3,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        }
+      ]
+    },
+    {
       "key": "securities and exchange commission",
       "label": "Securities and Exchange Commission, Nigeria",
       "total_mentions": 12,
@@ -1355,49 +1404,6 @@
           "mentions": 2,
           "avg_risk": 17.5,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "ports authority",
-      "label": "Nigerian Ports Authority",
-      "total_mentions": 11,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 18.3,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
         }
       ]
     },
@@ -1575,6 +1581,31 @@
       ]
     },
     {
+      "key": "federal competition and consumer protection commission",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "total_mentions": 9,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 70.0,
+          "max_risk": 70
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 4,
+          "avg_risk": 40.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 4,
+          "avg_risk": 39.5,
+          "max_risk": 78
+        }
+      ]
+    },
+    {
       "key": "upstream petroleum regulatory commission",
       "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "total_mentions": 9,
@@ -1713,31 +1744,6 @@
           "mentions": 2,
           "avg_risk": 40.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "federal competition and consumer protection commission",
-      "label": "Federal Competition and Consumer Protection Commission",
-      "total_mentions": 8,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 70.0,
-          "max_risk": 70
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 4,
-          "avg_risk": 40.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 39.3,
-          "max_risk": 78
         }
       ]
     },
@@ -2768,6 +2774,37 @@
       ]
     },
     {
+      "key": "civil aviation authority",
+      "label": "Nigerian Civil Aviation Authority",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "electricity regulatory commission",
       "label": "Nigerian Electricity Regulatory Commission",
       "total_mentions": 5,
@@ -3532,31 +3569,6 @@
       ]
     },
     {
-      "key": "civil aviation authority",
-      "label": "Nigerian Civil Aviation Authority",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "navy",
       "label": "Nigerian Navy",
       "total_mentions": 4,
@@ -3923,6 +3935,25 @@
           "mentions": 1,
           "avg_risk": 62.0,
           "max_risk": 62
+        }
+      ]
+    },
+    {
+      "key": "air peace",
+      "label": "Air Peace Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 5.0,
+          "max_risk": 5
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 2,
+          "avg_risk": 32.5,
+          "max_risk": 40
         }
       ]
     },
@@ -5081,25 +5112,6 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "air peace",
-      "label": "Air Peace",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 5.0,
-          "max_risk": 5
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
         }
       ]
     },
@@ -7063,5 +7075,5 @@
       ]
     }
   ],
-  "generated": "2026-11-29 17:09:00"
+  "generated": "2026-11-30 04:14:32"
 }

@@ -121,6 +121,30 @@
       "risk": "Critical"
     },
     {
+      "id": "fa6306528d39",
+      "label": "Nigerian Ports Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e5c0e655148a",
+      "label": "Nigerian Civil Aviation Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "f6ea64bf1db3",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "05c918575296",
+      "label": "Airline Operators of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
       "type": "agency",
@@ -135,12 +159,6 @@
     {
       "id": "42f5df65143b",
       "label": "Federal Road Safety Corps",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,21 +241,9 @@
       "risk": "Low"
     },
     {
-      "id": "387e8dea8fb6",
-      "label": "Nigerian Maritime Administration and Safety Agency",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "4d8cb1e72a03",
-      "label": "Nigeria Data Protection Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "c38419223e84",
-      "label": "Delta State House of Assembly",
-      "type": "agency",
+      "id": "624a15b0cdb5",
+      "label": "Bola Adeyinka",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -379,6 +385,12 @@
       "risk": "Low"
     },
     {
+      "id": "387e8dea8fb6",
+      "label": "Nigerian Maritime Administration and Safety Agency",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "f14d264d1f6a",
       "label": "Jibril Abba",
       "type": "person",
@@ -460,12 +472,6 @@
       "id": "3d09ecb6f818",
       "label": "Industrial and General Insurance Plc",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "73b9c400d3f4",
-      "label": "Akinlolu Akinyele",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -693,6 +699,12 @@
   ],
   "edges": [
     {
+      "id": "8c7dde3c9cfa",
+      "from": "624a15b0cdb5",
+      "to": "f6ea64bf1db3",
+      "label": "Appointed as Director of Surveillance and Investigations, FCCPC"
+    },
+    {
       "id": "3d7b40c44a76",
       "from": "ce8617462388",
       "to": "c13ef94ebd13",
@@ -829,12 +841,6 @@
       "from": "aee05ad699cf",
       "to": "3d09ecb6f818",
       "label": "Appointed as Chairman, Board of Directors"
-    },
-    {
-      "id": "dfabd5449af0",
-      "from": "73b9c400d3f4",
-      "to": "3d09ecb6f818",
-      "label": "Appointed as Managing Director/CEO"
     },
     {
       "id": "72a094ae713d",
