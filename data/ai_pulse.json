@@ -1,93 +1,93 @@
 {
-  "generated": "2026-11-30 04:14:12",
+  "generated": "2026-11-30 20:18:31",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6788,
-      "downloads": 211843
+      "likes": 6917,
+      "downloads": 241735
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 885,
-      "downloads": 554366
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1757,
-      "downloads": 3926671
+      "likes": 986,
+      "downloads": 659285
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1525,
-      "downloads": 888085
+      "likes": 1574,
+      "downloads": 966925
     },
     {
-      "id": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "task": "image-to-video",
-      "likes": 13987,
-      "downloads": 3063511
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "task": "image-text-to-text",
+      "likes": 1815,
+      "downloads": 4246128
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "task": "image-to-image",
-      "likes": 420,
-      "downloads": 1744
+      "likes": 503,
+      "downloads": 2958
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "task": "image-to-video",
+      "likes": 14097,
+      "downloads": 3074880
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "task": "text-generation",
-      "likes": 432,
-      "downloads": 139677
+      "likes": 482,
+      "downloads": 171591
     },
     {
-      "id": "llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "task": "image-to-text",
-      "likes": 462,
-      "downloads": 12632
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "task": "image-text-to-text",
+      "likes": 1203,
+      "downloads": 1626620
     }
   ],
   "papers": [
     {
-      "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
-      "url": "https://huggingface.co/papers/2611.35672",
-      "upvotes": 0
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://huggingface.co/papers/2611.37957",
+      "upvotes": 14
     },
     {
-      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-      "url": "https://huggingface.co/papers/2611.36564",
-      "upvotes": 4
-    },
-    {
-      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-      "url": "https://huggingface.co/papers/2611.34043",
-      "upvotes": 12
-    },
-    {
-      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
-      "url": "https://huggingface.co/papers/2611.35782",
-      "upvotes": 1
-    },
-    {
-      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-      "url": "https://huggingface.co/papers/2611.30728",
+      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+      "url": "https://huggingface.co/papers/2611.26835",
       "upvotes": 3
     },
     {
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "url": "https://huggingface.co/papers/2611.36088",
-      "upvotes": 10
+      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+      "url": "https://huggingface.co/papers/2611.37461",
+      "upvotes": 0
+    },
+    {
+      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+      "url": "https://huggingface.co/papers/2611.33474",
+      "upvotes": 0
+    },
+    {
+      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+      "url": "https://huggingface.co/papers/2611.26722",
+      "upvotes": 1
+    },
+    {
+      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+      "url": "https://huggingface.co/papers/2611.36394",
+      "upvotes": 1
     }
   ]
 }

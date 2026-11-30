@@ -2,16 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 18 reports tracked by AURA.
+Mentioned in 19 reports tracked by AURA.
 
-- Mentions tracked: 18
+- Mentions tracked: 19
 - Holdings: 0
 - Recent stories: 1
-- Last seen: 11 Nov 2026
+- Last seen: 30 Nov 2026
 
 ## In the news
 
-- [Dangote Refinery shares to list on NGX December 1 after SEC approval](https://nairametrics.com/2026/11/26/dangote-refinery-shares-to-list-on-ngx-december-1-after-sec-approval/) · Nairametrics · 26 Nov 2026
+- [Dangote Petroleum Refinery to Trade on NGX as “DANGREF”](https://nairametrics.com/2026/11/30/dangote-petroleum-refinery-to-trade-on-ngx-as-dangref/) · Nairametrics · 30 Nov 2026
 
 ## Appointments and departures
 

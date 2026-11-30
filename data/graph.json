@@ -31,14 +31,14 @@
       "risk": "Critical"
     },
     {
-      "id": "d911eb1cbbc7",
-      "label": "NNPC Limited",
+      "id": "9ed3f0f5bb2d",
+      "label": "Dangote Refinery",
       "type": "company",
       "risk": "Medium"
     },
     {
-      "id": "9ed3f0f5bb2d",
-      "label": "Dangote Refinery",
+      "id": "d911eb1cbbc7",
+      "label": "NNPC Limited",
       "type": "company",
       "risk": "Medium"
     },
@@ -85,16 +85,16 @@
       "risk": "Low"
     },
     {
-      "id": "f174114ad69e",
-      "label": "Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "866686ab0fd6",
       "label": "Dangote Group",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "f174114ad69e",
+      "label": "Nigeria",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "6b0baabbfd00",
@@ -121,6 +121,24 @@
       "risk": "Critical"
     },
     {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "2a77f31e67e8",
+      "label": "PFIPC",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3d21b2081335",
+      "label": "Nigerian Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "fa6306528d39",
       "label": "Nigerian Ports Authority",
       "type": "agency",
@@ -139,14 +157,38 @@
       "risk": "Low"
     },
     {
+      "id": "3a855b071fef",
+      "label": "Nigeria Revenue Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "2faa86054b1b",
+      "label": "CREDICORP",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e4af52105f17",
+      "label": "Afreximbank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "05c918575296",
       "label": "Airline Operators of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
+      "id": "ac6d2f0101c6",
+      "label": "Nigerian Exchange (NGX)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0627857a57d3",
+      "label": "LFZ",
       "type": "agency",
       "risk": "Low"
     },
@@ -193,56 +235,38 @@
       "risk": "Low"
     },
     {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "dd0da2473579",
       "label": "Federal Character Commission",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "cd76249f84cf",
-      "label": "Nigerian Exchange Limited",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "d29d3e8092c8",
-      "label": "Pan Niger Delta Forum (PANDEF)",
-      "type": "agency",
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "5fc8f33a2245",
-      "label": "Nigerian Content Development and Monitoring Board (NCDMB)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "2cdf9d9d97f2",
-      "label": "Chartered Institute of Bankers of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "23d8905a6cbb",
-      "label": "Federal Ministry of Works",
-      "type": "agency",
+      "id": "df87bf11b5a1",
+      "label": "Taiwo Oyedele",
+      "type": "person",
       "risk": "Low"
     },
     {
       "id": "624a15b0cdb5",
       "label": "Bola Adeyinka",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f77b212e9fce",
+      "label": "Alleged fake DG",
       "type": "person",
       "risk": "Low"
     },
@@ -367,6 +391,12 @@
       "risk": "Low"
     },
     {
+      "id": "d29d3e8092c8",
+      "label": "Pan Niger Delta Forum (PANDEF)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "dc8e63df7163",
       "label": "Opeyemi Bamidele",
       "type": "person",
@@ -448,30 +478,6 @@
       "id": "70a0932645fc",
       "label": "Zoran Bogdanovic",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7fbdf9a2a1ef",
-      "label": "Jide Omokore",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e48ed3d21b8d",
-      "label": "Andy Odeh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "aee05ad699cf",
-      "label": "HH Ahmed Nuhu Bamalli, CFR",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3d09ecb6f818",
-      "label": "Industrial and General Insurance Plc",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -589,6 +595,12 @@
       "risk": "Medium"
     },
     {
+      "id": "23d8905a6cbb",
+      "label": "Federal Ministry of Works",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "a55e2b3aea7e",
       "label": "Rock Result Nigeria Limited",
       "type": "company",
@@ -699,10 +711,28 @@
   ],
   "edges": [
     {
+      "id": "599ed5bc3174",
+      "from": "1a17418ea885",
+      "to": "0c2be969618b",
+      "label": "Appointed as President of Nigeria"
+    },
+    {
+      "id": "9fe82dfb3ce1",
+      "from": "df87bf11b5a1",
+      "to": "0c2be969618b",
+      "label": "Appointed as Minister of Finance and Coordinating Minister of the Economy"
+    },
+    {
       "id": "8c7dde3c9cfa",
       "from": "624a15b0cdb5",
       "to": "f6ea64bf1db3",
       "label": "Appointed as Director of Surveillance and Investigations, FCCPC"
+    },
+    {
+      "id": "05bb00853269",
+      "from": "f77b212e9fce",
+      "to": "2a77f31e67e8",
+      "label": "Appointed as Director-General (alleged, not confirmed)"
     },
     {
       "id": "3d7b40c44a76",
@@ -829,18 +859,6 @@
       "from": "70a0932645fc",
       "to": "0f3f6a370929",
       "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "37fb849cdfca",
-      "from": "e48ed3d21b8d",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Chief Corporate Communications Officer"
-    },
-    {
-      "id": "ee6cd5370905",
-      "from": "aee05ad699cf",
-      "to": "3d09ecb6f818",
-      "label": "Appointed as Chairman, Board of Directors"
     },
     {
       "id": "72a094ae713d",

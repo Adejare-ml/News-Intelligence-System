@@ -2,19 +2,19 @@
   "sectors": [
     {
       "industry": "General",
-      "companies": 960,
-      "mentions": 1573,
+      "companies": 961,
+      "mentions": 1574,
       "risk": {
         "Low": 834,
         "Critical": 56,
-        "Medium": 40,
+        "Medium": 41,
         "High": 30
       }
     },
     {
       "industry": "Oil & Gas",
       "companies": 68,
-      "mentions": 312,
+      "mentions": 315,
       "risk": {
         "Medium": 23,
         "Low": 33,
@@ -45,10 +45,10 @@
     {
       "industry": "Aviation",
       "companies": 13,
-      "mentions": 37,
+      "mentions": 39,
       "risk": {
-        "Medium": 7,
-        "Low": 5,
+        "Medium": 9,
+        "Low": 3,
         "High": 1
       }
     },
@@ -225,6 +225,15 @@
       }
     },
     {
+      "industry": "Pharmaceuticals",
+      "companies": 5,
+      "mentions": 7,
+      "risk": {
+        "Low": 4,
+        "Medium": 1
+      }
+    },
+    {
       "industry": "Business Association",
       "companies": 2,
       "mentions": 6,
@@ -256,15 +265,6 @@
       "mentions": 6,
       "risk": {
         "Medium": 2
-      }
-    },
-    {
-      "industry": "Pharmaceuticals",
-      "companies": 4,
-      "mentions": 6,
-      "risk": {
-        "Low": 3,
-        "Medium": 1
       }
     },
     {
@@ -1116,5 +1116,5 @@
       }
     }
   ],
-  "generated": "2026-11-30 04:14:32"
+  "generated": "2026-11-30 20:18:39"
 }
