@@ -2,12 +2,12 @@
 
 Company or body · Aviation
 
-Mentioned in 6 reports tracked by AURA.
+Mentioned in 7 reports tracked by AURA.
 
-- Mentions tracked: 6
+- Mentions tracked: 7
 - Holdings: 0
 - Recent stories: 1
-- Last seen: 30 Nov 2026
+- Last seen: 1 Dec 2026
 
 ## In the news
 

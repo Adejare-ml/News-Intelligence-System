@@ -127,6 +127,12 @@
       "risk": "Low"
     },
     {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9aef00190386",
       "label": "Lagos State Government",
       "type": "agency",
@@ -139,8 +145,26 @@
       "risk": "Low"
     },
     {
+      "id": "cd72c19626f6",
+      "label": "Independent Corrupt Practices and Other Related Offences Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "f6ea64bf1db3",
       "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e4af52105f17",
+      "label": "Afreximbank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "93f066c3224c",
+      "label": "Nigerian Exchange Group",
       "type": "agency",
       "risk": "Low"
     },
@@ -193,12 +217,6 @@
       "risk": "Low"
     },
     {
-      "id": "e4af52105f17",
-      "label": "Afreximbank",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "05c918575296",
       "label": "Airline Operators of Nigeria",
       "type": "agency",
@@ -217,21 +235,27 @@
       "risk": "Low"
     },
     {
-      "id": "42f5df65143b",
-      "label": "Federal Road Safety Corps",
-      "type": "agency",
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "ef8ecd1eaec4",
-      "label": "Lagos State House of Assembly",
-      "type": "agency",
+      "id": "261b654580ee",
+      "label": "Effiong Okon",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "6880425fa21a",
-      "label": "Defence Headquarters",
-      "type": "agency",
+      "id": "fed919ff18b8",
+      "label": "Seplat Energy Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "22efb00940fe",
+      "label": "Uche Nnaji",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -295,12 +319,6 @@
       "risk": "Low"
     },
     {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "df87bf11b5a1",
       "label": "Taiwo Oyedele",
       "type": "person",
@@ -358,6 +376,12 @@
       "id": "fceabc0700ae",
       "label": "Olufemi Oluyede",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6880425fa21a",
+      "label": "Defence Headquarters",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -439,42 +463,6 @@
       "risk": "Low"
     },
     {
-      "id": "dc8e63df7163",
-      "label": "Opeyemi Bamidele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "38b03bbf0068",
-      "label": "National Assembly",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "cf29c7d805a0",
-      "label": "Osagie Edward",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "387e8dea8fb6",
-      "label": "Nigerian Maritime Administration and Safety Agency",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "f14d264d1f6a",
-      "label": "Jibril Abba",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
       "id": "3b13d9d7f0f9",
       "label": "Amperion Power Distribution Company Limited",
       "type": "company",
@@ -545,12 +533,6 @@
       "label": "Tony Elumelu",
       "type": "psc",
       "risk": "High"
-    },
-    {
-      "id": "fed919ff18b8",
-      "label": "Seplat Energy Plc",
-      "type": "company",
-      "risk": "Medium"
     },
     {
       "id": "640e7a002af9",
@@ -723,6 +705,18 @@
   ],
   "edges": [
     {
+      "id": "3609cda17e09",
+      "from": "77c793dd24f7",
+      "to": "01ccce37119e",
+      "label": "Appointed as Chairman, Dangote Group"
+    },
+    {
+      "id": "f4c2e44d8180",
+      "from": "261b654580ee",
+      "to": "fed919ff18b8",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
       "id": "29f4e49fc72f",
       "from": "98ed7735ceee",
       "to": "7713958d7913",
@@ -853,24 +847,6 @@
       "from": "d00b5be768d6",
       "to": "d29d3e8092c8",
       "label": "Appointed as National Chairman"
-    },
-    {
-      "id": "b1a75a7efe7a",
-      "from": "dc8e63df7163",
-      "to": "38b03bbf0068",
-      "label": "Appointed as Senate Leader"
-    },
-    {
-      "id": "5eb3fef4ffbc",
-      "from": "cf29c7d805a0",
-      "to": "387e8dea8fb6",
-      "label": "Appointed as Deputy Director/Head of Public Relations"
-    },
-    {
-      "id": "881a4b3df995",
-      "from": "f14d264d1f6a",
-      "to": "387e8dea8fb6",
-      "label": "Appointed as Chairman of the NJIC; Executive Director, Maritime Labour and Cabotage Services"
     },
     {
       "id": "6baa7a987838",
