@@ -15,6 +15,30 @@
       ]
     },
     {
+      "person": "Aliko Dangote",
+      "company": "Dangote Petroleum Refinery",
+      "points": [
+        {
+          "date": "2026-12-01",
+          "pct": 83.5
+        }
+      ],
+      "change": 0.0,
+      "intermediates": []
+    },
+    {
+      "person": "Femi Otedola",
+      "company": "Amperion Power Distribution Company Ltd",
+      "points": [
+        {
+          "date": "2026-12-01",
+          "pct": 95.0
+        }
+      ],
+      "change": 0.0,
+      "intermediates": []
+    },
+    {
       "person": "Gutsche Family Investments",
       "company": "Coca-Cola HBC",
       "points": [
@@ -89,6 +113,18 @@
       "intermediates": []
     },
     {
+      "person": "Nigerian National Petroleum Company Limited",
+      "company": "Dangote Petroleum Refinery",
+      "points": [
+        {
+          "date": "2026-12-01",
+          "pct": 6.5
+        }
+      ],
+      "change": 0.0,
+      "intermediates": []
+    },
+    {
       "person": "Sunbeth Agro HoldCo",
       "company": "Livestock Feeds Plc",
       "points": [
@@ -156,5 +192,5 @@
       ]
     }
   ],
-  "generated": "2026-11-30 20:18:39"
+  "generated": "2026-12-01 03:52:47"
 }
