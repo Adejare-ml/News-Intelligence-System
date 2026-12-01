@@ -4,8 +4,9 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 9
+- Mentions tracked: 10
 - Holdings: 1
+- Recent stories: 1
 - Last seen: 17 Nov 2026
 
 ## Who is reported to control it
@@ -15,9 +16,13 @@ Company or body · Oil & Gas
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
+## In the news
+
+- [Seplat completes sale of 10% interest in NNPC joint venture assets for $281.6 million](https://nairametrics.com/2026/12/01/seplat-completes-sale-of-10-interest-in-nnpc-joint-venture-assets-for-281-6-million/) · Nairametrics · 1 Dec 2026
+
 ## Appointments and departures
 
-- 17 Nov 2026: **Effiong Okon**, Chief Executive Officer (appointment)
+- 1 Dec 2026: **Effiong Okon**, Chief Executive Officer
 - 17 Nov 2026: **Udoma Udo Udoma**, Chairman (resignation)
 
 ---
