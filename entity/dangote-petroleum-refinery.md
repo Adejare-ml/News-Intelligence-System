@@ -2,15 +2,25 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 19 reports tracked by AURA.
+2 reported holders with significant control.
 
-- Mentions tracked: 19
-- Holdings: 0
-- Recent stories: 1
-- Last seen: 30 Nov 2026
+- Mentions tracked: 20
+- Holdings: 2
+- Recent stories: 2
+- Last seen: 1 Dec 2026
+
+## Who is reported to control it
+
+- [Aliko Dangote](https://adejare-ml.github.io/News-Intelligence-System/entity/aliko-dangote-at-dangote-petroleum-refinery/) owns 83.5% of Dangote Petroleum Refinery · Full article · 75–100%
+  Reported by [BusinessDay](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/), not verified with the CAC register.
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited-at-dangote-petroleum-refinery/) owns 6.5% of Dangote Petroleum Refinery · Full article · 5–25%
+  Reported by [BusinessDay](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/), not verified with the CAC register.
+
+Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
 ## In the news
 
+- [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 - [Dangote Petroleum Refinery to Trade on NGX as “DANGREF”](https://nairametrics.com/2026/11/30/dangote-petroleum-refinery-to-trade-on-ngx-as-dangref/) · Nairametrics · 30 Nov 2026
 
 ## Appointments and departures

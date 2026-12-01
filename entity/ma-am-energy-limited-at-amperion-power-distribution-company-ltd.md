@@ -2,14 +2,14 @@
 
 Person or holder
 
-MA'AM Energy Limited owns 95% of Amperion Power Distribution Company Limited.
+MA'AM Energy Limited owns 95% of Amperion Power Distribution Company Ltd.
 
 - Holdings: 1
 - Recent stories: 1
 
 ## What they’re reported to control
 
-- MA'AM Energy Limited owns 95% of Amperion Power Distribution Company Limited ([Amperion Power Distribution Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/amperion-power-distribution-company-limited/)) · Full article · 75–100%
+- MA'AM Energy Limited owns 95% of Amperion Power Distribution Company Ltd ([Amperion Power Distribution Company Ltd](https://adejare-ml.github.io/News-Intelligence-System/entity/amperion-power-distribution-company-ltd/)) · Full article · 75–100%
   Reported by [Nairametrics](https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
@@ -20,5 +20,5 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ---
 
-Source page: https://adejare-ml.github.io/News-Intelligence-System/entity/ma-am-energy-limited-at-amperion-power-distribution-company-limited/
+Source page: https://adejare-ml.github.io/News-Intelligence-System/entity/ma-am-energy-limited-at-amperion-power-distribution-company-ltd/
 From AURA's machine reading of Nigerian news. Unverified; not the statutory CAC register.

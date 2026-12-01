@@ -6,11 +6,12 @@ Mentioned in 105 reports tracked by AURA.
 
 - Mentions tracked: 105
 - Holdings: 0
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 - [NNPCL, firm unveil CNG station at DHQ](https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/) · The Punch · 27 Nov 2026
 
 ## Appointments and departures

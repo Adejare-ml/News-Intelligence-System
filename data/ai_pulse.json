@@ -1,93 +1,93 @@
 {
-  "generated": "2026-11-30 20:18:31",
+  "generated": "2026-12-01 03:52:42",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6917,
+      "likes": 6967,
       "downloads": 241735
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 986,
+      "likes": 1017,
       "downloads": 659285
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1574,
+      "likes": 1582,
       "downloads": 966925
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "task": "image-text-to-text",
-      "likes": 1815,
+      "likes": 1825,
       "downloads": 4246128
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "task": "image-to-image",
-      "likes": 503,
+      "likes": 519,
       "downloads": 2958
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "task": "image-to-video",
-      "likes": 14097,
+      "likes": 14124,
       "downloads": 3074880
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "task": "text-generation",
-      "likes": 482,
+      "likes": 489,
       "downloads": 171591
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1203,
-      "downloads": 1626620
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "task": "text-to-image",
+      "likes": 515,
+      "downloads": 2688
     }
   ],
   "papers": [
     {
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "url": "https://huggingface.co/papers/2611.37957",
-      "upvotes": 14
+      "title": "Eidetic Code World Model",
+      "url": "https://huggingface.co/papers/2611.28878",
+      "upvotes": 4
     },
     {
-      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
-      "url": "https://huggingface.co/papers/2611.26835",
+      "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+      "url": "https://huggingface.co/papers/2611.38946",
+      "upvotes": 2
+    },
+    {
+      "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+      "url": "https://huggingface.co/papers/2611.38028",
       "upvotes": 3
     },
     {
-      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
-      "url": "https://huggingface.co/papers/2611.37461",
-      "upvotes": 0
+      "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+      "url": "https://huggingface.co/papers/2611.38505",
+      "upvotes": 3
     },
     {
-      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
-      "url": "https://huggingface.co/papers/2611.33474",
-      "upvotes": 0
+      "title": "Mundo: Towards Customizable World Models",
+      "url": "https://huggingface.co/papers/2611.37932",
+      "upvotes": 16
     },
     {
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "url": "https://huggingface.co/papers/2611.26722",
-      "upvotes": 1
-    },
-    {
-      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-      "url": "https://huggingface.co/papers/2611.36394",
-      "upvotes": 1
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "url": "https://huggingface.co/papers/2611.37943",
+      "upvotes": 18
     }
   ]
 }

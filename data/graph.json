@@ -49,14 +49,14 @@
       "risk": "Medium"
     },
     {
-      "id": "dce5a31d3181",
-      "label": "MTN Nigeria",
+      "id": "01ccce37119e",
+      "label": "Dangote Petroleum Refinery",
       "type": "company",
       "risk": "Medium"
     },
     {
-      "id": "01ccce37119e",
-      "label": "Dangote Petroleum Refinery",
+      "id": "dce5a31d3181",
+      "label": "MTN Nigeria",
       "type": "company",
       "risk": "Medium"
     },
@@ -121,8 +121,32 @@
       "risk": "Critical"
     },
     {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9aef00190386",
+      "label": "Lagos State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0ea00150bb02",
       "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "f6ea64bf1db3",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "409c8918cb65",
+      "label": "Bureau of Public Enterprises",
       "type": "agency",
       "risk": "Low"
     },
@@ -147,12 +171,6 @@
     {
       "id": "e5c0e655148a",
       "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -217,27 +235,57 @@
       "risk": "Low"
     },
     {
-      "id": "3f467910f84b",
-      "label": "Akwa Ibom State Office of the Auditor-General",
-      "type": "agency",
+      "id": "98ed7735ceee",
+      "label": "Murtala Mohammed",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "dd41c2b5f956",
-      "label": "Presidential Initiative on Compressed Natural Gas",
-      "type": "agency",
+      "id": "7713958d7913",
+      "label": "Keystone Bank Limited",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
-      "type": "agency",
+      "id": "6617740c0c1a",
+      "label": "Femi Otedola",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "dd0da2473579",
-      "label": "Federal Character Commission",
-      "type": "agency",
+      "id": "7442ddb46b4f",
+      "label": "Amperion Power Distribution Company Ltd",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "ed065b23fafc",
+      "label": "Abimbola Ojenike",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "1f339bb72d16",
+      "label": "Mahmud Abubakar Magaji, SAN",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "e09df38f8784",
+      "label": "Geregu Power Plc and Amperion Power Distribution Company Ltd",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d6ada495cb89",
+      "label": "Jude Chiemeka",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "24fd8eb3802f",
+      "label": "Temi Popoola",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -301,6 +349,12 @@
       "risk": "Low"
     },
     {
+      "id": "dd41c2b5f956",
+      "label": "Presidential Initiative on Compressed Natural Gas",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "fceabc0700ae",
       "label": "Olufemi Oluyede",
       "type": "person",
@@ -310,18 +364,6 @@
       "id": "1689d7309d96",
       "label": "Wisdom Etuk",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "6617740c0c1a",
-      "label": "Femi Otedola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3b13d9d7f0f9",
-      "label": "Amperion Power Distribution Company Limited",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -427,58 +469,16 @@
       "risk": "Low"
     },
     {
-      "id": "fbe7478a9754",
-      "label": "Francis Bunu",
-      "type": "person",
-      "risk": "Low"
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "psc",
+      "risk": "High"
     },
     {
-      "id": "25f80464bb59",
-      "label": "Maritime Workers' Union of Nigeria",
+      "id": "3b13d9d7f0f9",
+      "label": "Amperion Power Distribution Company Limited",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1ede7e849674",
-      "label": "Not named in article",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "96c8a0af0be6",
-      "label": "Keystone Bank",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "647c7ee4dbeb",
-      "label": "Oboku Oforji",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1613f8dac921",
-      "label": "House of Representatives",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "8500a7305958",
-      "label": "Anastassis G. David",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0f3f6a370929",
-      "label": "Coca-Cola HBC",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "70a0932645fc",
-      "label": "Zoran Bogdanovic",
-      "type": "person",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "f101dbe3fd6a",
@@ -497,6 +497,12 @@
       "label": "Gutsche Family Investments",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "0f3f6a370929",
+      "label": "Coca-Cola HBC",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "ad062d79f1e1",
@@ -703,6 +709,12 @@
       "risk": "Low"
     },
     {
+      "id": "1613f8dac921",
+      "label": "House of Representatives",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7f50eb5ca259",
       "label": "Yobe State Government",
       "type": "company",
@@ -710,6 +722,42 @@
     }
   ],
   "edges": [
+    {
+      "id": "29f4e49fc72f",
+      "from": "98ed7735ceee",
+      "to": "7713958d7913",
+      "label": "Appointed as Acting Managing Director/Chief Executive Officer"
+    },
+    {
+      "id": "3f403dd6dd56",
+      "from": "6617740c0c1a",
+      "to": "7442ddb46b4f",
+      "label": "Appointed as Former director and shareholder"
+    },
+    {
+      "id": "934650e16770",
+      "from": "ed065b23fafc",
+      "to": "f6ea64bf1db3",
+      "label": "Appointed as Counsel for FCCPC"
+    },
+    {
+      "id": "a6ba81d51785",
+      "from": "1f339bb72d16",
+      "to": "e09df38f8784",
+      "label": "Appointed as Lead counsel for plaintiffs"
+    },
+    {
+      "id": "6aa40bad4974",
+      "from": "d6ada495cb89",
+      "to": "ac6d2f0101c6",
+      "label": "Appointed as Chief Executive, NGX"
+    },
+    {
+      "id": "90368eda2c2d",
+      "from": "24fd8eb3802f",
+      "to": "ac6d2f0101c6",
+      "label": "Appointed as Group Chief Executive"
+    },
     {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
@@ -763,12 +811,6 @@
       "from": "1689d7309d96",
       "to": "6880425fa21a",
       "label": "Appointed as Chief of Defence Logistics"
-    },
-    {
-      "id": "77ffef4485c4",
-      "from": "6617740c0c1a",
-      "to": "3b13d9d7f0f9",
-      "label": "Appointed as Former director and shareholder of Amperion Power Distribution Company Limited; former chairman of Geregu Power Plc"
     },
     {
       "id": "c72f244332cf",
@@ -831,34 +873,22 @@
       "label": "Appointed as Chairman of the NJIC; Executive Director, Maritime Labour and Cabotage Services"
     },
     {
-      "id": "4a7eb954ef04",
-      "from": "fbe7478a9754",
-      "to": "25f80464bb59",
-      "label": "Appointed as President-General"
+      "id": "6baa7a987838",
+      "from": "6617740c0c1a",
+      "to": "7442ddb46b4f",
+      "label": "PSC: 95%"
     },
     {
-      "id": "6c076aea1705",
-      "from": "1ede7e849674",
-      "to": "96c8a0af0be6",
-      "label": "Appointed as Acting Managing Director"
+      "id": "b42222bf292e",
+      "from": "77c793dd24f7",
+      "to": "01ccce37119e",
+      "label": "PSC: 83.5%"
     },
     {
-      "id": "fc7d64b5d7b5",
-      "from": "647c7ee4dbeb",
-      "to": "1613f8dac921",
-      "label": "Appointed as Member, House of Representatives, Yenagoa/Opokuma Federal Constituency"
-    },
-    {
-      "id": "6d5d860b2e32",
-      "from": "8500a7305958",
-      "to": "0f3f6a370929",
-      "label": "Appointed as Chairman"
-    },
-    {
-      "id": "cc4169c2bf5d",
-      "from": "70a0932645fc",
-      "to": "0f3f6a370929",
-      "label": "Appointed as Chief Executive Officer"
+      "id": "8a7b0c62892b",
+      "from": "f38bd75574f6",
+      "to": "01ccce37119e",
+      "label": "PSC: 6.5%"
     },
     {
       "id": "72a094ae713d",
