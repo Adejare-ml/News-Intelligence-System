@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-01 07:46:56",
+  "generated": "2026-12-01 11:50:23",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 6992,
-      "downloads": 241735
+      "likes": 7020,
+      "downloads": 264829
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 1030,
-      "downloads": 659285
+      "likes": 1045,
+      "downloads": 793413
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1589,
-      "downloads": 966925
+      "likes": 1594,
+      "downloads": 1033077
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "task": "image-text-to-text",
-      "likes": 1829,
-      "downloads": 4246128
+      "likes": 1836,
+      "downloads": 4564134
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "task": "image-to-image",
-      "likes": 530,
-      "downloads": 2958
-    },
-    {
-      "id": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "task": "image-to-video",
-      "likes": 14144,
-      "downloads": 3074880
-    },
-    {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "task": "text-generation",
-      "likes": 490,
-      "downloads": 171591
+      "likes": 541,
+      "downloads": 4002
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "task": "image-text-to-text",
-      "likes": 226,
-      "downloads": 0
+      "likes": 402,
+      "downloads": 206
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "task": "image-to-video",
+      "likes": 14166,
+      "downloads": 3075785
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "task": "text-generation",
+      "likes": 495,
+      "downloads": 201798
     }
   ],
   "papers": [
     {
-      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
-      "url": "https://huggingface.co/papers/2611.34067",
+      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "url": "https://huggingface.co/papers/2611.41846",
+      "upvotes": 9
+    },
+    {
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "url": "https://huggingface.co/papers/2611.37211",
+      "upvotes": 3
+    },
+    {
+      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+      "url": "https://huggingface.co/papers/2611.38796",
+      "upvotes": 0
+    },
+    {
+      "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+      "url": "https://huggingface.co/papers/2611.39968",
       "upvotes": 1
     },
     {
-      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-      "url": "https://huggingface.co/papers/2611.40952",
-      "upvotes": 2
+      "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+      "url": "https://huggingface.co/papers/2611.41675",
+      "upvotes": 0
     },
     {
-      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-      "url": "https://huggingface.co/papers/2611.41446",
-      "upvotes": 4
-    },
-    {
-      "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
-      "url": "https://huggingface.co/papers/2611.41711",
-      "upvotes": 1
-    },
-    {
-      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-      "url": "https://huggingface.co/papers/2611.41277",
-      "upvotes": 5
-    },
-    {
-      "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-      "url": "https://huggingface.co/papers/2611.40295",
-      "upvotes": 11
+      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+      "url": "https://huggingface.co/papers/2611.40240",
+      "upvotes": 3
     }
   ]
 }

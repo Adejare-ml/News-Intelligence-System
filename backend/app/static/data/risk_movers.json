@@ -3,10 +3,10 @@
     {
       "key": "air peace",
       "label": "Air Peace Limited",
-      "recent_avg": 33.3,
+      "recent_avg": 30.0,
       "previous_avg": 5.0,
-      "delta": 28.3,
-      "recent_mentions": 3,
+      "delta": 25.0,
+      "recent_mentions": 4,
       "previous_mentions": 1
     },
     {
@@ -17,6 +17,15 @@
       "delta": -11.5,
       "recent_mentions": 2,
       "previous_mentions": 1
+    },
+    {
+      "key": "exchange",
+      "label": "Nigerian Exchange Limited",
+      "recent_avg": 32.5,
+      "previous_avg": 41.7,
+      "delta": -9.2,
+      "recent_mentions": 4,
+      "previous_mentions": 3
     },
     {
       "key": "national petroleum company",
@@ -37,15 +46,6 @@
       "previous_mentions": 3
     },
     {
-      "key": "exchange",
-      "label": "Nigerian Exchange Limited",
-      "recent_avg": 36.7,
-      "previous_avg": 41.7,
-      "delta": -5.0,
-      "recent_mentions": 3,
-      "previous_mentions": 3
-    },
-    {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
       "recent_avg": 25.0,
@@ -62,6 +62,15 @@
       "delta": 4.2,
       "recent_mentions": 6,
       "previous_mentions": 4
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 20.0,
+      "previous_avg": 22.5,
+      "delta": -2.5,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
       "key": "house of representatives",
@@ -170,17 +179,8 @@
       "delta": null,
       "recent_mentions": 4,
       "previous_mentions": 0
-    },
-    {
-      "key": "dangote petroleum refinery",
-      "label": "Dangote Petroleum Refinery",
-      "recent_avg": 30.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-01 07:47:04"
+  "generated": "2026-12-01 11:50:28"
 }

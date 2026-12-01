@@ -38,6 +38,10 @@
       "label": "Akwa Ibom State Government"
     },
     {
+      "key": "aliko dangote",
+      "label": "Aliko Dangote"
+    },
+    {
       "key": "all progressives congress",
       "label": "All Progressives Congress"
     },
@@ -582,6 +586,10 @@
       "label": "UAC of Nigeria Plc"
     },
     {
+      "key": "uche nnaji",
+      "label": "Uche Nnaji"
+    },
+    {
       "key": "united airlines",
       "label": "United Nigeria Airlines"
     },
@@ -700,6 +708,11 @@
       "weight": 3
     },
     {
+      "a": "air peace",
+      "b": "united airlines",
+      "weight": 3
+    },
+    {
       "a": "airtel",
       "b": "house of representatives",
       "weight": 3
@@ -740,6 +753,11 @@
       "weight": 3
     },
     {
+      "a": "dangote refinery",
+      "b": "exchange",
+      "weight": 3
+    },
+    {
       "a": "department of state services",
       "b": "economic and financial crimes commission",
       "weight": 3
@@ -747,6 +765,11 @@
     {
       "a": "economic and financial crimes commission",
       "b": "maina",
+      "weight": 3
+    },
+    {
+      "a": "effiong okon",
+      "b": "seplat energy",
       "weight": 3
     },
     {
@@ -890,11 +913,6 @@
       "weight": 2
     },
     {
-      "a": "air peace",
-      "b": "united airlines",
-      "weight": 2
-    },
-    {
       "a": "airtel",
       "b": "glo",
       "weight": 2
@@ -907,6 +925,11 @@
     {
       "a": "akwa ibom state government",
       "b": "economic and financial crimes commission",
+      "weight": 2
+    },
+    {
+      "a": "aliko dangote",
+      "b": "dangote petroleum refinery",
       "weight": 2
     },
     {
@@ -1096,11 +1119,6 @@
     },
     {
       "a": "dangote refinery",
-      "b": "exchange",
-      "weight": 2
-    },
-    {
-      "a": "dangote refinery",
       "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
@@ -1157,11 +1175,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "state security service",
-      "weight": 2
-    },
-    {
-      "a": "effiong okon",
-      "b": "seplat energy",
       "weight": 2
     },
     {
@@ -1360,6 +1373,11 @@
       "weight": 2
     },
     {
+      "a": "independent corrupt practices and other related offences commission",
+      "b": "uche nnaji",
+      "weight": 2
+    },
+    {
       "a": "independent national electoral commission",
       "b": "microsoft",
       "weight": 2
@@ -1520,5 +1538,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-01 07:47:04"
+  "generated": "2026-12-01 11:50:28"
 }
