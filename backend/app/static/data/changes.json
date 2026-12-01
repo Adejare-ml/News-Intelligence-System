@@ -1,28 +1,42 @@
 {
   "new_companies": [
-    "PVAC",
-    "Tantita"
+    "Renaissance Capital Africa"
   ],
   "new_people": [
-    "Alleged fake DG"
+    "Abimbola Ojenike",
+    "Jude Chiemeka",
+    "Mahmud Abubakar Magaji, SAN"
   ],
-  "psc_added": [],
+  "psc_added": [
+    {
+      "person": "Aliko Dangote",
+      "company": "Dangote Petroleum Refinery"
+    },
+    {
+      "person": "Femi Otedola",
+      "company": "Amperion Power Distribution Company Ltd"
+    },
+    {
+      "person": "Nigerian National Petroleum Company Limited",
+      "company": "Dangote Petroleum Refinery"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [
     {
-      "title": "PFIPC fraud: Witness tells court how alleged fake DG collected \u20a6400 million for refurbishment contracts - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeEp3UE5YTkRtWFFLMUZVSDlNSkNJV1E2bDV1cXFzQ2ZBSUlPVExQNWFTTXcwWlZSOExxekRNTVl0Nk5NNmVFM3hVRHBoeU9YUjdVZ2s1djFVaU9Qa1hKT2JrVUU4RlRWZ1JOMFNDWk1ZSUo4OElQUTIydWNodkRtRldVYjBXUk9KVm1WdjIzWHVOcThaV3lLamt6eFRPWWhidmt4UXBTbW5PN1BXSTlydXlfY1pVaDhzdk9uXzdkb042Nm0xdG0wYmVZeUlvMWJaUnFhMnloUU5qczlYeEhXbllZdkpLQXl3eTN5WlNjUkhOWDRoV3dPVU4wQQ?oc=5",
-      "risk": 78.0
+      "title": "EXCLUSIVE: FCCPC objects Geregu, Amperion\u2019s suit challenging probe into \u2018$750 million transaction\u2019",
+      "url": "https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/",
+      "risk": 72.0
     }
   ],
   "counts": {
-    "new_companies": 2,
-    "new_people": 1,
-    "psc_added": 0,
+    "new_companies": 1,
+    "new_people": 3,
+    "psc_added": 3,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 1
   },
-  "generated": "2026-11-30 20:18:29"
+  "generated": "2026-12-01 03:52:41"
 }

@@ -19,6 +19,24 @@
       "previous_mentions": 1
     },
     {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 33.0,
+      "previous_avg": 25.0,
+      "delta": 8.0,
+      "recent_mentions": 4,
+      "previous_mentions": 2
+    },
+    {
+      "key": "securities and exchange commission",
+      "label": "Securities and Exchange Commission",
+      "recent_avg": 49.2,
+      "previous_avg": 41.7,
+      "delta": 7.5,
+      "recent_mentions": 4,
+      "previous_mentions": 3
+    },
+    {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
       "recent_avg": 36.7,
@@ -28,40 +46,22 @@
       "previous_mentions": 3
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 30.0,
-      "previous_avg": 25.0,
-      "delta": 5.0,
-      "recent_mentions": 3,
-      "previous_mentions": 2
-    },
-    {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "recent_avg": 22.5,
+      "recent_avg": 25.0,
       "previous_avg": 20.0,
-      "delta": 2.5,
-      "recent_mentions": 8,
+      "delta": 5.0,
+      "recent_mentions": 9,
       "previous_mentions": 4
     },
     {
       "key": "federal competition and consumer protection commission",
       "label": "Federal Competition and Consumer Protection Commission",
-      "recent_avg": 38.6,
+      "recent_avg": 44.2,
       "previous_avg": 40.0,
-      "delta": -1.4,
-      "recent_mentions": 5,
+      "delta": 4.2,
+      "recent_mentions": 6,
       "previous_mentions": 4
-    },
-    {
-      "key": "securities and exchange commission",
-      "label": "Securities and Exchange Commission",
-      "recent_avg": 41.7,
-      "previous_avg": 41.7,
-      "delta": 0.0,
-      "recent_mentions": 3,
-      "previous_mentions": 3
     },
     {
       "key": "house of representatives",
@@ -71,6 +71,42 @@
       "delta": 0.0,
       "recent_mentions": 2,
       "previous_mentions": 2
+    },
+    {
+      "key": "ma am energy",
+      "label": "MA'AM Energy Limited",
+      "recent_avg": 75.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "geregu power",
+      "label": "Geregu Power Plc",
+      "recent_avg": 75.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "amperion power distribution company",
+      "label": "Amperion Power Distribution Company Limited",
+      "recent_avg": 75.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "femi otedola",
+      "label": "Femi Otedola",
+      "recent_avg": 75.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
     },
     {
       "key": "mutiu sunmonu",
@@ -118,69 +154,33 @@
       "previous_mentions": 0
     },
     {
-      "key": "keystone bank",
-      "label": "Keystone Bank Limited",
-      "recent_avg": 33.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "united airlines",
-      "label": "United Nigeria Airlines",
-      "recent_avg": 30.0,
+      "key": "dangote petroleum refinery",
+      "label": "Dangote Petroleum Refinery",
+      "recent_avg": 38.5,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
     },
     {
-      "key": "afreximbank",
-      "label": "Afreximbank",
-      "recent_avg": 25.0,
+      "key": "exchange ngx",
+      "label": "Nigerian Exchange (NGX)",
+      "recent_avg": 38.5,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
     },
     {
-      "key": "oando",
-      "label": "Oando Plc",
-      "recent_avg": 25.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "recent_avg": 20.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "defence headquarters",
-      "label": "Defence Headquarters",
-      "recent_avg": 17.5,
+      "key": "murtala mohammed",
+      "label": "Murtala Mohammed",
+      "recent_avg": 37.5,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "customs service",
-      "label": "Nigerian Customs Service",
-      "recent_avg": 17.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
       "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-11-30 20:18:39"
+  "generated": "2026-12-01 03:52:47"
 }

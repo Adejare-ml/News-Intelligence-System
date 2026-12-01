@@ -2,10 +2,10 @@
   "sectors": [
     {
       "industry": "General",
-      "companies": 961,
-      "mentions": 1574,
+      "companies": 959,
+      "mentions": 1571,
       "risk": {
-        "Low": 834,
+        "Low": 832,
         "Critical": 56,
         "Medium": 41,
         "High": 30
@@ -14,7 +14,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 68,
-      "mentions": 315,
+      "mentions": 316,
       "risk": {
         "Medium": 23,
         "Low": 33,
@@ -25,7 +25,7 @@
     {
       "industry": "Banking",
       "companies": 38,
-      "mentions": 97,
+      "mentions": 98,
       "risk": {
         "Critical": 1,
         "Low": 28,
@@ -55,7 +55,7 @@
     {
       "industry": "Energy",
       "companies": 15,
-      "mentions": 23,
+      "mentions": 24,
       "risk": {
         "Medium": 6,
         "High": 4,
@@ -189,16 +189,6 @@
       }
     },
     {
-      "industry": "Financial Markets",
-      "companies": 3,
-      "mentions": 8,
-      "risk": {
-        "Low": 1,
-        "Medium": 1,
-        "High": 1
-      }
-    },
-    {
       "industry": "Legal/Non-Profit",
       "companies": 1,
       "mentions": 8,
@@ -260,6 +250,15 @@
       }
     },
     {
+      "industry": "Financial Markets",
+      "companies": 2,
+      "mentions": 6,
+      "risk": {
+        "Low": 1,
+        "High": 1
+      }
+    },
+    {
       "industry": "Non-Profit",
       "companies": 2,
       "mentions": 6,
@@ -308,6 +307,14 @@
       "risk": {
         "High": 3,
         "Low": 1
+      }
+    },
+    {
+      "industry": "Power",
+      "companies": 2,
+      "mentions": 5,
+      "risk": {
+        "High": 2
       }
     },
     {
@@ -371,6 +378,22 @@
     },
     {
       "industry": "Animal Nutrition",
+      "companies": 1,
+      "mentions": 3,
+      "risk": {
+        "Medium": 1
+      }
+    },
+    {
+      "industry": "Brokerage",
+      "companies": 2,
+      "mentions": 3,
+      "risk": {
+        "Medium": 2
+      }
+    },
+    {
+      "industry": "Capital Markets",
       "companies": 1,
       "mentions": 3,
       "risk": {
@@ -1012,14 +1035,6 @@
       }
     },
     {
-      "industry": "Power",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "High": 1
-      }
-    },
-    {
       "industry": "Private Equity",
       "companies": 1,
       "mentions": 1,
@@ -1116,5 +1131,5 @@
       }
     }
   ],
-  "generated": "2026-11-30 20:18:39"
+  "generated": "2026-12-01 03:52:47"
 }
