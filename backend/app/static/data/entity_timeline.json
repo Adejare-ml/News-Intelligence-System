@@ -989,6 +989,43 @@
       ]
     },
     {
+      "key": "dangote petroleum refinery",
+      "label": "Dangote Petroleum Refinery",
+      "total_mentions": 15,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 4,
+          "avg_risk": 37.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 4,
+          "avg_risk": 20.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 3,
+          "avg_risk": 30.7,
+          "max_risk": 42
+        }
+      ]
+    },
+    {
       "key": "nnpc",
       "label": "NNPC Limited",
       "total_mentions": 15,
@@ -1071,43 +1108,6 @@
           "mentions": 5,
           "avg_risk": 31.0,
           "max_risk": 75
-        }
-      ]
-    },
-    {
-      "key": "dangote petroleum refinery",
-      "label": "Dangote Petroleum Refinery",
-      "total_mentions": 14,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 4,
-          "avg_risk": 37.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 4,
-          "avg_risk": 20.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 38.5,
-          "max_risk": 42
         }
       ]
     },
@@ -3691,6 +3691,25 @@
       ]
     },
     {
+      "key": "exchange ngx",
+      "label": "Nigerian Exchange (NGX)",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 3,
+          "avg_risk": 30.7,
+          "max_risk": 42
+        }
+      ]
+    },
+    {
       "key": "navy",
       "label": "Nigerian Navy",
       "total_mentions": 4,
@@ -4734,25 +4753,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "exchange ngx",
-      "label": "Nigerian Exchange (NGX)",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 38.5,
-          "max_risk": 42
         }
       ]
     },
@@ -7177,5 +7177,5 @@
       ]
     }
   ],
-  "generated": "2026-12-01 03:52:47"
+  "generated": "2026-12-01 07:47:04"
 }

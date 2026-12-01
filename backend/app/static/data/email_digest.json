@@ -1,15 +1,15 @@
 {
-  "edition": "20261201-12821-preview",
+  "edition": "20261201-12851-preview",
   "preview": true,
-  "built_at": "2026-12-01 03:52:47",
+  "built_at": "2026-12-01 07:47:04",
   "date": "Tuesday 1 December 2026",
   "subject": "AURA alert · Tue 1 Dec · Dangote Refinery boosts NGX retail base by historic 136%",
-  "preheader": "Also: Keystone Bank assures smooth operations under new acting CEO · 4 stories, 1 risk alert",
+  "preheader": "Also: Keystone Bank assures smooth operations under new acting CEO · 6 stories, 1 risk alert",
   "since": "Mon 30 Nov, 21:18 Lagos",
-  "through_id": 12821,
+  "through_id": 12851,
   "stats": {
-    "reports": 4,
-    "stories": 4,
+    "reports": 6,
+    "stories": 6,
     "outlets": 4,
     "risk_alerts": 1,
     "public_money": 0,
@@ -145,6 +145,36 @@
     },
     {
       "n": 4,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "BREAKING: NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted",
+      "byline": "Nairametrics · Tue 1 Dec, 08:39 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "The Nigerian Exchange (NGX) has suspended its daily share price limits and associated trading halt mechanisms for companies listing through an initial public offering. The change will allow Dangote Petroleum Refinery shares to trade without these restrictions on their first day of listing.",
+      "key_facts": [
+        "The NGX has suspended daily share price limits and trading halt mechanisms for IPO debutants.",
+        "The suspension applies to Dangote Petroleum Refinery shares on their first day of listing."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Nigerian Exchange (NGX)",
+        "Dangote Petroleum Refinery"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -174,7 +204,15 @@
       "also_more": 0
     }
   ],
-  "also": [],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Other",
+      "text": "Dimension Data has redeemed its ₦3.62 billion commercial paper ahead of maturity, paying investors early.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd3RZRUsxSWE5NlozQk44N0JrVTVGZHkyN042Wm9WOWZZSExnM2NqQjlCWGszbWNiYmY4MDBTMU1BMkkzd1pJdkgxZVdIWF9tZVBEdEZDN2lZbHM5ZnU3WnN2c2phYk1DQWVqbENUZ2p5UFd0eFRPNWpyUWFaRk1LRXRRc2NrVGt2azkxc2JsMmxZeVE0dVFzcXhLcmZ3UFBwYmEyVVB5Sm9Cc1Jyb25KWTFLNUllM2hqUXc?oc=5"
+    }
+  ],
   "also_more": 0,
   "psc": [
     {
