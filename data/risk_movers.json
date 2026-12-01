@@ -154,24 +154,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "dangote petroleum refinery",
-      "label": "Dangote Petroleum Refinery",
-      "recent_avg": 38.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "exchange ngx",
-      "label": "Nigerian Exchange (NGX)",
-      "recent_avg": 38.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
       "key": "murtala mohammed",
       "label": "Murtala Mohammed",
       "recent_avg": 37.5,
@@ -179,8 +161,26 @@
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
+    },
+    {
+      "key": "keystone bank",
+      "label": "Keystone Bank Limited",
+      "recent_avg": 36.2,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 4,
+      "previous_mentions": 0
+    },
+    {
+      "key": "dangote petroleum refinery",
+      "label": "Dangote Petroleum Refinery",
+      "recent_avg": 30.7,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-01 03:52:47"
+  "generated": "2026-12-01 07:47:04"
 }

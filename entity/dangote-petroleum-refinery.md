@@ -4,9 +4,9 @@ Company or body · Oil & Gas
 
 2 reported holders with significant control.
 
-- Mentions tracked: 20
+- Mentions tracked: 21
 - Holdings: 2
-- Recent stories: 2
+- Recent stories: 3
 - Last seen: 1 Dec 2026
 
 ## Who is reported to control it
@@ -20,6 +20,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
+- [BREAKING: NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted](https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/) · Nairametrics · 1 Dec 2026
 - [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 - [Dangote Petroleum Refinery to Trade on NGX as “DANGREF”](https://nairametrics.com/2026/11/30/dangote-petroleum-refinery-to-trade-on-ngx-as-dangref/) · Nairametrics · 30 Nov 2026
 
