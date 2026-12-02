@@ -10,13 +10,13 @@ Coronation Capital (Mauritius) Limited holds shares in Coronation Insurance Plc 
 ## What they’re reported to control
 
 - Coronation Capital (Mauritius) Limited holds shares in Coronation Insurance Plc (stake not disclosed) ([Coronation Insurance Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/coronation-insurance-plc/)) · Full article
-  Reported by [Nairametrics](https://nairametrics.com/2026/11/27/coronation-insurance-understanding-the-%e2%82%a62-88-scheme-of-arrangement-and-the-road-ahead/), not verified with the CAC register.
+  Reported by [Nairametrics](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) and 1 more, not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
 ## In the news
 
-- [Coronation Insurance: understanding the ₦2.88 scheme of arrangement and the road ahead](https://nairametrics.com/2026/11/27/coronation-insurance-understanding-the-%e2%82%a62-88-scheme-of-arrangement-and-the-road-ahead/) · Nairametrics · 27 Nov 2026
+- [Coronation Insurance delists from NGX, begins N2.88-per-share payout](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) · Nairametrics · 1 Dec 2026
 
 ---
 

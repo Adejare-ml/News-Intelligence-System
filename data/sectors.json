@@ -2,10 +2,10 @@
   "sectors": [
     {
       "industry": "General",
-      "companies": 959,
-      "mentions": 1571,
+      "companies": 960,
+      "mentions": 1573,
       "risk": {
-        "Low": 832,
+        "Low": 833,
         "Critical": 56,
         "Medium": 41,
         "High": 30
@@ -13,22 +13,22 @@
     },
     {
       "industry": "Oil & Gas",
-      "companies": 71,
-      "mentions": 324,
+      "companies": 75,
+      "mentions": 332,
       "risk": {
-        "Medium": 24,
-        "Low": 35,
+        "Medium": 27,
+        "Low": 36,
         "Critical": 1,
         "High": 11
       }
     },
     {
       "industry": "Banking",
-      "companies": 38,
-      "mentions": 98,
+      "companies": 39,
+      "mentions": 100,
       "risk": {
         "Critical": 1,
-        "Low": 28,
+        "Low": 29,
         "Medium": 9
       }
     },
@@ -44,11 +44,11 @@
     },
     {
       "industry": "Aviation",
-      "companies": 13,
-      "mentions": 41,
+      "companies": 14,
+      "mentions": 42,
       "risk": {
         "Medium": 9,
-        "Low": 3,
+        "Low": 4,
         "High": 1
       }
     },
@@ -102,7 +102,7 @@
     {
       "industry": "Insurance",
       "companies": 9,
-      "mentions": 12,
+      "mentions": 13,
       "risk": {
         "High": 2,
         "Low": 6,
@@ -180,6 +180,15 @@
       }
     },
     {
+      "industry": "Capital Markets",
+      "companies": 2,
+      "mentions": 8,
+      "risk": {
+        "Low": 1,
+        "Medium": 1
+      }
+    },
+    {
       "industry": "Conglomerate",
       "companies": 3,
       "mentions": 8,
@@ -224,6 +233,15 @@
       }
     },
     {
+      "industry": "Real Estate",
+      "companies": 7,
+      "mentions": 7,
+      "risk": {
+        "Medium": 3,
+        "Low": 4
+      }
+    },
+    {
       "industry": "Business Association",
       "companies": 2,
       "mentions": 6,
@@ -250,12 +268,12 @@
       }
     },
     {
-      "industry": "Financial Markets",
-      "companies": 2,
+      "industry": "Investment",
+      "companies": 3,
       "mentions": 6,
       "risk": {
         "Low": 1,
-        "High": 1
+        "Medium": 2
       }
     },
     {
@@ -267,30 +285,12 @@
       }
     },
     {
-      "industry": "Real Estate",
-      "companies": 6,
-      "mentions": 6,
-      "risk": {
-        "Medium": 3,
-        "Low": 3
-      }
-    },
-    {
       "industry": "Cement",
       "companies": 2,
       "mentions": 5,
       "risk": {
         "Medium": 1,
         "Low": 1
-      }
-    },
-    {
-      "industry": "Investment",
-      "companies": 3,
-      "mentions": 5,
-      "risk": {
-        "Low": 1,
-        "Medium": 2
       }
     },
     {
@@ -394,14 +394,6 @@
       }
     },
     {
-      "industry": "Capital Markets",
-      "companies": 1,
-      "mentions": 3,
-      "risk": {
-        "Medium": 1
-      }
-    },
-    {
       "industry": "Credit Rating Agency",
       "companies": 1,
       "mentions": 3,
@@ -487,6 +479,14 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
+      }
+    },
+    {
+      "industry": "Financial Markets",
+      "companies": 1,
+      "mentions": 2,
+      "risk": {
+        "High": 1
       }
     },
     {
@@ -721,14 +721,6 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
-    },
-    {
-      "industry": "Energy Finance",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "Low": 1
       }
     },
     {
@@ -1140,5 +1132,5 @@
       }
     }
   ],
-  "generated": "2026-12-01 11:50:28"
+  "generated": "2026-12-02 04:29:09"
 }

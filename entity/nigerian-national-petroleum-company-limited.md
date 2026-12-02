@@ -2,15 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 105 reports tracked by AURA.
+Mentioned in 106 reports tracked by AURA.
 
-- Mentions tracked: 105
+- Mentions tracked: 106
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 3
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [Seplat divests 10% NNPC joint venture stake for $281.6m](https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m/) · The Punch · 1 Dec 2026
 - [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 - [NNPCL, firm unveil CNG station at DHQ](https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/) · The Punch · 27 Nov 2026
 
