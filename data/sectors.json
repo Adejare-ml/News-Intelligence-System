@@ -2,19 +2,19 @@
   "sectors": [
     {
       "industry": "General",
-      "companies": 960,
-      "mentions": 1573,
+      "companies": 959,
+      "mentions": 1570,
       "risk": {
         "Low": 833,
         "Critical": 56,
-        "Medium": 41,
+        "Medium": 40,
         "High": 30
       }
     },
     {
       "industry": "Oil & Gas",
       "companies": 75,
-      "mentions": 332,
+      "mentions": 335,
       "risk": {
         "Medium": 27,
         "Low": 36,
@@ -180,15 +180,6 @@
       }
     },
     {
-      "industry": "Capital Markets",
-      "companies": 2,
-      "mentions": 8,
-      "risk": {
-        "Low": 1,
-        "Medium": 1
-      }
-    },
-    {
       "industry": "Conglomerate",
       "companies": 3,
       "mentions": 8,
@@ -268,6 +259,15 @@
       }
     },
     {
+      "industry": "Financial Markets",
+      "companies": 2,
+      "mentions": 6,
+      "risk": {
+        "Medium": 1,
+        "High": 1
+      }
+    },
+    {
       "industry": "Investment",
       "companies": 3,
       "mentions": 6,
@@ -282,6 +282,14 @@
       "mentions": 6,
       "risk": {
         "Medium": 2
+      }
+    },
+    {
+      "industry": "Capital Markets",
+      "companies": 1,
+      "mentions": 5,
+      "risk": {
+        "Low": 1
       }
     },
     {
@@ -324,6 +332,14 @@
       "mentions": 5,
       "risk": {
         "High": 2
+      }
+    },
+    {
+      "industry": "Registrar Services",
+      "companies": 1,
+      "mentions": 5,
+      "risk": {
+        "Medium": 1
       }
     },
     {
@@ -479,14 +495,6 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
-      }
-    },
-    {
-      "industry": "Financial Markets",
-      "companies": 1,
-      "mentions": 2,
-      "risk": {
-        "High": 1
       }
     },
     {
@@ -1132,5 +1140,5 @@
       }
     }
   ],
-  "generated": "2026-12-02 04:29:09"
+  "generated": "2026-12-02 11:51:14"
 }

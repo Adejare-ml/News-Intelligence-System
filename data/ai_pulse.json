@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-02 04:29:04",
+  "generated": "2026-12-02 11:51:09",
   "models": [
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "task": "image-text-to-text",
-      "likes": 7171,
-      "downloads": 264829
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "task": "text-generation",
+      "likes": 1143,
+      "downloads": 3035
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "task": "image-text-to-text",
-      "likes": 941,
-      "downloads": 206
+      "likes": 1117,
+      "downloads": 5610
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "task": "image-text-to-text",
+      "likes": 7215,
+      "downloads": 286752
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 1158,
-      "downloads": 793413
-    },
-    {
-      "id": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "task": "text-generation",
-      "likes": 818,
-      "downloads": 41
-    },
-    {
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "task": "",
-      "likes": 1646,
-      "downloads": 1033077
+      "likes": 1174,
+      "downloads": 881090
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "task": "image-to-image",
-      "likes": 615,
-      "downloads": 4002
+      "likes": 630,
+      "downloads": 5452
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "task": "",
+      "likes": 1650,
+      "downloads": 1105896
     },
     {
       "id": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
       "task": "image-text-to-text",
-      "likes": 289,
-      "downloads": 602
+      "likes": 317,
+      "downloads": 3088
     },
     {
       "id": "mistralai/Mistral-Multimodal-Embed-1B",
       "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
       "task": "feature-extraction",
-      "likes": 259,
-      "downloads": 932
+      "likes": 283,
+      "downloads": 3636
     }
   ],
   "papers": [
     {
-      "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-      "url": "https://huggingface.co/papers/2612.00862",
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "url": "https://huggingface.co/papers/2612.01881",
       "upvotes": 1
     },
     {
-      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-      "url": "https://huggingface.co/papers/2611.35793",
-      "upvotes": 4
+      "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+      "url": "https://huggingface.co/papers/2611.37400",
+      "upvotes": 0
     },
     {
-      "title": "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
-      "url": "https://huggingface.co/papers/2612.00853",
-      "upvotes": 4
+      "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2611.36272",
+      "upvotes": 0
     },
     {
-      "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-      "url": "https://huggingface.co/papers/2611.38151",
+      "title": "Stereo Geometry Transformer",
+      "url": "https://huggingface.co/papers/2612.01501",
+      "upvotes": 0
+    },
+    {
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "url": "https://huggingface.co/papers/2612.00173",
+      "upvotes": 1
+    },
+    {
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "url": "https://huggingface.co/papers/2612.01153",
       "upvotes": 8
-    },
-    {
-      "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
-      "url": "https://huggingface.co/papers/2611.40610",
-      "upvotes": 6
-    },
-    {
-      "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
-      "url": "https://huggingface.co/papers/2611.40814",
-      "upvotes": 2
     }
   ]
 }

@@ -6,7 +6,7 @@ Company or body · Insurance
 
 - Mentions tracked: 4
 - Holdings: 1
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 2 Dec 2026
 
 ## Who is reported to control it
@@ -19,7 +19,6 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 ## In the news
 
 - [Coronation Insurance delists from NGX, begins N2.88-per-share payout](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) · Nairametrics · 1 Dec 2026
-- [NGX suspends trading in Coronation Insurance shares ahead of voluntary delisting](https://nairametrics.com/2026/11/28/ngx-suspends-trading-in-coronation-insurance-shares-ahead-of-voluntary-delisting/) · Nairametrics · 28 Nov 2026
 
 ## Appointments and departures
 

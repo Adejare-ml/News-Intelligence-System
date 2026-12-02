@@ -25,16 +25,16 @@
       "risk": "Critical"
     },
     {
-      "id": "05087274f45e",
-      "label": "Senate",
-      "type": "company",
-      "risk": "Critical"
-    },
-    {
       "id": "9ed3f0f5bb2d",
       "label": "Dangote Refinery",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "05087274f45e",
+      "label": "Senate",
+      "type": "company",
+      "risk": "Critical"
     },
     {
       "id": "d911eb1cbbc7",
@@ -151,6 +151,12 @@
       "risk": "Low"
     },
     {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "704512aa35e2",
       "label": "Securities and Exchange Commission (SEC)",
       "type": "agency",
@@ -169,8 +175,8 @@
       "risk": "Low"
     },
     {
-      "id": "93f066c3224c",
-      "label": "Nigerian Exchange Group",
+      "id": "09f60485afe1",
+      "label": "Nigerian Exchange",
       "type": "agency",
       "risk": "Low"
     },
@@ -189,6 +195,12 @@
     {
       "id": "6c81452afe86",
       "label": "Chartered Institute of Taxation of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "912d763b1f43",
+      "label": "Plateau State House of Assembly",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,15 +235,9 @@
       "risk": "Low"
     },
     {
-      "id": "409c8918cb65",
-      "label": "Bureau of Public Enterprises",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "2a77f31e67e8",
-      "label": "PFIPC",
-      "type": "agency",
+      "id": "325a5c8a1ef5",
+      "label": "Atiku Abubakar",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -313,6 +319,30 @@
       "risk": "Low"
     },
     {
+      "id": "8b4d6c678535",
+      "label": "Abdul Samad Rabiu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "5d536e4be003",
+      "label": "BUA Group",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "272acc6c7631",
+      "label": "Mutfwang",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d7ecacfbe05f",
+      "label": "Plateau State Government",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "22efb00940fe",
       "label": "Uche Nnaji",
       "type": "person",
@@ -391,38 +421,8 @@
       "risk": "Low"
     },
     {
-      "id": "ce8617462388",
-      "label": "Dipo Jimoh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c13ef94ebd13",
-      "label": "Barama Energy Resources",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "feeaf6262bf5",
-      "label": "Ibrahim Ahmed",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8b58333d366b",
-      "label": "Nigerian Pipelines and Storage Company",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "85558cc3684d",
-      "label": "Ismail Ahmed",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "dd41c2b5f956",
-      "label": "Presidential Initiative on Compressed Natural Gas",
+      "id": "2a77f31e67e8",
+      "label": "PFIPC",
       "type": "company",
       "risk": "Low"
     },
@@ -559,6 +559,12 @@
       "risk": "Low"
     },
     {
+      "id": "c13ef94ebd13",
+      "label": "Barama Energy Resources",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "23d8905a6cbb",
       "label": "Federal Ministry of Works",
       "type": "agency",
@@ -616,12 +622,6 @@
       "id": "ad9545949768",
       "label": "Construction firm (unnamed in article)",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
       "risk": "Low"
     },
     {
@@ -741,6 +741,18 @@
       "label": "Appointed as CEO"
     },
     {
+      "id": "53f50691b730",
+      "from": "8b4d6c678535",
+      "to": "5d536e4be003",
+      "label": "Appointed as Chairman, BUA Group"
+    },
+    {
+      "id": "39a257f6fc2e",
+      "from": "272acc6c7631",
+      "to": "d7ecacfbe05f",
+      "label": "Appointed as Governor of Plateau State"
+    },
+    {
       "id": "3609cda17e09",
       "from": "77c793dd24f7",
       "to": "01ccce37119e",
@@ -805,24 +817,6 @@
       "from": "f77b212e9fce",
       "to": "2a77f31e67e8",
       "label": "Appointed as Director-General (alleged, not confirmed)"
-    },
-    {
-      "id": "3d7b40c44a76",
-      "from": "ce8617462388",
-      "to": "c13ef94ebd13",
-      "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "f6cb0d9ef01a",
-      "from": "feeaf6262bf5",
-      "to": "8b58333d366b",
-      "label": "Appointed as Managing Director"
-    },
-    {
-      "id": "62289ff831b8",
-      "from": "85558cc3684d",
-      "to": "dd41c2b5f956",
-      "label": "Appointed as Chairman"
     },
     {
       "id": "28310c0ed538",

@@ -1,202 +1,169 @@
 {
-  "edition": "20261202-12933",
-  "preview": false,
-  "built_at": "2026-12-02 04:29:09",
+  "edition": "20261202-13002-preview",
+  "preview": true,
+  "built_at": "2026-12-02 11:51:14",
   "date": "Wednesday 2 December 2026",
-  "subject": "AURA alert · Wed 2 Dec · 27 stories, 1 risk alert",
-  "preheader": "Dangote Refinery lists 5.33 billion shares on NGX valued at N2.798 trillion · 27 stories, 1 risk alert",
-  "since": "Mon 30 Nov, 21:18 Lagos",
-  "through_id": 12933,
+  "subject": "AURA · Wed 2 Dec · BREAKING: Dangote Refinery shares fall 6.2% in mid-day trading",
+  "preheader": "Also: Group calls for independent probe of $2.04bn NNPCL crude proceeds · 8 stories, 0 risk alerts",
+  "since": "Wed 2 Dec, 05:29 Lagos",
+  "through_id": 13002,
   "stats": {
-    "reports": 31,
-    "stories": 27,
-    "outlets": 7,
-    "risk_alerts": 1,
+    "reports": 8,
+    "stories": 8,
+    "outlets": 4,
+    "risk_alerts": 0,
     "public_money": 1,
-    "appointments": 2,
-    "ownership": 4
+    "appointments": 0,
+    "ownership": 0
   },
-  "nothing_in": [],
+  "nothing_in": [
+    "risk alerts",
+    "appointments",
+    "ownership and control reports"
+  ],
   "overview": [
     {
-      "text": "Dangote Refinery listed 5.33 billion shares on the NGX on December 1, valued at about N2.798 trillion, trading as DANGREF. It also announced an interim dividend of N16 per share.",
+      "text": "Dangote Petroleum Refinery and Petrochemicals FZE shares fell 6.20% to N590 in morning trading on Wednesday, December 2, 2026, after gaining on their debut on the Nigerian Exchange.",
+      "card": 1,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "A group has called for an independent investigation into $2.04bn in crude oil proceeds attributed to the Nigerian National Petroleum Company Limited (NNPCL).",
       "card": 2,
-      "outlet": "Nairametrics"
+      "outlet": "Vanguard"
     },
     {
-      "text": "Nairametrics reports the refinery's limited public float of 3.3%–4.25% could drive volatility and several consecutive 10% limit-up moves this week, according to analysts.",
+      "text": "Former Vice President Atiku Abubakar has demanded the release of detained journalists Ojukwu and Soyombo.",
       "card": 3,
-      "outlet": "Nairametrics"
-    },
-    {
-      "text": "BusinessDay reports the IPO drew 3,689,609 applications, with 26 large investors securing 72.07 percent of the shares allotted. The public offer is about 4.2 percent of enlarged share capital.",
-      "card": 4,
-      "outlet": "BusinessDay"
-    },
-    {
-      "text": "Seplat Energy completed the sale of a 10% working interest in its NNPC joint venture assets for a headline $281.6 million, retaining a 30% working interest and operatorship.",
-      "card": 6,
-      "outlet": "Nairametrics"
-    },
-    {
-      "text": "Keystone Bank assured customers of uninterrupted operations after the CBN appointed Mr. Murtala Mohammed as Acting Managing Director/CEO.",
-      "card": 7,
-      "outlet": "Punch"
+      "outlet": "Premium Times"
     }
   ],
-  "insights": [
-    {
-      "label": "Reports differ",
-      "text": "Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders. Earlier reports said otherwise; story 5 shows who reported what, and when.",
-      "cards": [
-        5
-      ],
-      "outlets": [
-        "The Guardian"
-      ]
-    }
-  ],
+  "insights": [],
   "cards": [
     {
       "n": 1,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
-      "flags": [
-        "Alert",
-        "Allegation, not a finding"
-      ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 72/100",
-      "headline": "EXCLUSIVE: FCCPC objects Geregu, Amperion’s suit challenging probe into ‘$750 million transaction’",
-      "byline": "Nairametrics · Mon 30 Nov, 12:30 Lagos",
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "BREAKING: Dangote Refinery shares fall 6.2% in mid-day trading",
+      "byline": "Nairametrics · Wed 2 Dec, 12:09 Lagos",
       "outlet": "Nairametrics",
-      "what_happened": "The Federal Competition and Consumer Protection Commission (FCCPC) has filed preliminary objections against a suit by Geregu Power Plc and Amperion Power Distribution Company Ltd challenging its regulatory powers and investigation into a $750 million divestment.",
+      "what_happened": "Dangote Petroleum Refinery and Petrochemicals FZE shares fell 6.20% to N590 in morning trading on Wednesday, December 2, 2026, after gaining on their debut on the Nigerian Exchange. The stock remained 12.38% above its N525 IPO price at approximately 11:39 a.m.",
       "key_facts": [
-        "The matter is scheduled to come up for hearing on December 3, 2026."
+        "Shares remained 12.38% above the N525 Initial Public Offering price.",
+        "Investors traded 15.07 million shares worth N9.12 billion across 11,466 trades by approximately 11:39 a.m.",
+        "Market capitalisation at N590 was approximately N74.02 trillion, compared with N78.91 trillion at N629."
       ],
       "timeline": [],
       "headline_only": false,
       "analysis": [
-        "Why it matters: The dispute centres on whether the FCCPC can demand information on directorship, shareholding and ownership changes at Amperion and Geregu, a key question for visibility of control over a major power-sector divestment.",
-        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: The article reports a market price movement and trading data for a newly listed refinery, with no reported change in ownership, beneficial control, or directors. It is relevant to listed-company valuation and investor exposure on the Nigerian Exchange."
       ],
-      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
+      "ownership_caveat": "",
       "named": [
-        "Geregu Power Plc",
-        "Amperion Power Distribution Company Ltd",
-        "MA'AM Energy Ltd",
-        "Federal Competition and Consumer Protection Commission",
-        "Securities and Exchange Commission"
+        "Dangote Petroleum Refinery and Petrochemicals FZE",
+        "Nigerian Exchange"
       ],
       "source": {
         "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/"
+        "url": "https://nairametrics.com/2026/12/02/dangote-refinery-shares-fall-6-2-in-mid-day-trading/"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 2,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Dangote Refinery lists 5.33 billion shares on NGX valued at N2.798 trillion",
-      "byline": "Nairametrics · Tue 1 Dec, 13:22 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "Dangote Petroleum Refinery and Petrochemicals FZE listed 5.33 billion ordinary shares on the Nigerian Exchange on December 1, 2026, valued at approximately N2.798 trillion, trading under the ticker DANGREF. The refinery also announced an interim dividend of N16 per share, valued at N2.05 trillion, payable in US dollars.",
-      "key_facts": [
-        "Dangote Refinery listed 5.33 billion ordinary shares on the NGX on Tuesday, December 1, 2026, valued at approximately N2.798 trillion.",
-        "Shares trading as DANGREF gained the 10% daily limit to N577.50 from the IPO price of N525 per share.",
-        "The refinery received IPO applications worth N5.85 trillion from about 3.7 million applicants.",
-        "Interim dividend of N16 per share, valued at N2.05 trillion, was announced for the 2026 financial year."
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
+      "flags": [
+        "Allegation, not a finding"
       ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Group calls for independent probe of $2.04bn NNPCL crude proceeds",
+      "byline": "Vanguard · Wed 2 Dec, 12:33 Lagos",
+      "outlet": "Vanguard",
+      "what_happened": "A group has called for an independent investigation into $2.04bn in crude oil proceeds attributed to the Nigerian National Petroleum Company Limited (NNPCL). The demand concerns the handling and accounting of these revenues.",
+      "key_facts": [],
       "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "Why it matters: The listing brings a major free trade zone company onto the Nigerian Exchange under the ISA 2025, expanding public ownership of a large refinery. The dividend will be paid in US dollars, and the article notes the exchange rate and conversion method were not specified."
+        "As reported by Vanguard; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
       ],
       "ownership_caveat": "",
       "named": [
-        "Dangote Petroleum Refinery and Petrochemicals FZE",
-        "Nigerian Exchange (NGX)",
-        "Securities and Exchange Commission (SEC)",
-        "NGX Group",
-        "Aliko Dangote"
+        "Nigerian National Petroleum Company Limited"
       ],
       "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/01/dangote-refinery-lists-5-33-billion-shares-on-ngx-valued-at-n2-798-trillion/"
+        "outlet": "Vanguard",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEhPYk9Va1pGQ1lJRWlGYURlVnhwWWRCSl82ZFBUSzcxemloazI0VzBkVHd2VzI3VDNEdUJKOThnUlZCcEF0Y0tna1g1c2U5NlNvaU5OUzBLNmRnX21oZVJrdlJCcVR0QmxzRDhFaEJkNGRQbmd0cFNiUjN1aVZiOEZydHRId3lHem1mVzdVNEJjdmxvcXZGOFY2RTBZeEVWZU800gGoAUFVX3lxTE96aXNhUHB3T3g1WkhhcldnWElqNUtaM3ptN1RFZ2M1MFFjbDhiY19LaFpPWG9xNDdPN3NjTC0zMW40U2ttNU5tbUR4UDZBdWd4RzFXUHdxRWQtTnFub3ZHOE1aX1Z4a2FDRFZ1NjRQZmlJSVh4QWhYal90eWx3VFR1a1NjT2ZkVHJuWTBWNGFvUE91R25Xamp6cERGLVBiMGdWVzdtTEYzYg?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 3,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "Why Dangote Refinery’s tight float could spark a week of limit-up trading",
-      "byline": "Nairametrics · Tue 1 Dec, 10:21 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "Dangote Petroleum Refinery & Petrochemicals FZE has been officially listed on the Nigerian Exchange (NGX) with 125.46 billion shares admitted at an offer price of ₦525 per share. The listing follows an IPO that was 271.86% oversubscribed, and analysts warn the limited public float of 3.3%–4.25% could drive volatility and several consecutive 10% limit-up moves this week.",
-      "key_facts": [
-        "125.46 billion shares admitted to the NGX at an offer price of ₦525 per share.",
-        "Bids for 11.15 billion shares were received against 5.33 billion shares offered.",
-        "Limited public float represents only 3.3%–4.25% of total share capital."
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [
+        "Allegation, not a finding"
       ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Atiku demands release of detained journalists Ojukwu, Soyombo, calls for probe of N147m contract",
+      "byline": "Premium Times · Wed 2 Dec, 10:30 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Former Vice President Atiku Abubakar has demanded the release of detained journalists Ojukwu and Soyombo. He also called for an investigation into a N147 million contract.",
+      "key_facts": [],
       "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "Why it matters: The listing shifts a large share of NGX market capitalisation to one group, with the Dangote Group's share of the exchange's total value reaching nearly 39%. A thin public float may amplify price volatility and pressure established blue-chip stocks as funds rebalance."
+        "Why it matters: A call for a probe of a N147m contract raises public-money accountability questions, though the article does not state the awarding agency, contractor or the basis of the call.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
       ],
       "ownership_caveat": "",
       "named": [
-        "Dangote Petroleum Refinery & Petrochemicals FZE",
-        "Nigerian Exchange (NGX)",
-        "Dangote Cement",
-        "Dangote Sugar"
+        "Atiku Abubakar"
       ],
       "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/01/why-dangote-refinerys-tight-float-could-spark-a-week-of-limit-up-trading/"
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzhfdVhOMUpZZ2JyQ2Q1QTM2NXlTYi1XQnExMkRsUWVOa2hkMEtHR0tUVVRSLTdwVmlnNy1TcUI3WUE3cGZkM0c1SjRGZ1NNdTBJSnVoS1lFRHFrSTd6NkdMSkpTZWJpWi10OW5LMC1CNU1NNFBoNTgzaFBXVmNfWURpc0FoMzdVdHloc09KSTIxWmhGSjN0OHBnbzFmZmxTV3V5Q1pxQTA4NjQyd1lVaDdmRy1HMUpMMjlSd25SRXRNSHJWNWp0eFdNZ2NEcldrSklNN3diVkdReHE2OHE2RG15TE80dw?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 4,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
-      "flags": [],
+      "theme": "Business",
+      "event_type": "Earnings",
+      "flags": [
+        "Allegation, not a finding"
+      ],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 42/100",
-      "headline": "Dangote Refinery boosts NGX retail base by historic 136%",
-      "byline": "BusinessDay · Tue 1 Dec, 04:00 Lagos",
-      "outlet": "BusinessDay",
-      "what_happened": "Dangote Petroleum Refinery shares begin trading on the Nigerian Exchange after an IPO that drew 3,689,609 applications. Allotment results show 26 large investors secured 72.07 percent of the IPO shares offered. The refinery's public offer represents about 4.2 percent of its enlarged share capital, with Aliko Dangote retaining approximately 83.5 percent.",
+      "risk": "",
+      "headline": "Dangote Refinery sets January 29, 2027 date for N2.05 trillion dividend payment",
+      "byline": "Nairametrics · Wed 2 Dec, 10:52 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "Dangote Petroleum Refinery and Petrochemicals has fixed January 29, 2027 as the payment date for its N2.05 trillion interim dividend, announced after its listing on the Nigerian Exchange. Shareholders on the register as of January 15, 2027 will receive N16 per ordinary share, subject to withholding tax and formal approval.",
       "key_facts": [
-        "The IPO attracted 3,689,609 applications for 11.15 billion shares valued at N5.85 trillion.",
-        "The refinery increased the offer by 30 percent, allotting 5.33 billion shares worth N2.80 trillion.",
-        "26 large investors secured 72.07 percent of the shares allotted ahead of the NGX listing."
+        "Dividend relates to the period ended September 30, 2026."
       ],
       "timeline": [],
       "headline_only": false,
-      "analysis": [],
-      "ownership_caveat": "Ownership details as reported by BusinessDay; not verified with CAC records.",
+      "analysis": [
+        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
       "named": [
-        "Dangote Petroleum Refinery",
+        "Dangote Petroleum Refinery and Petrochemicals",
         "Nigerian Exchange (NGX)",
-        "Nigerian National Petroleum Company Limited",
-        "Renaissance Capital Africa",
-        "CardinalStone"
+        "Coronation Registrars Limited"
       ],
       "source": {
-        "outlet": "BusinessDay",
-        "url": "https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/"
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/"
       },
       "also_reported": [],
       "also_more": 0
@@ -205,174 +172,61 @@
       "n": 5,
       "theme": "Other",
       "event_type": "Other",
-      "flags": [
-        "Reports differ"
-      ],
+      "flags": [],
       "alert": false,
       "risk": "",
-      "headline": "Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders",
-      "byline": "The Guardian · Wed 2 Dec, 04:00 Lagos · latest of 5 reports from 3 outlets",
-      "outlet": "The Guardian",
-      "what_happened": "Dangote Refinery's shares rose by N104 per share on their Nigerian Exchange Group (NGX) debut. The company is eyeing a N5 trillion dividend for its shareholders.",
+      "headline": "NERC raises alarm as businesses abandon national grid over poor supply",
+      "byline": "Premium Times · Wed 2 Dec, 09:32 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "The Nigerian Electricity Regulatory Commission (NERC) has raised alarm that businesses are abandoning the national grid due to poor supply. The available text is a headline only, so further details on scale or measures are not reported here.",
       "key_facts": [
-        "Earlier report (Nairametrics, Tue 1 Dec): Dangote Refinery shares surged 19.8% on first trading day on the Nigerian Exchange (NGX).",
-        "Earlier report (Nairametrics, Tue 1 Dec): Shares closed the first trading day at N629 per share.",
-        "Earlier report (Premium Times, Tue 1 Dec): Dangote Refinery listed its shares on the NGX.",
-        "Earlier report (Nairametrics, Tue 1 Dec): The NGX has suspended daily share price limits and trading halt mechanisms for IPO debutants."
+        "NERC has raised alarm that businesses are abandoning the national grid over poor supply."
       ],
-      "timeline": [
-        "Tue 1 Dec, 08:39 · Nairametrics: “BREAKING: NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted”",
-        "Tue 1 Dec, 10:31 · Premium Times: “NGX suspends first-day IPO price movement limit as Dangote Refinery lists shares”",
-        "Tue 1 Dec, 17:16 · Nairametrics: “Dangote Refinery shares surge 19.8% to close first trading day at N629”",
-        "Wed 2 Dec, 04:00 · The Guardian: “Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders” (lead report)"
-      ],
+      "timeline": [],
       "headline_only": true,
       "analysis": [
-        "Reports differ: reports moved from completed (Premium Times, Mon 30 Nov) to withdrawn (Nairametrics, Tue 1 Dec) to postponed (Premium Times, Tue 1 Dec) to completed (The Guardian, Wed 2 Dec). This email treats the latest report as current; AURA has not confirmed which account is correct.",
-        "Why it matters: The listing brings a major Nigerian refiner under public market disclosure rules, and the proposed dividend size makes shareholder returns a key item to track."
+        "Why it matters: Businesses moving away from the national grid signals weakening power supply reliability, which affects industrial output and the sector's commercial viability in Nigeria."
       ],
       "ownership_caveat": "",
       "named": [
-        "Dangote Refinery",
-        "Nigerian Exchange Group"
+        "Nigerian Electricity Regulatory Commission"
       ],
       "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkhnSWlXZ2JHMzRrMmZRNDZGV2gwMmZtajFQMXppakd5YTBuSXRJZkdsb2tadzIxT2FyNG5Ld3I1THJHVVUzUzQwR1ROOHB2aWg1RVJrZXJXaV9la21yc2U3Y0tuN21RVE51N1FURF9faXg1OG9Vc2VsMWJMcDJEajgzcWNWRWE2M082aWltOHVoMmFVYXpKakpVek1VTXJSbEFGMWluVmlzS2gydmpRQk52UWJaVnU4U083MlR3?oc=5"
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUR1SkJfbFFWdVp3eDByU1otTmhOeEN3UlI3a29pcEFqQjliZFRVSGN0cUlXVzBsQmFVZWNQaWFpRDFXaGh1ZjN5Qk5qRl9ObUFwZDNYZkFfY242Y29rNEprU0liTHdJUTRNSGdteHd4THZPWVhnc1ZMMTBYS0I4Z2ZWalBBYl81emdLOFFMRDBFVC1nMU5KYS0wSHVoRFZkZ3ltZHZjdGtZdG5sN2NyeG5fQ0F2cFE5RnZVOGw2ZVItZnZkR3NDckZJakExdlBEMFE?oc=5"
       },
-      "also_reported": [
-        {
-          "outlet": "Nairametrics",
-          "url": "https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/"
-        },
-        {
-          "outlet": "Premium Times",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLVdFRFdXeXNkRXcwMlZOU1NYZjJrTGo1VUNXb3c1ZFJWRzFTb1lRV1gyR0U3N2FubkQ4djN3bGhwQjFZLV9vUHN5ZlZZNE1FZUZXY1R3eXpQTC1yRTBET1hrdjRNLVlmR1BuSlFrbVI4UG9DcE5OS1lhWmJPaUloN3MxejA5aDdsOWRTcXpRT1VYYUZUNnBaNVRrd241alVyLWdTcHVURUYtYmJ4blNVSlFCRnpPR1pJRF9vNlI1MW1TM2tNNEFWTXgyU2hreERvTTNjcEN1NFNJLVo5Vng4?oc=5"
-        }
-      ],
+      "also_reported": [],
       "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
-      "theme": "Ownership & capital",
-      "text": "Seplat Energy Plc has completed the sale of a 10% working interest in its joint venture assets with NNPC Limited for a headline price of $281.6 million.",
-      "outlet": "Nairametrics",
-      "url": "https://nairametrics.com/2026/12/01/seplat-completes-sale-of-10-interest-in-nnpc-joint-venture-assets-for-281-6-million/"
+      "theme": "Other",
+      "text": "BUA Group Chairman Abdul Samad Rabiu said he looks forward to dollar dividends, in remarks directed at Aliko Dangote amid the listing of Dangote's refinery.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDNvQ2tEMzZRckxSTkRUY21pc1VUeGhDNVpjd2s2VDQxREl3SW1qaVpBb0V6RGR2WVVvSnRuLWNIQnpGcDNlZmROa1ZhLV9BMUdqX2pSSTVITng0MEg2bHBqVGZmM3ZlbVRzQ1VaeUFINDVZMU5LdTZRcmJUb2lOTG1uYXZNM1RFYnBmX0NhU09EaVA3Wmw1SENMczJQYkx3OGhRX0ZQWmJLZVJlcHRydkNCZEFLMXMxTFcwNTY0aXY0T3Q4dXhLVzYtcF84U0dINDNKWmRVWk1DZm1ldk1tczkxTDl3OTBoZGsw?oc=5"
     },
     {
       "n": 7,
-      "theme": "People",
-      "text": "Keystone Bank Limited has assured customers, partners and stakeholders of uninterrupted operations following the appointment of Mr. Murtala Mohammed as its new Acting Managing Director/Chief Executive Officer.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/keystone-bank-assures-smooth-operations-under-new-acting-ceo/"
+      "theme": "Regulation & enforcement",
+      "text": "Plateau State Governor Mutfwang presented a ₦708.6 billion 2027 budget to the Plateau State House of Assembly.",
+      "outlet": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGcwakNka2tYb24tc3dYR1AxOXRmYmFqT29JMmZHZm8zSUllRFIyMFp1X1o0SWlZU3dORExqeWp6bG5zN0o2S0tHNUQ3MUk1OFJwc0RsVC1uTHFfRERnZEtHT3F3RjZadGN1eGMtVlY5dGppdWs5M3BlU18tazAzRVZuUG4tdmxHdjNfUFVUTFdvV0VraVBtQ2RNUQ?oc=5"
     },
     {
       "n": 8,
-      "theme": "Ownership & capital",
-      "text": "Coronation Insurance Plc has completed its delisting from the Nigerian Exchange and begun paying N2.88 per share to eligible shareholders under a Scheme of Arrangement.",
-      "outlet": "Nairametrics",
-      "url": "https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/"
-    },
-    {
-      "n": 9,
-      "theme": "Business",
-      "text": "Aliko Dangote has pledged that shareholders of his Dangote Petroleum Refinery will receive dividends twice the total paid by all Nigerian banks.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXNuSHRKZzhnN3ZlVXd6NkdUd29rX1VpX2lLczlrdFVjRDJtMmRiWS0tSi1tWGdjVm1qc0t4R1g1bWxYcVdGc29WY0ZlYzJQNExsM3ZNdFNHSnZ6bzJCbzQ0Mkl0bHJOS2JFM2d5MFhRN0VYc0pqalhLQjJnVk93WGpxODFFVXg5dG5PQjlzZTk1cXB2amQ2UVpJb09Rc0VBYnk4dlZjUVU2VlJXTzhKZU1XN2RZQzBUUHoxSmYySDB5YzdfaWlaWXdiWHJoQlVld2pMeXo4eHdDaHhWa1pQYjBFWFctcGxOUEE?oc=5"
-    },
-    {
-      "n": 10,
       "theme": "Regulation & enforcement",
-      "text": "Nigeria has funded 180 oil firms with N680 billion, with the government expecting $3.5 billion in investment gains in return.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1ltM2VLc1hhTkhpLWpOMGVtTExmbWxNLWxHY21UZFNjTV9jTWtFanBjTUNrd0ZKcC1ROWpCZmZtM09RLTY0YTZUUXBLNVB4eVNIaG1yOEpYQW1WZk95QV9rMDByVUVkbUZ3Z2xXQmQ4ZC1jMWUyUzd3REpGcWZfa0FmMkRkMnNhNnJHMjdfN2J2bElydVdHeA?oc=5"
-    },
-    {
-      "n": 11,
-      "theme": "Public money",
-      "text": "The Independent National Electoral Commission (INEC) says 95% of non-sensitive election materials for the 2027 polls have been delivered.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1JPVGIta0dydVJRaE8wTXZtZHZxSXZnOEIycVktc2pVWWJORHZLR1lobXRnOVBjUDRHU19Od3QxWFZobE5HazN5OWRmbk8xWXFmX0pDRU5RbWlpdWRpT1FmRGdlbWRnMmlCSHRieUJIOWs4TXpHUGctbjRiTGhCb0lFMGE0a2hUV0ZyMnlTb09IUXRJ?oc=5"
-    },
-    {
-      "n": 12,
-      "theme": "Other",
-      "text": "The African Export-Import Bank (Afreximbank) and AMUFERT have signed a $1.45 billion financing deal to fund large-scale urea production in Angola.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVBMVHNWdVBFQkdLLWZwUW02NjVWV0hZMWYxNGIyTlBfQnNHNFB5eXlGbEpFSGVwZUJ3VkVSc1lyUjJ2QjhUVGM0NFdzeWdBN3JDMmpDV2J4b2dzSE5pcnVUcjFJejZJRm1vZ0RsNXp0WHQ2cVFWTzA2Q0dDZEdoeFV2VkREM0VVMzNaTUREcDA2NHQ3ZmtrVVNyM2lLa3JtUFlubVd0VFhxWXMx?oc=5"
-    },
-    {
-      "n": 13,
-      "theme": "Regulation & enforcement",
-      "text": "Premium Times reports: Cross River retires registrar, suspends 5 over corruption, other misconduct",
+      "text": "The Federal Government has introduced a new spousal residence permit framework for foreign spouses of Nigerians.",
       "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOODg0RUhhdjE1enpJWXNtWjc3YlhNUW5rQ21PLXpmRm5Yd0ZHNlJ2TnVWMjlQc1I5aERGNmJvUDZUNUdrUklzTjlZclFtOXZpallJd2QybzNmV0tIQkZ2ZkItN2RMdnF6RldSZ1BZSXZGSkdlVmZIaURjWnlSTXhkOXA5eVdkV1hwNElLSDctS0o0ZnkyaVJqTDFINFg3ckV6Q2d2dWlNNVltc3prVGc4T2JFeWxGempvdHpyTzh0TGZrSzVQQm9hbUxUbnJHWHVnMXI5c1lXTjdyRmpBMnJF?oc=5"
-    },
-    {
-      "n": 14,
-      "theme": "Regulation & enforcement",
-      "text": "ICPC replaces six-count charge against Uche Nnaji with one",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEx3ZDJSX1lYRXVkZjMwTDA1UHBWZFZTc2txT3A0bWcwN2FqcHlIS0Z2UEt3ZG1OQjNMaFAxaE9SR0l6TUcxY1B1MUVpeHMtaTQ5V0JFM0EzeUwxMzU0allJYVg4cDJ0VzZvUGVrWFl4THRYU2h5SzZGU2Y3UGJtMUVRcDhpaTZjdWtJYlotU2JPbDRoLTU0NWhrcUstLVdqUGJOdzhRQWlWLUczbTJHVUxhOW56UQ?oc=5"
-    },
-    {
-      "n": 15,
-      "theme": "Other",
-      "text": "Africa Energy Bank is set to begin operations on January 4, with a stated focus on indigenous energy operators.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWRYQ2xITzJWdzdNLUMyZF9YWUlsU21WZjA0MXBjVk1xbEJ1eWh0dXZ5OEg4S3JRWDBlN1k2SG9lejNNenkwc2Vua2dEdk1oSV9MUTh1V3p3OU96YXNITVA2QWc3dlp4MWx5OTNqWm5uMklXTW1IckdTZzZ4VkpGbU5KUXJHWWxYTUxOSThIY0xDdGdWTDZQcU1KS3pHdWtXQ3hGaFR0MEFTVER0ZDB2WmVPV1U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVZiN2w5aF9zWm01NExSV3cta2FJd1JTQ0swYWladnhHOXZuTzBROXQxak1oZXoyZFg3dVRqVm9EVmNPa2ZiVUpYNnNNdlFoWXFOam5JdGM2SDd3eTNBRDVXN0YyMXQ4ODFEc0xGQjlyLW9RUXpHR0lqZ1dZUVMwc3o0QTFXOHF4SlhRQXl5YTB4U0ZPcHlfOVZqNDZqLWhEdUJfTTlYMTBWR0Vab0o3R25Rc05DWXBMUWYtd21qQkpVTG9JVTgwOEw3WjctSVlNeTdHX05CYUVDQQ?oc=5"
     }
   ],
-  "also_more": 12,
-  "psc": [
-    {
-      "text": "Coronation Capital (Mauritius) Limited reported to hold shares in Coronation Insurance Plc (stake not disclosed)",
-      "outlet": "Nairametrics",
-      "date": "Wed 2 Dec",
-      "url": "https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/",
-      "confidence": "Full article"
-    },
-    {
-      "text": "Nigerian National Petroleum Company Limited reported as holding 6.5% of Dangote Petroleum Refinery",
-      "outlet": "BusinessDay",
-      "date": "Tue 1 Dec",
-      "url": "https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/",
-      "confidence": "Full article"
-    },
-    {
-      "text": "Aliko Dangote reported as holding 83.5% of Dangote Petroleum Refinery",
-      "outlet": "BusinessDay",
-      "date": "Tue 1 Dec",
-      "url": "https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/",
-      "confidence": "Full article"
-    }
-  ],
-  "psc_more": 1,
-  "psc_keys": [
-    "femi otedola|amperion power distribution|https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/",
-    "aliko dangote|dangote refinery|https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/",
-    "nigerian national petroleum company limited|dangote refinery|https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/",
-    "coronation capital mauritius limited|coronation insurance|https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/"
-  ],
+  "also_more": 0,
+  "psc": [],
+  "psc_more": 0,
+  "psc_keys": [],
   "terms": [
-    {
-      "term": "PSC",
-      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
-    },
-    {
-      "term": "ICPC",
-      "meaning": "Independent Corrupt Practices and Other Related Offences Commission"
-    },
-    {
-      "term": "CBN",
-      "meaning": "Central Bank of Nigeria"
-    },
-    {
-      "term": "SEC",
-      "meaning": "Securities and Exchange Commission"
-    },
     {
       "term": "NGX",
       "meaning": "Nigerian Exchange, the Lagos stock market"
@@ -380,10 +234,6 @@
     {
       "term": "IPO",
       "meaning": "initial public offering, a company's first sale of shares to the public"
-    },
-    {
-      "term": "NNPC",
-      "meaning": "Nigerian National Petroleum Company"
     },
     {
       "term": "AURA risk rating",
@@ -394,11 +244,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": "claude"
+    "digest": ""
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 2
+    "insights_dropped": 0
   },
   "site": "https://auranews.pages.dev"
 }
