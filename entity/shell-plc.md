@@ -2,11 +2,11 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 6 reports tracked by AURA.
+Mentioned in 7 reports tracked by AURA.
 
-- Mentions tracked: 6
+- Mentions tracked: 7
 - Holdings: 0
-- Last seen: 6 Nov 2026
+- Last seen: 2 Dec 2026
 
 AURA has no recent reporting on Shell Plc yet.
 

@@ -6,12 +6,9 @@ Mentioned in 29 reports tracked by AURA.
 
 - Mentions tracked: 29
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 18 Nov 2026
 
-## In the news
-
-- [NNPCL, firm unveil CNG station at DHQ](https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/) · The Punch · 27 Nov 2026
+AURA has no recent reporting on NNPC Limited yet.
 
 ---
 

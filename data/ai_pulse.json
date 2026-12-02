@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-02 11:51:09",
+  "generated": "2026-12-02 14:30:27",
   "models": [
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "task": "text-generation",
-      "likes": 1143,
+      "likes": 1208,
       "downloads": 3035
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "task": "image-text-to-text",
-      "likes": 1117,
+      "likes": 1119,
       "downloads": 5610
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 7215,
+      "likes": 3816,
       "downloads": 286752
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "task": "text-generation",
-      "likes": 1174,
+      "likes": 1015,
       "downloads": 881090
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "task": "image-to-image",
-      "likes": 630,
+      "likes": 514,
       "downloads": 5452
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "task": "",
-      "likes": 1650,
+      "likes": 1292,
       "downloads": 1105896
     },
     {
-      "id": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "task": "image-text-to-text",
-      "likes": 317,
-      "downloads": 3088
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "task": "text-generation",
+      "likes": 406,
+      "downloads": 230289
     },
     {
-      "id": "mistralai/Mistral-Multimodal-Embed-1B",
-      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "task": "feature-extraction",
-      "likes": 283,
-      "downloads": 3636
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "task": "image-text-to-text",
+      "likes": 1656,
+      "downloads": 4862336
     }
   ],
   "papers": [
     {
+      "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+      "url": "https://huggingface.co/papers/2611.10746",
+      "upvotes": 1
+    },
+    {
+      "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+      "url": "https://huggingface.co/papers/2612.00084",
+      "upvotes": 2
+    },
+    {
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "https://huggingface.co/papers/2612.02432",
+      "upvotes": 2
+    },
+    {
+      "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+      "url": "https://huggingface.co/papers/2611.39630",
+      "upvotes": 10
+    },
+    {
+      "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+      "url": "https://huggingface.co/papers/2611.36705",
+      "upvotes": 0
+    },
+    {
       "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
       "url": "https://huggingface.co/papers/2612.01881",
       "upvotes": 1
-    },
-    {
-      "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
-      "url": "https://huggingface.co/papers/2611.37400",
-      "upvotes": 0
-    },
-    {
-      "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
-      "url": "https://huggingface.co/papers/2611.36272",
-      "upvotes": 0
-    },
-    {
-      "title": "Stereo Geometry Transformer",
-      "url": "https://huggingface.co/papers/2612.01501",
-      "upvotes": 0
-    },
-    {
-      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
-      "url": "https://huggingface.co/papers/2612.00173",
-      "upvotes": 1
-    },
-    {
-      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-      "url": "https://huggingface.co/papers/2612.01153",
-      "upvotes": 8
     }
   ]
 }
