@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-01 11:50:23",
+  "generated": "2026-12-02 04:29:04",
   "models": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "task": "image-text-to-text",
-      "likes": 7020,
+      "likes": 7171,
       "downloads": 264829
-    },
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "task": "text-generation",
-      "likes": 1045,
-      "downloads": 793413
-    },
-    {
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "task": "",
-      "likes": 1594,
-      "downloads": 1033077
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "task": "image-text-to-text",
-      "likes": 1836,
-      "downloads": 4564134
-    },
-    {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "task": "image-to-image",
-      "likes": 541,
-      "downloads": 4002
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "task": "image-text-to-text",
-      "likes": 402,
+      "likes": 941,
       "downloads": 206
     },
     {
-      "id": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "task": "image-to-video",
-      "likes": 14166,
-      "downloads": 3075785
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "task": "text-generation",
+      "likes": 1158,
+      "downloads": 793413
     },
     {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "task": "text-generation",
-      "likes": 495,
-      "downloads": 201798
+      "likes": 818,
+      "downloads": 41
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "task": "",
+      "likes": 1646,
+      "downloads": 1033077
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "task": "image-to-image",
+      "likes": 615,
+      "downloads": 4002
+    },
+    {
+      "id": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "task": "image-text-to-text",
+      "likes": 289,
+      "downloads": 602
+    },
+    {
+      "id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "task": "feature-extraction",
+      "likes": 259,
+      "downloads": 932
     }
   ],
   "papers": [
     {
-      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-      "url": "https://huggingface.co/papers/2611.41846",
-      "upvotes": 9
-    },
-    {
-      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-      "url": "https://huggingface.co/papers/2611.37211",
-      "upvotes": 3
-    },
-    {
-      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
-      "url": "https://huggingface.co/papers/2611.38796",
-      "upvotes": 0
-    },
-    {
-      "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
-      "url": "https://huggingface.co/papers/2611.39968",
+      "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+      "url": "https://huggingface.co/papers/2612.00862",
       "upvotes": 1
     },
     {
-      "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
-      "url": "https://huggingface.co/papers/2611.41675",
-      "upvotes": 0
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "url": "https://huggingface.co/papers/2611.35793",
+      "upvotes": 4
     },
     {
-      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
-      "url": "https://huggingface.co/papers/2611.40240",
-      "upvotes": 3
+      "title": "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
+      "url": "https://huggingface.co/papers/2612.00853",
+      "upvotes": 4
+    },
+    {
+      "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+      "url": "https://huggingface.co/papers/2611.38151",
+      "upvotes": 8
+    },
+    {
+      "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+      "url": "https://huggingface.co/papers/2611.40610",
+      "upvotes": 6
+    },
+    {
+      "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
+      "url": "https://huggingface.co/papers/2611.40814",
+      "upvotes": 2
     }
   ]
 }
