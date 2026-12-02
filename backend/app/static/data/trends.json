@@ -1,7 +1,7 @@
 {
   "window_days": 7,
   "recent_articles": 109,
-  "previous_articles": 19,
+  "previous_articles": 16,
   "rising": [
     {
       "term": "dangote",
@@ -66,18 +66,6 @@
   ],
   "falling": [
     {
-      "term": "oil",
-      "recent": 1,
-      "previous": 3,
-      "change": -2
-    },
-    {
-      "term": "stake",
-      "recent": 1,
-      "previous": 3,
-      "change": -2
-    },
-    {
       "term": "acquisition controlling",
       "recent": 0,
       "previous": 2,
@@ -124,18 +112,30 @@
       "recent": 0,
       "previous": 2,
       "change": -2
+    },
+    {
+      "term": "livestock feeds",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "nafdac",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
     }
   ],
   "categories": [
     {
       "category": "Government",
       "recent": 55,
-      "previous": 14
+      "previous": 13
     },
     {
       "category": "Company",
       "recent": 40,
-      "previous": 5
+      "previous": 3
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-02 11:51:14"
+  "generated": "2026-12-02 14:30:33"
 }

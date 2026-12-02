@@ -121,6 +121,24 @@
       "risk": "High"
     },
     {
+      "id": "38b03bbf0068",
+      "label": "National Assembly",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "c25544734c7e",
+      "label": "Nigerian Content Development and Monitoring Board",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "8aeb2e3bdb2c",
+      "label": "Bank of Industry",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7301d85363bc",
       "label": "Financial Reporting Council of Nigeria",
       "type": "agency",
@@ -205,32 +223,14 @@
       "risk": "Low"
     },
     {
+      "id": "35cf8ac47c34",
+      "label": "Oil Producers Trade Section",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9aef00190386",
       "label": "Lagos State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "cd72c19626f6",
-      "label": "Independent Corrupt Practices and Other Related Offences Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "e4af52105f17",
-      "label": "Afreximbank",
       "type": "agency",
       "risk": "Low"
     },
@@ -343,6 +343,36 @@
       "risk": "Low"
     },
     {
+      "id": "9392713dc79b",
+      "label": "Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "8f31874e57cb",
+      "label": "Not specified in article",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "b54af759a939",
+      "label": "Felix Ogbe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "28a9ca01fe3f",
+      "label": "Ifeanyi Okoha",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d37d4d4232c0",
+      "label": "Ayo Olufemoye",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "22efb00940fe",
       "label": "Uche Nnaji",
       "type": "person",
@@ -379,6 +409,12 @@
       "risk": "Low"
     },
     {
+      "id": "f6ea64bf1db3",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "1f339bb72d16",
       "label": "Mahmud Abubakar Magaji, SAN",
       "type": "person",
@@ -394,36 +430,6 @@
       "id": "d6ada495cb89",
       "label": "Jude Chiemeka",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1a17418ea885",
-      "label": "Bola Tinubu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "df87bf11b5a1",
-      "label": "Taiwo Oyedele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "624a15b0cdb5",
-      "label": "Bola Adeyinka",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f77b212e9fce",
-      "label": "Alleged fake DG",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "2a77f31e67e8",
-      "label": "PFIPC",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -753,6 +759,30 @@
       "label": "Appointed as Governor of Plateau State"
     },
     {
+      "id": "64abd052bbca",
+      "from": "9392713dc79b",
+      "to": "8f31874e57cb",
+      "label": "Appointed as Leadership role not specified in article"
+    },
+    {
+      "id": "136f4c7cf8d9",
+      "from": "b54af759a939",
+      "to": "c25544734c7e",
+      "label": "Appointed as Executive Secretary, NCDMB"
+    },
+    {
+      "id": "542d20d06641",
+      "from": "28a9ca01fe3f",
+      "to": "c25544734c7e",
+      "label": "Appointed as General Manager, Zonal Coordination, NCDMB"
+    },
+    {
+      "id": "5c90ab69c528",
+      "from": "d37d4d4232c0",
+      "to": "35cf8ac47c34",
+      "label": "Appointed as Representative of OPTS Subcommittee and Shell staff member"
+    },
+    {
       "id": "3609cda17e09",
       "from": "77c793dd24f7",
       "to": "01ccce37119e",
@@ -793,30 +823,6 @@
       "from": "24fd8eb3802f",
       "to": "ac6d2f0101c6",
       "label": "Appointed as Group Chief Executive"
-    },
-    {
-      "id": "599ed5bc3174",
-      "from": "1a17418ea885",
-      "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
-    },
-    {
-      "id": "9fe82dfb3ce1",
-      "from": "df87bf11b5a1",
-      "to": "0c2be969618b",
-      "label": "Appointed as Minister of Finance and Coordinating Minister of the Economy"
-    },
-    {
-      "id": "8c7dde3c9cfa",
-      "from": "624a15b0cdb5",
-      "to": "f6ea64bf1db3",
-      "label": "Appointed as Director of Surveillance and Investigations, FCCPC"
-    },
-    {
-      "id": "05bb00853269",
-      "from": "f77b212e9fce",
-      "to": "2a77f31e67e8",
-      "label": "Appointed as Director-General (alleged, not confirmed)"
     },
     {
       "id": "28310c0ed538",

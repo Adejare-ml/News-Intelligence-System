@@ -1,16 +1,16 @@
 {
-  "edition": "20261202-13002-preview",
+  "edition": "20261202-13031-preview",
   "preview": true,
-  "built_at": "2026-12-02 11:51:14",
+  "built_at": "2026-12-02 14:30:33",
   "date": "Wednesday 2 December 2026",
   "subject": "AURA · Wed 2 Dec · BREAKING: Dangote Refinery shares fall 6.2% in mid-day trading",
-  "preheader": "Also: Group calls for independent probe of $2.04bn NNPCL crude proceeds · 8 stories, 0 risk alerts",
+  "preheader": "Also: Group calls for independent probe of $2.04bn NNPCL crude proceeds · 10 stories, 0 risk alerts",
   "since": "Wed 2 Dec, 05:29 Lagos",
-  "through_id": 13002,
+  "through_id": 13031,
   "stats": {
-    "reports": 8,
-    "stories": 8,
-    "outlets": 4,
+    "reports": 10,
+    "stories": 10,
+    "outlets": 6,
     "risk_alerts": 0,
     "public_money": 1,
     "appointments": 0,
@@ -136,6 +136,37 @@
     },
     {
       "n": 4,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "SST urges National Assembly to enforce PIA, questions Ojulari’s leadership",
+      "byline": "The Guardian · Wed 2 Dec, 13:42 Lagos",
+      "outlet": "The Guardian",
+      "what_happened": "SST has urged the National Assembly to enforce the Petroleum Industry Act (PIA) and questioned the leadership of Ojulari. The call centres on compliance with the PIA in Nigeria's oil and gas sector.",
+      "key_facts": [
+        "SST questioned the leadership of Ojulari."
+      ],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The call for enforcement of the PIA and scrutiny of leadership in the oil sector bears on regulatory oversight of petroleum companies and public accountability in Nigeria's energy industry."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "National Assembly",
+        "Ojulari"
+      ],
+      "source": {
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelNwNk4tY25xUmkxY0lqRFJCLThtWHljTXNxTE1UQmNVVEd2RXFyWkNIZmlmOUpvQnVaQUp5ZTdVTFNUd2ZCa21KOE85bTlYMU5xcnpjVlJ1S1NUY0pzLUFldWstbTVZektuY3dBRnpHb2lhY2h6TGpvOEJxZml5eHFobkszeXFmN2NjNlRLd08yQVR4MzZTVkZScUtybzFHTmc?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
       "theme": "Business",
       "event_type": "Earnings",
       "flags": [
@@ -167,55 +198,39 @@
       },
       "also_reported": [],
       "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "NERC raises alarm as businesses abandon national grid over poor supply",
-      "byline": "Premium Times · Wed 2 Dec, 09:32 Lagos",
-      "outlet": "Premium Times",
-      "what_happened": "The Nigerian Electricity Regulatory Commission (NERC) has raised alarm that businesses are abandoning the national grid due to poor supply. The available text is a headline only, so further details on scale or measures are not reported here.",
-      "key_facts": [
-        "NERC has raised alarm that businesses are abandoning the national grid over poor supply."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: Businesses moving away from the national grid signals weakening power supply reliability, which affects industrial output and the sector's commercial viability in Nigeria."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Nigerian Electricity Regulatory Commission"
-      ],
-      "source": {
-        "outlet": "Premium Times",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUR1SkJfbFFWdVp3eDByU1otTmhOeEN3UlI3a29pcEFqQjliZFRVSGN0cUlXVzBsQmFVZWNQaWFpRDFXaGh1ZjN5Qk5qRl9ObUFwZDNYZkFfY242Y29rNEprU0liTHdJUTRNSGdteHd4THZPWVhnc1ZMMTBYS0I4Z2ZWalBBYl81emdLOFFMRDBFVC1nMU5KYS0wSHVoRFZkZ3ltZHZjdGtZdG5sN2NyeG5fQ0F2cFE5RnZVOGw2ZVItZnZkR3NDckZJakExdlBEMFE?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
       "theme": "Other",
+      "text": "The Nigerian Electricity Regulatory Commission (NERC) has raised alarm that businesses are abandoning the national grid due to poor supply.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUR1SkJfbFFWdVp3eDByU1otTmhOeEN3UlI3a29pcEFqQjliZFRVSGN0cUlXVzBsQmFVZWNQaWFpRDFXaGh1ZjN5Qk5qRl9ObUFwZDNYZkFfY242Y29rNEprU0liTHdJUTRNSGdteHd4THZPWVhnc1ZMMTBYS0I4Z2ZWalBBYl81emdLOFFMRDBFVC1nMU5KYS0wSHVoRFZkZ3ltZHZjdGtZdG5sN2NyeG5fQ0F2cFE5RnZVOGw2ZVItZnZkR3NDckZJakExdlBEMFE?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Other",
       "text": "BUA Group Chairman Abdul Samad Rabiu said he looks forward to dollar dividends, in remarks directed at Aliko Dangote amid the listing of Dangote's refinery.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDNvQ2tEMzZRckxSTkRUY21pc1VUeGhDNVpjd2s2VDQxREl3SW1qaVpBb0V6RGR2WVVvSnRuLWNIQnpGcDNlZmROa1ZhLV9BMUdqX2pSSTVITng0MEg2bHBqVGZmM3ZlbVRzQ1VaeUFINDVZMU5LdTZRcmJUb2lOTG1uYXZNM1RFYnBmX0NhU09EaVA3Wmw1SENMczJQYkx3OGhRX0ZQWmJLZVJlcHRydkNCZEFLMXMxTFcwNTY0aXY0T3Q4dXhLVzYtcF84U0dINDNKWmRVWk1DZm1ldk1tczkxTDl3OTBoZGsw?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Content Development and Monitoring Board (NCDMB) announced a revolving financing facility of up to ₦100m for eligible host community contractors in the oil and gas industry.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/ncdmb-offers-host-community-contractors-%E2%82%A6100m-loans/"
+    },
+    {
+      "n": 9,
       "theme": "Regulation & enforcement",
       "text": "Plateau State Governor Mutfwang presented a ₦708.6 billion 2027 budget to the Plateau State House of Assembly.",
       "outlet": "Voice of Nigeria",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGcwakNka2tYb24tc3dYR1AxOXRmYmFqT29JMmZHZm8zSUllRFIyMFp1X1o0SWlZU3dORExqeWp6bG5zN0o2S0tHNUQ3MUk1OFJwc0RsVC1uTHFfRERnZEtHT3F3RjZadGN1eGMtVlY5dGppdWs5M3BlU18tazAzRVZuUG4tdmxHdjNfUFVUTFdvV0VraVBtQ2RNUQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 10,
       "theme": "Regulation & enforcement",
       "text": "The Federal Government has introduced a new spousal residence permit framework for foreign spouses of Nigerians.",
       "outlet": "Premium Times",
