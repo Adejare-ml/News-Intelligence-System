@@ -103,6 +103,12 @@
       "risk": "Critical"
     },
     {
+      "id": "fed919ff18b8",
+      "label": "Seplat Energy Plc",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
       "id": "283e1d4aa831",
       "label": "All Progressives Congress",
       "type": "company",
@@ -115,10 +121,10 @@
       "risk": "High"
     },
     {
-      "id": "de3af1814043",
-      "label": "NNPCL",
-      "type": "company",
-      "risk": "Critical"
+      "id": "7301d85363bc",
+      "label": "Financial Reporting Council of Nigeria",
+      "type": "agency",
+      "risk": "Low"
     },
     {
       "id": "4c7e8211e98f",
@@ -129,6 +135,60 @@
     {
       "id": "0c2be969618b",
       "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7f002a16ab95",
+      "label": "Cross River State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "1576ccbbc285",
+      "label": "Police Service Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "704512aa35e2",
+      "label": "Securities and Exchange Commission (SEC)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "8036ca4008f7",
+      "label": "Nigerian government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "fa1f6b770d91",
+      "label": "Independent National Electoral Commission (INEC)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "93f066c3224c",
+      "label": "Nigerian Exchange Group",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ac6d2f0101c6",
+      "label": "Nigerian Exchange (NGX)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7dec2b369732",
+      "label": "Oyo State Police Command",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6c81452afe86",
+      "label": "Chartered Institute of Taxation of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -163,18 +223,6 @@
       "risk": "Low"
     },
     {
-      "id": "93f066c3224c",
-      "label": "Nigerian Exchange Group",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "ac6d2f0101c6",
-      "label": "Nigerian Exchange (NGX)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "409c8918cb65",
       "label": "Bureau of Public Enterprises",
       "type": "agency",
@@ -187,51 +235,27 @@
       "risk": "Low"
     },
     {
-      "id": "3d21b2081335",
-      "label": "Nigerian Customs Service",
-      "type": "agency",
+      "id": "261b654580ee",
+      "label": "Effiong Okon",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "fa6306528d39",
-      "label": "Nigerian Ports Authority",
-      "type": "agency",
+      "id": "3caa890b2e67",
+      "label": "Registrar (unnamed)",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "e5c0e655148a",
-      "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
+      "id": "eafd86cc4741",
+      "label": "Mary Agha",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "3a855b071fef",
-      "label": "Nigeria Revenue Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "2faa86054b1b",
-      "label": "CREDICORP",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "05c918575296",
-      "label": "Airline Operators of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0627857a57d3",
-      "label": "LFZ",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a61e97dc06d8",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "type": "agency",
+      "id": "7d890603e2a1",
+      "label": "Coronation Insurance Plc",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -241,15 +265,51 @@
       "risk": "Low"
     },
     {
-      "id": "261b654580ee",
-      "label": "Effiong Okon",
+      "id": "3a323a0a601b",
+      "label": "Dangote Petroleum Refinery and Petrochemicals FZE",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d414b5834d05",
+      "label": "Umaru Kwairanga",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "fed919ff18b8",
-      "label": "Seplat Energy Plc",
+      "id": "54bed42485c9",
+      "label": "NGX Group",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "b6b7711b4066",
+      "label": "Emomotimi Agama",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "24fd8eb3802f",
+      "label": "Temi Popoola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "23982963bdcf",
+      "label": "Victor Fakorede",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "dc0e7587980d",
+      "label": "Torty Njoku",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "97522a16e84b",
+      "label": "Rabiu Olowo",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -303,12 +363,6 @@
     {
       "id": "d6ada495cb89",
       "label": "Jude Chiemeka",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "24fd8eb3802f",
-      "label": "Temi Popoola",
       "type": "person",
       "risk": "Low"
     },
@@ -373,94 +427,16 @@
       "risk": "Low"
     },
     {
-      "id": "fceabc0700ae",
-      "label": "Olufemi Oluyede",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "6880425fa21a",
-      "label": "Defence Headquarters",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1689d7309d96",
-      "label": "Wisdom Etuk",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "71c058836854",
-      "label": "Gbeminiyi Shoda",
-      "type": "person",
-      "risk": "Low"
+      "id": "7726be4beb32",
+      "label": "Coronation Capital (Mauritius) Limited",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "79b900d59195",
       "label": "MA'AM Energy Limited",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1bd843922803",
-      "label": "Prof Ubi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "5a6c3a952148",
-      "label": "China-Africa knowledge platform",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "58c58351d674",
-      "label": "Olayemi Cardoso",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "61a6a1927678",
-      "label": "Mutiu Sunmonu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7d890603e2a1",
-      "label": "Coronation Insurance Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d1748e2f7de3",
-      "label": "Olamide Olajolo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "22900912dcd4",
-      "label": "Reno Omokri",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "cdea562756a4",
-      "label": "Federal Republic of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d00b5be768d6",
-      "label": "Godknows Igali",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d29d3e8092c8",
-      "label": "Pan Niger Delta Forum (PANDEF)",
-      "type": "company",
-      "risk": "Low"
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "3b13d9d7f0f9",
@@ -473,12 +449,6 @@
       "label": "Geregu Power Plc",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "7726be4beb32",
-      "label": "Coronation Capital (Mauritius) Limited",
-      "type": "psc",
-      "risk": "High"
     },
     {
       "id": "5cf39a3d5076",
@@ -581,6 +551,12 @@
       "label": "Quickmart",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "6880425fa21a",
+      "label": "Defence Headquarters",
+      "type": "agency",
+      "risk": "Low"
     },
     {
       "id": "23d8905a6cbb",
@@ -705,16 +681,70 @@
   ],
   "edges": [
     {
+      "id": "f4c2e44d8180",
+      "from": "261b654580ee",
+      "to": "fed919ff18b8",
+      "label": "Appointed as Chief Executive Officer, Seplat Energy"
+    },
+    {
+      "id": "57668e92047c",
+      "from": "3caa890b2e67",
+      "to": "7f002a16ab95",
+      "label": "Appointed as Registrar"
+    },
+    {
+      "id": "74e175470981",
+      "from": "eafd86cc4741",
+      "to": "7d890603e2a1",
+      "label": "Appointed as Company Secretary"
+    },
+    {
+      "id": "db1d1d8e31c1",
+      "from": "77c793dd24f7",
+      "to": "3a323a0a601b",
+      "label": "Appointed as Founder"
+    },
+    {
+      "id": "e9f12173328e",
+      "from": "d414b5834d05",
+      "to": "54bed42485c9",
+      "label": "Appointed as Chairman"
+    },
+    {
+      "id": "c5ebe92cf44e",
+      "from": "b6b7711b4066",
+      "to": "704512aa35e2",
+      "label": "Appointed as Director-General"
+    },
+    {
+      "id": "eb1743efc627",
+      "from": "24fd8eb3802f",
+      "to": "54bed42485c9",
+      "label": "Appointed as Group Managing Director and Chief Executive Officer"
+    },
+    {
+      "id": "5db29ae39b56",
+      "from": "23982963bdcf",
+      "to": "7dec2b369732",
+      "label": "Appointed as Commissioner of Police, Oyo State Command"
+    },
+    {
+      "id": "344bd1bc7dc7",
+      "from": "dc0e7587980d",
+      "to": "1576ccbbc285",
+      "label": "Appointed as Head, Protocol and Public Relations"
+    },
+    {
+      "id": "7d9783ceceac",
+      "from": "97522a16e84b",
+      "to": "7301d85363bc",
+      "label": "Appointed as CEO"
+    },
+    {
       "id": "3609cda17e09",
       "from": "77c793dd24f7",
       "to": "01ccce37119e",
       "label": "Appointed as Chairman, Dangote Group"
-    },
-    {
-      "id": "f4c2e44d8180",
-      "from": "261b654580ee",
-      "to": "fed919ff18b8",
-      "label": "Appointed as Chief Executive Officer"
     },
     {
       "id": "29f4e49fc72f",
@@ -795,58 +825,10 @@
       "label": "Appointed as Chairman"
     },
     {
-      "id": "44368e057b6f",
-      "from": "fceabc0700ae",
-      "to": "6880425fa21a",
-      "label": "Appointed as Chief of Defence Staff"
-    },
-    {
-      "id": "64d65be56c0c",
-      "from": "1689d7309d96",
-      "to": "6880425fa21a",
-      "label": "Appointed as Chief of Defence Logistics"
-    },
-    {
-      "id": "c72f244332cf",
-      "from": "71c058836854",
-      "to": "79b900d59195",
-      "label": "Appointed as Company Secretary"
-    },
-    {
-      "id": "ff40212d168e",
-      "from": "1bd843922803",
-      "to": "5a6c3a952148",
-      "label": "Appointed as Consulting Expert"
-    },
-    {
-      "id": "fd1604102e20",
-      "from": "58c58351d674",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Governor, Central Bank of Nigeria"
-    },
-    {
-      "id": "94499b1b85ad",
-      "from": "61a6a1927678",
+      "id": "28310c0ed538",
+      "from": "7726be4beb32",
       "to": "7d890603e2a1",
-      "label": "Appointed as Chairman"
-    },
-    {
-      "id": "9802ab1659e2",
-      "from": "d1748e2f7de3",
-      "to": "7d890603e2a1",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "345d5a6cd082",
-      "from": "22900912dcd4",
-      "to": "cdea562756a4",
-      "label": "Appointed as Ambassador to Mexico"
-    },
-    {
-      "id": "fb16335dc53d",
-      "from": "d00b5be768d6",
-      "to": "d29d3e8092c8",
-      "label": "Appointed as National Chairman"
+      "label": "Right to acquire minority shareholdings under scheme of arrangement"
     },
     {
       "id": "6baa7a987838",
@@ -877,12 +859,6 @@
       "from": "79b900d59195",
       "to": "f101dbe3fd6a",
       "label": "PSC: 77%"
-    },
-    {
-      "id": "28310c0ed538",
-      "from": "7726be4beb32",
-      "to": "7d890603e2a1",
-      "label": "Core Shareholders' recipient of eligible Scheme Shares"
     },
     {
       "id": "a3f68a7da220",

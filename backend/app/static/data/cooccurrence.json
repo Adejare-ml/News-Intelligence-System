@@ -102,6 +102,10 @@
       "label": "Coca-Cola HBC Group"
     },
     {
+      "key": "coronation capital mauritius",
+      "label": "Coronation Capital (Mauritius) Limited"
+    },
+    {
       "key": "coronation insurance",
       "label": "Coronation Insurance Plc"
     },
@@ -566,6 +570,10 @@
       "label": "Tech Revolution Africa"
     },
     {
+      "key": "temi popoola",
+      "label": "Temi Popoola"
+    },
+    {
       "key": "the alternative bank",
       "label": "The Alternative Bank Limited"
     },
@@ -653,8 +661,18 @@
       "weight": 4
     },
     {
+      "a": "coronation insurance",
+      "b": "coronation registrars",
+      "weight": 4
+    },
+    {
       "a": "dangote petroleum refinery",
       "b": "exchange ngx",
+      "weight": 4
+    },
+    {
+      "a": "dangote refinery",
+      "b": "exchange",
       "weight": 4
     },
     {
@@ -670,6 +688,11 @@
     {
       "a": "economic and financial crimes commission",
       "b": "ola olukoyede",
+      "weight": 4
+    },
+    {
+      "a": "effiong okon",
+      "b": "seplat energy",
       "weight": 4
     },
     {
@@ -739,7 +762,7 @@
     },
     {
       "a": "coronation insurance",
-      "b": "coronation registrars",
+      "b": "exchange",
       "weight": 3
     },
     {
@@ -749,12 +772,12 @@
     },
     {
       "a": "coronation registrars",
-      "b": "olamide olajolo",
+      "b": "exchange",
       "weight": 3
     },
     {
-      "a": "dangote refinery",
-      "b": "exchange",
+      "a": "coronation registrars",
+      "b": "olamide olajolo",
       "weight": 3
     },
     {
@@ -765,11 +788,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "maina",
-      "weight": 3
-    },
-    {
-      "a": "effiong okon",
-      "b": "seplat energy",
       "weight": 3
     },
     {
@@ -1078,7 +1096,17 @@
       "weight": 2
     },
     {
-      "a": "coronation insurance",
+      "a": "coronation capital mauritius",
+      "b": "coronation insurance",
+      "weight": 2
+    },
+    {
+      "a": "coronation capital mauritius",
+      "b": "coronation registrars",
+      "weight": 2
+    },
+    {
+      "a": "coronation capital mauritius",
       "b": "exchange",
       "weight": 2
     },
@@ -1090,11 +1118,6 @@
     {
       "a": "coronation insurance",
       "b": "securities and exchange commission",
-      "weight": 2
-    },
-    {
-      "a": "coronation registrars",
-      "b": "exchange",
       "weight": 2
     },
     {
@@ -1210,6 +1233,11 @@
     {
       "a": "exchange",
       "b": "sunbeth agro holdco",
+      "weight": 2
+    },
+    {
+      "a": "exchange ngx",
+      "b": "temi popoola",
       "weight": 2
     },
     {
@@ -1488,6 +1516,11 @@
       "weight": 2
     },
     {
+      "a": "national petroleum company",
+      "b": "seplat energy",
+      "weight": 2
+    },
+    {
       "a": "national youth service corps",
       "b": "nnaji",
       "weight": 2
@@ -1538,5 +1571,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-01 11:50:28"
+  "generated": "2026-12-02 04:29:09"
 }

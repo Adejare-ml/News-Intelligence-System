@@ -1,19 +1,43 @@
 {
   "window_days": 7,
-  "recent_articles": 93,
-  "previous_articles": 25,
+  "recent_articles": 103,
+  "previous_articles": 17,
   "rising": [
     {
       "term": "dangote",
+      "recent": 12,
+      "previous": 0,
+      "change": 12
+    },
+    {
+      "term": "refinery",
+      "recent": 11,
+      "previous": 0,
+      "change": 11
+    },
+    {
+      "term": "ngx",
       "recent": 9,
       "previous": 0,
       "change": 9
     },
     {
-      "term": "refinery",
+      "term": "dangote refinery",
       "recent": 8,
       "previous": 0,
       "change": 8
+    },
+    {
+      "term": "bank",
+      "recent": 7,
+      "previous": 0,
+      "change": 7
+    },
+    {
+      "term": "shares",
+      "recent": 7,
+      "previous": 0,
+      "change": 7
     },
     {
       "term": "fccpc",
@@ -22,22 +46,10 @@
       "change": 6
     },
     {
-      "term": "ngx",
+      "term": "lagos",
       "recent": 6,
       "previous": 0,
       "change": 6
-    },
-    {
-      "term": "lagos",
-      "recent": 6,
-      "previous": 1,
-      "change": 5
-    },
-    {
-      "term": "dangote refinery",
-      "recent": 5,
-      "previous": 0,
-      "change": 5
     },
     {
       "term": "festive",
@@ -50,71 +62,17 @@
       "recent": 5,
       "previous": 0,
       "change": 5
-    },
-    {
-      "term": "shares",
-      "recent": 5,
-      "previous": 0,
-      "change": 5
-    },
-    {
-      "term": "bank",
-      "recent": 6,
-      "previous": 2,
-      "change": 4
     }
   ],
   "falling": [
     {
-      "term": "stake",
-      "recent": 0,
-      "previous": 5,
-      "change": -5
-    },
-    {
-      "term": "feeds",
-      "recent": 0,
+      "term": "oil",
+      "recent": 1,
       "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "livestock",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "livestock feeds",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "stake livestock",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "sunbeth",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "sunbeth completes",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
-    },
-    {
-      "term": "nnpc",
-      "recent": 2,
-      "previous": 4,
       "change": -2
     },
     {
-      "term": "acquisition",
+      "term": "stake",
       "recent": 1,
       "previous": 3,
       "change": -2
@@ -124,23 +82,65 @@
       "recent": 0,
       "previous": 2,
       "change": -2
+    },
+    {
+      "term": "bayelsa",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "completes acquisition",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "controlling",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "controlling stake",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "feeds",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "feeds plc",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "livestock",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 50,
-      "previous": 15
+      "recent": 52,
+      "previous": 12
     },
     {
       "category": "Company",
-      "recent": 29,
-      "previous": 8
+      "recent": 37,
+      "previous": 5
     },
     {
       "category": "Legal",
       "recent": 13,
-      "previous": 2
+      "previous": 0
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-01 11:50:28"
+  "generated": "2026-12-02 04:29:08"
 }
