@@ -1089,7 +1089,7 @@
     {
       "key": "national assembly",
       "label": "National Assembly",
-      "total_mentions": 15,
+      "total_mentions": 16,
       "points": [
         {
           "week": "2026-09-14",
@@ -1126,6 +1126,12 @@
           "mentions": 5,
           "avg_risk": 31.0,
           "max_risk": 75
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
         }
       ]
     },
@@ -2105,6 +2111,43 @@
       ]
     },
     {
+      "key": "content development and monitoring board",
+      "label": "Nigerian Content Development and Monitoring Board",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
+        }
+      ]
+    },
+    {
       "key": "olayemi cardoso",
       "label": "Olayemi Cardoso",
       "total_mentions": 7,
@@ -2409,37 +2452,6 @@
       ]
     },
     {
-      "key": "content development and monitoring board",
-      "label": "Nigerian Content Development and Monitoring Board",
-      "total_mentions": 6,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "electricity regulatory commission",
       "label": "Nigerian Electricity Regulatory Commission",
       "total_mentions": 6,
@@ -2654,6 +2666,37 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "bank of industry",
+      "label": "Bank of Industry",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
         }
       ]
     },
@@ -3235,31 +3278,6 @@
           "mentions": 1,
           "avg_risk": 45.0,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "bank of industry",
-      "label": "Bank of Industry",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
         }
       ]
     },
@@ -3896,6 +3914,37 @@
       ]
     },
     {
+      "key": "ojulari",
+      "label": "Ojulari",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "ola olukoyede",
       "label": "Ola Olukoyede",
       "total_mentions": 4,
@@ -4017,6 +4066,31 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "shell",
+      "label": "Shell",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-10-12",
+          "mentions": 2,
+          "avg_risk": 52.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
         }
       ]
     },
@@ -5124,31 +5198,6 @@
       ]
     },
     {
-      "key": "ojulari",
-      "label": "Ojulari",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        }
-      ]
-    },
-    {
       "key": "olamide olajolo",
       "label": "Olamide Olajolo",
       "total_mentions": 3,
@@ -5215,25 +5264,6 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "shell",
-      "label": "Shell",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 2,
-          "avg_risk": 52.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
         }
       ]
     },
@@ -7157,6 +7187,25 @@
       ]
     },
     {
+      "key": "oil producers trade section",
+      "label": "Oil Producers Trade Section",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
+        }
+      ]
+    },
+    {
       "key": "okra",
       "label": "Okra",
       "total_mentions": 2,
@@ -7270,20 +7319,7 @@
           "max_risk": 40
         }
       ]
-    },
-    {
-      "key": "presco",
-      "label": "Presco",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 5.0,
-          "max_risk": 10
-        }
-      ]
     }
   ],
-  "generated": "2026-12-02 11:51:14"
+  "generated": "2026-12-02 14:30:33"
 }

@@ -2,24 +2,24 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3478,
-      "published": 1650,
-      "filtered": 1828,
+      "total": 3485,
+      "published": 1651,
+      "filtered": 1834,
       "accept_rate": 47,
       "avg_risk": 28.0,
       "engines": {
         "unknown": 963,
         "ollama": 581,
         "nvidia": 15,
-        "claude": 91
+        "claude": 92
       },
       "last_seen": "2026-12-02"
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3072,
+      "total": 3073,
       "published": 1087,
-      "filtered": 1985,
+      "filtered": 1986,
       "accept_rate": 35,
       "avg_risk": 30.3,
       "engines": {
@@ -47,16 +47,16 @@
     },
     {
       "source": "The Punch",
-      "total": 809,
-      "published": 408,
-      "filtered": 401,
+      "total": 812,
+      "published": 409,
+      "filtered": 403,
       "accept_rate": 50,
       "avg_risk": 32.7,
       "engines": {
         "unknown": 104,
         "nvidia": 8,
         "ollama": 279,
-        "claude": 17
+        "claude": 18
       },
       "last_seen": "2026-12-01"
     },
@@ -159,22 +159,22 @@
     },
     {
       "source": "vanguardngr",
-      "total": 217,
+      "total": 218,
       "published": 30,
-      "filtered": 187,
+      "filtered": 188,
       "accept_rate": 14,
       "avg_risk": 25.0,
       "engines": {
         "unknown": 19,
         "ollama": 11
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "source": "naijaonpoint_ng",
-      "total": 214,
+      "total": 216,
       "published": 58,
-      "filtered": 156,
+      "filtered": 158,
       "accept_rate": 27,
       "avg_risk": 24.4,
       "engines": {
@@ -182,7 +182,7 @@
         "ollama": 14,
         "claude": 1
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "source": "punchng",
@@ -214,9 +214,9 @@
     },
     {
       "source": "independentng",
-      "total": 157,
+      "total": 158,
       "published": 31,
-      "filtered": 126,
+      "filtered": 127,
       "accept_rate": 20,
       "avg_risk": 24.8,
       "engines": {
@@ -224,7 +224,7 @@
         "ollama": 10,
         "claude": 1
       },
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-02"
     },
     {
       "source": "Voice of Nigeria",
@@ -1187,6 +1187,18 @@
       "last_seen": "2026-08-10"
     },
     {
+      "source": "Diariobitcoin.com",
+      "total": 2,
+      "published": 1,
+      "filtered": 1,
+      "accept_rate": 50,
+      "avg_risk": 30.0,
+      "engines": {
+        "ollama": 1
+      },
+      "last_seen": "2026-12-01"
+    },
+    {
       "source": "FIJ NG",
       "total": 2,
       "published": 2,
@@ -1648,18 +1660,6 @@
       "avg_risk": null,
       "engines": {},
       "last_seen": "2026-11-27"
-    },
-    {
-      "source": "Diariobitcoin.com",
-      "total": 1,
-      "published": 1,
-      "filtered": 0,
-      "accept_rate": 100,
-      "avg_risk": 30.0,
-      "engines": {
-        "ollama": 1
-      },
-      "last_seen": "2026-10-13"
     },
     {
       "source": "Digi24.ro",
@@ -2592,5 +2592,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2026-12-02 11:51:14"
+  "generated": "2026-12-02 14:30:33"
 }

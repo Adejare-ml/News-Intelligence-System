@@ -1,12 +1,12 @@
 {
   "movers": [
     {
-      "key": "air peace",
-      "label": "Air Peace Limited",
-      "recent_avg": 30.0,
-      "previous_avg": 5.0,
-      "delta": 25.0,
-      "recent_mentions": 4,
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 33.4,
+      "previous_avg": 55.0,
+      "delta": -21.6,
+      "recent_mentions": 5,
       "previous_mentions": 1
     },
     {
@@ -25,7 +25,7 @@
       "previous_avg": 35.0,
       "delta": 9.2,
       "recent_mentions": 6,
-      "previous_mentions": 3
+      "previous_mentions": 2
     },
     {
       "key": "exchange",
@@ -40,27 +40,9 @@
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
       "recent_avg": 24.4,
-      "previous_avg": 22.5,
-      "delta": 1.9,
+      "previous_avg": 20.0,
+      "delta": 4.4,
       "recent_mentions": 8,
-      "previous_mentions": 4
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 33.4,
-      "previous_avg": 35.0,
-      "delta": -1.6,
-      "recent_mentions": 5,
-      "previous_mentions": 3
-    },
-    {
-      "key": "house of representatives",
-      "label": "House of Representatives",
-      "recent_avg": 30.0,
-      "previous_avg": 30.0,
-      "delta": 0.0,
-      "recent_mentions": 2,
       "previous_mentions": 2
     },
     {
@@ -179,8 +161,26 @@
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
+    },
+    {
+      "key": "air peace",
+      "label": "Air Peace Limited",
+      "recent_avg": 30.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 4,
+      "previous_mentions": 0
+    },
+    {
+      "key": "seplat energy",
+      "label": "Seplat Energy Plc",
+      "recent_avg": 30.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-02 11:51:14"
+  "generated": "2026-12-02 14:30:33"
 }
