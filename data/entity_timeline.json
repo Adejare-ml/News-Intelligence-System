@@ -3,7 +3,7 @@
     {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
-      "total_mentions": 124,
+      "total_mentions": 125,
       "points": [
         {
           "week": "2026-09-07",
@@ -79,8 +79,8 @@
         },
         {
           "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 12.5,
+          "mentions": 3,
+          "avg_risk": 11.7,
           "max_risk": 15
         }
       ]
@@ -88,7 +88,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 111,
+      "total_mentions": 112,
       "points": [
         {
           "week": "2026-09-14",
@@ -158,9 +158,9 @@
         },
         {
           "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 38.5,
-          "max_risk": 42
+          "mentions": 3,
+          "avg_risk": 44.0,
+          "max_risk": 55
         }
       ]
     },
@@ -506,64 +506,9 @@
       ]
     },
     {
-      "key": "government of",
-      "label": "Government of Nigeria",
-      "total_mentions": 27,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 3,
-          "avg_risk": 26.7,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 4,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 5,
-          "avg_risk": 24.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 5,
-          "avg_risk": 16.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 6,
-          "avg_risk": 16.7,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        }
-      ]
-    },
-    {
       "key": "dangote refinery",
       "label": "Dangote Refinery",
-      "total_mentions": 26,
+      "total_mentions": 27,
       "points": [
         {
           "week": "2026-09-07",
@@ -615,9 +560,64 @@
         },
         {
           "week": "2026-11-30",
-          "mentions": 4,
-          "avg_risk": 22.5,
+          "mentions": 5,
+          "avg_risk": 21.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "government of",
+      "label": "Government of Nigeria",
+      "total_mentions": 27,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 3,
+          "avg_risk": 26.7,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 4,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 5,
+          "avg_risk": 24.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 5,
+          "avg_risk": 16.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 6,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
         }
       ]
     },
@@ -1130,6 +1130,43 @@
       ]
     },
     {
+      "key": "exchange",
+      "label": "Nigerian Exchange Limited",
+      "total_mentions": 14,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 3,
+          "avg_risk": 41.7,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 36.7,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 4,
+          "avg_risk": 23.8,
+          "max_risk": 45
+        }
+      ]
+    },
+    {
       "key": "securities and exchange commission",
       "label": "Securities and Exchange Commission, Nigeria",
       "total_mentions": 14,
@@ -1236,43 +1273,6 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "exchange",
-      "label": "Nigerian Exchange Limited",
-      "total_mentions": 13,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 3,
-          "avg_risk": 20.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 3,
-          "avg_risk": 41.7,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 36.7,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 3,
-          "avg_risk": 28.3,
-          "max_risk": 45
         }
       ]
     },
@@ -1857,6 +1857,25 @@
       ]
     },
     {
+      "key": "exchange ngx",
+      "label": "Nigerian Exchange (NGX)",
+      "total_mentions": 8,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 7,
+          "avg_risk": 26.7,
+          "max_risk": 42
+        }
+      ]
+    },
+    {
       "key": "osun state government",
       "label": "Osun State Government",
       "total_mentions": 8,
@@ -1956,6 +1975,49 @@
       ]
     },
     {
+      "key": "atiku abubakar",
+      "label": "Atiku Abubakar",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-09-07",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 85.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 80.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        }
+      ]
+    },
+    {
       "key": "dangote",
       "label": "Dangote Group",
       "total_mentions": 7,
@@ -2043,25 +2105,6 @@
       ]
     },
     {
-      "key": "exchange ngx",
-      "label": "Nigerian Exchange (NGX)",
-      "total_mentions": 7,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 6,
-          "avg_risk": 27.8,
-          "max_risk": 42
-        }
-      ]
-    },
-    {
       "key": "olayemi cardoso",
       "label": "Olayemi Cardoso",
       "total_mentions": 7,
@@ -2138,43 +2181,6 @@
           "mentions": 2,
           "avg_risk": 42.5,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "atiku abubakar",
-      "label": "Atiku Abubakar",
-      "total_mentions": 6,
-      "points": [
-        {
-          "week": "2026-09-07",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 85.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 80.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
         }
       ]
     },
@@ -2434,6 +2440,31 @@
       ]
     },
     {
+      "key": "electricity regulatory commission",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 27.5,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 3,
+          "avg_risk": 28.3,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "opay",
       "label": "OPay",
       "total_mentions": 6,
@@ -2654,6 +2685,25 @@
           "mentions": 2,
           "avg_risk": 42.5,
           "max_risk": 55
+        }
+      ]
+    },
+    {
+      "key": "coronation registrars",
+      "label": "Coronation Registrars Limited",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 48.3,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 32.5,
+          "max_risk": 45
         }
       ]
     },
@@ -3026,25 +3076,6 @@
       ]
     },
     {
-      "key": "electricity regulatory commission",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 27.5,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 3,
-          "avg_risk": 28.3,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
       "key": "oando",
       "label": "Oando Plc",
       "total_mentions": 5,
@@ -3235,25 +3266,6 @@
     {
       "key": "coronation insurance",
       "label": "Coronation Insurance Plc",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 48.3,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "coronation registrars",
-      "label": "Coronation Registrars Limited",
       "total_mentions": 4,
       "points": [
         {
@@ -4332,6 +4344,31 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "dangote petroleum refinery and petrochemicals",
+      "label": "Dangote Petroleum Refinery and Petrochemicals",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
         }
       ]
     },
@@ -5762,21 +5799,15 @@
       ]
     },
     {
-      "key": "dangote petroleum refinery and petrochemicals",
-      "label": "Dangote Petroleum Refinery and Petrochemicals",
+      "key": "dangote petroleum refinery and petrochemicals fze",
+      "label": "Dangote Petroleum Refinery and Petrochemicals FZE",
       "total_mentions": 2,
       "points": [
         {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 25
         }
       ]
     },
@@ -7252,26 +7283,7 @@
           "max_risk": 10
         }
       ]
-    },
-    {
-      "key": "presidency of",
-      "label": "Presidency of Nigeria",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2026-12-02 04:29:09"
+  "generated": "2026-12-02 11:51:14"
 }

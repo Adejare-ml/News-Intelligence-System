@@ -6,11 +6,12 @@ Mentioned in 106 reports tracked by AURA.
 
 - Mentions tracked: 106
 - Holdings: 0
-- Recent stories: 3
+- Recent stories: 4
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [Group calls for independent probe of $2.04bn NNPCL crude proceeds](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEhPYk9Va1pGQ1lJRWlGYURlVnhwWWRCSl82ZFBUSzcxemloazI0VzBkVHd2VzI3VDNEdUJKOThnUlZCcEF0Y0tna1g1c2U5NlNvaU5OUzBLNmRnX21oZVJrdlJCcVR0QmxzRDhFaEJkNGRQbmd0cFNiUjN1aVZiOEZydHRId3lHem1mVzdVNEJjdmxvcXZGOFY2RTBZeEVWZU800gGoAUFVX3lxTE96aXNhUHB3T3g1WkhhcldnWElqNUtaM3ptN1RFZ2M1MFFjbDhiY19LaFpPWG9xNDdPN3NjTC0zMW40U2ttNU5tbUR4UDZBdWd4RzFXUHdxRWQtTnFub3ZHOE1aX1Z4a2FDRFZ1NjRQZmlJSVh4QWhYal90eWx3VFR1a1NjT2ZkVHJuWTBWNGFvUE91R25Xamp6cERGLVBiMGdWVzdtTEYzYg?oc=5) · Vanguard · 2 Dec 2026
 - [Seplat divests 10% NNPC joint venture stake for $281.6m](https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m/) · The Punch · 1 Dec 2026
 - [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 - [NNPCL, firm unveil CNG station at DHQ](https://punchng.com/nnpcl-firm-unveil-cng-station-at-dhq/) · The Punch · 27 Nov 2026

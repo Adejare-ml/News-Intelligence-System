@@ -1,35 +1,33 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-02 04:28:37 (UTC)
-**Run Window:** 2026-12-02, all runs to 04:28 (run 1 of the day)
+**Generated on:** 2026-12-02 11:50:42 (UTC)
+**Run Window:** 2026-12-02, all runs to 11:50 (run 2 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 17
+- **Total Articles Processed:** 25
 - **High Risk Signals:** 0
 - **Appointments Logged:** 1
-- **Procurement Awards:** 1
+- **Procurement Awards:** 2
 
 ---
 
-# Executive Summary: Nigerian Corporate Transparency and MDA Watch
-**Report date:** 2 December 2026 | **Coverage:** All articles published on 2 December 2026 up to 04:28 (run 1 of the day)
+# Nigeria Corporate Transparency & MDA Intelligence Brief
+**Report date:** 2 December 2026 | **Coverage:** All articles published on 2 December 2026 up to 11:50 (run 2 of the day)
 
 ### Key Developments
-- **Dangote Refinery listing:** Dangote Petroleum Refinery and Petrochemicals FZE listed 5.33 billion shares on the NGX as DANGREF, valued at about N2.798 trillion. Shares hit the 10% daily limit at N577.50 against the N525 IPO price. An interim dividend of N16 per share (N2.05 trillion) was announced, payable in US dollars, with the conversion method unspecified. ([Nairametrics](https://nairametrics.com/2026/12/01/dangote-refinery-lists-5-33-billion-shares-on-ngx-valued-at-n2-798-trillion/))  
-- **First-day close:** Shares closed up 19.8% at N629. ([Nairametrics](https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/))  
-- **Seplat divestment:** Seplat sold a 10% working interest in the NNPC joint venture for a headline $281.6m, with net proceeds of $211m. About $140m will go to shareholders as a special dividend. Seplat's operating entity retains 30%. ([The Punch](https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m/))  
-- **Nigeria funds 180 oil firms with N680b, awaits $3.5b investment gains**. Nigeria has funded 180 oil firms with N680 billion, with the government expecting $3.5 billion in investment gains in return. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1ltM2VLc1hhTkhpLWpOMGVtTExmbWxNLWxHY21UZFNjTV9jTWtFanBjTUNrd0ZKcC1ROWpCZmZtM09RLTY0YTZUUXBLNVB4eVNIaG1yOEpYQW1WZk95QV9rMDByVUVkbUZ3Z2xXQmQ4ZC1jMWUyUzd3REpGcWZfa0FmMkRkMnNhNnJHMjdfN2J2bElydVdHeA?oc=5))  
+- **Dangote Refinery listing:** Shares fell 6.20% to N590 in mid-day trading, remaining 12.38% above the N525 IPO price. Market capitalisation was about N74.02 trillion, against N78.91 trillion at Tuesday's close. About 15.07 million shares worth N9.12 billion changed hands. ([Nairametrics](https://nairametrics.com/2026/12/02/dangote-refinery-shares-fall-6-2-in-mid-day-trading/))  
+- **Dividend schedule:** The refinery set 29 January 2027 as the payment date for its N2.05 trillion interim dividend (N16 per share, register date 15 January 2027). It also targets at least N5 trillion in total dividends. ([Nairametrics](https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/))  
+- **BUA chairman's remarks:** Abdul Samad Rabiu told Aliko Dangote he looks forward to "dollar dividends". The report gives no stake or listing terms. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDNvQ2tEMzZRckxSTkRUY21pc1VUeGhDNVpjd2s2VDQxREl3SW1qaVpBb0V6RGR2WVVvSnRuLWNIQnpGcDNlZmROa1ZhLV9BMUdqX2pSSTVITng0MEg2bHBqVGZmM3ZlbVRzQ1VaeUFINDVZMU5LdTZRcmJUb2lOTG1uYXZNM1RFYnBmX0NhU09EaVA3Wmw1SENMczJQYkx3OGhRX0ZQWmJLZVJlcHRydkNCZEFLMXMxTFcwNTY0aXY0T3Q4dXhLVzYtcF84U0dINDNKWmRVWk1DZm1ldk1tczkxTDl3OTBoZGsw?oc=5))  
+- **NERC raises alarm as businesses abandon national grid over poor supply**. The Nigerian Electricity Regulatory Commission (NERC) has raised alarm that businesses are abandoning the national grid due to poor supply. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUR1SkJfbFFWdVp3eDByU1otTmhOeEN3UlI3a29pcEFqQjliZFRVSGN0cUlXVzBsQmFVZWNQaWFpRDFXaGh1ZjN5Qk5qRl9ObUFwZDNYZkFfY242Y29rNEprU0liTHdJUTRNSGdteHd4THZPWVhnc1ZMMTBYS0I4Z2ZWalBBYl81emdLOFFMRDBFVC1nMU5KYS0wSHVoRFZkZ3ltZHZjdGtZdG5sN2NyeG5fQ0F2cFE5RnZVOGw2ZVItZnZkR3NDckZJakExdlBEMFE?oc=5))  
+- **Policy and public finance:** The FG introduced a spousal residence permit framework and harmonised 6,566 HS codes. Plateau State's governor presented a ₦708.6bn 2027 budget. Other items: the Africa Energy Bank starts operations on 4 January, and Nigeria has funded 180 oil firms with N680bn. All were headline-level reports. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWRYQ2xITzJWdzdNLUMyZF9YWUlsU21WZjA0MXBjVk1xbEJ1eWh0dXZ5OEg4S3JRWDBlN1k2SG9lejNNenkwc2Vua2dEdk1oSV9MUTh1V3p3OU96YXNITVA2QWc3dlp4MWx5OTNqWm5uMklXTW1IckdTZzZ4VkpGbU5KUXJHWWxYTUxOSThIY0xDdGdWTDZQcU1KS3pHdWtXQ3hGaFR0MEFTVER0ZDB2WmVPV1U?oc=5))  
 
 ### High Risk Alerts
 No high-risk items today.
 
 ### Beneficial Ownership & PSC Disclosures
-- **Company:** Coronation Insurance Plc. ([Nairametrics](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/))  
+Nothing to report here today.
 
 ### Procurement & Board Changes
-- **INEC says 95% of non-sensitive materials for 2027 polls delivered**. The Independent National Electoral Commission (INEC) says 95% of non-sensitive election materials for the 2027 polls have been delivered. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1JPVGIta0dydVJRaE8wTXZtZHZxSXZnOEIycVktc2pVWWJORHZLR1lobXRnOVBjUDRHU19Od3QxWFZobE5HazN5OWRmbk8xWXFmX0pDRU5RbWlpdWRpT1FmRGdlbWRnMmlCSHRieUJIOWs4TXpHUGctbjRiTGhCb0lFMGE0a2hUV0ZyMnlTb09IUXRJ?oc=5))  
-- **Public appointments:** The Police Service Commission named CP Victor Fakorede as Oyo State Commissioner of Police. ([The Punch](https://punchng.com/psc-names-fakorede-new-oyo-cp/))  
-- **Cross River:** An unnamed registrar was retired, alongside five suspensions. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOODg0RUhhdjE1enpJWXNtWjc3YlhNUW5rQ21PLXpmRm5Yd0ZHNlJ2TnVWMjlQc1I5aERGNmJvUDZUNUdrUklzTjlZclFtOXZpallJd2QybzNmV0tIQkZ2ZkItN2RMdnF6RldSZ1BZSXZGSkdlVmZIaURjWnlSTXhkOXA5eVdkV1hwNElLSDctS0o0ZnkyaVJqTDFINFg3ckV6Q2d2dWlNNVltc3prVGc4T2JFeWxGempvdHpyTzh0TGZrSzVQQm9hbUxUbnJHWHVnMXI5c1lXTjdyRmpBMnJF?oc=5))  
-- **Nigeria Earmarks N2bn for Teachers Training Reforms**. Nigeria has earmarked N2 billion for reforms to teacher training, according to a Voice of Nigeria report. ([Voice of Nigeria](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxZ1V3NU54bU1BUmprRmRyRndQSzBjYV82Uk1OWGpTS2swUDktd1BCY3pFRVhXUkcySXJGTUJOdlZxMkJBSlRxNVByRl8waEJHaVAtSTRSY21PM2VpRkZPa1VRcEVUMlZMS2ZZR3gySjBWT1pxNDlkQ093?oc=5))  
+- **Atiku demands release of detained journalists Ojukwu, Soyombo, calls for probe of N147m contract**. Former Vice President Atiku Abubakar has demanded the release of detained journalists Ojukwu and Soyombo. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzhfdVhOMUpZZ2JyQ2Q1QTM2NXlTYi1XQnExMkRsUWVOa2hkMEtHR0tUVVRSLTdwVmlnNy1TcUI3WUE3cGZkM0c1SjRGZ1NNdTBJSnVoS1lFRHFrSTd6NkdMSkpTZWJpWi10OW5LMC1CNU1NNFBoNTgzaFBXVmNfWURpc0FoMzdVdHloc09KSTIxWmhGSjN0OHBnbzFmZmxTV3V5Q1pxQTA4NjQyd1lVaDdmRy1HMUpMMjlSd25SRXRNSHJWNWp0eFdNZ2NEcldrSklNN3diVkdReHE2OHE2RG15TE80dw?oc=5))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*
