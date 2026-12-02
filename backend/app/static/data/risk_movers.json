@@ -28,31 +28,31 @@
       "previous_mentions": 3
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 28.0,
+      "key": "exchange",
+      "label": "Nigerian Exchange Limited",
+      "recent_avg": 29.3,
       "previous_avg": 35.0,
-      "delta": -7.0,
-      "recent_mentions": 4,
-      "previous_mentions": 3
+      "delta": -5.7,
+      "recent_mentions": 7,
+      "previous_mentions": 2
     },
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
       "recent_avg": 24.4,
-      "previous_avg": 21.7,
-      "delta": 2.7,
-      "recent_mentions": 9,
-      "previous_mentions": 3
+      "previous_avg": 22.5,
+      "delta": 1.9,
+      "recent_mentions": 8,
+      "previous_mentions": 4
     },
     {
-      "key": "exchange",
-      "label": "Nigerian Exchange Limited",
-      "recent_avg": 32.5,
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 33.4,
       "previous_avg": 35.0,
-      "delta": -2.5,
-      "recent_mentions": 6,
-      "previous_mentions": 2
+      "delta": -1.6,
+      "recent_mentions": 5,
+      "previous_mentions": 3
     },
     {
       "key": "house of representatives",
@@ -127,21 +127,21 @@
       "previous_mentions": 0
     },
     {
-      "key": "coronation registrars",
-      "label": "Coronation Registrars Limited",
-      "recent_avg": 47.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 4,
-      "previous_mentions": 0
-    },
-    {
       "key": "coronation capital mauritius",
       "label": "Coronation Capital (Mauritius) Limited",
       "recent_avg": 45.0,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "coronation registrars",
+      "label": "Coronation Registrars Limited",
+      "recent_avg": 42.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 5,
       "previous_mentions": 0
     },
     {
@@ -182,5 +182,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-02 04:29:09"
+  "generated": "2026-12-02 11:51:14"
 }

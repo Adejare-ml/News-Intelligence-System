@@ -1,19 +1,25 @@
 {
   "window_days": 7,
-  "recent_articles": 103,
-  "previous_articles": 17,
+  "recent_articles": 109,
+  "previous_articles": 19,
   "rising": [
     {
       "term": "dangote",
-      "recent": 12,
+      "recent": 15,
       "previous": 0,
-      "change": 12
+      "change": 15
     },
     {
       "term": "refinery",
-      "recent": 11,
+      "recent": 14,
       "previous": 0,
-      "change": 11
+      "change": 14
+    },
+    {
+      "term": "dangote refinery",
+      "recent": 10,
+      "previous": 0,
+      "change": 10
     },
     {
       "term": "ngx",
@@ -22,19 +28,13 @@
       "change": 9
     },
     {
-      "term": "dangote refinery",
+      "term": "shares",
       "recent": 8,
       "previous": 0,
       "change": 8
     },
     {
       "term": "bank",
-      "recent": 7,
-      "previous": 0,
-      "change": 7
-    },
-    {
-      "term": "shares",
       "recent": 7,
       "previous": 0,
       "change": 7
@@ -129,12 +129,12 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 52,
-      "previous": 12
+      "recent": 55,
+      "previous": 14
     },
     {
       "category": "Company",
-      "recent": 37,
+      "recent": 40,
       "previous": 5
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-02 04:29:08"
+  "generated": "2026-12-02 11:51:14"
 }
