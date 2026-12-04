@@ -6,7 +6,7 @@ import { SECTIONS } from "../lib/nav.ts";
 const current = Astro.url.pathname;
 const TABS = SECTIONS.map((s) => ({ path: s.path, label: s.short, icon: s.icon }));
 ---
-<nav class="tabbar" aria-label="Sections" style={`--tabs:${TABS.length}`}>
+<nav class="tabbar" aria-label="Sections" data-snowcap style={`--tabs:${TABS.length}`}>
   {TABS.map((t) => (
     <a href={href(t.path)} aria-current={isActive(current, t.path) ? "page" : undefined}>
       <Icon name={t.icon} size={22} />

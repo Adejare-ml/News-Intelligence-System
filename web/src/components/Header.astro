@@ -27,7 +27,7 @@ const NAV = SECTIONS;
     </nav>
 
     <div class="actions">
-      <button class="search-btn" type="button" data-open-search aria-label="Search (Ctrl or Cmd + K)">
+      <button class="search-btn" type="button" data-open-search data-snowcap aria-label="Search (Ctrl or Cmd + K)">
         <Icon name="search" size={17} />
         <span class="search-label">Search</span>
         <kbd>⌘K</kbd>
@@ -42,12 +42,14 @@ const NAV = SECTIONS;
         <span class="theme-icon theme-dark"><Icon name="sun" /></span>
         <span class="theme-icon theme-light"><Icon name="moon" /></span>
       </button>
-      <a class="btn btn-gold subscribe-cta" href={href("#subscribe")}>
+      <a class="btn btn-gold subscribe-cta" href={href("#subscribe")} data-snowcap>
         <Icon name="mail" size={16} />
         <span>Morning Brief</span>
       </a>
     </div>
   </div>
+  {/* Seasonal string of lights; shown only in season (styles/season.css). */}
+  <div class="festive-lights" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 </header>
 
 <style>

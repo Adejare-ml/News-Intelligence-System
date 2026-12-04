@@ -15,7 +15,7 @@ const TEMPLATE = `<!doctype html><html><head>
 <a href="{{unsubscribe_url}}">Unsubscribe</a></body></html>`;
 
 /** The real schema in SQLite, plus a small handle on the sends table for setup and checks. */
-function fakeDb(subscribers: { email: string; token: string; status: string; categories?: string; region?: string; frequency?: string; paused?: number }[]) {
+function fakeDb(subscribers: { email: string; token: string; status: string; categories?: string; region?: string; frequency?: string; paused?: number; created_at?: string }[]) {
   const db = sqliteD1();
   for (const s of subscribers) addSubscriber(db, s);
   const sends = {
@@ -32,7 +32,9 @@ function fakeDb(subscribers: { email: string; token: string; status: string; cat
 
 const subs = [
   { email: "a@example.com", token: "a".repeat(48), status: "confirmed" },
-  { email: "b@example.com", token: "b".repeat(48), status: "pending" },
+  // Signed up yesterday, whatever today is: the 30-day clean-up of stale
+  // pending rows must leave it alone (a fixed date here expires the tests).
+  { email: "b@example.com", token: "b".repeat(48), status: "pending", created_at: new Date(Date.now() - 86_400_000).toISOString() },
   { email: "c@example.com", token: "c".repeat(48), status: "unsubscribed" },
   { email: "d@example.com", token: "d".repeat(48), status: "confirmed" },
 ];

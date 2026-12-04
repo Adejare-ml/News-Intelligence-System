@@ -21,7 +21,7 @@ const headlineLabels = listLabels(HEADLINE_CATEGORIES.map(categoryLabel));
       </div>
       <form class="form" action={href("api/subscribe")} method="post" data-subscribe novalidate>
         <label class="sr-only" for="sub-email">Email address</label>
-        <div class="field">
+        <div class="field" data-snowcap="frost">
           <Icon name="mail" size={18} class="field-icon" />
           <input id="sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@company.com" required />
           <button class="btn btn-gold" type="submit">
