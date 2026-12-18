@@ -1,0 +1,223 @@
+---
+/**
+ * Who AURA reads, and whether each feed is answering. Built from
+ * sources.json and source_health.json; no script.
+ */
+import Base from "../../layouts/Base.astro";
+import * as data from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { outlets, feeds, explainError, type SourceRow, type HealthEntry } from "../../lib/publishers.ts";
+
+const sourcesPayload = data.readJson<{ sources?: SourceRow[]; generated?: string }>("sources.json", {});
+const healthPayload = data.readJson<{ sources?: Record<string, HealthEntry>; generated?: string }>("source_health.json", {});
+const all = outlets(sourcesPayload.sources);
+const top = all.slice(0, 24);
+const rest = all.length - top.length;
+const feedList = feeds(healthPayload);
+const failing = feedList.filter((f) => f.status === "failing");
+const screened = all.reduce((n, o) => n + o.screened, 0);
+const kept = all.reduce((n, o) => n + o.kept, 0);
+const fmt = new Intl.NumberFormat("en-GB");
+const pct = (x: number) => `${Math.round(x * 100)}%`;
+const day = (iso: string) =>
+  iso ? new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) : "never";
+const checked = String(healthPayload.generated ?? "").slice(0, 10);
+const KIND = { outlet: "Outlet feed", api: "News API", search: "Search" } as const;
+---
+<Base
+  title="Sources · AURA"
+  description="Every publisher AURA reads, how many of its stories pass the relevance check, and whether each feed and news API is answering."
+>
+  <section class="wrap intro">
+    <p class="eyebrow">Sources</p>
+    <h1 class="h1" data-split>Who AURA reads</h1>
+    <p class="lede">
+      AURA has screened {fmt.format(screened)} stories from {fmt.format(all.length)} publishers and kept
+      {" "}{fmt.format(kept)} ({screened ? pct(kept / screened) : "0%"}) as being about who owns, runs or wins
+      contracts from Nigerian companies. The rest were sport, celebrity or general news.
+    </p>
+  </section>
+
+  <section class="wrap block" aria-labelledby="feeds">
+    <h2 class="h2" id="feeds">Feeds checked every run</h2>
+    <p class="sub">
+      {failing.length
+        ? `${failing.length} of ${feedList.length} ${failing.length === 1 ? "feed has" : "feeds have"} returned nothing for three runs or more. Stories from those publishers can still arrive through the search feed.`
+        : `All ${feedList.length} feeds answered recently.`}
+      {checked && <> Last checked {day(checked)}.</>}
+    </p>
+    <ul class="feeds">
+      {feedList.map((f) => (
+        <li class:list={["feed", f.status]}>
+          <span class="dot" aria-hidden="true"></span>
+          <p class="feed-name">{f.name} <span class="kind">{KIND[f.kind]}</span></p>
+          <p class="feed-state">
+            {f.status === "ok" && <>{fmt.format(f.lastCount)} {f.lastCount === 1 ? "story" : "stories"} last run</>}
+            {f.status === "quiet" && <>Nothing last run; last answered {day(f.lastOk)}</>}
+            {f.status === "failing" && <>
+              Nothing for {fmt.format(f.emptyRuns)} runs{f.lastError && <>: {explainError(f.lastError)} ({f.lastError})</>}.
+              {" "}{f.lastOk ? <>Last answered {day(f.lastOk)}.</> : <>No answer on record.</>}
+            </>}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="wrap block" aria-labelledby="publishers">
+    <h2 class="h2" id="publishers">Publishers</h2>
+    <p class="sub">
+      Ranked by stories screened. "Kept" is the share that passed the relevance check. Risk is the mean
+      risk score AURA gave its stories, from 0 to 100. A publisher reached under several names is counted once.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Publisher</th>
+            <th scope="col" class="n">Screened</th>
+            <th scope="col" class="n">Kept</th>
+            <th scope="col" class="n">Risk</th>
+            <th scope="col" class="n">Last story</th>
+          </tr>
+        </thead>
+        <tbody>
+          {top.map((o) => (
+            <tr>
+              <th scope="row">
+                {o.name}
+                {o.aliases.length > 1 && <span class="aka">also as {o.aliases.filter((a) => a !== o.name).slice(0, 3).join(", ")}</span>}
+              </th>
+              <td class="n">{fmt.format(o.screened)}</td>
+              <td class="n">{pct(o.keepRate)}</td>
+              <td class="n">{o.avgRisk === null ? "–" : Math.round(o.avgRisk)}</td>
+              <td class="n">{day(o.lastSeen)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {rest > 0 && <p class="sub">And {fmt.format(rest)} smaller publishers.</p>}
+  </section>
+
+  <section class="wrap block foot">
+    <p class="note">
+      Counted from AURA's own records. How a story is screened and scored is on
+      {" "}<a class="link" href={href("how-it-works/")}>how it works</a>.
+    </p>
+  </section>
+</Base>
+
+<style>
+  .intro {
+    padding-block: clamp(40px, 7vw, 88px) 24px;
+    display: grid;
+    gap: 18px;
+  }
+  .intro .eyebrow {
+    color: var(--gold);
+  }
+  .block {
+    padding-block: 28px;
+    display: grid;
+    gap: 14px;
+  }
+  .sub,
+  .note {
+    margin: 0;
+    max-width: 66ch;
+    color: var(--muted);
+  }
+  .feeds {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    column-gap: 40px;
+  }
+  .feed {
+    display: grid;
+    grid-template-columns: 10px 1fr;
+    gap: 2px 12px;
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+    --tone: var(--royal-ink);
+  }
+  .feed.failing {
+    --tone: var(--crimson);
+  }
+  .feed.quiet {
+    --tone: var(--gold);
+  }
+  .dot {
+    grid-row: span 2;
+    width: 8px;
+    height: 8px;
+    margin-top: 7px;
+    border-radius: 50%;
+    background: var(--tone);
+  }
+  .feed-name {
+    margin: 0;
+    color: var(--text);
+    font-weight: 540;
+  }
+  .kind {
+    margin-left: 6px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+  .feed-state {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: 0.88rem;
+  }
+  .table-wrap {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    max-width: 880px;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  th,
+  td {
+    padding: 10px 12px 10px 0;
+    border-top: 1px solid var(--line);
+    text-align: left;
+    vertical-align: baseline;
+  }
+  thead th {
+    border-top: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+  tbody th {
+    color: var(--text);
+    font-weight: 540;
+  }
+  .n {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-soft);
+  }
+  .aka {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+  @media (max-width: 560px) {
+    .aka {
+      display: none;
+    }
+  }
+  .foot {
+    padding-bottom: 64px;
+  }
+</style>

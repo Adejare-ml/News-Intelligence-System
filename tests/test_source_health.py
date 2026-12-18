@@ -92,7 +92,8 @@ class TestOutletFeedCounts:
 
             def raise_for_status(self):
                 if self.status_code >= 400:
-                    raise ingestion.requests.HTTPError(f"HTTP {self.status_code}")
+                    # As requests does: the error carries the response.
+                    raise ingestion.requests.HTTPError(f"HTTP {self.status_code}", response=self)
 
         monkeypatch.setattr(ingestion, "http_get_with_retry",
                             lambda url, **k: Response(403 if "nairametrics" in url else 200))
@@ -109,7 +110,10 @@ class TestOutletFeedCounts:
         # taken by BusinessDay first, and a quiet day is not a dead feed.
         assert NewsIngestionService.last_source_counts == {
             "Google News RSS": 1, "Outlet: BusinessDay": 4, "Outlet: Premium Times": 4,
-            "Outlet: Nairametrics": 0, "Outlet: TheCable": 4}
+            "Outlet: Nairametrics": 0, "Outlet: Vanguard": 4, "Outlet: Punch": 4,
+            "Outlet: ThisDay": 4}
+        # The refused feed says why.
+        assert NewsIngestionService.last_source_errors == {"Outlet: Nairametrics": "HTTP 403"}
 
     def test_one_dead_outlet_is_flagged_after_three_runs(self, nairametrics_refuses):
         health = None
@@ -138,3 +142,35 @@ class TestWriteSourceHealth:
         monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
         rp.write_source_health({"GNews": 0})
         assert json.loads((tmp_path / "source_health.json").read_text())["sources"]["GNews"]
+
+
+class TestFailureReasons:
+    def test_an_empty_run_keeps_the_reason_until_the_source_recovers(self):
+        h = merge_source_health(None, {"Guardian": 0}, NOW, {"Guardian": "HTTP 401"})
+        assert h["sources"]["Guardian"] == {"last_count": 0, "empty_runs": 1, "last_ok": "",
+                                            "last_error": "HTTP 401"}
+        # A later empty run with no new reason keeps the last one.
+        h = merge_source_health(h, {"Guardian": 0}, NOW)
+        assert h["sources"]["Guardian"]["last_error"] == "HTTP 401"
+        h = merge_source_health(h, {"Guardian": 5}, NOW)
+        assert "last_error" not in h["sources"]["Guardian"]
+
+    def test_a_retired_outlet_feed_is_dropped_not_reported_stale_for_ever(self):
+        previous = {"sources": {"Outlet: TheCable": {"last_count": 0, "empty_runs": 86, "last_ok": ""},
+                                "Guardian": {"last_count": 0, "empty_runs": 87, "last_ok": ""}}}
+        h = merge_source_health(previous, {"Outlet: Vanguard": 20}, NOW)
+        assert "Outlet: TheCable" not in h["sources"]
+        assert h["sources"]["Guardian"]["empty_runs"] == 87   # not fetched this run: kept as is
+        # A run that fetched no outlet feed at all (budget ran out) drops nothing.
+        h = merge_source_health(previous, {"Guardian": 0}, NOW)
+        assert "Outlet: TheCable" in h["sources"]
+
+    def test_the_reason_never_carries_the_exception_text(self):
+        from backend.app.services.ingestion import _failure_reason
+        import requests
+
+        class R:
+            status_code = 401
+        err = requests.HTTPError("401 for url https://x/?api-key=SECRET", response=R())
+        assert _failure_reason(err) == "HTTP 401"
+        assert _failure_reason(requests.ConnectionError("https://x/?api-key=SECRET")) == "ConnectionError"

@@ -255,6 +255,17 @@ def is_navigation_stub(title: Any, source: Any = None) -> bool:
     return False
 
 
+def _failure_reason(exc: BaseException) -> str:
+    """"HTTP 403" for a refused request, else the exception's class name.
+
+    Never the exception text: a requests error message embeds the request
+    URL, and with it any API key in the query string.
+    """
+    response = getattr(exc, "response", None)
+    status = getattr(response, "status_code", None)
+    return f"HTTP {status}" if isinstance(status, int) else type(exc).__name__
+
+
 def _rss_article(entry: Any, source: str) -> Dict[str, Any]:
     """One feedparser entry as an ingestion article; shared by every RSS source."""
     clean_title = html.unescape(entry.title) if hasattr(entry, 'title') and entry.title else ""
@@ -385,14 +396,22 @@ class NewsIngestionService:
         return articles
 
     # The outlets' own feeds. Google News only returns what its search ranks
-    # for our queries, and routinely misses stories these four publish; their
-    # feeds list everything, so items are filtered to the same SEARCH_TOPICS
-    # keywords here, before any of them can cost an LLM call.
+    # for our queries, and routinely misses stories these outlets publish;
+    # their feeds list everything, so items are filtered to the same
+    # SEARCH_TOPICS keywords here, before any of them can cost an LLM call.
+    #
+    # TheCable's feed sits behind a bot challenge that answers every
+    # automated client 403: it returned nothing for 86 runs in a row, so it
+    # is gone from this list. Its stories still arrive through the Google
+    # News queries (site:thecable.ng). Punch and ThisDay are listed at the
+    # addresses their feeds redirect to, so a fetch is one request.
     OUTLET_FEEDS = {
         "BusinessDay": "https://businessday.ng/feed/",
         "Premium Times": "https://www.premiumtimesng.com/feed",
         "Nairametrics": "https://nairametrics.com/feed/",
-        "TheCable": "https://www.thecable.ng/feed",
+        "Vanguard": "https://www.vanguardngr.com/feed/",
+        "Punch": "https://rss.punchng.com/v1/category/latest_news",
+        "ThisDay": "https://www.thisdaylive.com/feed/",
     }
 
     # Entries each outlet's feed served in the most recent
@@ -401,6 +420,17 @@ class NewsIngestionService:
     # single dead feed is flagged instead of hidden by the other three. Raw
     # entries, not on-topic items: a quiet news day is not a dead feed.
     last_outlet_counts: Dict[str, int] = {}
+
+    # Why each source that failed in the most recent collect_all() failed,
+    # keyed as in last_source_counts: "HTTP 401", "Timeout", ... Status codes
+    # and exception classes only, never a message or response body (see the
+    # credential-hygiene note below). source_health.json carries it, so a
+    # dead feed says what to fix instead of only that it is empty.
+    last_source_errors: Dict[str, str] = {}
+
+    @classmethod
+    def _note_error(cls, source: str, reason: str) -> None:
+        cls.last_source_errors[source] = reason
 
     @classmethod
     def fetch_outlet_feeds(cls) -> List[Dict[str, Any]]:
@@ -418,6 +448,7 @@ class NewsIngestionService:
                 # Class only, as for the API adapters: one outlet being down
                 # must not cost the others.
                 logger.error(f"Outlet feed {outlet} failed ({type(e).__name__}).")
+                cls._note_error(f"Outlet: {outlet}", _failure_reason(e))
                 continue
             counts[f"Outlet: {outlet}"] = len(entries)
             kept = 0
@@ -525,8 +556,10 @@ class NewsIngestionService:
             # A silent non-200 read as a quiet news day; an expired key or a
             # 429 must be visible as the outage it is.
             logger.error(f"GNews returned HTTP {r.status_code}; contributing no articles this cycle.")
+            NewsIngestionService._note_error("GNews", f"HTTP {r.status_code}")
         except Exception as e:
             logger.error(f"Error fetching GNews ({type(e).__name__}).")
+            NewsIngestionService._note_error("GNews", _failure_reason(e))
         return []
 
     @staticmethod
@@ -561,8 +594,10 @@ class NewsIngestionService:
                 logger.info(f"Successfully fetched {len(articles)} articles from The Guardian.")
                 return articles
             logger.error(f"The Guardian returned HTTP {r.status_code}; contributing no articles this cycle.")
+            NewsIngestionService._note_error("Guardian", f"HTTP {r.status_code}")
         except Exception as e:
             logger.error(f"Error fetching from The Guardian ({type(e).__name__}).")
+            NewsIngestionService._note_error("Guardian", _failure_reason(e))
         return []
 
     @staticmethod
@@ -597,8 +632,10 @@ class NewsIngestionService:
                 logger.info(f"Successfully fetched {len(articles)} articles from NewsData.io.")
                 return articles
             logger.error(f"NewsData.io returned HTTP {r.status_code}; contributing no articles this cycle.")
+            NewsIngestionService._note_error("Newsdata.io", f"HTTP {r.status_code}")
         except Exception as e:
             logger.error(f"Error fetching from NewsData.io ({type(e).__name__}).")
+            NewsIngestionService._note_error("Newsdata.io", _failure_reason(e))
         return []
 
     @classmethod
@@ -697,8 +734,10 @@ class NewsIngestionService:
             ("Newsdata.io", cls.fetch_newsdata_io),
         ]
         source_counts: Dict[str, int] = {}
-        # Cleared first, so the outlet counts only ever come from this call.
+        # Cleared first, so the outlet counts and errors only ever come from
+        # this call.
         cls.last_outlet_counts = {}
+        cls.last_source_errors = {}
         started = _time.monotonic()
         for i, (name, fetch) in enumerate(adapters):
             elapsed = _time.monotonic() - started
