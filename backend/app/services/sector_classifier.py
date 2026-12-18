@@ -17,11 +17,11 @@ for the first:
 - ``public``: government, regulators, courts, legislatures, the armed forces
   and international public bodies.
 - ``civil``: parties, unions, trade and professional associations,
-  charities, movements, universities and schools.
+  charities, movements, sports clubs, universities and schools.
 - ``not_entity``: naira amounts, headline fragments, events, projects,
   places, well-known people and other text that is not an organisation.
-- ``unresolved``: nothing in the name says what it is (most often a bare
-  surname or place). These stay "General".
+- ``unresolved``: nothing in the name, or the lists below, says what it is
+  (most often an unfamiliar brand or acronym). These stay "General".
 
 Only the name is read, and only rules that rarely misfire are used: an
 unknown name stays unresolved rather than guessed. The result feeds the
@@ -75,7 +75,7 @@ KNOWN = {
     "the nigerian national petroleum company": OIL_GAS, "seplat": OIL_GAS,
     "london seplat energy": OIL_GAS, "seepco": OIL_GAS, "shell uk": OIL_GAS,
     "totalenergies ep nigeria": OIL_GAS, 
-    "tantita": OIL_GAS, "process industrial developments p id": OIL_GAS, "sepnu jv": OIL_GAS, "xenergi": OIL_GAS,
+    "tantita": OIL_GAS, "broron": OIL_GAS, "process industrial developments p id": OIL_GAS, "sepnu jv": OIL_GAS, "xenergi": OIL_GAS,
     # Power
     "eko electricity distribution company": POWER, "kaduna electricity distribution company": POWER,
     "electricity distribution companies": POWER, "gencos": POWER, "transcorp power": POWER,
@@ -91,13 +91,14 @@ KNOWN = {
     "alveo technologies": TECH, "alveo": TECH, "cursor": TECH, "e terra technologies": TECH,
     "facebook nigeria": TECH, "fireflies ai": TECH, "hackerbella": TECH, "lawpavilion": TECH,
     "nucleus software": TECH, "openai": TECH, "saviynt": TECH, "spacex": TECH,
-    "spacetrade technologies": TECH, "tiktok": TECH, "x corp": TECH, "ibotta": TECH,
+    "spacetrade technologies": TECH, "space trade": TECH, "aradel": OIL_GAS, "tiktok": TECH, "x corp": TECH, "ibotta": TECH,
     "kdt ibotta holdings": TECH, "rillet": TECH, "pronalytics": TECH, "terra industries": TECH,
     "techregard": TECH, "cybernetics": TECH,
     # Media
     "arise news television": MEDIA, "cnbc": MEDIA, "euromoney": MEDIA, "kaduna media corporation": MEDIA,
     "newsday": MEDIA, "prnigeria": MEDIA, "prnigeria publisher": MEDIA, "abuja guardian": MEDIA,
-    "punch healthwise": MEDIA, "punch sports extra": MEDIA, "sporty tv": MEDIA, "sky sport italia": MEDIA, "kolo magazine": MEDIA, "learn africa": MEDIA,
+    "punch healthwise": MEDIA, "punch sports extra": MEDIA, "punch sports extr": MEDIA, "sporty tv": MEDIA,
+    "first daily national": MEDIA, "wcb wasafi": MEDIA, "the guardian": MEDIA, "sky sport italia": MEDIA, "kolo magazine": MEDIA, "learn africa": MEDIA,
     # Health
     "drugstoc": HEALTH, "mecure": HEALTH, "wellington clinics": HEALTH,
     "advanced histopathology laboratory": HEALTH,
@@ -139,6 +140,9 @@ KNOWN_PUBLIC = {
     "the african export import bank afreximbank", "the european investment bank", "commonwealth",
     "luth", "lg", "nhrc", "nia", "npc", "ncee", "unga", "us house", "anambra airport", "ibom science park",
     "mining marshals", "edo specialist hospital",
+    "agf", "ag", "consul general", "bayelsa council", "nabte", "nsc", "women affairs", "credicorp",
+    "the extractive industries transparency initiative", "the extractive industries transparency initiati",
+    "the maritime fund", "edo house", "enugu nma",
 }
 
 KNOWN_CIVIL = {
@@ -146,6 +150,10 @@ KNOWN_CIVIL = {
     "pengassan", "petroan", "ipman", "budgit", "cjid", "wscij", "huriwa", "rulaac", "apc", "pdp", "adc",
     "sdp", "cipm", "citn", "cipsmn", "pcn", "niqs", "cepi", "rotary", "rotary club", "naccima",
     "world energy council nigeria", "uniben", "unical", "unilag", "unn", "ui", "unisa", "mapoly",
+    "apc nwc", "apc group", "acamb", "cis", "cppe", "csj", "cso", "ipac cross river", "ipra", "mfm",
+    "miyetti allah kauta kore", "miyetti allah kautal hore", "yoruba ronu", "northern group",
+    "stakeholders advocate national unit", "the concerned citizens of ghana", "nieee", "koladaisi",
+    "byu pathway", "fce ekiadolor", "stellar community fund", "iwemi academic platform", "educare",
 }
 
 # Places and well-known people the extractor sometimes files as companies.
@@ -157,6 +165,49 @@ NOT_ORGANISATIONS = {
     "gbajabiamila", "obasanjo", "okonjo iweala", "oshiomhole", "otedola", "shettima", "sowore", "tinubu",
     "trump", "wike", "makinde", "uzodimma", "otti", "mbah", "akeredolu", "lagos abeokuta expressway",
     "lagos ibadan expressway", "premium motor", "bakassi deep seaport",
+    # More places, roads and peoples.
+    "abule eko ijede", "akwete", "bende", "eke awka", "nigeria benin", "nigeria cameroon waterway", "urhobo",
+    "united arab emirates mumbai", "s africa", "obazagbon community", "ikorodus sabo market", "oko hostel",
+    "fire station", "produce estate",
+    # People: politicians, officials, executives, athletes and writers named
+    # in coverage. Bare surnames are included only where the coverage
+    # around them is about that person.
+    "a j brown", "abdulfatai", "adekunle gold", "ademola oshodi", "adeola akinremi", "aguiyi ironsi",
+    "ajayi", "ajuwon", "akangbe", "akin fadeyi", "akor adams", "amechi", "aremu", "ayibiowu",
+    "badejo okusanya", "bello bodejo", "bergmans", "chinda", "dattijo", "dele sobowale", "deschamps",
+    "ejimakor", "ezeafulukwe", "kayinsola ajayi", "kazeem akintunde", "komaiya", "kwame nkrumah",
+    "lokpobiri", "mauro icardi", "monguno", "nafisat bello", "natasha", "ndigwe", "nkiruka",
+    "nkiruka aimienoho", "nwabuikwu", "obanikoro", "obeahon ohiwerei", "odumegwu", "olayinka", "oloyede",
+    "olukoya", "omeiza ajayi", "onoh", "onyesoh", "oruche precious", "osigwe", "osinuga oriola", "osoba",
+    "oyebamiji", "oyedele", "oyema", "oyetola", "pinheiro", "udeme akpan", "yilwatda", "new pm burnham",
+    "elizabeth osayande ifunanya", "ovia alex adedipe", "precious enaike tolu folorunsho", "oriire",
+    # Events, programmes, exams, titles, laws and topics.
+    "agm", "gm", "group executive", "san", "mbbs", "wassce", "tvet", "ng cares", "eoi", "gni", "ppp",
+    "pan africanism", "artemis accords", "bundibugyo ebola", "climatetech", "commercial buses",
+    "digital connectivity", "digital frontier", "digital future through project bridge",
+    "financial ecosystem", "development programs", "target growth", "image resizing tool", "nigerians",
+    "road safety bill", "visa fraud investigation", "u s forfeiture", "pro bowl", "world cu",
+    "team nigeria", "team nigerias", "commonwealth fencing champs", "lagos 2026 commonwealth",
+    "uba business series", "bonga sw", "bonga deepwater project", "utm flng",
+    "vi plant operator", "abuja former group general", "heads of state of", "the nigeria security",
+    "the 2026 extractive industries transparency initiative validation exercise",
+    "nba election", "pdp leadership suit", "nnpcl affairs", "nigerian indicted",
+    "inec the guardian nigeria news", "cameroon strengthen border cooperation",
+    "zulum for disability rights bill", "my infrastructural development in kaduna state",
+    "ekiti monthly igr", "top legal institutions", "the sundiata post model",
+    "the industry institution divide", "first african ohse professor", "first black chair",
+    "first meaningful revenue driver", "400bn airtime credit market", "nigeria de maroc",
+    "agentes de la guardia civil", "la guardia civil", "la mesure était", "la mesure etait", "montgomery sa",
+    "egbo lists infrastructure security", "medicine dentistry", "maharashtra india business",
+    "irabor dickson agwai diri", "irabor dickson others", "akpabio oshiomhole", "ex lagos",
+}
+
+# Football clubs and other sports bodies: organisations, but not Nigerian
+# businesses, so they leave the rollup with the other non-business bodies.
+SPORTS = {
+    "ajax", "celtic", "sevilla", "galatasaray", "bursaspor", "trabzonspor", "frosinone",
+    "eintracht frankfurt", "nottingham forest", "the philadelphia eagles", "philadelphia eagles",
+    "inter", "wolv", "roma femmenile", "caf", "kicker",
 }
 
 _AMOUNT = re.compile(r"^(?:n|\$|₦)\s?\d[\d.,]*\s*(?:k|m|b|bn|tn|trn|million|billion|trillion)?\b", re.I)
@@ -230,9 +281,32 @@ def _fold(name: str) -> str:
         text = stripped
 
 
+_POSSESSIVE = re.compile(r"[’']s?$")
+
+
 def classify(name: str) -> Tuple[str, Optional[str]]:
     """(kind, sector) for a Companies row name; sector only when kind is company."""
-    raw = str(name or "").strip()
+    raw = str(name or "").strip().lstrip("\u200e\u200f\ufeff")
+    kind, sector = _classify(raw)
+    if kind != UNRESOLVED:
+        return kind, sector
+    # "Aradel’s", "Kano’s": a possessive cut out of a headline. The name
+    # without it may be known; if not, the text is a fragment.
+    if _POSSESSIVE.search(raw):
+        kind, sector = _classify(_POSSESSIVE.sub("", raw))
+        return (kind, sector) if kind != UNRESOLVED else (NOT_ENTITY, None)
+    # A site's tag page ("Okoro Blessing Nkiruka Archives") whose subject is
+    # not a known organisation names a person, place or topic.
+    if _ARCHIVES.search(raw):
+        return NOT_ENTITY, None
+    # Organisation names do not carry commas once "Inc." is gone; a list of
+    # names ("Irabor, Dickson, Others") or a headline does.
+    if "," in raw:
+        return NOT_ENTITY, None
+    return UNRESOLVED, None
+
+
+def _classify(raw: str) -> Tuple[str, Optional[str]]:
     if not raw:
         return NOT_ENTITY, None
     folded = _fold(raw)
@@ -242,6 +316,8 @@ def classify(name: str) -> Tuple[str, Optional[str]]:
     if not plain:
         return NOT_ENTITY, None
     for key in (plain, re.sub(r"^the ", "", plain)):
+        if key in SPORTS:
+            return CIVIL, None
         if key in NOT_ORGANISATIONS:
             return NOT_ENTITY, None
         if key in KNOWN:
@@ -250,10 +326,13 @@ def classify(name: str) -> Tuple[str, Optional[str]]:
             return PUBLIC, None
         if key in KNOWN_CIVIL:
             return CIVIL, None
-    if _AMOUNT.match(folded) or len(plain) < 2:
+    if re.match(r"^(?:dr|prof|chief|alhaji|senator|hon|mr|mrs) ", plain):
         return NOT_ENTITY, None
-    # Text cut off mid-word, a colon headline, or a non-English fragment.
-    if ":" in raw or raw[:1].islower() and not plain.startswith("the "):
+    if _AMOUNT.match(folded) or re.match(r"^\d", plain) or len(plain) < 2:
+        return NOT_ENTITY, None
+    # Text cut off mid-word, a colon headline or an opening quote mark, or a
+    # non-English fragment.
+    if ":" in raw or "‘" in raw or raw[:1].islower() and not plain.startswith("the "):
         return NOT_ENTITY, None
     for rule in _COMPILED["not"]:
         if rule.search(plain):

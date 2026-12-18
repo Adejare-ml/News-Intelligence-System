@@ -34,7 +34,7 @@ const notBusinesses = data.notBusinesses.public + data.notBusinesses.civil + dat
         {fmt.format(data.inferred)} {data.inferred === 1 ? "company is" : "companies are"} placed in a sector from
         {data.inferred === 1 ? " its" : " their"} name alone, because the article that first named
         {data.inferred === 1 ? " it" : " them"} did not say{notBusinesses > 0 && <>. Another {fmt.format(notBusinesses)} names
-        filed as companies turned out to be public bodies ({fmt.format(data.notBusinesses.public)}), parties, unions and
+        filed as companies turned out to be public bodies ({fmt.format(data.notBusinesses.public)}), parties, unions, clubs and
         schools ({fmt.format(data.notBusinesses.civil)}), or not organisations at all ({fmt.format(data.notBusinesses.notEntity)}),
         and are not counted</>}.
       </p>

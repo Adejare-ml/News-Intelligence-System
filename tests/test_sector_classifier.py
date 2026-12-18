@@ -51,11 +51,24 @@ def test_businesses_get_a_sector(name, sector):
     ("con la finalidad de canalizar el dinero d", NOT_ENTITY),
     ("Tinubu", NOT_ENTITY),
     ("Kano", NOT_ENTITY),
-    ("Akangbe", UNRESOLVED),                                 # nothing says what it is
-    ("BOA", UNRESOLVED),
+    ("Akangbe", NOT_ENTITY),                                 # a person in the coverage
+    ("Dr Taiwo Afolabi", NOT_ENTITY),                        # a title marks a person
+    ("Ajax", CIVIL),                                         # a club, not a Nigerian business
+    ("Kano’s", NOT_ENTITY),                                  # a possessive cut from a headline
+    ("Okoro Blessing Nkiruka Archives", NOT_ENTITY),         # a tag page for a person
+    ("Irabor, Dickson, Others", NOT_ENTITY),                 # a list of names
+    ("Chidi Amuta’s ‘Abuja", NOT_ENTITY),
+    ("400bn Airtime Credit Market", NOT_ENTITY),
+    ("BOA", UNRESOLVED),                                     # nothing says what it is
+    ("Westpaq International", UNRESOLVED),
 ])
 def test_what_is_not_a_business_is_kept_out(name, kind):
     assert classify(name)[0] == kind
+
+
+def test_a_possessive_of_a_known_company_keeps_its_sector():
+    assert classify("Aradel’s") == (COMPANY, "Oil & Gas")
+    assert classify("FCMB Group Archives") == (COMPANY, "Banking")
 
 
 def test_a_registered_form_is_a_company_even_with_no_sector():
@@ -72,7 +85,7 @@ def test_summary_infers_only_for_general_rows_and_counts_the_rest():
         {"Company": "CBN", "Industry": "General", "Mention Count": 9, "Risk Level": "Critical"},
         {"Company": "N20 million", "Industry": "General", "Mention Count": 1, "Risk Level": "Critical"},
         {"Company": "PDP", "Industry": "General", "Mention Count": 2, "Risk Level": "Medium"},
-        {"Company": "Akangbe", "Industry": "General", "Mention Count": 1, "Risk Level": "Low"},
+        {"Company": "Westpaq International", "Industry": "General", "Mention Count": 1, "Risk Level": "Low"},
     ]
     out = sector_summary(rows)
     assert out["classified"] == {"inferred": 2, "company_no_sector": 0, "public": 1, "civil": 1,
