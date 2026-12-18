@@ -15,6 +15,8 @@ import { entityLinks } from "../../lib/changes.ts";
 import SectorRisk from "../../components/SectorRisk.astro";
 import PublicBodies from "../../components/PublicBodies.astro";
 import { publicBodies } from "../../lib/agencies.ts";
+import { siteEntityNames } from "../../lib/site-entities.ts";
+import { slugify } from "../../lib/entity-key.ts";
 import { sectors as sectorRollup, type SectorsPayload } from "../../lib/sectors.ts";
 import { MAX_AGE_DAYS } from "../../lib/movers.ts";
 import { ageInDays } from "../../lib/freshness.ts";
@@ -71,6 +73,12 @@ const bodies = publicBodies(data.agencies());
 const bodiesData = bodies && ageInDays(bodies.to, newest) <= MAX_AGE_DAYS ? bodies : null;
 const urlByTitle = new Map(data.articles().map((a) => [String(a.Title ?? "").replace(/\s+-\s+[^-]+$/, "").trim(), String(a.URL ?? "")]));
 const bodyLink = (headline: string) => urlByTitle.get(headline) ?? "";
+// A named entity links to its page when the site builds one.
+const pages = siteEntityNames();
+const entityHref = (name: string) => {
+  const slug = slugify(name);
+  return pages.has(slug) ? href(`entity/${slug}/`) : "";
+};
 const categories = [...new Set(unique.map((s) => s.category))].sort();
 const sources = [...new Set(unique.map((s) => s.publisher))].sort();
 const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
@@ -150,7 +158,7 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
               data-cat={s.category}
               data-level={s.riskLevel.toLowerCase()}
               data-source={s.publisher}
-              data-text={`${s.title} ${s.summary} ${s.entities.join(" ")}`.toLowerCase()}
+              data-text={`${s.title} ${s.summary} ${s.entities.join(" ")} ${s.keyFacts.join(" ")}`.toLowerCase()}
             >
               {(() => {
                 // A photo, else the organisation's logo, else no thumbnail at all.
@@ -181,6 +189,29 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
               </a>
                 );
               })()}
+              {s.keyFacts.length > 0 && (
+                <details class="facts">
+                  <summary>Key facts <span class="facts-n">{s.keyFacts.length}</span></summary>
+                  <ul class="fact-list">
+                    {s.keyFacts.map((f) => <li>{f}</li>)}
+                  </ul>
+                  {s.entities.length > 0 && (
+                    <p class="named">
+                      <span class="named-label">Named</span>
+                      {s.entities.slice(0, 8).map((n, k) => {
+                        const to = entityHref(n);
+                        return <>{k > 0 && <span aria-hidden="true"> · </span>}{to ? <a class="link" href={to}>{n}</a> : <span>{n}</span>}</>;
+                      })}
+                    </p>
+                  )}
+                  <p class="basis">
+                    {s.basis === "article"
+                      ? "Read by AURA's language model from the full article."
+                      : "Read by AURA's language model from the headline and snippet only; the article may say more."}
+                    {" "}Check the source before relying on it.
+                  </p>
+                </details>
+              )}
             </li>
           ))}
         </ol>
@@ -195,6 +226,87 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
 </script>
 
 <style>
+  .facts {
+    margin: -6px 0 16px 160px;
+    color: var(--text-soft);
+    font-size: 0.9rem;
+  }
+  .facts summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--text);
+    font-size: 0.8rem;
+    cursor: pointer;
+    list-style: none;
+    transition: border-color var(--dur-ui) ease;
+  }
+  .facts summary::-webkit-details-marker {
+    display: none;
+  }
+  .facts summary::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform var(--dur-ui) ease;
+  }
+  .facts[open] summary::after {
+    transform: translateY(1px) rotate(-135deg);
+  }
+  .facts summary:hover {
+    border-color: var(--gold);
+  }
+  .facts summary:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  .facts-n {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .fact-list {
+    display: grid;
+    gap: 6px;
+    max-width: 70ch;
+    margin: 12px 0 0;
+    padding-left: 1.1em;
+    line-height: 1.5;
+  }
+  .fact-list li::marker {
+    color: var(--gold);
+  }
+  .named,
+  .basis {
+    max-width: 70ch;
+    margin: 10px 0 0;
+    font-size: 0.82rem;
+  }
+  .named-label {
+    margin-right: 8px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.72rem;
+  }
+  .basis {
+    color: var(--muted);
+  }
+  @media (max-width: 640px) {
+    .facts {
+      margin-left: 8px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .facts summary::after {
+      transition: none;
+    }
+  }
   .movers-wrap {
     padding-block: 8px 28px;
   }
@@ -309,13 +421,15 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
     margin: 0;
     padding: 0;
   }
+  .items > li {
+    border-bottom: 1px solid var(--line);
+  }
   .item {
     display: grid;
     grid-template-columns: 132px minmax(0, 1fr) 24px;
     gap: 20px;
     align-items: start;
     padding: 18px 8px;
-    border-bottom: 1px solid var(--line);
     border-radius: var(--radius-m);
     transition: background-color var(--dur-ui) ease;
   }

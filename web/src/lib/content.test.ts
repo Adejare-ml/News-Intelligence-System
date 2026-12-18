@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 import { slugify, matchesSlug, nameKey } from "./entity-key.ts";
-import { cleanTitle, parseTime, rankStories, toStory, relativeTime, publisherName, isNearDuplicate, storiesInDay, clip } from "./stories.ts";
+import { cleanTitle, parseTime, rankStories, toStory, relativeTime, publisherName, isNearDuplicate, storiesInDay, clip, keyFactsOf, MAX_KEY_FACTS } from "./stories.ts";
 import { parseBrief, inlineHtml, isQuietItem } from "./brief.ts";
 import { nextRunAfter, isStale, editionName } from "./edition.ts";
 
@@ -180,5 +180,26 @@ describe("edition clock", () => {
     assert.equal(editionName(new Date("2026-10-21T07:10:00Z")), "Morning edition");
     assert.equal(editionName(new Date("2026-10-21T13:10:00Z")), "Afternoon edition");
     assert.equal(editionName(new Date("2026-10-21T22:10:00Z")), "Evening edition");
+  });
+});
+
+
+describe("key facts", () => {
+  test("splits, trims, dedupes and caps the extraction's facts", () => {
+    assert.deepEqual(keyFactsOf(" NCDMB offers ₦100m loans. |  The loan is revolving. | NCDMB offers ₦100m loans. | ok "), [
+      "NCDMB offers ₦100m loans.",
+      "The loan is revolving.",
+    ]);
+    const many = Array.from({ length: 9 }, (_, i) => `Fact number ${i}.`).join(" | ");
+    assert.equal(keyFactsOf(many).length, MAX_KEY_FACTS);
+    assert.deepEqual(keyFactsOf(undefined), []);
+  });
+
+  test("a story carries its facts and what they were read from", () => {
+    const s = toStory({ Title: "T", "Key Facts": "First fact here. | Second fact here.", Basis: "article" });
+    assert.deepEqual(s.keyFacts, ["First fact here.", "Second fact here."]);
+    assert.equal(s.basis, "article");
+    assert.equal(toStory({ Title: "T", Basis: "Headline" }).basis, "headline");
+    assert.equal(toStory({ Title: "T", Basis: "filing" }).basis, "");
   });
 });
