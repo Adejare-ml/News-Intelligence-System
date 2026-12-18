@@ -18,9 +18,9 @@ completed implementation plan `TIER1_REDESIGN_PLAN.md`.)
 - **Dossiers**: org-chart view; Drawer and ConfidenceBadge components
   from the original plan. (Activity timeline, Markdown export and the
   compare view shipped in round 5.)
-- **Round-5 analytics not yet surfaced**: `sectors.json`, `psc_timeline.json`,
+- **Round-5 analytics not yet surfaced**: `psc_timeline.json`,
   `history.json`, `sources.json` and `alerts.json` are exported by the
-  pipeline but the panels for sectors/PSC-history and
+  pipeline but the PSC-history panel and
   the ledger-backed alert band are still to be built once a few
   enriched runs have accrued data.
 - **True path-based URLs** — requires a host with rewrites; hash routes

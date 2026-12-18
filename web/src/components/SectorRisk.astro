@@ -1,0 +1,140 @@
+---
+/**
+ * The sectors with the most companies in AURA's records, each as one bar
+ * split by the companies' highest recorded risk level. No script.
+ */
+import { LEVELS, type Sectors, type Sector } from "../lib/sectors.ts";
+
+interface Props {
+  data: Sectors;
+}
+const { data } = Astro.props;
+const asOf = data.asOf
+  ? new Date(`${data.asOf}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" })
+  : "";
+const total = (s: Sector) => LEVELS.reduce((sum, l) => sum + s.risk[l], 0) || 1;
+const pct = (n: number) => Math.round(n * 100);
+const flagged = (s: Sector) => s.risk.Critical + s.risk.High;
+const describe = (s: Sector) =>
+  `${s.name}: ${s.companies} companies. ` +
+  LEVELS.filter((l) => s.risk[l] > 0).map((l) => `${s.risk[l]} ${l.toLowerCase()}`).join(", ") + ".";
+const fmt = new Intl.NumberFormat("en-GB");
+---
+<section class="sectors" aria-labelledby="sectors-title">
+  <header class="head">
+    <h2 class="h3" id="sectors-title">Where the risk sits</h2>
+    <p class="sub">
+      The sectors with the most companies in AURA's records{asOf && <>, as of {asOf}</>}. Each bar splits a
+      sector's companies by the highest risk level any article about them has carried. Parties, unions and
+      charities are left out{data.unclassified > 0 && <>, as are {fmt.format(data.unclassified)} companies not yet given a sector</>}.
+    </p>
+  </header>
+  <ol class="rows">
+    {data.sectors.map((s) => (
+      <li>
+        <p class="name">{s.name}</p>
+        <p class="figures num">
+          {flagged(s) > 0
+            ? `${flagged(s)} of ${s.companies} high or critical (${pct(s.highShare)}%)`
+            : `${s.companies} companies, none high or critical`}
+        </p>
+        <span class="bar" role="img" aria-label={describe(s)}>
+          {LEVELS.map((l) => s.risk[l] > 0 && (
+            <span class:list={["seg", l.toLowerCase()]} style={`flex-grow:${s.risk[l] / total(s)}`}></span>
+          ))}
+        </span>
+      </li>
+    ))}
+  </ol>
+  <p class="key" aria-hidden="true">
+    {LEVELS.map((l) => <span class="k"><span class:list={["sw", l.toLowerCase()]}></span>{l}</span>)}
+  </p>
+</section>
+
+<style>
+  .sectors {
+    display: grid;
+    gap: 18px;
+    padding: clamp(18px, 3vw, 28px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-l);
+    background: color-mix(in srgb, var(--surface) 60%, transparent);
+  }
+  .head {
+    display: grid;
+    gap: 6px;
+  }
+  .head h2 {
+    margin: 0;
+  }
+  .sub {
+    margin: 0;
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    column-gap: 40px;
+  }
+  .rows li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: 8px 12px;
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .name {
+    margin: 0;
+    min-width: 0;
+    color: var(--text);
+    font-weight: 540;
+  }
+  .figures {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-family: var(--font-ui);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .bar {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 2px;
+    height: 8px;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .seg {
+    flex-basis: 0;
+    min-width: 3px;
+  }
+  .critical { background: var(--crimson); }
+  .high { background: var(--gold); }
+  .medium { background: color-mix(in srgb, var(--royal-ink) 60%, transparent); }
+  .low { background: var(--line-strong); }
+  .key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .k {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .sw {
+    width: 14px;
+    height: 8px;
+    border-radius: 999px;
+  }
+</style>

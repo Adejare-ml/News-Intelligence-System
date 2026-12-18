@@ -12,6 +12,10 @@ import { groupHoldings } from "../../lib/psc.ts";
 import { toContract } from "../../lib/procurement.ts";
 import { buildEntities } from "../../lib/entities.ts";
 import { entityLinks } from "../../lib/changes.ts";
+import SectorRisk from "../../components/SectorRisk.astro";
+import { sectors as sectorRollup, type SectorsPayload } from "../../lib/sectors.ts";
+import { MAX_AGE_DAYS } from "../../lib/movers.ts";
+import { ageInDays } from "../../lib/freshness.ts";
 
 const stories = data.articles().map(toStory).filter((s) => s.title);
 const seen = new Set<string>();
@@ -55,6 +59,11 @@ const moverLink = (name: string) => {
   const slug = links?.company(name) ?? "";
   return slug ? href(`entity/${slug}/`) : "";
 };
+// Same freshness rule as the movers.
+const sectorPayload = data.readJson<SectorsPayload>("sectors.json", {});
+const sectorData = !sectorPayload.generated || ageInDays(sectorPayload.generated, newest) <= MAX_AGE_DAYS
+  ? sectorRollup(sectorPayload)
+  : null;
 const categories = [...new Set(unique.map((s) => s.category))].sort();
 const sources = [...new Set(unique.map((s) => s.publisher))].sort();
 const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
@@ -74,6 +83,12 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
   {movers && (
     <section class="wrap movers-wrap" data-reveal>
       <RiskMovers movers={movers} link={moverLink} />
+    </section>
+  )}
+
+  {sectorData && (
+    <section class="wrap movers-wrap" data-reveal>
+      <SectorRisk data={sectorData} />
     </section>
   )}
 
