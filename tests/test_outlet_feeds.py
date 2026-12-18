@@ -38,13 +38,21 @@ def fake_http(monkeypatch):
     return requested
 
 
-def test_the_four_outlet_feeds_are_configured():
+def test_the_outlet_feeds_are_configured():
     assert NewsIngestionService.OUTLET_FEEDS == {
         "BusinessDay": "https://businessday.ng/feed/",
         "Premium Times": "https://www.premiumtimesng.com/feed",
         "Nairametrics": "https://nairametrics.com/feed/",
-        "TheCable": "https://www.thecable.ng/feed",
+        "Vanguard": "https://www.vanguardngr.com/feed/",
+        "Punch": "https://rss.punchng.com/v1/category/latest_news",
+        "ThisDay": "https://www.thisdaylive.com/feed/",
     }
+
+
+def test_thecable_feed_is_retired_but_still_searched():
+    # Its feed answers every automated client with a bot challenge (403).
+    assert "TheCable" not in NewsIngestionService.OUTLET_FEEDS
+    assert "site:thecable.ng" in NewsIngestionService.SITE_FILTER
 
 
 def test_outlet_feeds_keep_on_topic_items_once_and_name_the_outlet(fake_http):

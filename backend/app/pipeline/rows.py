@@ -1,7 +1,7 @@
 """Row shaping for the static exports: node ids, slimming, history,
 source health and entity-row dedupe."""
 
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from backend.app.pipeline.report import _int_cell
 from backend.app.services.analytics import entity_key
@@ -118,16 +118,28 @@ def build_sources(article_rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
 STALE_SOURCE_RUNS = 3
 
 
-def merge_source_health(previous: Any, counts: Dict[str, int], now: str) -> Dict[str, Any]:
+def merge_source_health(previous: Any, counts: Dict[str, int], now: str,
+                        errors: Optional[Dict[str, str]] = None) -> Dict[str, Any]:
     """source_health.json: each feed's last fetch count, consecutive empty
     runs and the last run it returned anything, carried run over run.
 
     Feeds absent from `counts` (keyless, or skipped by the fetch budget)
-    keep their previous entry: not running is not the same as failing.
+    keep their previous entry: not running is not the same as failing. The
+    exception is an outlet feed no longer configured: when this run fetched
+    outlet feeds at all, an "Outlet: " entry it did not fetch was removed
+    from the list, and is dropped rather than reported stale for ever.
+
+    `errors` says why a source failed this run ("HTTP 401", "Timeout");
+    an empty run keeps it as ``last_error`` until the source returns
+    articles again.
     """
+    errors = errors or {}
     sources = (previous or {}).get("sources") if isinstance(previous, dict) else None
     merged = {name: dict(entry) for name, entry in sources.items()
               if isinstance(entry, dict)} if isinstance(sources, dict) else {}
+    if any(name.startswith("Outlet: ") for name in counts):
+        merged = {name: entry for name, entry in merged.items()
+                  if not name.startswith("Outlet: ") or name in counts}
     for name, count in counts.items():
         entry = merged.get(name, {})
         if count:
@@ -135,7 +147,10 @@ def merge_source_health(previous: Any, counts: Dict[str, int], now: str) -> Dict
         else:
             entry = {"last_count": 0,
                      "empty_runs": _int_cell(entry.get("empty_runs")) + 1,
-                     "last_ok": entry.get("last_ok", "")}
+                     "last_ok": entry.get("last_ok", ""),
+                     "last_error": errors.get(name) or entry.get("last_error", "")}
+            if not entry["last_error"]:
+                del entry["last_error"]
         merged[name] = entry
     return {"generated": now, "sources": merged}
 

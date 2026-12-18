@@ -5,7 +5,7 @@ import random
 import logging
 import argparse
 from datetime import datetime, timedelta
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 
 # Adjust sys.path to find backend module
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -189,7 +189,8 @@ def run_pipeline(seed: bool = False):
     else:
         logger.info("Production Mode: Aggregating feeds from RSS and API wrappers...")
         candidates = NewsIngestionService.collect_all()
-        write_source_health(NewsIngestionService.last_source_counts)
+        write_source_health(NewsIngestionService.last_source_counts,
+                            NewsIngestionService.last_source_errors)
 
     logger.info(f"Aggregated {len(candidates)} candidate articles. Deduplicating and processing...")
 
@@ -939,7 +940,7 @@ from backend.app.pipeline.rows import (  # noqa: E402,F401  (re-export)
     top_rows,
 )
 
-def write_source_health(counts: Dict[str, int]) -> None:
+def write_source_health(counts: Dict[str, int], errors: Optional[Dict[str, str]] = None) -> None:
     """Merge this run's per-feed fetch counts into source_health.json and
     flag feeds that have come back empty several runs in a row, in the
     log and on the Actions run page. Best-effort: never fails a run."""
@@ -949,7 +950,7 @@ def write_source_health(counts: Dict[str, int]) -> None:
             previous = json.load(f)
     except Exception:
         previous = None
-    health = merge_source_health(previous, counts, datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+    health = merge_source_health(previous, counts, datetime.now().strftime("%Y-%m-%d %H:%M:%S"), errors)
     try:
         with open(path, "w", encoding="utf-8") as f:
             json.dump(health, f, indent=2)
@@ -957,7 +958,9 @@ def write_source_health(counts: Dict[str, int]) -> None:
         summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
         for name in stale:
             runs = health["sources"][name]["empty_runs"]
-            line = f"Source {name} has returned no articles for {runs} runs in a row."
+            reason = health["sources"][name].get("last_error")
+            line = f"Source {name} has returned no articles for {runs} runs in a row" + (
+                f" (last error: {reason})." if reason else ".")
             logger.warning(line)
             if summary_path:
                 with open(summary_path, "a", encoding="utf-8") as f:
