@@ -8,6 +8,14 @@ Mentioned in 11 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 29 Oct 2026
 
+## Often named with
+
+- Independent National Electoral Commission: 5 stories
+- Festus Keyamo: 2 stories
+- Toyin Abraham: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 29 Oct 2026: **Uzodimma**, Senatorial Candidate (resignation)
@@ -18,8 +26,6 @@ Mentioned in 11 reports tracked by AURA.
 - 2 Sept 2026: **Timipre Sylva**, Former Governor of Bayelsa State (resignation)
 - 1 Sept 2026: **Betta Edu**, Member, Campaign Council (appointment)
 - 3 Aug 2026: **Ali Isa**, Gubernatorial Running Mate (appointment)
-
-AURA has no recent reporting on All Progressives Congress yet.
 
 ---
 

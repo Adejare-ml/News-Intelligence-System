@@ -20,6 +20,13 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 - [Seplat divests 10% NNPC joint venture stake for $281.6m](https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m/) · The Punch · 1 Dec 2026
 
+## Often named with
+
+- Effiong Okon: 4 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 2 Dec 2026: **Effiong Okon**, Chief Executive Officer, Seplat Energy

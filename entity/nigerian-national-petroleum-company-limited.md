@@ -15,6 +15,17 @@ Mentioned in 106 reports tracked by AURA.
 - [Seplat divests 10% NNPC joint venture stake for $281.6m](https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m/) · The Punch · 1 Dec 2026
 - [Dangote Refinery boosts NGX retail base by historic 136%](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/) · BusinessDay · 1 Dec 2026
 
+## Often named with
+
+- House of Representatives: 5 stories
+- Mele Kyari: 4 stories
+- Ogun State Government: 4 stories
+- Central Bank of Nigeria: 3 stories
+- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 3 stories
+- Ojulari: 3 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 26 Nov 2026: **Andy Odeh**, Chief Corporate Communications Officer

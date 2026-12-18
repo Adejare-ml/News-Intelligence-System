@@ -17,6 +17,17 @@ Company or body · Animal Nutrition
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
+## Often named with
+
+- Federal Competition and Consumer Protection Commission: 3 stories
+- Nigerian Exchange Limited: 3 stories
+- Securities and Exchange Commission, Nigeria: 3 stories
+- Sunbeth Treenuts and Sesame Limited: 3 stories
+- UAC of Nigeria Plc: 3 stories
+- Peeyush Karnani: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 17 Nov 2026: **Adebolanle Badejo**, Director (resignation)

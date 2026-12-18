@@ -21,6 +21,15 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 - [EXCLUSIVE: FCCPC objects Geregu, Amperion’s suit challenging probe into ‘$750 million transaction’](https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/) · Nairametrics · 30 Nov 2026
 - [EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe](https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/) · Nairametrics · 29 Nov 2026
 
+## Often named with
+
+- Amperion Power Distribution Company Limited: 2 stories
+- Federal Competition and Consumer Protection Commission: 2 stories
+- Femi Otedola: 2 stories
+- MA'AM Energy Limited: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ---
 
 Source page: https://adejare-ml.github.io/News-Intelligence-System/entity/geregu-power-plc/

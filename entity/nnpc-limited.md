@@ -8,7 +8,11 @@ Mentioned in 29 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 18 Nov 2026
 
-AURA has no recent reporting on NNPC Limited yet.
+## Often named with
+
+- Mele Kyari: 3 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ---
 

@@ -8,7 +8,12 @@ Mentioned in 11 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 19 Oct 2026
 
-AURA has no recent reporting on Socio-Economic Rights and Accountability Project yet.
+## Often named with
+
+- Central Bank of Nigeria: 6 stories
+- Independent National Electoral Commission: 4 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ---
 

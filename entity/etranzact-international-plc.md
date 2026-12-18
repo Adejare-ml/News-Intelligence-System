@@ -15,6 +15,13 @@ Company or body · Payments
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
+## Often named with
+
+- MTN Nigeria Communications Plc: 2 stories
+- Omatek Ventures Plc: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 10 Nov 2026: **Chuma Ajene**, Non-executive director (resignation)

@@ -8,7 +8,11 @@ Mentioned in 8 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 10 Oct 2026
 
-AURA has no recent reporting on SERAP yet.
+## Often named with
+
+- Central Bank of Nigeria: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ---
 

@@ -13,6 +13,13 @@ Mentioned in 6 reports tracked by AURA.
 
 - [Keystone Bank assures smooth operations under new acting CEO](https://punchng.com/keystone-bank-assures-smooth-operations-under-new-acting-ceo/) · The Punch · 29 Nov 2026
 
+## Often named with
+
+- Central Bank of Nigeria: 4 stories
+- Murtala Mohammed: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 1 Dec 2026: **Murtala Mohammed**, Acting Managing Director/Chief Executive Officer (appointment)

@@ -18,6 +18,14 @@ Mentioned in 32 reports tracked by AURA.
 - [Dangote Refinery lists 5.33 billion shares on NGX valued at N2.798 trillion](https://nairametrics.com/2026/12/01/dangote-refinery-lists-5-33-billion-shares-on-ngx-valued-at-n2-798-trillion/) · Nairametrics · 1 Dec 2026
 - [Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders](https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkhnSWlXZ2JHMzRrMmZRNDZGV2gwMmZtajFQMXppakd5YTBuSXRJZkdsb2tadzIxT2FyNG5Ld3I1THJHVVUzUzQwR1ROOHB2aWg1RVJrZXJXaV9la21yc2U3Y0tuN21RVE51N1FURF9faXg1OG9Vc2VsMWJMcDJEajgzcWNWRWE2M082aWltOHVoMmFVYXpKakpVek1VTXJSbEFGMWluVmlzS2gydmpRQk52UWJaVnU4U083MlR3?oc=5) · The Guardian Nigeria · 2 Dec 2026
 
+## Often named with
+
+- Nigerian Exchange Limited: 4 stories
+- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 2 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ---
 
 Source page: https://adejare-ml.github.io/News-Intelligence-System/entity/dangote-refinery/

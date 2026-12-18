@@ -8,11 +8,16 @@ Mentioned in 7 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 20 Oct 2026
 
+## Often named with
+
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
+- Seyi Makinde: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 4 Aug 2026: **Adeleye Falade**, Managing Director and Chief Executive Officer (appointment)
-
-AURA has no recent reporting on Nigeria LNG Limited yet.
 
 ---
 

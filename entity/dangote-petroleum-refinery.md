@@ -27,6 +27,13 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 - [Why Dangote Refinery’s tight float could spark a week of limit-up trading](https://nairametrics.com/2026/12/01/why-dangote-refinerys-tight-float-could-spark-a-week-of-limit-up-trading/) · Nairametrics · 1 Dec 2026
 - [BREAKING: NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted](https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/) · Nairametrics · 1 Dec 2026
 
+## Often named with
+
+- Nigerian Exchange (NGX): 4 stories
+- Aliko Dangote: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 1 Dec 2026: **Aliko Dangote**, Chairman, Dangote Group

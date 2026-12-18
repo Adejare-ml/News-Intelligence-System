@@ -20,6 +20,17 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 - [Coronation Insurance delists from NGX, begins N2.88-per-share payout](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) · Nairametrics · 1 Dec 2026
 
+## Often named with
+
+- [Coronation Registrars Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/coronation-registrars-limited/): 4 stories
+- Nigerian Exchange Limited: 3 stories
+- Olamide Olajolo: 3 stories
+- Coronation Capital (Mauritius) Limited: 2 stories
+- Mutiu Sunmonu: 2 stories
+- Securities and Exchange Commission, Nigeria: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
+
 ## Appointments and departures
 
 - 2 Dec 2026: **Mary Agha**, Company Secretary

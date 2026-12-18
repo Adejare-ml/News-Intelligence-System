@@ -8,7 +8,14 @@ Mentioned in 6 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 31 Oct 2026
 
-AURA has no recent reporting on Airtel Nigeria yet.
+## Often named with
+
+- [MTN Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/mtn-nigeria/): 4 stories
+- House of Representatives: 3 stories
+- Glo: 2 stories
+- Globacom: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ---
 
