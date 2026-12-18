@@ -1,56 +1,93 @@
 {
   "sectors": [
     {
-      "industry": "General",
-      "companies": 959,
-      "mentions": 1570,
-      "risk": {
-        "Low": 833,
-        "Critical": 56,
-        "Medium": 40,
-        "High": 30
-      }
-    },
-    {
       "industry": "Oil & Gas",
-      "companies": 76,
-      "mentions": 337,
+      "companies": 95,
+      "mentions": 364,
       "risk": {
-        "Medium": 27,
-        "Low": 37,
-        "Critical": 1,
-        "High": 11
-      }
+        "Medium": 32,
+        "Low": 48,
+        "Critical": 2,
+        "High": 13
+      },
+      "inferred": 19
     },
     {
       "industry": "Banking",
-      "companies": 39,
-      "mentions": 100,
+      "companies": 62,
+      "mentions": 133,
       "risk": {
         "Critical": 1,
-        "Low": 29,
-        "Medium": 9
-      }
+        "Low": 51,
+        "Medium": 10
+      },
+      "inferred": 23
+    },
+    {
+      "industry": "General",
+      "companies": 83,
+      "mentions": 99,
+      "risk": {
+        "Low": 71,
+        "Critical": 3,
+        "High": 5,
+        "Medium": 4
+      },
+      "inferred": 0
     },
     {
       "industry": "Telecoms",
-      "companies": 18,
-      "mentions": 74,
+      "companies": 23,
+      "mentions": 80,
       "risk": {
-        "Medium": 5,
-        "Low": 12,
+        "Low": 16,
+        "Medium": 6,
         "High": 1
-      }
+      },
+      "inferred": 5
     },
     {
       "industry": "Aviation",
-      "companies": 14,
-      "mentions": 42,
+      "companies": 22,
+      "mentions": 50,
       "risk": {
         "Medium": 9,
-        "Low": 4,
+        "Low": 12,
         "High": 1
-      }
+      },
+      "inferred": 8
+    },
+    {
+      "industry": "Technology",
+      "companies": 26,
+      "mentions": 36,
+      "risk": {
+        "Low": 20,
+        "Medium": 4,
+        "High": 2
+      },
+      "inferred": 23
+    },
+    {
+      "industry": "Fintech",
+      "companies": 19,
+      "mentions": 31,
+      "risk": {
+        "Medium": 5,
+        "Low": 14
+      },
+      "inferred": 7
+    },
+    {
+      "industry": "Investment",
+      "companies": 22,
+      "mentions": 27,
+      "risk": {
+        "Low": 15,
+        "Medium": 6,
+        "High": 1
+      },
+      "inferred": 19
     },
     {
       "industry": "Energy",
@@ -60,16 +97,18 @@
         "Medium": 6,
         "High": 4,
         "Low": 5
-      }
+      },
+      "inferred": 0
     },
     {
-      "industry": "Fintech",
-      "companies": 12,
-      "mentions": 23,
+      "industry": "Power",
+      "companies": 16,
+      "mentions": 22,
       "risk": {
-        "Medium": 4,
-        "Low": 8
-      }
+        "Low": 13,
+        "High": 3
+      },
+      "inferred": 14
     },
     {
       "industry": "Agriculture",
@@ -78,7 +117,94 @@
       "risk": {
         "Low": 11,
         "Medium": 4
-      }
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Media",
+      "companies": 18,
+      "mentions": 20,
+      "risk": {
+        "Low": 17,
+        "High": 1
+      },
+      "inferred": 17
+    },
+    {
+      "industry": "Insurance",
+      "companies": 12,
+      "mentions": 19,
+      "risk": {
+        "Low": 8,
+        "Medium": 2,
+        "High": 2
+      },
+      "inferred": 3
+    },
+    {
+      "industry": "Manufacturing",
+      "companies": 14,
+      "mentions": 19,
+      "risk": {
+        "Low": 10,
+        "Medium": 2,
+        "High": 2
+      },
+      "inferred": 10
+    },
+    {
+      "industry": "Conglomerate",
+      "companies": 9,
+      "mentions": 18,
+      "risk": {
+        "Critical": 1,
+        "Low": 3,
+        "High": 2,
+        "Medium": 3
+      },
+      "inferred": 6
+    },
+    {
+      "industry": "Healthcare",
+      "companies": 14,
+      "mentions": 15,
+      "risk": {
+        "Low": 13,
+        "Medium": 1
+      },
+      "inferred": 4
+    },
+    {
+      "industry": "Construction",
+      "companies": 13,
+      "mentions": 14,
+      "risk": {
+        "Low": 6,
+        "Medium": 5,
+        "High": 2
+      },
+      "inferred": 4
+    },
+    {
+      "industry": "Financial Markets",
+      "companies": 8,
+      "mentions": 14,
+      "risk": {
+        "Low": 6,
+        "Medium": 1,
+        "High": 1
+      },
+      "inferred": 6
+    },
+    {
+      "industry": "Logistics",
+      "companies": 7,
+      "mentions": 14,
+      "risk": {
+        "Low": 6,
+        "Medium": 1
+      },
+      "inferred": 4
     },
     {
       "industry": "Political Party",
@@ -87,7 +213,19 @@
       "risk": {
         "High": 1,
         "Medium": 1
-      }
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Professional Services",
+      "companies": 10,
+      "mentions": 14,
+      "risk": {
+        "Low": 8,
+        "High": 1,
+        "Medium": 1
+      },
+      "inferred": 5
     },
     {
       "industry": "Financial Services",
@@ -97,17 +235,8 @@
         "Medium": 2,
         "Low": 1,
         "High": 3
-      }
-    },
-    {
-      "industry": "Insurance",
-      "companies": 9,
-      "mentions": 13,
-      "risk": {
-        "High": 2,
-        "Low": 6,
-        "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-Profit/Legal Advocacy",
@@ -116,15 +245,8 @@
       "risk": {
         "High": 1,
         "Medium": 1
-      }
-    },
-    {
-      "industry": "Healthcare",
-      "companies": 10,
-      "mentions": 11,
-      "risk": {
-        "Low": 10
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Politics",
@@ -133,25 +255,8 @@
       "risk": {
         "Low": 2,
         "Medium": 3
-      }
-    },
-    {
-      "industry": "Technology",
-      "companies": 3,
-      "mentions": 11,
-      "risk": {
-        "Low": 3
-      }
-    },
-    {
-      "industry": "Construction",
-      "companies": 9,
-      "mentions": 10,
-      "risk": {
-        "Medium": 5,
-        "Low": 2,
-        "High": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Transportation/Ride-hailing",
@@ -159,7 +264,8 @@
       "mentions": 10,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Beverages",
@@ -168,25 +274,8 @@
       "risk": {
         "Low": 5,
         "Medium": 2
-      }
-    },
-    {
-      "industry": "Professional Services",
-      "companies": 5,
-      "mentions": 9,
-      "risk": {
-        "Low": 4,
-        "High": 1
-      }
-    },
-    {
-      "industry": "Conglomerate",
-      "companies": 3,
-      "mentions": 8,
-      "risk": {
-        "Low": 1,
-        "Medium": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Legal/Non-Profit",
@@ -194,7 +283,8 @@
       "mentions": 8,
       "risk": {
         "Critical": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Education",
@@ -203,16 +293,8 @@
       "risk": {
         "Low": 5,
         "Medium": 1
-      }
-    },
-    {
-      "industry": "Manufacturing",
-      "companies": 4,
-      "mentions": 7,
-      "risk": {
-        "Low": 3,
-        "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Pharmaceuticals",
@@ -221,7 +303,8 @@
       "risk": {
         "Low": 4,
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Real Estate",
@@ -230,7 +313,8 @@
       "risk": {
         "Medium": 3,
         "Low": 4
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Business Association",
@@ -239,7 +323,8 @@
       "risk": {
         "Medium": 1,
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Consumer Goods",
@@ -247,7 +332,8 @@
       "mentions": 6,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Crypto Exchange",
@@ -256,25 +342,8 @@
       "risk": {
         "Medium": 1,
         "Low": 1
-      }
-    },
-    {
-      "industry": "Financial Markets",
-      "companies": 2,
-      "mentions": 6,
-      "risk": {
-        "Medium": 1,
-        "High": 1
-      }
-    },
-    {
-      "industry": "Investment",
-      "companies": 3,
-      "mentions": 6,
-      "risk": {
-        "Low": 1,
-        "Medium": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-Profit",
@@ -282,7 +351,8 @@
       "mentions": 6,
       "risk": {
         "Medium": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Capital Markets",
@@ -290,7 +360,8 @@
       "mentions": 5,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Cement",
@@ -299,7 +370,18 @@
       "risk": {
         "Medium": 1,
         "Low": 1
-      }
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Hospitality",
+      "companies": 5,
+      "mentions": 5,
+      "risk": {
+        "Low": 4,
+        "Medium": 1
+      },
+      "inferred": 3
     },
     {
       "industry": "Labor Union",
@@ -307,7 +389,8 @@
       "mentions": 5,
       "risk": {
         "Low": 4
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Logistics & Port Operations",
@@ -315,7 +398,8 @@
       "mentions": 5,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Payments",
@@ -324,15 +408,8 @@
       "risk": {
         "High": 3,
         "Low": 1
-      }
-    },
-    {
-      "industry": "Power",
-      "companies": 2,
-      "mentions": 5,
-      "risk": {
-        "High": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Registrar Services",
@@ -340,7 +417,8 @@
       "mentions": 5,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Finance",
@@ -348,16 +426,8 @@
       "mentions": 4,
       "risk": {
         "Low": 2
-      }
-    },
-    {
-      "industry": "Logistics",
-      "companies": 3,
-      "mentions": 4,
-      "risk": {
-        "Low": 2,
-        "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Maritime",
@@ -366,7 +436,8 @@
       "risk": {
         "Low": 3,
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Philanthropy",
@@ -375,7 +446,8 @@
       "risk": {
         "Low": 2,
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Ports & Logistics",
@@ -383,7 +455,8 @@
       "mentions": 4,
       "risk": {
         "Low": 4
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Power/Energy",
@@ -391,7 +464,8 @@
       "mentions": 4,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Animal Nutrition",
@@ -399,7 +473,8 @@
       "mentions": 3,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Brokerage",
@@ -407,7 +482,8 @@
       "mentions": 3,
       "risk": {
         "Medium": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Credit Rating Agency",
@@ -415,7 +491,8 @@
       "mentions": 3,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Infrastructure Finance",
@@ -423,7 +500,8 @@
       "mentions": 3,
       "risk": {
         "Medium": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Legal",
@@ -431,7 +509,8 @@
       "mentions": 3,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Power Distribution",
@@ -439,7 +518,8 @@
       "mentions": 3,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Professional Services/Accounting",
@@ -447,7 +527,8 @@
       "mentions": 3,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Steel/Manufacturing",
@@ -455,7 +536,8 @@
       "mentions": 3,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Agriculture/Cold Chain",
@@ -463,7 +545,8 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Banking/Financial Services",
@@ -471,7 +554,8 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Computer & Electronics",
@@ -479,7 +563,8 @@
       "mentions": 2,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Employer Association",
@@ -487,7 +572,8 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "FinTech",
@@ -495,15 +581,8 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
-      }
-    },
-    {
-      "industry": "Hospitality",
-      "companies": 2,
-      "mentions": 2,
-      "risk": {
-        "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Information Technology",
@@ -511,7 +590,8 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Investment/Development Finance",
@@ -519,7 +599,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Labour Union",
@@ -527,7 +608,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Legal/Arbitration",
@@ -535,7 +617,8 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Mining",
@@ -544,7 +627,8 @@
       "risk": {
         "Low": 1,
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-Profit/Advocacy",
@@ -553,7 +637,8 @@
       "risk": {
         "Low": 1,
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Shipping",
@@ -561,7 +646,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Technology/Venture Capital",
@@ -569,7 +655,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Tobacco",
@@ -577,7 +664,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Trade and Commerce",
@@ -585,7 +673,8 @@
       "mentions": 2,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Transport/Mobility",
@@ -593,7 +682,8 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Venture Capital",
@@ -601,7 +691,8 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "AI / Interactive Content",
@@ -609,7 +700,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Aerospace & Defense",
@@ -617,7 +709,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Automotive",
@@ -625,7 +718,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Aviation Services",
@@ -633,7 +727,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Aviation/Infrastructure",
@@ -641,7 +736,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "BPO/Technology",
@@ -649,7 +745,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Banking/Development Finance",
@@ -657,7 +754,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Banking/Payments",
@@ -665,7 +763,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Blockchain/Fintech",
@@ -673,7 +772,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Civil Society",
@@ -681,7 +781,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Civil Society/Legal Advocacy",
@@ -689,7 +790,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Civil Society/Non-Profit",
@@ -697,7 +799,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Consultancy/Governance",
@@ -705,7 +808,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Credit Rating",
@@ -713,7 +817,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Development Finance",
@@ -721,7 +826,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Electricity",
@@ -729,7 +835,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Energy Market Intelligence",
@@ -737,7 +844,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Energy Services",
@@ -745,7 +853,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Engineering",
@@ -753,7 +862,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Entertainment & Media",
@@ -761,7 +871,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Fertilizer",
@@ -769,7 +880,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Fintech / Payments",
@@ -777,7 +889,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Fintech/Banking",
@@ -785,7 +898,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Fintech/Payments",
@@ -793,7 +907,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Fintech/Social Impact",
@@ -801,7 +916,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Food & Nutrition",
@@ -809,7 +925,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Gaming",
@@ -817,7 +934,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Healthcare & Technology",
@@ -825,7 +943,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Healthcare Finance",
@@ -833,7 +952,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Healthcare/Religious",
@@ -841,7 +961,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Industrial Development",
@@ -849,7 +970,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Industrial Infrastructure",
@@ -857,7 +979,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Infrastructure/Aviation",
@@ -865,7 +988,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Internet Services",
@@ -873,7 +997,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Legal/Maritime",
@@ -881,7 +1006,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Logistics & Infrastructure",
@@ -889,7 +1015,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Logistics/Aviation",
@@ -897,7 +1024,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Logistics/Energy",
@@ -905,7 +1033,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Manufacturing/Mining",
@@ -913,7 +1042,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Maritime Logistics",
@@ -921,7 +1051,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Maritime Shipping",
@@ -929,7 +1060,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Marketing/Advertising",
@@ -937,15 +1069,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
-    },
-    {
-      "industry": "Media",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Media & Entertainment",
@@ -953,7 +1078,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Media/Journalism",
@@ -961,7 +1087,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Mining/Metals",
@@ -969,7 +1096,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-Profit/Development",
@@ -977,7 +1105,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-Profit/Sociopolitical",
@@ -985,7 +1114,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Non-profit/NGO",
@@ -993,7 +1123,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Oil & Gas Services",
@@ -1001,7 +1132,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Oil & Gas/Industrial",
@@ -1009,7 +1141,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Personal Care",
@@ -1017,7 +1150,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Philanthropy/Education",
@@ -1025,7 +1159,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Policy Advocacy",
@@ -1033,7 +1168,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Policy Research/Consultancy",
@@ -1041,7 +1177,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Private Equity",
@@ -1049,7 +1186,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Professional Association",
@@ -1057,7 +1195,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Professional Training and Certification",
@@ -1065,7 +1204,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Publishing",
@@ -1073,7 +1213,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Retail",
@@ -1081,7 +1222,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Security/Surveillance",
@@ -1089,7 +1231,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Sports",
@@ -1097,7 +1240,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Surveying",
@@ -1105,7 +1249,8 @@
       "mentions": 1,
       "risk": {
         "High": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Technology/Data Security",
@@ -1113,7 +1258,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Technology/Digital Services",
@@ -1121,7 +1267,8 @@
       "mentions": 1,
       "risk": {
         "Medium": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Technology/Training",
@@ -1129,7 +1276,8 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     },
     {
       "industry": "Venture Capital / Education",
@@ -1137,8 +1285,17 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      }
+      },
+      "inferred": 0
     }
   ],
+  "classified": {
+    "inferred": 180,
+    "company_no_sector": 3,
+    "public": 193,
+    "civil": 145,
+    "not_entity": 358,
+    "unresolved": 80
+  },
   "generated": "2026-12-02 14:30:33"
 }
