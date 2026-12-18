@@ -8,6 +8,7 @@ import { describeHolding } from "./psc.ts";
 import { toStory } from "./stories.ts";
 import { slugify } from "./entity-key.ts";
 import { holderSlug, type Entity } from "./entities.ts";
+import type { CoMention } from "./comentions.ts";
 
 export function entitySummary(e: Entity): string {
   const isPerson = e.kind === "person";
@@ -31,7 +32,7 @@ export function mdText(value: unknown): string {
 const linkTarget = (url: string) => url.replace(/[()\s]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase().padStart(2, "0")}`);
 const link = (label: string, url: string) => `[${mdText(label)}](${linkTarget(url)})`;
 
-export function entityMarkdown(e: Entity, opts: { pageUrl: string; entityUrl: (slug: string) => string }): string {
+export function entityMarkdown(e: Entity, opts: { pageUrl: string; entityUrl: (slug: string) => string; namedWith?: CoMention[]; windowDays?: number }): string {
   const isPerson = e.kind === "person";
   const out: string[] = [`# ${mdText(e.name)}`, "", `${isPerson ? "Person or holder" : "Company or body"}${e.industry ? ` · ${mdText(e.industry)}` : ""}`, "", mdText(entitySummary(e)), ""];
 
@@ -70,6 +71,15 @@ export function entityMarkdown(e: Entity, opts: { pageUrl: string; entityUrl: (s
     out.push("");
   }
 
+  if (opts.namedWith?.length) {
+    out.push("## Often named with", "");
+    for (const c of opts.namedWith) {
+      const name = c.slug ? link(c.name, opts.entityUrl(c.slug)) : mdText(c.name);
+      out.push(`- ${name}: ${c.together} ${c.together === 1 ? "story" : "stories"}`);
+    }
+    out.push("", `Stories in the last ${opts.windowDays ?? 90} days that named both. Being named together is not a reported link.`, "");
+  }
+
   if (e.moves.length) {
     out.push("## Appointments and departures", "");
     for (const m of e.moves) {
@@ -90,7 +100,7 @@ export function entityMarkdown(e: Entity, opts: { pageUrl: string; entityUrl: (s
     out.push("");
   }
 
-  if (!e.holdings.length && !stories.length) out.push(`AURA has no recent reporting on ${mdText(e.name)} yet.`, "");
+  if (!e.holdings.length && !stories.length && !opts.namedWith?.length) out.push(`AURA has no recent reporting on ${mdText(e.name)} yet.`, "");
 
   out.push("---", "", `Source page: ${opts.pageUrl}`, "From AURA's machine reading of Nigerian news. Unverified; not the statutory CAC register.", "");
   return out.join("\n");
