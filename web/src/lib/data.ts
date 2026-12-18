@@ -14,6 +14,7 @@ import type { ProcurementRow } from "./procurement.ts";
 import { publicRecords, type PscRecord } from "./psc.ts";
 import { readCorrections } from "./corrections.ts";
 import type { Cooccurrence } from "./comentions.ts";
+import type { AgencyRow } from "./agencies.ts";
 import { hiddenNames, namesHidden, scrubDigest, withoutHidden, withoutHiddenLines } from "./suppressed.ts";
 import type { MoversPayload } from "./movers.ts";
 import { isFindingFile, publishableFindings, type Finding } from "./findings.ts";
@@ -73,6 +74,8 @@ export const articles = () => withoutHidden(readJson<Article[]>("latest.json", [
 export const psc = () => publicRecords(withoutHidden(readJson<PscRecord[]>("significant_control.json", []), hidden()));
 export const companies = () => withoutHidden(readJson<CompanyRow[]>("companies.json", []), hidden());
 export const people = () => withoutHidden(readJson<PersonMove[]>("people.json", []), hidden());
+/** agencies.json: public bodies and what the news reported them doing. */
+export const agencies = () => withoutHidden(readJson<AgencyRow[]>("agencies.json", []), hidden());
 export const procurement = () => withoutHidden(readJson<ProcurementRow[]>("procurement.json", []), hidden());
 /** The owner's corrections log. An entry naming an unpublished entity is left out too. */
 export const corrections = () => withoutHidden(readCorrections(readJson<unknown>("corrections.json", [])), hidden());

@@ -1,0 +1,153 @@
+---
+/**
+ * Which public bodies the news reported acting lately, busiest first, with
+ * what they were reported doing and their latest story. No script.
+ */
+import { ACTIONS, type PublicBodies } from "../lib/agencies.ts";
+
+interface Props {
+  data: PublicBodies;
+  /** The story's own URL when AURA still has it, else "". */
+  link: (headline: string) => string;
+}
+const { data, link } = Astro.props;
+const day = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+const fmt = new Intl.NumberFormat("en-GB");
+const most = Math.max(...data.bodies.map((b) => b.total), 1);
+---
+<section class="bodies" aria-labelledby="bodies-title">
+  <header class="head">
+    <h2 class="h3" id="bodies-title">Public bodies at work</h2>
+    <p class="sub">
+      The regulators, ministries and governments named most often in AURA's stories from {day(data.from)} to
+      {" "}{day(data.to)}, out of {fmt.format(data.count)} public bodies named. Each count is stories, not cases, and the tags are how the language model read each story.
+    </p>
+  </header>
+  <ol class="rows">
+    {data.bodies.map((b) => {
+      const url = link(b.latest.headline);
+      const did = ACTIONS.filter((a) => a !== "Other" && b.actions[a] > 0);
+      return (
+        <li>
+          <div class="line">
+            <p class="name">{b.name}</p>
+            <p class="total">{b.total} {b.total === 1 ? "story" : "stories"}</p>
+          </div>
+          <span class="bar" aria-hidden="true"><span style={`inline-size:${Math.round((b.total / most) * 100)}%`}></span></span>
+          {did.length > 0 && (
+            <ul class="did" aria-label="Reported as">
+              {did.map((a) => <li class:list={["chip-mini", a.toLowerCase()]}>{a}{b.actions[a] > 1 && ` ×${b.actions[a]}`}</li>)}
+            </ul>
+          )}
+          {b.latest.headline && (
+            <p class="latest">
+              <span class="when">{day(b.latest.date)}</span>{" "}
+              {url ? <a class="link" href={url} rel="noopener">{b.latest.headline}</a> : b.latest.headline}
+            </p>
+          )}
+        </li>
+      );
+    })}
+  </ol>
+</section>
+
+<style>
+  .bodies {
+    display: grid;
+    gap: 18px;
+    padding: clamp(18px, 3vw, 28px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-l);
+    background: color-mix(in srgb, var(--surface) 60%, transparent);
+  }
+  .head {
+    display: grid;
+    gap: 6px;
+  }
+  .head h2 {
+    margin: 0;
+  }
+  .sub {
+    margin: 0;
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    column-gap: 40px;
+  }
+  .rows > li {
+    display: grid;
+    gap: 8px;
+    align-content: start;
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .name {
+    margin: 0;
+    min-width: 0;
+    color: var(--text);
+    font-weight: 540;
+  }
+  .total {
+    margin: 0;
+    flex: none;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar {
+    display: block;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--line);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--gold);
+  }
+  .did {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .chip-mini {
+    padding: 2px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--text-soft);
+    font-size: 0.75rem;
+  }
+  .chip-mini.investigation,
+  .chip-mini.audit {
+    border-color: color-mix(in srgb, var(--crimson) 55%, var(--line-strong));
+  }
+  .latest {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+  .when {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+</style>

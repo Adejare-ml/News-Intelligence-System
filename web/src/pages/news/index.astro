@@ -13,6 +13,8 @@ import { toContract } from "../../lib/procurement.ts";
 import { buildEntities } from "../../lib/entities.ts";
 import { entityLinks } from "../../lib/changes.ts";
 import SectorRisk from "../../components/SectorRisk.astro";
+import PublicBodies from "../../components/PublicBodies.astro";
+import { publicBodies } from "../../lib/agencies.ts";
 import { sectors as sectorRollup, type SectorsPayload } from "../../lib/sectors.ts";
 import { MAX_AGE_DAYS } from "../../lib/movers.ts";
 import { ageInDays } from "../../lib/freshness.ts";
@@ -64,6 +66,11 @@ const sectorPayload = data.readJson<SectorsPayload>("sectors.json", {});
 const sectorData = !sectorPayload.generated || ageInDays(sectorPayload.generated, newest) <= MAX_AGE_DAYS
   ? sectorRollup(sectorPayload)
   : null;
+// Same freshness rule again, judged on the newest agency row.
+const bodies = publicBodies(data.agencies());
+const bodiesData = bodies && ageInDays(bodies.to, newest) <= MAX_AGE_DAYS ? bodies : null;
+const urlByTitle = new Map(data.articles().map((a) => [String(a.Title ?? "").replace(/\s+-\s+[^-]+$/, "").trim(), String(a.URL ?? "")]));
+const bodyLink = (headline: string) => urlByTitle.get(headline) ?? "";
 const categories = [...new Set(unique.map((s) => s.category))].sort();
 const sources = [...new Set(unique.map((s) => s.publisher))].sort();
 const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
@@ -89,6 +96,12 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
   {sectorData && (
     <section class="wrap movers-wrap" data-reveal>
       <SectorRisk data={sectorData} />
+    </section>
+  )}
+
+  {bodiesData && (
+    <section class="wrap movers-wrap" data-reveal>
+      <PublicBodies data={bodiesData} link={bodyLink} />
     </section>
   )}
 
