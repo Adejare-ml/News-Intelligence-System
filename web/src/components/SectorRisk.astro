@@ -19,6 +19,7 @@ const describe = (s: Sector) =>
   `${s.name}: ${s.companies} companies. ` +
   LEVELS.filter((l) => s.risk[l] > 0).map((l) => `${s.risk[l]} ${l.toLowerCase()}`).join(", ") + ".";
 const fmt = new Intl.NumberFormat("en-GB");
+const notBusinesses = data.notBusinesses.public + data.notBusinesses.civil + data.notBusinesses.notEntity;
 ---
 <section class="sectors" aria-labelledby="sectors-title">
   <header class="head">
@@ -26,23 +27,34 @@ const fmt = new Intl.NumberFormat("en-GB");
     <p class="sub">
       The sectors with the most companies in AURA's records{asOf && <>, as of {asOf}</>}. Each bar splits a
       sector's companies by the highest risk level any article about them has carried. Parties, unions and
-      charities are left out{data.unclassified > 0 && <>, as are {fmt.format(data.unclassified)} companies not yet given a sector</>}.
+      charities are left out{data.unclassified > 0 && <>, as are {fmt.format(data.unclassified)} names AURA cannot yet place in a sector</>}.
     </p>
+    {data.inferred > 0 && (
+      <p class="sub">
+        {fmt.format(data.inferred)} {data.inferred === 1 ? "company is" : "companies are"} placed in a sector from
+        {data.inferred === 1 ? " its" : " their"} name alone, because the article that first named
+        {data.inferred === 1 ? " it" : " them"} did not say{notBusinesses > 0 && <>. Another {fmt.format(notBusinesses)} names
+        filed as companies turned out to be public bodies ({fmt.format(data.notBusinesses.public)}), parties, unions and
+        schools ({fmt.format(data.notBusinesses.civil)}), or not organisations at all ({fmt.format(data.notBusinesses.notEntity)}),
+        and are not counted</>}.
+      </p>
+    )}
   </header>
   <ol class="rows">
     {data.sectors.map((s) => (
       <li>
         <p class="name">{s.name}</p>
-        <p class="figures num">
-          {flagged(s) > 0
-            ? `${flagged(s)} of ${s.companies} high or critical (${pct(s.highShare)}%)`
-            : `${s.companies} companies, none high or critical`}
-        </p>
         <span class="bar" role="img" aria-label={describe(s)}>
           {LEVELS.map((l) => s.risk[l] > 0 && (
             <span class:list={["seg", l.toLowerCase()]} style={`flex-grow:${s.risk[l] / total(s)}`}></span>
           ))}
         </span>
+        <p class="figures num">
+          {flagged(s) > 0
+            ? `${flagged(s)} of ${s.companies} high or critical (${pct(s.highShare)}%)`
+            : `${s.companies} companies, none high or critical`}
+          {s.inferred > 0 && <span>, {s.inferred} placed by name</span>}
+        </p>
       </li>
     ))}
   </ol>
@@ -83,9 +95,7 @@ const fmt = new Intl.NumberFormat("en-GB");
   }
   .rows li {
     display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: baseline;
-    gap: 8px 12px;
+    gap: 8px;
     padding-block: 12px;
     border-top: 1px solid var(--line);
   }
@@ -101,10 +111,8 @@ const fmt = new Intl.NumberFormat("en-GB");
     font-size: 0.8rem;
     font-family: var(--font-ui);
     font-variant-numeric: tabular-nums;
-    text-align: right;
   }
   .bar {
-    grid-column: 1 / -1;
     display: flex;
     gap: 2px;
     height: 8px;

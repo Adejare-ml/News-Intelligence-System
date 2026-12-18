@@ -36,6 +36,7 @@ describe("sectors", () => {
       { industry: "Political Party", companies: 9, mentions: 30, risk: { High: 9 } },
       { industry: "Cement", companies: 2, mentions: 5, risk: { Low: 2 } },
     ],
+    classified: { inferred: 4, public: 10, civil: 3, not_entity: 7, unresolved: 959 },
   };
 
   test("merges, filters small and non-business sectors, orders by companies", () => {
@@ -48,6 +49,15 @@ describe("sectors", () => {
     assert.equal(Math.round(fin.highShare * 100), 43);
     assert.equal(s.unclassified, 959);
     assert.equal(s.asOf, "2026-12-02");
+  });
+
+  test("carries what the pipeline made of the General rows", () => {
+    const s = sectors({ ...payload, sectors: [...payload.sectors!, { industry: "Banking", companies: 2, mentions: 2, risk: { Low: 2 }, inferred: 2 }] })!;
+    assert.equal(s.inferred, 4);
+    assert.deepEqual(s.notBusinesses, { public: 10, civil: 3, notEntity: 7 });
+    assert.equal(s.sectors.find((x) => x.name.startsWith("Banking"))!.inferred, 2);
+    // An export from before the classifier reads as all zeros.
+    assert.deepEqual(sectors({ sectors: payload.sectors })!.notBusinesses, { public: 0, civil: 0, notEntity: 0 });
   });
 
   test("an unnamed level counts as Low", () => {

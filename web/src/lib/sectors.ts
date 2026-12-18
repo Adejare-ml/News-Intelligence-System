@@ -20,10 +20,27 @@ export interface SectorRow {
   companies?: number;
   mentions?: number;
   risk?: Record<string, number>;
+  /** How many of `companies` were "General" rows placed here from their name. */
+  inferred?: number;
+}
+
+/**
+ * What the pipeline made of the rows the extractor left as "General"
+ * (backend/app/services/sector_classifier.py). Only the first is counted
+ * in a sector; the rest are not businesses and leave the rollup.
+ */
+export interface Classified {
+  inferred?: number;
+  company_no_sector?: number;
+  public?: number;
+  civil?: number;
+  not_entity?: number;
+  unresolved?: number;
 }
 
 export interface SectorsPayload {
   sectors?: SectorRow[];
+  classified?: Classified;
   generated?: string;
 }
 
@@ -34,12 +51,18 @@ export interface Sector {
   risk: Record<Level, number>;
   /** Share of companies at High or Critical, 0 to 1. */
   highShare: number;
+  /** Companies placed here from their name rather than by the extractor. */
+  inferred: number;
 }
 
 export interface Sectors {
   sectors: Sector[];
   /** Companies the pipeline has not yet given an industry. */
   unclassified: number;
+  /** Rows filed as companies that turned out not to be businesses. */
+  notBusinesses: { public: number; civil: number; notEntity: number };
+  /** "General" rows given a sector from their name. */
+  inferred: number;
   asOf: string;
 }
 
@@ -92,9 +115,10 @@ export function sectors(payload: SectorsPayload | null | undefined, minCompanies
     const name = sectorOf(raw);
     if (!name) continue;
     const s = merged.get(name) ?? {
-      name, companies: 0, mentions: 0, risk: { Critical: 0, High: 0, Medium: 0, Low: 0 }, highShare: 0,
+      name, companies: 0, mentions: 0, risk: { Critical: 0, High: 0, Medium: 0, Low: 0 }, highShare: 0, inferred: 0,
     };
     s.companies += count(row?.companies);
+    s.inferred += count(row?.inferred);
     s.mentions += count(row?.mentions);
     // A level the export does not name (e.g. "Unknown") reads as Low: no
     // article about the company was scored above it.
@@ -114,5 +138,12 @@ export function sectors(payload: SectorsPayload | null | undefined, minCompanies
     .slice(0, limit);
   if (!list.length) return null;
   const asOf = typeof payload?.generated === "string" ? payload.generated.slice(0, 10) : "";
-  return { sectors: list, unclassified, asOf };
+  const c = payload?.classified ?? {};
+  return {
+    sectors: list,
+    unclassified,
+    notBusinesses: { public: count(c.public), civil: count(c.civil), notEntity: count(c.not_entity) },
+    inferred: count(c.inferred),
+    asOf,
+  };
 }
