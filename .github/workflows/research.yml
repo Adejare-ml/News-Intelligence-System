@@ -22,9 +22,9 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version-file: ".python-version"
       - name: Install the Anthropic SDK
-        run: pip install "anthropic==2.3.0" "pydantic-settings==2.16.2"
+        run: pip install "anthropic==2.14.0" "pydantic-settings==2.16.3"
       - name: Ask the research agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

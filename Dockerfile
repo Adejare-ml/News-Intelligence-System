@@ -1,6 +1,7 @@
-# 3.11, matching the CI workflows and the README badge — the image ran a
-# version the tests never exercised.
-FROM python:3.11-slim
+# Matches .python-version, the one place the Python version is set: every
+# workflow reads that file, and tests/test_python_version.py keeps this line
+# in step, so the image never runs a version the tests did not exercise.
+FROM python:3.12-slim
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
