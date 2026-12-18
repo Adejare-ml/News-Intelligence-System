@@ -20,6 +20,8 @@ export interface Article {
   "Key Facts"?: string;
   /** Why the story matters, from the article only. */
   "Why It Matters"?: string;
+  /** What the extraction read: "article" (the full text) or "headline" (headline and snippet). */
+  Basis?: string;
 }
 
 export interface Story {
@@ -30,6 +32,10 @@ export interface Story {
   summary: string;
   /** The article's own "why it matters" line, clipped for a card; "" when it has none. */
   whyItMatters: string;
+  /** The extraction's key facts, one sentence each; [] when it has none. */
+  keyFacts: string[];
+  /** What the facts were read from: the full article, or the headline and snippet. */
+  basis: "article" | "headline" | "";
   category: string;
   eventType: string;
   risk: number;
@@ -156,6 +162,27 @@ export function clip(text: string, max: number): string {
   return `${(space > 0 ? cut.slice(0, space) : cut).replace(/[\s,;:.\-–—]+$/, "")}…`;
 }
 
+export const MAX_KEY_FACTS = 5;
+
+/** "A. | B. | B." -> ["A.", "B."]: trimmed, deduped, at most MAX_KEY_FACTS. */
+export function keyFactsOf(value: unknown): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const raw of String(value ?? "").split("|")) {
+    const fact = raw.replace(/\s+/g, " ").trim();
+    const key = fact.toLowerCase();
+    if (fact.length < 8 || seen.has(key)) continue;
+    seen.add(key);
+    out.push(fact);
+  }
+  return out.slice(0, MAX_KEY_FACTS);
+}
+
+function basisOf(value: unknown): Story["basis"] {
+  const b = String(value ?? "").trim().toLowerCase();
+  return b === "article" ? "article" : b === "headline" ? "headline" : "";
+}
+
 export function toStory(a: Article): Story {
   const { title, publisher } = cleanTitle(String(a.Title || ""), String(a.Source || ""));
   const risk = num(a["Risk Score"]);
@@ -168,6 +195,8 @@ export function toStory(a: Article): Story {
     url: String(a.URL || ""),
     summary: String(a.Summary || "").trim(),
     whyItMatters: clip(String(a["Why It Matters"] || "").trim(), 160),
+    keyFacts: keyFactsOf(a["Key Facts"]),
+    basis: basisOf(a.Basis),
     category,
     eventType: String(a["Event Type"] || "Other"),
     risk,
