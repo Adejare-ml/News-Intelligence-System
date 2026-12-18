@@ -1,6 +1,6 @@
 # 📰 AURA — News Intelligence System
 
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Scheduler-2088FF?style=flat-square&logo=githubactions&logoColor=white)](.github/workflows/news_scheduler.yml)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-Live_site-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://auranews.pages.dev/)
 [![Astro](https://img.shields.io/badge/Astro-Site-BC52EE?style=flat-square&logo=astro&logoColor=white)](web/)
@@ -184,7 +184,7 @@ keeps them blocking, so the badge state is the authoritative number.
 | Layer | Technology |
 |:---|:---|
 | **Orchestration** | GitHub Actions (cron + `workflow_dispatch`) |
-| **Pipeline** | Python 3.11, feedparser, requests |
+| **Pipeline** | Python 3.12, feedparser, requests |
 | **Storage** | Google Sheets via gspread (local Excel fallback) |
 | **NLP** | spaCy, sentence-transformers |
 | **AI** | Gemini, NVIDIA NIM, Ollama, OpenAI |

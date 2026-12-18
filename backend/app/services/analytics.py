@@ -253,6 +253,46 @@ def sector_rollup(company_rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return out
 
 
+def sector_summary(company_rows: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """sector_rollup, with the "General" rows sorted out first.
+
+    Most Companies rows predate the extractor returning an industry, so they
+    read "General". sector_classifier reads each such name: a business gets
+    an inferred sector (counted in that sector's ``inferred``), and public
+    bodies, parties, unions, schools and text that is not an organisation at
+    all leave the rollup, counted under ``classified`` instead. A row with an
+    extracted industry is never reclassified. Names nothing can place stay
+    "General".
+    """
+    from backend.app.services.sector_classifier import classify, COMPANY
+
+    kept: List[Dict[str, Any]] = []
+    inferred: Dict[str, int] = {}
+    counts = {"inferred": 0, "company_no_sector": 0, "public": 0, "civil": 0,
+              "not_entity": 0, "unresolved": 0}
+    for row in company_rows or []:
+        industry = str(row.get("Industry", "")).strip()
+        if industry and industry != "General":
+            kept.append(row)
+            continue
+        kind, sector = classify(row.get("Company", ""))
+        if kind == COMPANY and sector:
+            counts["inferred"] += 1
+            inferred[sector] = inferred.get(sector, 0) + 1
+            kept.append({**row, "Industry": sector})
+        elif kind == COMPANY:
+            counts["company_no_sector"] += 1
+            kept.append(row)
+        else:
+            counts[kind] += 1
+            if kind == "unresolved":
+                kept.append(row)
+    sectors = sector_rollup(kept)
+    for s in sectors:
+        s["inferred"] = inferred.get(s["industry"], 0)
+    return {"sectors": sectors, "classified": counts}
+
+
 _DIRECT_HOLDING_RE = re.compile(r"^\s*direct\s+holding\s*$", re.IGNORECASE)
 
 

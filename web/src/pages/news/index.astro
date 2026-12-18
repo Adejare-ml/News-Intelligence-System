@@ -6,6 +6,16 @@ import * as data from "../../lib/data.ts";
 import { toStory, relativeTime, type Story } from "../../lib/stories.ts";
 import { imageSrc, href } from "../../lib/url.ts";
 import { logoFor } from "../../lib/logos.ts";
+import RiskMovers from "../../components/RiskMovers.astro";
+import { riskMovers } from "../../lib/movers.ts";
+import { groupHoldings } from "../../lib/psc.ts";
+import { toContract } from "../../lib/procurement.ts";
+import { buildEntities } from "../../lib/entities.ts";
+import { entityLinks } from "../../lib/changes.ts";
+import SectorRisk from "../../components/SectorRisk.astro";
+import { sectors as sectorRollup, type SectorsPayload } from "../../lib/sectors.ts";
+import { MAX_AGE_DAYS } from "../../lib/movers.ts";
+import { ageInDays } from "../../lib/freshness.ts";
 
 const stories = data.articles().map(toStory).filter((s) => s.title);
 const seen = new Set<string>();
@@ -33,6 +43,27 @@ for (const s of unique) {
   if (!days.has(k)) days.set(k, []);
   days.get(k)!.push(s);
 }
+// Judged against the newest story, not the build clock: an export that
+// lags the rest of the run's data by more than a week and a half is left out.
+const movers = riskMovers(data.movers(), newest);
+const links = movers
+  ? entityLinks(buildEntities({
+      holdings: groupHoldings(data.psc()),
+      companies: data.companies(),
+      people: data.people(),
+      articles: data.articles(),
+      contracts: data.procurement().map(toContract),
+    }))
+  : null;
+const moverLink = (name: string) => {
+  const slug = links?.company(name) ?? "";
+  return slug ? href(`entity/${slug}/`) : "";
+};
+// Same freshness rule as the movers.
+const sectorPayload = data.readJson<SectorsPayload>("sectors.json", {});
+const sectorData = !sectorPayload.generated || ageInDays(sectorPayload.generated, newest) <= MAX_AGE_DAYS
+  ? sectorRollup(sectorPayload)
+  : null;
 const categories = [...new Set(unique.map((s) => s.category))].sort();
 const sources = [...new Set(unique.map((s) => s.publisher))].sort();
 const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
@@ -48,6 +79,18 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
     <p class="meta"><a class="link" href={href("downloads/news.csv")} download>Download these stories as CSV</a></p>
     <CategoryTabs current="business" />
   </section>
+
+  {movers && (
+    <section class="wrap movers-wrap" data-reveal>
+      <RiskMovers movers={movers} link={moverLink} />
+    </section>
+  )}
+
+  {sectorData && (
+    <section class="wrap movers-wrap" data-reveal>
+      <SectorRisk data={sectorData} />
+    </section>
+  )}
 
   <section class="wrap">
     <div class="controls" data-reveal>
@@ -139,6 +182,9 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
 </script>
 
 <style>
+  .movers-wrap {
+    padding-block: 8px 28px;
+  }
   .intro {
     padding-block: clamp(40px, 7vw, 88px) 28px;
     display: grid;

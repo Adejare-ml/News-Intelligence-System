@@ -14,6 +14,7 @@ import type { ProcurementRow } from "./procurement.ts";
 import { publicRecords, type PscRecord } from "./psc.ts";
 import { readCorrections } from "./corrections.ts";
 import { hiddenNames, namesHidden, scrubDigest, withoutHidden, withoutHiddenLines } from "./suppressed.ts";
+import type { MoversPayload } from "./movers.ts";
 import { isFindingFile, publishableFindings, type Finding } from "./findings.ts";
 
 const DATA_DIR = process.env.AURA_DATA_DIR
@@ -134,6 +135,12 @@ export interface HistoryPayload {
   days?: { date: string; runs: number; articles: number; high_risk: number }[];
 }
 export const history = () => readJson<HistoryPayload>("history.json", {});
+
+/** risk_movers.json, without the rows that name an unpublished entity. */
+export const movers = (): MoversPayload => {
+  const payload = readJson<MoversPayload>("risk_movers.json", {});
+  return Array.isArray(payload.movers) ? { ...payload, movers: withoutHidden(payload.movers, hidden()) } : payload;
+};
 
 export interface WeatherPayload {
   cities?: { name: string; temp_c: number; description: string }[];

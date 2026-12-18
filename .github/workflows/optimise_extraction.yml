@@ -53,7 +53,7 @@ jobs:
         if: steps.gold.outputs.present == 'true'
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version-file: ".python-version"
           cache: "pip"
 
       # Gated too: without a gold set this job does nothing, and installing

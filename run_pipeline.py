@@ -1429,7 +1429,7 @@ def export_static_json_database():
         logger.warning(f"Weekly wrap skipped: {exc}")
 
     with open(os.path.join(DATA_DIR, "sectors.json"), "w", encoding="utf-8") as f:
-        json.dump({"sectors": analytics.sector_rollup(companies), "generated": stamp},
+        json.dump({**analytics.sector_summary(companies), "generated": stamp},
                   f, default=str, indent=2)
 
     with open(os.path.join(DATA_DIR, "psc_timeline.json"), "w", encoding="utf-8") as f:
