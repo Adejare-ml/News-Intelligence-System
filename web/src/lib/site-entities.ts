@@ -22,3 +22,11 @@ export function siteEntities(): Entity[] {
   });
   return cached;
 }
+
+let names: Map<string, string> | null = null;
+
+/** Slug to display name for every entity page, for linking between them. */
+export function siteEntityNames(): ReadonlyMap<string, string> {
+  names ??= new Map(siteEntities().map((e) => [e.slug, e.name]));
+  return names;
+}

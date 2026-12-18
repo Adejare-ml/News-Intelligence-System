@@ -56,4 +56,19 @@ describe("entity Markdown export", () => {
     const md = entityMarkdown(e, { pageUrl: "p", entityUrl: (s) => s });
     assert.match(md, /\[A\]\(https:\/\/x\.test\/a%20%28b%29\)/);
   });
+
+  test("lists who it is often named with, linking only entities with a page", () => {
+    const md = entityMarkdown(company, {
+      pageUrl: "p",
+      entityUrl: (s) => `/entity/${s}/`,
+      namedWith: [
+        { slug: "serap", name: "SERAP", together: 3 },
+        { slug: null, name: "Afreximbank", together: 1 },
+      ],
+      windowDays: 90,
+    });
+    assert.match(md, /## Often named with\n\n- \[SERAP\]\(\/entity\/serap\/\): 3 stories\n- Afreximbank: 1 story/);
+    assert.match(md, /last 90 days/);
+    assert.doesNotMatch(entityMarkdown(company, { pageUrl: "p", entityUrl: (s) => s }), /Often named with/);
+  });
 });

@@ -13,6 +13,7 @@ import type { CompanyRow, PersonMove } from "./entities.ts";
 import type { ProcurementRow } from "./procurement.ts";
 import { publicRecords, type PscRecord } from "./psc.ts";
 import { readCorrections } from "./corrections.ts";
+import type { Cooccurrence } from "./comentions.ts";
 import { hiddenNames, namesHidden, scrubDigest, withoutHidden, withoutHiddenLines } from "./suppressed.ts";
 import type { MoversPayload } from "./movers.ts";
 import { isFindingFile, publishableFindings, type Finding } from "./findings.ts";
@@ -135,6 +136,18 @@ export interface HistoryPayload {
   days?: { date: string; runs: number; articles: number; high_risk: number }[];
 }
 export const history = () => readJson<HistoryPayload>("history.json", {});
+
+/**
+ * cooccurrence.json without the names the publishing gate withheld, and
+ * without every edge that touched one.
+ */
+export const cooccurrence = (): Cooccurrence => {
+  const payload = readJson<Cooccurrence>("cooccurrence.json", {});
+  const nodes = withoutHidden(payload.nodes ?? [], hidden());
+  const kept = new Set(nodes.map((n) => n.key));
+  const edges = (payload.edges ?? []).filter((e) => kept.has(e.a) && kept.has(e.b));
+  return { ...payload, nodes, edges };
+};
 
 /** risk_movers.json, without the rows that name an unpublished entity. */
 export const movers = (): MoversPayload => {

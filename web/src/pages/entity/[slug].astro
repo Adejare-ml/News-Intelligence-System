@@ -14,7 +14,8 @@ import { href } from "../../lib/url.ts";
 import { slugify } from "../../lib/entity-key.ts";
 import { toStory, parseTime } from "../../lib/stories.ts";
 import { holderSlug, isKnownCompany, type Entity } from "../../lib/entities.ts";
-import { siteEntities } from "../../lib/site-entities.ts";
+import { siteEntities, siteEntityNames } from "../../lib/site-entities.ts";
+import { namedWith } from "../../lib/comentions.ts";
 import { entitySummary, formatDay as fmt } from "../../lib/entity-export.ts";
 import { logoFor } from "../../lib/logos.ts";
 import { entityMeta, organizationLd } from "../../lib/seo.ts";
@@ -30,6 +31,8 @@ const stories = e.articles.map(toStory);
 const latestArticle = stories.map((s) => s.published).filter((d): d is Date => d !== null).sort((a, b) => b.getTime() - a.getTime())[0];
 const now = latestArticle ?? parseTime(e.lastSeen) ?? new Date();
 const summary = entitySummary(e);
+const cooccurrence = data.cooccurrence();
+const namedAlongside = namedWith(cooccurrence, e.slug, siteEntityNames());
 const coverage = weeklyMentions(data.readJson<EntityTimeline>("entity_timeline.json", {}), e.slug);
 // Companies and bodies show their own logo when the deploy fetched one.
 const entityLogo = logoFor([e.name]);
@@ -112,6 +115,20 @@ const structuredData = !isCompany ? undefined : organizationLd({
     </section>
   )}
 
+  {namedAlongside.length > 0 && (
+    <section class="wrap block" aria-labelledby="with">
+      <h2 class="h2" id="with" data-split>Often named with</h2>
+      <p class="meta">Stories in the last {cooccurrence.window_days ?? 90} days that named both. Being named together is not a reported link.</p>
+      <ul class="with">
+        {namedAlongside.map((c) => (
+          <li>{c.slug
+            ? <a class="with-item with-link" href={href(`entity/${c.slug}/`)}><span class="with-name">{c.name}</span> <span class="with-n" title={`Named together in ${c.together} stories`}>{c.together}</span></a>
+            : <span class="with-item"><span class="with-name">{c.name}</span> <span class="with-n" title={`Named together in ${c.together} stories`}>{c.together}</span></span>}</li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   {e.moves.length > 0 && (
     <section class="wrap block" aria-labelledby="moves">
       <h2 class="h2" id="moves" data-split>Appointments and departures</h2>
@@ -144,7 +161,7 @@ const structuredData = !isCompany ? undefined : organizationLd({
     </section>
   )}
 
-  {e.holdings.length === 0 && stories.length === 0 && (
+  {e.holdings.length === 0 && stories.length === 0 && namedAlongside.length === 0 && (
     <section class="wrap block"><p class="lede">AURA has no recent reporting on {e.name} yet.</p></section>
   )}
 
@@ -167,6 +184,41 @@ const structuredData = !isCompany ? undefined : organizationLd({
 </Base>
 
 <style>
+  .with {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .with-item {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 7px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--text-soft);
+    text-decoration: none;
+  }
+  .with-link {
+    border-color: var(--line-strong);
+    color: var(--text);
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+  .with-link:hover {
+    border-color: var(--gold);
+  }
+  .with-link:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  .with-n {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
   .follow {
     display: flex;
     flex-wrap: wrap;

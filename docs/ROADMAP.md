@@ -14,7 +14,8 @@ completed implementation plan `TIER1_REDESIGN_PLAN.md`.)
   export) should be folded into `#register` first.
 - **Graph**: clustering, WebGL rendering, multi-hop pathfinding beyond
   BFS — all explicitly out of Slice G's scope. The round-5
-  `cooccurrence.json` export is not yet rendered as a graph overlay.
+  `cooccurrence.json` export feeds the entity pages' "Often named with"
+  list but is not yet rendered as a graph overlay.
 - **Dossiers**: org-chart view; Drawer and ConfidenceBadge components
   from the original plan. (Activity timeline, Markdown export and the
   compare view shipped in round 5.)
