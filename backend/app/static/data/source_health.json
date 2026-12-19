@@ -1,45 +1,56 @@
 {
-  "generated": "2026-12-04 09:22:03",
+  "generated": "2026-12-19 02:01:47",
   "sources": {
     "Google News RSS": {
-      "last_count": 911,
+      "last_count": 906,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
     "NewsAPI": {
-      "last_count": 85,
+      "last_count": 93,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
     "Guardian": {
       "last_count": 0,
-      "empty_runs": 87,
-      "last_ok": ""
+      "empty_runs": 88,
+      "last_ok": "",
+      "last_error": "HTTP 401"
     },
     "Newsdata.io": {
       "last_count": 10,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
     "Outlet: BusinessDay": {
       "last_count": 5,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
     "Outlet: Premium Times": {
       "last_count": 15,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
     "Outlet: Nairametrics": {
       "last_count": 20,
       "empty_runs": 0,
-      "last_ok": "2026-12-04 09:22:03"
+      "last_ok": "2026-12-19 02:01:47"
     },
-    "Outlet: TheCable": {
-      "last_count": 0,
-      "empty_runs": 86,
-      "last_ok": ""
+    "Outlet: Vanguard": {
+      "last_count": 20,
+      "empty_runs": 0,
+      "last_ok": "2026-12-19 02:01:47"
+    },
+    "Outlet: Punch": {
+      "last_count": 30,
+      "empty_runs": 0,
+      "last_ok": "2026-12-19 02:01:47"
+    },
+    "Outlet: ThisDay": {
+      "last_count": 25,
+      "empty_runs": 0,
+      "last_ok": "2026-12-19 02:01:47"
     }
   }
 }
