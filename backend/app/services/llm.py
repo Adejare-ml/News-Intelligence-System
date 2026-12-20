@@ -13,13 +13,14 @@ logger = logging.getLogger(__name__)
 # Valid NVIDIA NIM model IDs (vendor/model format). Overridable via
 # NVIDIA_MODEL / NVIDIA_MODEL_FALLBACK; blank env values resolve to these.
 # NIM retires hosted models without notice (llama-3.1 and llama-3.3 both
-# went 410 Gone on 2026-08-26 and killed this rung twice); these defaults
-# follow community /v1/models snapshots from 2026-10, which also report
-# the whole llama-3.x/llama-4-maverick/deepseek-v4 lines retired. The
-# authoritative check is GET /v1/models with the account's own key -- when
-# a default dies again, set the NVIDIA_MODEL repository variable to any
-# model from that list rather than editing this file.
-DEFAULT_NVIDIA_MODEL = "openai/gpt-oss-20b"
+# went 410 Gone on 2026-08-26, and openai/gpt-oss-20b by 2026-12-19, each
+# killing this rung). A retired model answers 410, which _is_model_unavailable
+# treats like a 404, so the fallback is tried before the rung gives up. Both
+# defaults are in the public GET /v1/models list of 2026-12-20. The
+# authoritative check is that list with the account's own key -- when a
+# default dies again, set the NVIDIA_MODEL repository variable to any model
+# from it rather than editing this file.
+DEFAULT_NVIDIA_MODEL = "qwen/qwen4-35b-a3b"
 DEFAULT_NVIDIA_MODEL_FALLBACK = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 
 # Rolling alias that tracks Google's current flash model. Pinned model names
@@ -558,6 +559,7 @@ class LLMService:
     def _is_model_unavailable(err: Exception) -> bool:
         """True when an API error means "this model name doesn't exist here".
 
+        404 is an unknown name; 410 Gone is a model the host has retired.
         That is the only failure a different model name can fix. Auth (401),
         quota (429) and network errors fail identically on the fallback
         model, and retrying them doubled the pressure on a rate-limited
@@ -565,7 +567,7 @@ class LLMService:
         one.
         """
         status = getattr(err, "status_code", None)
-        if status == 404:
+        if status in (404, 410):
             return True
         text = str(err).lower()
         return "not found" in text or "no such model" in text or "does not exist" in text
