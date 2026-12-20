@@ -47,6 +47,38 @@ def check_guardian() -> tuple:
     return True, False, f"rejected (HTTP {response.status_code})"
 
 
+def describe_anthropic_key(raw: str) -> str:
+    """What kind of value the Claude secret holds, never the value itself.
+
+    A 401 on a key that works elsewhere usually means GitHub holds something
+    else: a Claude subscription token, an admin key, quotes, or a "NAME="
+    prefix. The fingerprint is the first 8 hex digits of the key's SHA-256,
+    so it can be compared with a known-good copy without showing either.
+    """
+    import hashlib
+
+    key = (raw or "").strip()
+    if not key:
+        return "not set"
+    if key.startswith("sk-ant-api"):
+        kind = "Console API key (the right kind)"
+    elif key.startswith("sk-ant-oat"):
+        kind = "Claude subscription login token, not an API key: the API rejects it"
+    elif key.startswith("sk-ant-admin"):
+        kind = "Admin key: it manages the account and cannot call models"
+    elif key[:1] in "\"'":
+        kind = "starts with a quote mark: paste the key without quotes"
+    elif "=" in key[:40]:
+        kind = "starts with NAME=: paste only the part after ="
+    else:
+        kind = "does not look like an Anthropic key (should start sk-ant-api)"
+    notes = []
+    if any(c.isspace() for c in key):
+        notes.append("has a space or line break inside")
+    fingerprint = hashlib.sha256(key.encode()).hexdigest()[:8]
+    return f"{kind}; {len(key)} characters; fingerprint {fingerprint}" + (f"; {', '.join(notes)}" if notes else "")
+
+
 def main() -> int:
     # Quiet: the SDKs log request URLs at INFO, and a Guardian URL carries its key.
     logging.basicConfig(level=logging.WARNING)
@@ -67,6 +99,9 @@ def main() -> int:
     for name, state, why, model in rows:
         print(f"{name:<{width}}  {state:<3} {why}" + (f"  [model {model}]" if model else ""))
     print()
+    shape = describe_anthropic_key(settings.ANTHROPIC_API_KEY or "")
+    print(f"Claude secret holds: {shape}")
+    print()
     for task, label in llm_router.TASK_NAMES.items():
         chain = ", ".join(llm_router.NAMES[p] for p in status["tasks"][task]) or "none"
         print(f"{label}: {chain}")
@@ -77,7 +112,7 @@ def main() -> int:
             f.write("### API key check\n\n| Key | OK | Detail | Model |\n|---|---|---|---|\n")
             for name, state, why, model in rows:
                 f.write(f"| {name} | {state} | {why} | {model} |\n")
-            f.write("\n")
+            f.write(f"\nClaude secret holds: {shape}\n\n")
     return 1 if rejected else 0
 
 
