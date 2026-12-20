@@ -166,6 +166,7 @@ jobs:
           # "since last email" marker moves only after a send succeeds
           # (deploy-production below).
           EMAIL_EDITION: ${{ (github.event.schedule == '11 7 * * *' || inputs.email_edition) && '1' || '' }}
+          FAILURE_REASON_FILE: ${{ runner.temp }}/failure-reason.txt
         run: |
           python run_pipeline.py
 
@@ -220,6 +221,7 @@ jobs:
       # one outcome that can leave partial state, so it is the one that most
       # needs to be seen.
       - name: Raise an issue when the run does not complete
+        id: alert
         if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -263,14 +265,39 @@ jobs:
 
           $ADVICE"
 
+          # Email at most once a UTC day: on a new alert issue, or when the
+          # open one has had no comment yet today.
+          EMAIL=1
           if [ -n "$EXISTING" ]; then
+            LAST=$(gh issue view "$EXISTING" --json comments --jq '.comments[-1].createdAt // ""')
+            [ "${LAST:0:10}" = "$(date -u +%F)" ] && EMAIL=0
             gh issue comment "$EXISTING" --body "$BODY"
+            ISSUE_URL=$(gh issue view "$EXISTING" --json url --jq .url)
           else
-            gh issue create \
+            ISSUE_URL=$(gh issue create \
               --title "Pipeline alert: scheduled run did not complete" \
               --label pipeline-failure \
-              --body "$BODY"
+              --body "$BODY")
           fi
+          echo "email=$EMAIL" >> "$GITHUB_OUTPUT"
+          echo "issue_url=$ISSUE_URL" >> "$GITHUB_OUTPUT"
+
+      # GitHub does not email anyone about an issue the Actions bot opens, so
+      # the alert above went unseen for 16 days in December 2026. This sends
+      # it to MAIL_TO with the run's own reason (scripts/send_alert_email.py).
+      - name: Email the alert
+        if: (failure() || cancelled()) && steps.alert.outputs.email == '1'
+        env:
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OUTCOME: ${{ job.status }}
+          ISSUE_URL: ${{ steps.alert.outputs.issue_url }}
+          FAILURE_REASON_FILE: ${{ runner.temp }}/failure-reason.txt
+        run: python scripts/send_alert_email.py
 
   deploy-pages:
     name: Deploy to gh-pages

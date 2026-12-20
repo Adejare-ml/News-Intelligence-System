@@ -3,7 +3,11 @@ from typing import Optional
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", case_sensitive=True, extra="ignore")
+    # str_strip_whitespace: a secret pasted with a leading space or a trailing
+    # newline is the same secret. The Guardian key in Actions started with a
+    # space, and every request with it answered 401 for weeks.
+    model_config = SettingsConfigDict(env_file=".env", case_sensitive=True, extra="ignore",
+                                      str_strip_whitespace=True)
     PROJECT_NAME: str = "AI-Powered News Intelligence System"
     API_V1_STR: str = "/api/v1"
     

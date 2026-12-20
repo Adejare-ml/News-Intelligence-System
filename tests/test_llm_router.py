@@ -311,3 +311,24 @@ def test_a_run_that_cannot_extract_stops_before_the_first_article(keys, tmp_path
     assert analysed == []
     assert "No LLM provider can extract" in str(err.value) and "key rejected (401)" in str(err.value)
     assert (tmp_path / "llm_providers.json").exists()
+
+
+def test_settings_strip_whitespace_from_keys(monkeypatch):
+    # The Guardian secret was saved with a leading space and got 401 for weeks.
+    from backend.app.core.config import Settings
+    monkeypatch.setenv("GUARDIAN_API_KEY", "  abc123\n")
+    assert Settings().GUARDIAN_API_KEY == "abc123"
+
+
+def test_alert_email_skips_without_smtp(monkeypatch, capsys):
+    import importlib.util, pathlib
+    path = pathlib.Path(__file__).resolve().parents[1] / "scripts" / "send_alert_email.py"
+    spec = importlib.util.spec_from_file_location("send_alert_email", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    for name in ("SMTP_USERNAME", "SMTP_PASSWORD", "MAIL_TO"):
+        monkeypatch.delenv(name, raising=False)
+    assert mod.main() == 0
+    assert "skipping" in capsys.readouterr().out
+    subject, body = mod.compose("failure", "https://run", "", "Claude: key rejected (401)")
+    assert "failed" in subject and "key rejected" in body and "https://run" in body

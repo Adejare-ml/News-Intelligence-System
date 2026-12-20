@@ -175,6 +175,15 @@ def main():
         run_pipeline(args.seed)
     except LLMCascadeError as e:
         logger.error(f"Pipeline failed: {e}")
+        # For the failure email (scripts/send_alert_email.py). The message is
+        # the pipeline's own: provider names and status codes, never a key.
+        reason_file = os.environ.get("FAILURE_REASON_FILE")
+        if reason_file:
+            try:
+                with open(reason_file, "w", encoding="utf-8") as f:
+                    f.write(str(e))
+            except OSError:
+                pass
         sys.exit(1)
 
 def run_pipeline(seed: bool = False):
