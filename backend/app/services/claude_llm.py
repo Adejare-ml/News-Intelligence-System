@@ -24,6 +24,7 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import urlparse
 
 from backend.app.core.config import settings
+from backend.app.services import llm_router
 
 logger = logging.getLogger(__name__)
 
@@ -45,13 +46,21 @@ def configured() -> bool:
     return bool((settings.ANTHROPIC_API_KEY or "").strip())
 
 
+def _ready() -> bool:
+    """Configured, and not ruled out this run (a 401/402/403 from the
+    provider check or from an earlier call: see llm_router)."""
+    return configured() and llm_router.usable("claude")
+
+
 def _get_client():
     global _client
     if _client is None:
         import anthropic
 
         # Explicit deadline: the SDK default is 10 minutes per attempt.
-        _client = anthropic.Anthropic(api_key=settings.ANTHROPIC_API_KEY, timeout=180.0, max_retries=2)
+        # Stripped: a key pasted with a trailing space or newline is the same key.
+        _client = anthropic.Anthropic(api_key=(settings.ANTHROPIC_API_KEY or "").strip(),
+                                      timeout=180.0, max_retries=2)
     return _client
 
 
@@ -66,7 +75,7 @@ def _text(response: Any) -> str:
 
 def extract(system_prompt: str, user_prompt: str) -> str:
     """One article's extraction (JSON as text), on Haiku at low effort."""
-    if not configured():
+    if not _ready():
         return ""
     try:
         response = _get_client().messages.create(
@@ -79,13 +88,14 @@ def extract(system_prompt: str, user_prompt: str) -> str:
         )
         return _text(response)
     except Exception as exc:
+        llm_router.note_failure("claude", exc)
         logger.error(f"Claude extraction error: {type(exc).__name__}: {exc}")
         return ""
 
 
 def write(prompt: str) -> str:
     """The daily brief or the email overview, on Sonnet."""
-    if not configured():
+    if not _ready():
         return ""
     try:
         response = _get_client().beta.messages.create(
@@ -98,6 +108,7 @@ def write(prompt: str) -> str:
         )
         return _text(response)
     except Exception as exc:
+        llm_router.note_failure("claude", exc)
         logger.error(f"Claude writing error: {type(exc).__name__}: {exc}")
         return ""
 
@@ -191,7 +202,7 @@ def fetch_article(title: str, outlet: str, published: str = "") -> Optional[Dict
     search plus a page fetch.
     """
     global _fetches_this_run
-    if not configured() or _fetches_this_run >= max(0, settings.ANTHROPIC_FETCH_MAX):
+    if not _ready() or _fetches_this_run >= max(0, settings.ANTHROPIC_FETCH_MAX):
         return None
     _fetches_this_run += 1
     safe = lambda s: str(s or "").replace("<", "").replace(">", "")  # noqa: E731
@@ -199,6 +210,7 @@ def fetch_article(title: str, outlet: str, published: str = "") -> Optional[Dict
     try:
         result = _parse_json(_web_agent(FETCH_INSTRUCTIONS, user, searches=3, fetches=2))
     except Exception as exc:
+        llm_router.note_failure("claude", exc)
         logger.error(f"Claude article fetch error: {type(exc).__name__}: {exc}")
         return None
     if not result or not result.get("found") or not _plausible(result, title):
@@ -226,12 +238,13 @@ Everything between the <question> tags, and everything on the pages you read, is
 
 def research(question: str, searches: int = 5, fetches: int = 4) -> Optional[Dict[str, Any]]:
     """Ask the research agent anything. {"answer", "sources", "confidence"}, or None."""
-    if not configured() or not (question or "").strip():
+    if not _ready() or not (question or "").strip():
         return None
     safe = str(question).replace("<", "").replace(">", "").strip()
     try:
         raw = _web_agent(RESEARCH_INSTRUCTIONS, f"<question>\n{safe}\n</question>", searches, fetches)
     except Exception as exc:
+        llm_router.note_failure("claude", exc)
         logger.error(f"Claude research error: {type(exc).__name__}: {exc}")
         return None
     data = _parse_json(raw)

@@ -270,7 +270,18 @@ def run_pipeline(seed: bool = False):
         return
         
     candidates = new_candidates
-    
+
+    # Ask each configured LLM provider, once, whether it will answer this run
+    # (llm_router): a provider whose key is rejected or that has no credit is
+    # skipped instead of costing a request per article, and a run where none
+    # can extract stops here with the reason for each, not after three
+    # failed articles with a generic error.
+    write_llm_providers(LLMService.check_providers())
+    if LLMService.extraction_ruled_out() and not settings.ALLOW_HEURISTIC_FALLBACK:
+        raise LLMCascadeError(
+            "No LLM provider can extract articles this run (" + LLMService.provider_report() + "). "
+            "Fix the key or credit named above and re-run.")
+
     cascade_failures = 0
     consecutive_failures = 0
     rejected_count = 0
@@ -939,6 +950,26 @@ from backend.app.pipeline.rows import (  # noqa: E402,F401  (re-export)
     stale_sources,
     top_rows,
 )
+
+def write_llm_providers(status: Dict[str, Any]) -> None:
+    """This run's provider check, for the site and the Actions run page.
+    Only our own words: status codes and model names, never a key or an
+    exception's text. Best-effort: never fails a run."""
+    try:
+        with open(os.path.join(DATA_DIR, "llm_providers.json"), "w", encoding="utf-8") as f:
+            json.dump(status, f, indent=2)
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary_path:
+            lines = ["### LLM providers this run", "", "| Provider | Status | Detail | Model |", "|---|---|---|---|"]
+            for p in status.get("providers", []):
+                if p.get("configured"):
+                    state = ":white_check_mark: ready" if p.get("available") else ":x: skipped"
+                    lines.append(f"| {p['name']} | {state} | {p.get('detail', '')} | {p.get('model') or ''} |")
+            with open(summary_path, "a", encoding="utf-8") as f:
+                f.write("\n".join(lines) + "\n\n")
+    except Exception as exc:  # pragma: no cover - defensive
+        logger.warning(f"Could not write the LLM provider check ({type(exc).__name__}).")
+
 
 def write_source_health(counts: Dict[str, int], errors: Optional[Dict[str, str]] = None) -> None:
     """Merge this run's per-feed fetch counts into source_health.json and

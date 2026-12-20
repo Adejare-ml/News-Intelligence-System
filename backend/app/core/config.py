@@ -45,7 +45,11 @@ class Settings(BaseSettings):
     # OLLAMA_HOST intentionally has no default: the cascade only attempts Ollama
     # when the host or API key is explicitly configured (env or .env).
     OLLAMA_HOST: Optional[str] = None
-    OLLAMA_MODEL: str = "gemma4:31b-cloud"
+    # Blank resolves to llm.DEFAULT_OLLAMA_MODEL. The provider check tries it
+    # first, then OLLAMA_MODEL_CANDIDATES (comma-separated), then the
+    # smallest models Ollama Cloud lists, and uses the first that answers.
+    OLLAMA_MODEL: Optional[str] = None
+    OLLAMA_MODEL_CANDIDATES: Optional[str] = None
     OLLAMA_API_KEY: Optional[str] = None
     NVIDIA_API_KEY: Optional[str] = None
     # NVIDIA NIM model IDs must use vendor/model format; blank env values fall

@@ -54,3 +54,15 @@ def private_review_queue(tmp_path, monkeypatch):
     import run_pipeline
 
     monkeypatch.setattr(run_pipeline, "REVIEW_QUEUE_PATH", str(tmp_path / "review_queue.json"))
+
+
+@pytest.fixture(autouse=True)
+def fresh_provider_check():
+    """The LLM provider check (llm_router) keeps one run's result in module
+    state. A test that runs the pipeline performs it; without a reset the
+    next test would inherit which providers that run ruled out."""
+    from backend.app.services import llm_router
+
+    llm_router.reset()
+    yield
+    llm_router.reset()

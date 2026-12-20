@@ -140,6 +140,12 @@ jobs:
           ANTHROPIC_FETCH_MAX: ${{ vars.ANTHROPIC_FETCH_MAX || '15' }}
           OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
           OLLAMA_HOST: ${{ secrets.OLLAMA_HOST }}
+          # Optional. Blank = the default in llm.py; the provider check at
+          # the start of each run falls back to OLLAMA_MODEL_CANDIDATES
+          # (comma-separated) and then to the smallest models Ollama Cloud
+          # lists, and uses the first the account's credit covers.
+          OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL }}
+          OLLAMA_MODEL_CANDIDATES: ${{ vars.OLLAMA_MODEL_CANDIDATES }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
           NVIDIA_MODEL_FALLBACK: ${{ vars.NVIDIA_MODEL_FALLBACK }}
