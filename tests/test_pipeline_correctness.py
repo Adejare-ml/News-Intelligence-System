@@ -120,6 +120,13 @@ class TestModelUnavailableGate:
         assert LLMService._is_model_unavailable(E("x")) is True
         assert LLMService._is_model_unavailable(Exception("The model `m` was not found")) is True
 
+    def test_a_retired_model_is_retryable(self):
+        # NIM answers 410 Gone for a retired model (openai/gpt-oss-20b,
+        # 2026-12): the fallback model must still be tried.
+        class E(Exception):
+            status_code = 410
+        assert LLMService._is_model_unavailable(E("Error code: 410")) is True
+
     def test_auth_and_quota_are_not(self):
         class E(Exception):
             status_code = 429
@@ -179,6 +186,22 @@ class TestNvidiaFallbackBehaviour:
         monkeypatch.setattr(settings, "NVIDIA_API_KEY", "test-key")
         monkeypatch.setattr(openai, "OpenAI",
                             self._fake_openai({primary: Missing("model not found")}, calls, kwargs))
+        out = LLMService._run_nvidia("t", "x")
+        assert out["relevant"] is True
+        assert len(calls) == 2
+
+    def test_retired_model_falls_back_and_parses(self, monkeypatch):
+        # The 2026-12-19 failure: the primary answered "410 Gone" with no
+        # "not found" text, and the fallback was never tried.
+        import openai
+        calls, kwargs = [], {}
+
+        class Gone(Exception):
+            status_code = 410
+        primary = settings.NVIDIA_MODEL or DEFAULT_NVIDIA_MODEL
+        monkeypatch.setattr(settings, "NVIDIA_API_KEY", "test-key")
+        monkeypatch.setattr(openai, "OpenAI",
+                            self._fake_openai({primary: Gone("Error code: 410")}, calls, kwargs))
         out = LLMService._run_nvidia("t", "x")
         assert out["relevant"] is True
         assert len(calls) == 2
