@@ -306,6 +306,15 @@ def ollama_candidates(configured_model: str, extra: Iterable[str], listed: List[
     return names[:limit]
 
 
+def is_ollama_cloud(url: str) -> bool:
+    """True for ollama.com itself, by host name: a substring test would also
+    match a host like ollama.com.example.net, and send it the cloud key."""
+    from urllib.parse import urlparse
+
+    host = (urlparse(url if "://" in url else f"https://{url}").hostname or "").lower()
+    return host == "ollama.com" or host.endswith(".ollama.com")
+
+
 def _get_json(url: str, headers: Dict[str, str]) -> Tuple[Optional[int], Any]:
     import requests
 
@@ -390,7 +399,7 @@ def probe_ollama() -> Result:
     host = ((settings.OLLAMA_HOST or "").strip() or llm.OLLAMA_CLOUD_HOST).rstrip("/")
     root = host[:-3] if host.endswith("/v1") else host
     key = (settings.OLLAMA_API_KEY or "").strip()
-    cloud = "ollama.com" in root
+    cloud = is_ollama_cloud(root)
     headers = {"Authorization": f"Bearer {key}"} if key else {}
     notes: List[str] = []
     if cloud:

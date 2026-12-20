@@ -231,6 +231,18 @@ def test_ollama_candidates_try_the_direct_name_then_the_smallest_models():
     assert llm_router.ollama_candidates("m", [], listed, cloud=True) == ["m", "tiny", "small", "huge"]
 
 
+@pytest.mark.parametrize("url, expected", [
+    ("https://ollama.com", True),
+    ("https://api.ollama.com/v1", True),
+    ("ollama.com", True),
+    ("http://localhost:11434", False),
+    ("https://ollama.com.example.net", False),
+    ("https://example.net/ollama.com", False),
+])
+def test_only_ollama_com_itself_counts_as_the_cloud(url, expected):
+    assert llm_router.is_ollama_cloud(url) is expected
+
+
 def test_the_ollama_probe_finds_a_model_the_free_credit_covers(keys, monkeypatch):
     import openai
 
