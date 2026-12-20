@@ -4,7 +4,6 @@ import logging
 import re
 from typing import Dict, Any, List, Optional
 from backend.app.core.config import settings
-from backend.app.services.nlp_pipeline import NLPPipelineService
 from backend.app.services import relevance
 from backend.app.services import claude_llm
 from backend.app.services import llm_router
@@ -665,6 +664,11 @@ class LLMService:
     @classmethod
     def _run_local_fallback(cls, title: str, text: str) -> Dict[str, Any]:
         """Adapts the output of the local spaCy & rule-based pipeline to match the schema."""
+        # Imported here: spaCy and its model load with this module, and only
+        # this opt-in fallback uses them. Importing llm (the provider check,
+        # scripts/check_keys.py) no longer needs spaCy installed.
+        from backend.app.services.nlp_pipeline import NLPPipelineService
+
         try:
             # Relevance Heuristic Check.
             #
