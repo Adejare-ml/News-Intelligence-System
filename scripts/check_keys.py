@@ -47,6 +47,31 @@ def check_guardian() -> tuple:
     return True, False, f"rejected (HTTP {response.status_code})"
 
 
+OTHER_PREFIXES = (
+    ("nvapi-", "an NVIDIA key"), ("AIza", "a Gemini key"), ("sk-proj-", "an OpenAI key"),
+    ("sk-", "an OpenAI-style key"), ("eyJ", "a login token (JWT), not an API key"),
+    ("ghp_", "a GitHub token"), ("github_pat_", "a GitHub token"),
+)
+
+
+def bearer_works(raw: str) -> str:
+    """Whether the value works as a login token (Authorization: Bearer)."""
+    key = (raw or "").strip()
+    if not key or key.startswith("sk-ant-api"):
+        return ""
+    saved = os.environ.pop("ANTHROPIC_API_KEY", None)  # else the SDK sends it too
+    try:
+        import anthropic
+
+        anthropic.Anthropic(auth_token=key, timeout=15, max_retries=0).models.list(limit=1)
+        return "it works as a login token, not as an API key"
+    except Exception as exc:  # status only, never the text
+        return f"not as a login token either ({getattr(exc, 'status_code', type(exc).__name__)})"
+    finally:
+        if saved is not None:
+            os.environ["ANTHROPIC_API_KEY"] = saved
+
+
 def describe_anthropic_key(raw: str) -> str:
     """What kind of value the Claude secret holds, never the value itself.
 
@@ -72,7 +97,16 @@ def describe_anthropic_key(raw: str) -> str:
         kind = "starts with NAME=: paste only the part after ="
     else:
         kind = "does not look like an Anthropic key (should start sk-ant-api)"
+        other = next((label for prefix, label in OTHER_PREFIXES if key.startswith(prefix)), "")
+        if other:
+            kind += f"; it starts like {other}"
     notes = []
+    at = key.find("sk-ant-")
+    if at > 0:
+        notes.append(f"an Anthropic key starts {at} characters in, so something is pasted before it")
+    odd = sorted({c for c in key if not (c.isalnum() or c in "-_")})
+    if odd:
+        notes.append("contains " + " ".join(repr(c) for c in odd))
     if any(c.isspace() for c in key):
         notes.append("has a space or line break inside")
     fingerprint = hashlib.sha256(key.encode()).hexdigest()[:8]
@@ -100,6 +134,9 @@ def main() -> int:
         print(f"{name:<{width}}  {state:<3} {why}" + (f"  [model {model}]" if model else ""))
     print()
     shape = describe_anthropic_key(settings.ANTHROPIC_API_KEY or "")
+    bearer = bearer_works(settings.ANTHROPIC_API_KEY or "")
+    if bearer:
+        shape += f"; {bearer}"
     print(f"Claude secret holds: {shape}")
     print()
     for task, label in llm_router.TASK_NAMES.items():
