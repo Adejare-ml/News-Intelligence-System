@@ -7,6 +7,7 @@ from backend.app.core.config import settings
 from backend.app.services.nlp_pipeline import NLPPipelineService
 from backend.app.services import relevance
 from backend.app.services import claude_llm
+from backend.app.services import llm_router
 
 logger = logging.getLogger(__name__)
 
@@ -30,6 +31,12 @@ DEFAULT_GEMINI_MODEL = "gemini-flash-latest"
 
 # Ollama cloud's OpenAI-compatible endpoint, used when only an API key is set.
 OLLAMA_CLOUD_HOST = "https://ollama.com"
+# Blank OLLAMA_MODEL resolves to this. Ollama Cloud bills gemma4 per token, so
+# on an account with only the free allowance it answers 402: the provider
+# check (llm_router) then tries the smallest models Ollama lists and uses the
+# first that the included credit covers, or skips Ollama for the run.
+DEFAULT_OLLAMA_MODEL = "gemma4:31b-cloud"
+DEFAULT_OPENAI_MODEL = "gpt-4o-mini"
 # Was repeated at each NVIDIA call site; named here so the DSPy client and the
 # existing OpenAI clients cannot end up pointed at different endpoints.
 NVIDIA_BASE_URL = "https://integrate.api.nvidia.com/v1"
@@ -165,6 +172,58 @@ class LLMService:
         return bool(settings.OLLAMA_API_KEY or settings.OLLAMA_HOST)
 
     @classmethod
+    def _ollama_model(cls, configured_only: bool = False) -> str:
+        """The model the provider check chose, else the configured one."""
+        chosen = None if configured_only else llm_router.model("ollama")
+        return chosen or (settings.OLLAMA_MODEL or "").strip() or DEFAULT_OLLAMA_MODEL
+
+    @classmethod
+    def _nvidia_models(cls) -> tuple:
+        """(primary, fallback): the check's live pick first, when it made one."""
+        primary = llm_router.model("nvidia") or settings.NVIDIA_MODEL or DEFAULT_NVIDIA_MODEL
+        fallback = settings.NVIDIA_MODEL_FALLBACK or DEFAULT_NVIDIA_MODEL_FALLBACK
+        if fallback == primary:
+            fallback = DEFAULT_NVIDIA_MODEL if primary != DEFAULT_NVIDIA_MODEL else DEFAULT_NVIDIA_MODEL_FALLBACK
+        return primary, fallback
+
+    @classmethod
+    def configured_providers(cls) -> Dict[str, bool]:
+        """Which providers have keys (or, for Ollama, a host) in this environment."""
+        return {
+            "claude": claude_llm.configured(),
+            "gemini": bool((settings.GEMINI_API_KEY or "").strip()),
+            "nvidia": bool((settings.NVIDIA_API_KEY or "").strip()),
+            "ollama": cls._ollama_configured(),
+            "openai": bool((settings.OPENAI_API_KEY or "").strip()),
+        }
+
+    @classmethod
+    def check_providers(cls) -> Dict[str, Any]:
+        """Ask every configured provider whether it answers, log who will do
+        what, and return the result for the site (see llm_router)."""
+        configured = cls.configured_providers()
+        llm_router.check(configured)
+        llm_router.log_summary(configured)
+        return llm_router.as_dict(configured)
+
+    @classmethod
+    def providers_for(cls, task: str) -> List[str]:
+        return llm_router.order(task, cls.configured_providers())
+
+    @classmethod
+    def extraction_ruled_out(cls) -> bool:
+        """True when providers are configured for extraction and the check
+        ruled every one of them out: the run cannot extract, and saying so at
+        the start beats three failed articles and a generic error."""
+        configured = cls.configured_providers()
+        wanted = [p for p in llm_router.TASK_ORDER["extract"] if configured.get(p)]
+        return bool(wanted) and llm_router.checked() and not any(llm_router.usable(p) for p in wanted)
+
+    @classmethod
+    def provider_report(cls) -> str:
+        return llm_router.describe(cls.configured_providers())
+
+    @classmethod
     def _ollama_base_url(cls) -> str:
         host = (settings.OLLAMA_HOST or "").strip() or OLLAMA_CLOUD_HOST
         base_url = host.rstrip('/')
@@ -174,7 +233,7 @@ class LLMService:
 
     @classmethod
     def analyze_article(cls, title: str, text: str) -> Dict[str, Any]:
-        """Runs Claude extraction, falls back to Ollama, NVIDIA, then local heuristics (opt-in).
+        """Runs Claude extraction, falls back to NVIDIA, Ollama, then local heuristics (opt-in).
 
         Raises LLMCascadeError when every configured provider fails and
         ALLOW_HEURISTIC_FALLBACK is off, so callers fail red instead of
@@ -192,30 +251,17 @@ class LLMService:
                 result["engine"] = f"dspy-{settings.DSPY_PROVIDER}"
                 return result
 
-        # 1. Claude (Haiku), when ANTHROPIC_API_KEY is set
-        if claude_llm.configured():
-            logger.info("Analyzing article using Claude...")
-            data = cls._extract_json_block(claude_llm.extract(SYSTEM_PROMPT, cls._article_prompt(title, text)))
-            if data:
-                result = cls._validate_llm_output(data)
-                result["engine"] = "claude"
-                return result
-
-        # 2. Ollama API (skipped entirely when not configured)
-        if cls._ollama_configured():
-            logger.info("Analyzing article using Ollama API...")
-            result = cls._run_ollama(title, text)
+        # 1. The configured providers, in the order llm_router.TASK_ORDER
+        # gives extraction (Claude, NVIDIA, Ollama), less any that this run's
+        # provider check ruled out (rejected key, no credit, no live model).
+        runners = {"claude": cls._run_claude, "nvidia": cls._run_nvidia, "ollama": cls._run_ollama}
+        for name in cls.providers_for("extract"):
+            logger.info(f"Analyzing article using {llm_router.NAMES[name]}...")
+            result = runners[name](title, text)
             if result:
-                result["engine"] = "ollama"
+                result["engine"] = name
                 return result
-
-        # 2. Load-Shedding Backup: NVIDIA API
-        if settings.NVIDIA_API_KEY:
-            logger.info("Ollama failed or unavailable. Falling back to NVIDIA API...")
-            result = cls._run_nvidia(title, text)
-            if result:
-                result["engine"] = "nvidia"
-                return result
+            logger.warning(f"{llm_router.NAMES[name]} extraction failed; trying the next provider.")
 
         # 3. Local spaCy Heuristics Fallback (opt-in only)
         if settings.ALLOW_HEURISTIC_FALLBACK:
@@ -229,11 +275,15 @@ class LLMService:
             return result
 
         raise LLMCascadeError(
-            "All configured LLM providers failed for article analysis "
-            "(Claude configured: %s, Ollama configured: %s, NVIDIA configured: %s). "
+            "All configured LLM providers failed for article analysis (%s). "
             "Set ALLOW_HEURISTIC_FALLBACK=true to permit degraded local extraction."
-            % (claude_llm.configured(), cls._ollama_configured(), bool(settings.NVIDIA_API_KEY))
+            % cls.provider_report()
         )
+
+    @classmethod
+    def _run_claude(cls, title: str, text: str) -> Optional[Dict[str, Any]]:
+        data = cls._extract_json_block(claude_llm.extract(SYSTEM_PROMPT, cls._article_prompt(title, text)))
+        return cls._validate_llm_output(data) if data else None
 
     @staticmethod
     def _article_prompt(title: str, text: str) -> str:
@@ -254,7 +304,7 @@ class LLMService:
         if provider == "nvidia":
             if not settings.NVIDIA_API_KEY:
                 raise RuntimeError("DSPY_PROVIDER=nvidia but NVIDIA_API_KEY is unset")
-            model = settings.NVIDIA_MODEL or DEFAULT_NVIDIA_MODEL
+            model = cls._nvidia_models()[0]
             lm = dspy.LM(f"openai/{model}", api_base=NVIDIA_BASE_URL,
                          api_key=settings.NVIDIA_API_KEY)
         else:
@@ -262,7 +312,7 @@ class LLMService:
                 raise RuntimeError("DSPY_PROVIDER=ollama but Ollama is not configured")
             # Reuses the base-URL normalisation the rest of the cascade uses, so
             # the two cannot disagree about what the host is.
-            lm = dspy.LM(f"openai/{settings.OLLAMA_MODEL}",
+            lm = dspy.LM(f"openai/{cls._ollama_model()}",
                          api_base=cls._ollama_base_url(),
                          api_key=settings.OLLAMA_API_KEY or "ollama")
         dspy.configure(lm=lm)
@@ -285,78 +335,52 @@ class LLMService:
 
     @classmethod
     def generate_daily_report(cls, raw_data_string: str) -> tuple:
-        """Generates markdown executive report with provider fallback cascade: Claude -> Gemini -> NVIDIA -> Ollama -> OpenAI.
+        """Generates markdown executive report with provider fallback cascade: Claude -> NVIDIA -> Gemini -> OpenAI -> Ollama.
 
         Returns (markdown, engine_name). Raises LLMCascadeError when every
         configured provider fails so the pipeline fails red instead of
         publishing a templated fallback report.
         """
 
-        # 0. Claude (Sonnet), when ANTHROPIC_API_KEY is set
-        if claude_llm.configured():
-            logger.info("Attempting report generation using Claude...")
-            md = claude_llm.write(build_report_prompt(raw_data_string))
+        # The configured providers in llm_router.TASK_ORDER["report"] order
+        # (Claude, NVIDIA, Gemini, OpenAI, Ollama), less any this run's
+        # provider check ruled out.
+        writers = {
+            "claude": lambda raw: claude_llm.write(build_report_prompt(raw)),
+            "gemini": cls.generate_daily_report_gemini,
+            "nvidia": cls._generate_report_nvidia,
+            "ollama": cls._generate_report_ollama,
+            "openai": cls._generate_report_openai,
+        }
+        for name in cls.providers_for("report"):
+            logger.info(f"Attempting report generation using {llm_router.NAMES[name]}...")
+            md = writers[name](raw_data_string)
             if md:
-                return md, "claude"
-            logger.warning("Claude report generation failed. Falling back to Gemini API...")
-
-        # 1. Gemini API
-        if settings.GEMINI_API_KEY:
-            logger.info("Attempting report generation using Gemini API...")
-            md = cls.generate_daily_report_gemini(raw_data_string)
-            if md:
-                return md, "gemini"
-            logger.warning("Gemini API rate limited or failed. Falling back to NVIDIA API...")
-
-        # 2. Fallback 1: NVIDIA API
-        if settings.NVIDIA_API_KEY:
-            logger.info("Attempting report generation using NVIDIA API...")
-            md = cls._generate_report_nvidia(raw_data_string)
-            if md:
-                return md, "nvidia"
-            logger.warning("NVIDIA API failed. Falling back to Ollama API...")
-
-        # 3. Fallback 2: Ollama API (skipped entirely when not configured)
-        if cls._ollama_configured():
-            logger.info("Attempting report generation using Ollama API...")
-            md = cls._generate_report_ollama(raw_data_string)
-            if md:
-                return md, "ollama"
-            logger.warning("Ollama API failed. Falling back to OpenAI API...")
-
-        # 4. Fallback 3: OpenAI API
-        if settings.OPENAI_API_KEY:
-            logger.info("Attempting report generation using OpenAI API...")
-            md = cls._generate_report_openai(raw_data_string)
-            if md:
-                return md, "openai"
+                return md, name
+            logger.warning(f"{llm_router.NAMES[name]} report generation failed; trying the next provider.")
 
         raise LLMCascadeError(
-            "All configured LLM report providers failed or none are configured "
-            "(Claude: %s, Gemini: %s, NVIDIA: %s, Ollama: %s, OpenAI: %s)."
-            % (claude_llm.configured(), bool(settings.GEMINI_API_KEY), bool(settings.NVIDIA_API_KEY),
-               cls._ollama_configured(), bool(settings.OPENAI_API_KEY))
+            "All configured LLM report providers failed or none are configured (%s)."
+            % cls.provider_report()
         )
 
     @classmethod
     def generate_digest(cls, prompt: str) -> tuple:
         """One free-form completion for the Morning Brief email digest.
 
-        Same provider order and timeouts as the daily report. Returns
-        (text, engine), or ("", "") when every provider fails: the email
-        then goes out with its deterministic content, never held back.
+        Order from llm_router.TASK_ORDER["digest"]: Claude, NVIDIA, Gemini,
+        OpenAI, then Ollama (its free allowance is small). Returns (text,
+        engine), or ("", "") when every provider fails: the email then goes
+        out with its deterministic content, never held back.
         """
-        attempts = []
-        if claude_llm.configured():
-            attempts.append(("claude", lambda _raw, prompt: claude_llm.write(prompt)))
-        if settings.GEMINI_API_KEY:
-            attempts.append(("gemini", cls.generate_daily_report_gemini))
-        if settings.NVIDIA_API_KEY:
-            attempts.append(("nvidia", cls._generate_report_nvidia))
-        if cls._ollama_configured():
-            attempts.append(("ollama", cls._generate_report_ollama))
-        if settings.OPENAI_API_KEY:
-            attempts.append(("openai", cls._generate_report_openai))
+        writers = {
+            "claude": lambda _raw, prompt: claude_llm.write(prompt),
+            "gemini": cls.generate_daily_report_gemini,
+            "nvidia": cls._generate_report_nvidia,
+            "ollama": cls._generate_report_ollama,
+            "openai": cls._generate_report_openai,
+        }
+        attempts = [(name, writers[name]) for name in cls.providers_for("digest")]
         for engine, call in attempts:
             text = call("", prompt=prompt)
             if text:
@@ -388,6 +412,7 @@ class LLMService:
             )
             return response.text.strip()
         except Exception as e:
+            llm_router.note_failure("gemini", e)
             logger.error(f"Gemini API execution error: {e}")
             return ""
 
@@ -407,8 +432,7 @@ class LLMService:
                 max_retries=1
             )
             prompt = prompt or build_report_prompt(raw_data_string)
-            primary = settings.NVIDIA_MODEL or DEFAULT_NVIDIA_MODEL
-            fallback = settings.NVIDIA_MODEL_FALLBACK or DEFAULT_NVIDIA_MODEL_FALLBACK
+            primary, fallback = cls._nvidia_models()
             try:
                 response = client.chat.completions.create(
                     model=primary,
@@ -431,6 +455,7 @@ class LLMService:
                 )
             return response.choices[0].message.content.strip()
         except Exception as e:
+            llm_router.note_failure("nvidia", e)
             logger.error(f"NVIDIA API report generation error: {e}")
             return ""
 
@@ -444,13 +469,14 @@ class LLMService:
             
             prompt = prompt or build_report_prompt(raw_data_string)
             response = client.chat.completions.create(
-                model=settings.OLLAMA_MODEL,
+                model=cls._ollama_model(),
                 messages=[
                     {"role": "user", "content": prompt}
                 ]
             )
             return response.choices[0].message.content.strip()
         except Exception as e:
+            llm_router.note_failure("ollama", e)
             logger.error(f"Ollama API report generation error: {e}")
             return ""
 
@@ -463,13 +489,14 @@ class LLMService:
             client = OpenAI(api_key=settings.OPENAI_API_KEY, timeout=90.0, max_retries=1)
             prompt = prompt or build_report_prompt(raw_data_string)
             response = client.chat.completions.create(
-                model="gpt-4o-mini",
+                model=DEFAULT_OPENAI_MODEL,
                 messages=[
                     {"role": "user", "content": prompt}
                 ]
             )
             return response.choices[0].message.content.strip()
         except Exception as e:
+            llm_router.note_failure("openai", e)
             logger.error(f"OpenAI API report generation error: {e}")
             return ""
 
@@ -489,7 +516,7 @@ class LLMService:
             prompt = f"Analyze the following article wrapped in <article> tags:\n\n<article>\nTitle: {safe_title}\nText:\n{safe_text}\n</article>"
             
             response = client.chat.completions.create(
-                model=settings.OLLAMA_MODEL,
+                model=cls._ollama_model(),
                 messages=[
                     {"role": "system", "content": SYSTEM_PROMPT},
                     {"role": "user", "content": prompt}
@@ -503,6 +530,7 @@ class LLMService:
                 return cls._validate_llm_output(data)
             return None
         except Exception as e:
+            llm_router.note_failure("ollama", e)
             logger.error(f"Ollama API execution error: {e}")
             return None
 
@@ -524,8 +552,7 @@ class LLMService:
             safe_text = text.replace("<", "").replace(">", "")
             prompt = f"Analyze the following article wrapped in <article> tags:\n\n<article>\nTitle: {safe_title}\nText:\n{safe_text}\n</article>"
 
-            primary = settings.NVIDIA_MODEL or DEFAULT_NVIDIA_MODEL
-            fallback = settings.NVIDIA_MODEL_FALLBACK or DEFAULT_NVIDIA_MODEL_FALLBACK
+            primary, fallback = cls._nvidia_models()
             try:
                 response = client.chat.completions.create(
                     model=primary,
@@ -552,6 +579,7 @@ class LLMService:
                 return cls._validate_llm_output(data)
             return None
         except Exception as e:
+            llm_router.note_failure("nvidia", e)
             logger.error(f"NVIDIA API execution error: {e}")
             return None
 

@@ -72,8 +72,13 @@ Providers are tried in order and the first success wins:
 
 | Stage | Order |
 |:---|:---|
-| **Article extraction** | Ollama → NVIDIA NIM |
-| **Executive report** | Gemini → NVIDIA NIM → Ollama → OpenAI |
+| **Article extraction** | Claude → NVIDIA NIM → Ollama |
+| **Executive report** | Claude → NVIDIA NIM → Gemini → OpenAI → Ollama |
+| **Email overview** | Claude → NVIDIA NIM → Gemini → OpenAI → Ollama |
+
+Only providers with a key are tried. At the start of each run a **provider check** (`backend/app/services/llm_router.py`) asks each of them, once, whether it will answer: a rejected key (401/403) or no credit (402) takes a provider out for the whole run, NVIDIA's model is the first preferred one still listed as live, and Ollama's is the first model the account's credit covers. The result is logged, shown on the Actions run page, and written to `data/llm_providers.json`. A provider that answers 401, 402 or 403 mid-run is taken out the same way. Ollama comes last everywhere because its free allowance is small.
+
+To check keys without running the pipeline: `python scripts/check_keys.py` locally (reads `.env`), or the **Check API keys** workflow for the repository's own secrets. Both print accepted or the status code, never a key.
 
 If **every** configured provider fails, the run raises `LLMCascadeError`, exits non-zero, and publishes nothing. This is deliberate: an earlier version silently degraded to keyword heuristics and spent days publishing sports and celebrity stories as corporate intelligence while every run showed green. Failing loudly beats publishing quietly. Each record carries an `Engine` column recording which provider produced it.
 
