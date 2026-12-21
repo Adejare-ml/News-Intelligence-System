@@ -55,13 +55,20 @@ OTHER_PREFIXES = (
 )
 
 
+# A slow hash, so even 8 hex digits give nothing away. To fingerprint a copy:
+# python -c "import hashlib;k=input().strip();print(hashlib.pbkdf2_hmac('sha256',k.encode(),b'aura-key-fingerprint',200000).hex()[:8])"
+FINGERPRINT_SALT = b"aura-key-fingerprint"
+FINGERPRINT_ROUNDS = 200_000
+
+
 def describe_anthropic_key(raw: str) -> str:
     """What kind of value the Claude secret holds, never the value itself.
 
     A 401 on a key that works elsewhere usually means GitHub holds something
     else: a Claude subscription token, an admin key, quotes, or a "NAME="
-    prefix. The fingerprint is the first 8 hex digits of the key's SHA-256,
-    so it can be compared with a known-good copy without showing either.
+    prefix. The fingerprint is 8 hex digits of a slow PBKDF2-SHA256 hash of
+    the key (see FINGERPRINT_SALT), so it can be compared with a known-good
+    copy without showing either.
     """
     import hashlib
 
@@ -92,7 +99,7 @@ def describe_anthropic_key(raw: str) -> str:
         notes.append("contains " + " ".join(repr(c) for c in odd))
     if any(c.isspace() for c in key):
         notes.append("has a space or line break inside")
-    fingerprint = hashlib.sha256(key.encode()).hexdigest()[:8]
+    fingerprint = hashlib.pbkdf2_hmac("sha256", key.encode(), FINGERPRINT_SALT, FINGERPRINT_ROUNDS).hex()[:8]
     return f"{kind}; {len(key)} characters; fingerprint {fingerprint}" + (f"; {', '.join(notes)}" if notes else "")
 
 
