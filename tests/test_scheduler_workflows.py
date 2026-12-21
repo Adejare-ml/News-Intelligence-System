@@ -36,10 +36,48 @@ def test_the_guard_uses_scheduler_guard_and_lets_manual_runs_through():
     assert env["SCHEDULE"] == "${{ github.event.schedule }}"
 
 
-def test_the_owner_email_also_goes_out_for_a_manual_email_edition():
-    job = load("news_scheduler.yml")["jobs"]["run-pipeline"]
-    cond = step(job, "Send the morning email briefing")["if"]
-    assert "'11 7 * * *'" in cond and "inputs.email_edition" in cond
+EDITION = "needs.guard.outputs.edition == 'true'"
+
+
+def test_the_guard_decides_the_morning_edition_from_the_last_sent_marker():
+    wf = load("news_scheduler.yml")
+    guard = wf["jobs"]["guard"]
+    checkout = step(guard, "Checkout the guard scripts and the last-sent marker")
+    # Every run reads the marker, manual ones included.
+    assert "if" not in checkout
+    # The tip: a run queued behind the one that sent must see its marker.
+    assert checkout["with"]["ref"] == "${{ github.ref }}"
+    paths = checkout["with"]["sparse-checkout"].split()
+    assert paths == ["scripts/scheduler_guard.py", "scripts/morning_edition.py",
+                     "backend/app/static/data/digests/last_edition.json"]
+    decide = step(guard, "Decide whether this run sends the Morning Brief")
+    assert decide["id"] == "edition"
+    assert "scripts/morning_edition.py" in decide["run"]
+    assert "backend/app/static/data/digests/last_edition.json" in decide["run"]
+    assert decide["env"] == {
+        "EVENT": "${{ github.event_name }}",
+        "SCHEDULE": "${{ github.event.schedule }}",
+        "EMAIL_EDITION": "${{ inputs.email_edition }}",
+    }
+    assert guard["outputs"]["edition"] == "${{ steps.edition.outputs.edition }}"
+    # The morning slot, and a backup for it when GitHub drops that cron.
+    on = wf.get("on", wf.get(True))
+    crons = [c["cron"] for c in on["schedule"]]
+    assert "11 7 * * *" in crons and "37 8 * * *" in crons
+
+
+def test_every_edition_step_follows_the_guard():
+    # A step still keyed to the "11 7" cron string would skip the late brief
+    # the guard asked for (or send one it did not).
+    jobs = load("news_scheduler.yml")["jobs"]
+    run = jobs["run-pipeline"]
+    env = step(run, "Run Crawler Pipeline")["env"]["EMAIL_EDITION"]
+    assert env == "${{ " + EDITION + " && '1' || '' }}"
+    assert step(run, "Send the morning email briefing")["if"] == EDITION
+    send = step(jobs["deploy-production"], "Email the Morning Brief to subscribers")["if"]
+    assert send.startswith(EDITION + " && ")
+    for name, job in jobs.items():
+        assert "'11 7 * * *'" not in _expressions(job), name
 
 
 def test_alerts_close_only_after_the_site_and_brief_are_published():
@@ -65,7 +103,7 @@ def test_production_refreshes_wait_for_promotions():
     assert promote["concurrency"] == {"group": "production-deploy", "cancel-in-progress": False}
     # A refresh that cancelled in progress would stop a promotion halfway.
     assert job["concurrency"] == promote["concurrency"]
-    assert job["needs"] == "run-pipeline"
+    assert job["needs"] == ["guard", "run-pipeline"]
     assert job["permissions"] == {"contents": "write"}
 
     # The tag is read and the branch published inside that group, in that order.
@@ -101,7 +139,7 @@ def test_the_morning_brief_is_sent_after_the_production_publish():
     job = load("news_scheduler.yml")["jobs"]["deploy-production"]
     names = [s.get("name") for s in job["steps"]]
     send = step(job, "Email the Morning Brief to subscribers")
-    assert "'11 7 * * *'" in send["if"] and "inputs.email_edition" in send["if"]
+    assert EDITION in send["if"]
     assert "steps.production.outputs.built == 'true'" in send["if"]
     assert "out-production/brief/email/index.html" in send["run"]
     record = step(job, "Record the sent edition")
