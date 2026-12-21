@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-21 10:46:10",
+  "generated": "2026-12-21 16:46:03",
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 4405,
-      "downloads": 121760
+      "likes": 4458,
+      "downloads": 134345
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2071,
-      "downloads": 20465
+      "likes": 2126,
+      "downloads": 24547
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1188,
-      "downloads": 14907
+      "likes": 1249,
+      "downloads": 24309
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 10990,
-      "downloads": 439362
+      "likes": 11027,
+      "downloads": 455790
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "task": "image-text-to-text",
-      "likes": 769,
-      "downloads": 5548
+      "likes": 780,
+      "downloads": 6537
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "task": "text-generation",
+      "likes": 647,
+      "downloads": 7907
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 672,
+      "likes": 695,
       "downloads": 0
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "task": "text-generation",
-      "likes": 669,
-      "downloads": 265439
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "task": "text-generation",
-      "likes": 560,
-      "downloads": 4868
+      "likes": 684,
+      "downloads": 302373
     }
   ],
   "papers": [
     {
-      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-      "url": "https://huggingface.co/papers/2612.30317",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "url": "https://huggingface.co/papers/2612.22925",
       "upvotes": 1
     },
     {
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-      "url": "https://huggingface.co/papers/2612.30467",
-      "upvotes": 2
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "url": "https://huggingface.co/papers/2612.29448",
+      "upvotes": 1
     },
     {
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "url": "https://huggingface.co/papers/2612.30946",
-      "upvotes": 0
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "upvotes": 1
     },
     {
-      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-      "url": "https://huggingface.co/papers/2612.30465",
-      "upvotes": 0
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://huggingface.co/papers/2612.31328",
+      "upvotes": 1
     },
     {
-      "title": "Cloning Atari Worlds: Learning Games in the Weights",
-      "url": "https://huggingface.co/papers/2612.13841",
-      "upvotes": 3
-    },
-    {
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "url": "https://huggingface.co/papers/2612.19990",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "url": "https://huggingface.co/papers/2612.25872",
       "upvotes": 8
+    },
+    {
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "url": "https://huggingface.co/papers/2612.30317",
+      "upvotes": 3
     }
   ]
 }

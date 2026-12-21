@@ -2,9 +2,9 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3575,
+      "total": 3588,
       "published": 1680,
-      "filtered": 1895,
+      "filtered": 1908,
       "accept_rate": 47,
       "avg_risk": 27.9,
       "engines": {
@@ -17,16 +17,16 @@
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3194,
-      "published": 1107,
-      "filtered": 2087,
+      "total": 3209,
+      "published": 1110,
+      "filtered": 2099,
       "accept_rate": 35,
-      "avg_risk": 30.3,
+      "avg_risk": 30.2,
       "engines": {
         "unknown": 440,
         "ollama": 555,
         "nvidia": 9,
-        "claude": 103
+        "claude": 106
       },
       "last_seen": "2026-12-21"
     },
@@ -62,9 +62,9 @@
     },
     {
       "source": "theeagleonline.com.ng",
-      "total": 517,
+      "total": 518,
       "published": 161,
-      "filtered": 356,
+      "filtered": 357,
       "accept_rate": 31,
       "avg_risk": 27.3,
       "engines": {
@@ -72,7 +72,7 @@
         "ollama": 76,
         "nvidia": 4
       },
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-21"
     },
     {
       "source": "Vanguard News",
@@ -91,10 +91,10 @@
     },
     {
       "source": "Vanguard",
-      "total": 264,
+      "total": 268,
       "published": 158,
-      "filtered": 106,
-      "accept_rate": 60,
+      "filtered": 110,
+      "accept_rate": 59,
       "avg_risk": 36.6,
       "engines": {
         "unknown": 79,
@@ -175,16 +175,16 @@
     },
     {
       "source": "vanguardngr",
-      "total": 220,
+      "total": 221,
       "published": 30,
-      "filtered": 190,
+      "filtered": 191,
       "accept_rate": 14,
       "avg_risk": 25.0,
       "engines": {
         "unknown": 19,
         "ollama": 11
       },
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "source": "punchng",
@@ -273,13 +273,13 @@
     },
     {
       "source": "Nairametrics",
-      "total": 92,
-      "published": 38,
-      "filtered": 54,
+      "total": 99,
+      "published": 41,
+      "filtered": 58,
       "accept_rate": 41,
-      "avg_risk": 32.8,
+      "avg_risk": 32.0,
       "engines": {
-        "claude": 33,
+        "claude": 36,
         "nvidia": 5
       },
       "last_seen": "2026-12-21"
@@ -415,17 +415,17 @@
     },
     {
       "source": "Premium Times",
-      "total": 27,
+      "total": 28,
       "published": 10,
-      "filtered": 17,
-      "accept_rate": 37,
+      "filtered": 18,
+      "accept_rate": 36,
       "avg_risk": 47.8,
       "engines": {
         "ollama": 3,
         "claude": 5,
         "nvidia": 2
       },
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-21"
     },
     {
       "source": "vanguardngr.com",
@@ -605,6 +605,18 @@
       "last_seen": "2026-11-06"
     },
     {
+      "source": "Punch",
+      "total": 8,
+      "published": 4,
+      "filtered": 4,
+      "accept_rate": 50,
+      "avg_risk": 23.8,
+      "engines": {
+        "claude": 4
+      },
+      "last_seen": "2026-12-21"
+    },
+    {
       "source": "cknnigeria",
       "total": 7,
       "published": 2,
@@ -761,18 +773,6 @@
       "last_seen": "2026-09-21"
     },
     {
-      "source": "Punch",
-      "total": 5,
-      "published": 3,
-      "filtered": 2,
-      "accept_rate": 60,
-      "avg_risk": 16.7,
-      "engines": {
-        "claude": 3
-      },
-      "last_seen": "2026-12-21"
-    },
-    {
       "source": "The Times of India",
       "total": 5,
       "published": 0,
@@ -877,6 +877,18 @@
         "unknown": 3
       },
       "last_seen": "2026-09-22"
+    },
+    {
+      "source": "Nigeria Maritime News",
+      "total": 4,
+      "published": 2,
+      "filtered": 2,
+      "accept_rate": 50,
+      "avg_risk": 25.0,
+      "engines": {
+        "ollama": 2
+      },
+      "last_seen": "2026-12-21"
     },
     {
       "source": "Nigerian Communications Commission (NCC)",
@@ -1029,18 +1041,6 @@
         "unknown": 1
       },
       "last_seen": "2026-11-27"
-    },
-    {
-      "source": "Nigeria Maritime News",
-      "total": 3,
-      "published": 2,
-      "filtered": 1,
-      "accept_rate": 67,
-      "avg_risk": 25.0,
-      "engines": {
-        "ollama": 2
-      },
-      "last_seen": "2026-09-24"
     },
     {
       "source": "adefilapartners.com.ng",
@@ -2744,5 +2744,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2026-12-21 10:46:20"
+  "generated": "2026-12-21 16:46:08"
 }

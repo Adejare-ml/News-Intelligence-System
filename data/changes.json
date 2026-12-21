@@ -1,92 +1,39 @@
 {
   "new_companies": [
-    "AKK Gas Pipeline",
-    "Ajaokuta-Kaduna-Kano (AKK) Pipeline",
-    "Association of Power Generation Companies",
-    "China Harbour Engineering Company",
-    "Chinese consortium",
-    "Chinese refinery",
-    "Dangote Petroleum Refinery and Petrochemical FZE",
-    "Duport Midstream Limited",
-    "Edo Refinery and Petrochemical Limited",
-    "Fanfare Projects",
-    "KBC Process Technology Limited",
-    "Nigerian National Petroleum Company Limited (NNPC)",
-    "Port Harcourt Refinery",
-    "Port Harcourt Refining Company",
-    "Renaissance Africa Energy Company",
-    "Sanjiang Chemicals",
-    "Sanjiang\u2013New Future",
-    "Shell Nigeria Exploration and Production Company Limited",
-    "Tamizdat",
-    "Waltersmith Refinery and Petrochemical Company",
-    "Warri Refining and Petrochemical Company",
-    "World Music Institute"
+    "Ardova Plc",
+    "BUA Cement Plc",
+    "BUA Foods Plc",
+    "Bureau Veritas",
+    "CapitalSage Holdings",
+    "CapitalSage Technology Limited",
+    "Deloitte",
+    "Fountain of Life",
+    "Regius Capital Limited",
+    "SGS",
+    "United Capital Plc"
   ],
   "new_people": [
-    "Bashir Ojulari",
-    "Bayo Onanuga",
-    "Brice Rosenbloom",
-    "Chellie Pingree",
-    "Dan Kunle",
-    "David Amar",
-    "Dikko Radda",
-    "James McEwen",
-    "Joseph Edlow",
-    "Joseph Obele",
-    "Joy Ogaji",
-    "Mark Fairhurst",
-    "Musa Sarkin Adar",
-    "Musiliu Oseni",
-    "Obiageli Onuorah",
-    "Odunmbaku"
+    "Edo Precious Osagioduwa",
+    "Jimmy",
+    "Nath Ude",
+    "Obinna Nwaobi",
+    "Ogunmuyiwa Balogun",
+    "Patrick Okoh",
+    "Rabi'u Abdullahi Umar",
+    "Tolu",
+    "Yusuf Mu\u2019azu"
   ],
-  "psc_added": [
-    {
-      "person": "Sanjiang\u2013New Future Consortium",
-      "company": "Port Harcourt Refining Company"
-    },
-    {
-      "person": "Sanjiang\u2013New Future Consortium",
-      "company": "Warri Refining and Petrochemical Company"
-    }
-  ],
+  "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [
-    {
-      "title": "Audit uncovers $3.67bn gap in oil revenue records",
-      "url": "https://punchng.com/audit-uncovers-3-67bn-gap-in-oil-revenue-records/",
-      "risk": 72.0
-    },
-    {
-      "title": "NEITI uncovers $3.67bn oil sector revenue discrepancies",
-      "url": "https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/",
-      "risk": 72.0
-    },
-    {
-      "title": "NNPC cedes 51% share of Warri, Port Harcourt refineries to Chinese firm - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc0RvWUk2dXBjV2piTXZlSWFJdG4xSkYwR293STVqSThMNTNTMVh1V1ZlQkpBWGpBd0F0YzJVM1VRSzI4c3lGMWFCMVBqT3hxdENXbGhIYldac0ZJMFhMMlU3U3pkV0JFX29WeHh4RGo1d0U0Wmg0RGFVenhuTFdrMDFNMkpiSHZJamhzdFJDTkpObl9ZTktyMFJWay1rMERJR3V5TW16cVRtWnhKWFdiVno2MHQ3eVJSdWNJWlRnWlFkMzI0WExtQmdicXpJZzZI?oc=5",
-      "risk": 72.0
-    },
-    {
-      "title": "NNPC cedes 51% stakes in two refineries to Chinese consortium - Vanguard News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUgyX2UyOEpva3BhcDhzN2docTFaM0tEcm41QzhTM1ppY09vRm43MTIyYUNWUko0dmFqMm91c3d3VUpyVmg0SV9zX1hfNHdQSGlUOTlfZHlRQXU1eEdOQXctNG1ZbklQcmNCVGZuVXp3blE4d0tyQ2ZVNjd0Z1V4LTRUVThtdnhtV1A3aUZqd1hFcXBxd2lOM0FCV0RjUdIBowFBVV95cUxPZzFld3ZRa29lemdMWmdtUjBBRWkxcGY3bHMySTkyUTJLb1hySXdLSEdlLWNXOThya1lZZU5HVDVhZmJ2SWRMVzBaM01EeFo1OFE2OU5GTHJXYUJnaXZ0azl4dHVkb25obUJEODJvcS05dlBiSjFnS19GZ2YxSnpYazhKN1BsRTJfWVRXSVdWZ283T2FaTWI2YkFrd2lKdGxzYkw4?oc=5",
-      "risk": 72.0
-    },
-    {
-      "title": "NNPC to give up control of Warri, Port Harcourt refineries",
-      "url": "https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/",
-      "risk": 72.0
-    }
-  ],
+  "new_high_risk": [],
   "counts": {
-    "new_companies": 22,
-    "new_people": 16,
-    "psc_added": 2,
+    "new_companies": 11,
+    "new_people": 9,
+    "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 5
+    "new_high_risk": 0
   },
-  "generated": "2026-12-21 10:46:08"
+  "generated": "2026-12-21 16:46:02"
 }

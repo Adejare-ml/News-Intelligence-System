@@ -1,39 +1,35 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-21 10:45:31 (UTC)
-**Run Window:** 2026-12-21, all runs to 10:45 (run 4 of the day)
+**Generated on:** 2026-12-21 16:45:31 (UTC)
+**Run Window:** 2026-12-21, all runs to 16:45 (run 5 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 100
+- **Total Articles Processed:** 107
 - **High Risk Signals:** 12
 - **Appointments Logged:** 7
 - **Procurement Awards:** 9
 
 ---
 
-# Executive Summary: Nigerian Corporate Transparency & MDA Monitor
-**Report date:** 21 December 2026 | **Coverage:** All articles published on 21 December 2026 up to 10:45 (run 4 of the day)
+# Executive Intelligence Summary: Nigerian Corporate Transparency & MDAs
+**Report date:** 21 December 2026 | **Coverage:** all articles published on 21 December 2026 up to 16:45 (run 5 of the day)
 
 ### Key Developments
-- **Deal scrutiny:** Atiku Abubakar is demanding that NNPC open its books on the deal. A Premium Times commentary asks who now owns the refineries. ([Vanguard News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHkxWlNiTURQSTZRcEtCVUhrNlFZSnkxTjBkQ3oxMFdjeUZ1eXk4ZmxEZHA4bk5SWnlIMXFGS0RQaEFCVlBneGhtZ1M1dzZJNEREQzA4ZldicnJnaFoxSXNuRHdnMnlxRTl4cGxGeU5HaXRQc3U4RzQtVU5OaGhVTTVFWDd5ZGdyRDhSUVBBOS3SAZYBQVVfeXFMUGtxZWFZX1VfbzlEaElLN2dhVG56OTU4eHJqdVREczhyRmFyXzh4UnQ5RnlnQVZVZ0lHQWY1Y0hjRU9ucjFST3lqMUp4bEg1TGR3ZGpHbU5ZUi04TDhmbVp0aU9vTnlweWFpU0pHNG5kQ0xLU2V2V1ZhY2laUU1YajFjTFZjZXVJc3I5TVBFLXpTLVNTNXlB?oc=5))  
-- **NNPC delivers first gas to Abuja, targets Kaduna, Kano in 2027**. The Nigerian National Petroleum Company Limited has begun gas supply to Abuja through the Ajaokuta-Kaduna-Kano gas pipeline. ([The Punch](https://punchng.com/nnpc-delivers-first-gas-to-abuja-targets-kaduna-kano-in-2027/))  
-- **Gas investment:** NMDPRA targets $30bn in gas infrastructure by 2030. It has committed N671bn to 31 projects and plans a 2027 gas distribution licence bid round. ([ThisDay](https://www.thisdaylive.com/2026/12/21/nmdpra-targets-30bn-investment-in-gas-distribution-set-for-2027-gdl-bid-round/))  
-- **Insider dealing:** MTN Nigeria's chief internal audit officer, Ibe Etea, sold 348,000 shares at an average of N742.81 on 17 December. The filing reports no change in control. ([Punch](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web))  
+- **₦700bn FX suit:** MAN, BUA Cement, BUA Foods, Dangote-owned firms, Ardova and 12 others sued the CBN at the Federal High Court, Abuja. They challenge the cancellation of FX forward contracts without a hearing. ([Nairametrics](https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/))  
+- **CapitalSage Technology:** Its ₦28bn Series 4 commercial paper was 52.6% oversubscribed, with ₦34.10bn allotted under a ₦75bn programme. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcHNGQThGVzlsbEZyekVqODIwYTIwV1BHWFVjQjkxSlV3b09DRHVMeUJfSXRJQWx2U3ZMc1hyN3BEbjBUX2RtQ0g1em0yOVRsWHI2MnJBa2ZwdWVNZmJ2RTBfaVJvLU9ULWozeFV3LURZaWg5a0l3ZmgtUVpHcHJ3SGZKdjdBSTYwNnZ5SXpmbXlGbF9qRUVfTS1GZEM1Wkp6N01JdUs2OU1hb3dRbWJmcUJsTC1mUEwzam02ZlZoUTJVQzFDdlpESUR2VHVNSnBUX3NHMEtlQjNhLXFWdnRfVDBZTVlzSXFRRC0xTDE1aDJjbXJLQ2ctQzN4Qlc?oc=5))  
+- **MTN Nigeria insider sale:** Chief Internal Audit and Forensics Services Officer Ibe Etea sold 348,000 shares at an average ₦742.81 on 17 December. No change in control was reported. ([Punch](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web))  
+- **EFCC case:** A bank branch manager pleaded not guilty to an alleged ₦12.9m forex fraud. The case was adjourned to 11 January 2027. ([Punch](https://punchng.com/efcc-arraigns-bank-manager-over-alleged-n12-9m-forex-fraud/?utm_source=rss.punchng.com&utm_medium=web))  
+- **FG inspected over 650 mine sites in 2026, targets 800 in 2027**. The Federal Government says it inspected more than 650 mine and quarry sites across Nigeria in 2026 for environmental compliance. ([Nairametrics](https://nairametrics.com/2026/12/21/fg-inspected-over-650-mine-sites-in-2026-targets-800-in-2027/))  
 
 ### High Risk Alerts
-- **NNPC to give up control of Warri, Port Harcourt refineries**. NNPC Limited has agreed to transfer 51 per cent equity in its Warri and Port Harcourt refineries to the Sanjiang–New Future Consortium under a Technical Equity Partnership, with NNPC retaining 49 per cent. ([The Punch](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/))  
-- **NNPC dividend settlement:** Of the N4.33tn dividend declared, only N243.50bn was received in cash. Crude losses rose 29.6% to 9.95 million barrels, and 15 of 90 audited companies remained unreconciled. ([The Punch](https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/))  
-- **Audit uncovers $3.67bn gap in oil revenue records**. The Nigeria Extractive Industries Transparency Initiative (NEITI) 2024 Oil and Gas Industry Audit Report found conflicting figures on revenue payments totalling $3.67bn between oil and gas companies and government agencies. ([The Punch](https://punchng.com/audit-uncovers-3-67bn-gap-in-oil-revenue-records/))  
-- **Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences**. The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
+- **NICON Insurance and Nigeria Re:** NAICOM reaffirmed the revocation of both licences. It alleges they failed to move fresh capital into CBN escrow accounts and to meet AML/CFT requirements. Provisional liquidators and receiver-managers have been appointed, and the firms are contesting the decision in court. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
 
 ### Beneficial Ownership & PSC Disclosures
-- **BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms**. The Nigerian National Petroleum Company Limited (NNPC) has agreed to cede 51 per cent equity stakes in the Warri and Port Harcourt refineries to the Sanjiang–New Future Consortium, a Chinese-led group, under a Technical Equity Partnership. ([The Punch](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/))  
+No significant-control holdings were recorded in any of the day's articles, so there are no PSC disclosures, PEP flags or pending filings to report.
 
 ### Procurement & Board Changes
-- **NNPC to give up control of Warri, Port Harcourt refineries**. NNPC Limited has agreed to transfer 51 per cent equity in its Warri and Port Harcourt refineries to the Sanjiang–New Future Consortium under a Technical Equity Partnership, with NNPC retaining 49 per cent. ([The Punch](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/))  
-- **Ajaokuta Steel:** Tinubu approved a $1.5–2bn revival plan, and the Federal Government is engaging China Harbour Engineering Company. ([The Punch](https://punchng.com/tinubu-okays-2bn-plan-to-revive-ajaokuta/))  
-- **Olokola LNG:** NNPC signed a fresh agreement with Renaissance Africa Energy Company on the $12bn project, with a 2028 investment decision targeted. ([The Punch](https://punchng.com/nnpc-revives-12bn-olokola-lng-project-targets-2028-investment-decision/))  
-- **State tenders:** Katsina flagged off N7.4bn erosion-control projects across 54 communities. ([The Punch](https://punchng.com/radda-flags-off-%E2%82%A67-4bn-erosion-control-projects-in-54-katsina-communities/)) The Financial Reporting Council issued a motor vehicle tender corrigendum. ([The Punch](https://punchng.com/radda-flags-off-%E2%82%A67-4bn-erosion-control-projects-in-54-katsina-communities/))  
-- **Sanwo-Olu appoints Ayoola new Lagos SSG**. Lagos State Governor Babajide Sanwo-Olu has appointed Dr Oyeyemi Ayoola, Special Adviser on Internal Audit, as Secretary to the State Government. ([Punch](https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Lagos SSG:** Governor Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government. He replaces Abimbola Salu-Hundeyin, who resigned to contest the Lagos West senatorial seat. ([Punch](https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Fountain of Life:** A board secretary alleges the company's crisis is rooted in a disagreement between Jimmy and Tolu. The report was headline-based and gives no ownership details. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUFl3MWh0ak5pcVI3MXJpMUUtUURKNmVacXRTOFRFVkhkSG1ubmpKTWRaeEdWUng3SlpxR0lIeWJ5WkJfZHkyUmoxSGxOWnpOem9yZWtjTEMwanBWRFVyTjFZY2Nka0N3UUZwOVpjeEVaTE5kTG1xYnc5cFVUTUc2OWhZY0ExRG5ZTzRlekJBc2tsYTNGMzN3ejBGU3RWempTdFExZHIxREFjcWRmemhoaHVuMGIyTUNWeEtlYkdIVUlfUTZESFdHNTRXRXNNWi1FR19yM1JwNEIwYkh1RE5ndEl0dXEyTi03?oc=5))  
+- **NMDPRA plans 2027 gas distribution licence bid, targets $30bn investment**. The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) plans to launch a Gas Distribution Licence bid round in the first quarter of 2027 to attract $30 billion in midstream and downstream gas investment by 2030. ([Nairametrics](https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*

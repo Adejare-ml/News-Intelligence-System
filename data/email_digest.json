@@ -1,19 +1,19 @@
 {
-  "edition": "20261221-13327-preview",
-  "preview": true,
-  "built_at": "2026-12-21 10:46:20",
+  "edition": "20261221-13453",
+  "preview": false,
+  "built_at": "2026-12-21 16:46:08",
   "date": "Monday 21 December 2026",
-  "subject": "AURA alert · Mon 21 Dec · 37 stories, 3 risk alerts",
-  "preheader": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences · 37 stories, 3 risk alerts",
+  "subject": "AURA alert · Mon 21 Dec · 33 stories, 2 risk alerts",
+  "preheader": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences · 33 stories, 2 risk alerts",
   "since": "Wed 2 Dec, 05:29 Lagos",
-  "through_id": 13327,
+  "through_id": 13453,
   "stats": {
-    "reports": 43,
-    "stories": 37,
+    "reports": 41,
+    "stories": 33,
     "outlets": 11,
-    "risk_alerts": 3,
+    "risk_alerts": 2,
     "public_money": 0,
-    "appointments": 4,
+    "appointments": 2,
     "ownership": 3
   },
   "nothing_in": [
@@ -21,61 +21,55 @@
   ],
   "overview": [
     {
-      "text": "The EFCC has alleged that an aide to former CBN Governor Godwin Emefiele received $400,000 before handing it over to the ex-governor.",
+      "text": "NNPCL entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the Warri and Port Harcourt refineries; the consortium takes 51 per cent, NNPCL keeps 49 per cent.",
       "card": 1,
-      "outlet": "The Guardian"
-    },
-    {
-      "text": "NNPCL has entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the rehabilitation and commercial revival of the Warri and Port Harcourt refineries.",
-      "card": 2,
       "outlet": "Daily Post"
     },
     {
-      "text": "The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements.",
-      "card": 3,
-      "outlet": "ThisDay"
+      "text": "Premium Times asks who now owns the refineries after NNPC Limited's refinery deal, and raises questions about the money involved and accountability.",
+      "card": 5,
+      "outlet": "Premium Times"
+    },
+    {
+      "text": "NNPC and NMDPRA signed a memorandum of understanding to establish strategic petroleum reserves.",
+      "card": 7,
+      "outlet": "Vanguard"
+    },
+    {
+      "text": "Lagos Governor Babajide Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government after Abimbola Salu-Hundeyin resigned to contest the Lagos West senatorial seat.",
+      "card": 10,
+      "outlet": "Punch"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "label": "Across stories",
+      "text": "NMDPRA appears in several reports: the N671 billion committed to gas projects through MDGIF, and a planned Gas Distribution Licence bid round in the first quarter of 2027 aimed at $30 billion of investment by 2030.",
+      "cards": [
+        8,
+        9
+      ],
+      "outlets": [
+        "Nairametrics",
+        "Nairametrics"
+      ]
+    },
+    {
+      "label": "What to watch",
+      "text": "With early works scheduled for the first quarter of 2027, will further detail emerge on how the refinery partnership's ownership and oversight are structured?",
+      "cards": [
+        1,
+        5
+      ],
+      "outlets": [
+        "Daily Post",
+        "Premium Times"
+      ]
+    }
+  ],
   "cards": [
     {
       "n": 1,
-      "theme": "Regulation & enforcement",
-      "event_type": "Corruption",
-      "flags": [
-        "Alert",
-        "Allegation, not a finding"
-      ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 70/100",
-      "headline": "EFCC: Emefiele’s aide allegedly received $400,000 before handing it to Ex-CBN Governor",
-      "byline": "The Guardian · Fri 18 Dec, 17:23 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "The EFCC has alleged that an aide to former CBN Governor Godwin Emefiele received $400,000 before handing it over to the ex-governor. The allegation is part of the anti-graft agency's case involving the former central bank chief.",
-      "key_facts": [
-        "The EFCC alleges Emefiele's aide received $400,000 before handing it to the Ex-CBN Governor."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The allegation, made by the EFCC, concerns the handling of a large foreign-currency sum by officials linked to the central bank, bearing on public money accountability.",
-        "As reported by The Guardian; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Central Bank of Nigeria",
-        "Economic and Financial Crimes Commission",
-        "Godwin Emefiele"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUM2MjEwdjJXWEFabUlTMTR1bGpZcy02bWt6RFdGbkFFZUtESm1HSElKZy1kRkVRd2cxaW5CdWhKRllLenlHakxFOXljelREWWJJbXV3bjZVYm5TeGFhN1RaXzI5dmVjMnY5bi1YU1pTNHc3VWN2dU1ydEhyc2RsRFpqTXhDMTdtclJiaUd3MW1VR3ZqdkQtdm5DTVNETUhKenlWUnpSQ1ZpRkxT?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 2,
       "theme": "Ownership & capital",
       "event_type": "Ownership Change",
       "flags": [
@@ -113,7 +107,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 2,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
@@ -146,6 +140,36 @@
       "source": {
         "outlet": "ThisDay",
         "url": "https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Regulation & enforcement",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts",
+      "byline": "Nairametrics · Mon 21 Dec, 12:36 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "The Manufacturers Association of Nigeria, BUA Cement, BUA Foods, Dangote-owned companies, Ardova Plc and 12 other major companies have filed a N700 billion damages suit against the Central Bank of Nigeria at the Federal High Court in Abuja. The plaintiffs challenge the CBN's cancellation of their FX forward contracts under the Retail Secondary Market Intervention Sales window without a hearing.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Manufacturers Association of Nigeria",
+        "BUA Cement Plc",
+        "BUA Foods Plc",
+        "Ardova Plc",
+        "Central Bank of Nigeria"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/"
       },
       "also_reported": [],
       "also_more": 0
@@ -226,23 +250,23 @@
     {
       "n": 7,
       "theme": "Regulation & enforcement",
-      "text": "Yiaga Africa plans to petition the Independent National Electoral Commission (INEC) over alleged Electoral Act violations by Dangote Group and BUA Group.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0ZDNnNMSkw4NnhvZmx0Wm8wTjNQeVZxRWk2V2pqY2wwZDZ5ZF9MUEhjWmZkeWRwWVc5MktnUWE2eWxFbHlKY21CU0hqcllWUC1tTkJUZXlnM0pma25ZN3JUQk9CQ19PODVhU3hPRENaSWpnQ2lCck85cjV3ZDA1MG43MFhlcURwTmx1a2Jab244d2EyYkRCanZYZmdSNkg3MVlJQU5Zb2h3UkprZno2SkdETmlPRU1mNnljZG1kamFoeGViNFYyOFdLd1FMcndKMERVR21YY2xVUzAtd0g4Qm1ZNmFfdlh0cVE?oc=5"
-    },
-    {
-      "n": 8,
-      "theme": "Regulation & enforcement",
       "text": "The Nigerian National Petroleum Company Limited (NNPC) and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) have signed a memorandum of understanding to establish strategic petroleum reserves.",
       "outlet": "Vanguard",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE91WWMzS01JUThienlvNGdwV18xVlJWLTA2ZFV0aTZiUU96ODYtTy0tYi1YaTdWaDRhYjluSmUwZW5FMHIzckFGaXg1X3poTFBKTWxxVjhPOEpBRm9VVXp5cEtFOVNHRG4tbzJkcHJZRnQxSFBTYnNfck1ZdW1VMzNGQU1ja1lmUlgySkpnTmVzQ1FCMG1GYWlOSTdBaUZH?oc=5"
     },
     {
+      "n": 8,
+      "theme": "Other",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has committed N671 billion to 31 gas infrastructure projects covering 205 assets through the Midstream and Downstream Gas Infrastructure Fund (MDGIF).",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/21/nmdpra-commits-n671-billion-to-31-gas-infrastructure-projects-targets-475m-scf-daily-supply/"
+    },
+    {
       "n": 9,
       "theme": "Regulation & enforcement",
-      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) is targeting $30bn of investment in gas distribution and plans a gas distribution licence (GDL) bid round in 2027.",
-      "outlet": "ThisDay",
-      "url": "https://www.thisdaylive.com/2026/12/21/nmdpra-targets-30bn-investment-in-gas-distribution-set-for-2027-gdl-bid-round/"
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) plans to launch a Gas Distribution Licence bid round in the first quarter of 2027 to attract $30 billion in midstream and downstream gas investment by 2030.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/"
     },
     {
       "n": 10,
@@ -260,17 +284,17 @@
     },
     {
       "n": 12,
+      "theme": "Other",
+      "text": "A board secretary of Fountain of Life has alleged that the company's internal crisis stems from a disagreement between Jimmy and Tolu.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUFl3MWh0ak5pcVI3MXJpMUUtUURKNmVacXRTOFRFVkhkSG1ubmpKTWRaeEdWUng3SlpxR0lIeWJ5WkJfZHkyUmoxSGxOWnpOem9yZWtjTEMwanBWRFVyTjFZY2Nka0N3UUZwOVpjeEVaTE5kTG1xYnc5cFVUTUc2OWhZY0ExRG5ZTzRlekJBc2tsYTNGMzN3ejBGU3RWempTdFExZHIxREFjcWRmemhoaHVuMGIyTUNWeEtlYkdIVUlfUTZESFdHNTRXRXNNWi1FR19yM1JwNEIwYkh1RE5ndEl0dXEyTi03?oc=5"
+    },
+    {
+      "n": 13,
       "theme": "Regulation & enforcement",
       "text": "The Economic and Financial Crimes Commission (EFCC) has taken a dispute over frozen bank accounts belonging to Achimugu to the Supreme Court.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFhtQUkxNE5QMm9pYUZqc1FjTDk4SXQ1Rk5QZkxTWDdpV3gtczVuVGNxQS04bzdRX2VfdzY0dXNyMGNkRThZX3NBcy11MnR0VDA5bTBoS0JWRUpCRXJ1Tmp2WE10WXNTVGVTZHdXdTkxNEtnQzJVc2ZLYkJVNzFnVGVleVJnM1A2U0dyNGxGdFhyREp5YjhKdklyQ011cGNwc2gxWEkzS2MyQlkxUFZtNGdZSVVUc1RyVEFTazdfM2M?oc=5"
-    },
-    {
-      "n": 13,
-      "theme": "Other",
-      "text": "The National Insurance Commission (NAICOM) is prosecuting 17 persons over alleged involvement in fake insurance transactions.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/naicom-prosecutes-17-over-fake-insurance/"
     },
     {
       "n": 14,
@@ -287,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzJUc2sxZHBqZk5TWTE3dEw2ekV3LWp4TXZOaEdvT2hPSXREek9CbXJVWnltZ3JZbGF3MFlBRk5RZUpxZWN5ZmVrek9JZmF1QXdoX0dOYlQySnBvVS1JMjJ6Um54ZHZYclVjaEN4bmJvWkRPZThGaWxRMXNIM1l0SHJsNy02SnExYzlLY21XZGt0ckpkR0dsMzBNME56VkE?oc=5"
     }
   ],
-  "also_more": 22,
+  "also_more": 18,
   "psc": [
     {
       "text": "Sanjiang–New Future Consortium reported as holding 51% of Port Harcourt Refining Company",
@@ -347,11 +371,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
-    "overview_dropped": 0,
-    "insights_dropped": 0
+    "overview_dropped": 1,
+    "insights_dropped": 1
   },
   "site": "https://auranews.pages.dev"
 }

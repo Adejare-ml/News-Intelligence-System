@@ -6,9 +6,12 @@ Mentioned in 42 reports tracked by AURA.
 
 - Mentions tracked: 42
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 31 Jul 2026
 
-AURA has no recent reporting on CBN yet.
+## In the news
+
+- [MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts](https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/) · Nairametrics · 21 Dec 2026
 
 ---
 

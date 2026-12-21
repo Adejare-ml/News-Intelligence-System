@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 95,
-  "previous_articles": 3,
+  "recent_articles": 101,
+  "previous_articles": 4,
   "rising": [
     {
       "term": "nnpc",
@@ -11,9 +11,9 @@
     },
     {
       "term": "gas",
-      "recent": 14,
+      "recent": 18,
       "previous": 0,
-      "change": 14
+      "change": 18
     },
     {
       "term": "refineries",
@@ -28,7 +28,19 @@
       "change": 9
     },
     {
+      "term": "nmdpra",
+      "recent": 9,
+      "previous": 0,
+      "change": 9
+    },
+    {
       "term": "oil",
+      "recent": 9,
+      "previous": 0,
+      "change": 9
+    },
+    {
+      "term": "targets",
       "recent": 9,
       "previous": 0,
       "change": 9
@@ -50,23 +62,23 @@
       "recent": 8,
       "previous": 0,
       "change": 8
-    },
-    {
-      "term": "refinery",
-      "recent": 8,
-      "previous": 0,
-      "change": 8
-    },
-    {
-      "term": "tinubu",
-      "recent": 8,
-      "previous": 0,
-      "change": 8
     }
   ],
   "falling": [
     {
-      "term": "projects",
+      "term": "invitation",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "invitation tender",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "tender",
       "recent": 0,
       "previous": 2,
       "change": -2
@@ -75,17 +87,17 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 63,
+      "recent": 66,
       "previous": 3
     },
     {
       "category": "Company",
-      "recent": 23,
-      "previous": 0
+      "recent": 24,
+      "previous": 1
     },
     {
       "category": "Legal",
-      "recent": 8,
+      "recent": 10,
       "previous": 0
     },
     {
@@ -95,5 +107,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-21 10:46:18"
+  "generated": "2026-12-21 16:46:07"
 }

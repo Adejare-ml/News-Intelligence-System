@@ -31,16 +31,16 @@
       "risk": "Medium"
     },
     {
-      "id": "05087274f45e",
-      "label": "Senate",
-      "type": "company",
-      "risk": "Critical"
-    },
-    {
       "id": "d911eb1cbbc7",
       "label": "NNPC Limited",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "05087274f45e",
+      "label": "Senate",
+      "type": "company",
+      "risk": "Critical"
     },
     {
       "id": "d9b2bde3f533",
@@ -181,6 +181,12 @@
       "risk": "Low"
     },
     {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7d0b46bbd4a7",
       "label": "World Bank",
       "type": "agency",
@@ -231,12 +237,6 @@
     {
       "id": "a5443515f025",
       "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0b91738cec69",
-      "label": "ECOWAS",
       "type": "agency",
       "risk": "Low"
     },
@@ -640,6 +640,12 @@
       "id": "f69cc3d8f5a3",
       "label": "Osas & Oseji Estate Surveyors & Valuers",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "0b91738cec69",
+      "label": "ECOWAS",
+      "type": "agency",
       "risk": "Low"
     },
     {
