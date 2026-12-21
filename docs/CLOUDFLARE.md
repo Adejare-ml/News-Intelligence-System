@@ -298,10 +298,15 @@ that run's job summary.
 Each email covers every story added since the last email that was **sent**.
 After a send succeeds, the workflow commits `digests/last_edition.json`
 (under `backend/app/static/data/`); a failed or skipped send leaves it, so
-the next email keeps those stories. If the 08:00 run was missed or failed,
-run **Actions → AI News Intelligence Scheduler** with *email_edition*
-ticked: it rebuilds the edition (with its model-written overview),
-publishes it and sends it.
+the next email keeps those stories. If the 08:00 run was missed or its
+send failed, the next scheduled run before 18:00 Lagos time sends the
+brief instead (a backup cron at 09:37 Lagos, then the 14:11 run), so a
+dropped morning cron means a late brief, not none
+(`scripts/morning_edition.py` decides, in the `guard` job). Once a brief
+has gone out, no other scheduled run that Lagos day sends one. To send it
+straight away, run **Actions → AI News Intelligence Scheduler** with
+*email_edition* ticked: it rebuilds the edition (with its model-written
+overview), publishes it and sends it.
 
 Subscriber emails are personal data under the Nigeria Data Protection Act
 2023: they are stored only in your D1 database, never leave Cloudflare,
@@ -335,7 +340,10 @@ triggers fire on time.
   `pipeline-failure` issue.
 
 Until the Worker is deployed, every run comes from GitHub's cron, hours
-late, and the Morning Brief goes out in the afternoon.
+late or not at all, and the Morning Brief goes out late: on 21 Dec 2026
+GitHub dropped the morning run and both watchdog checks, so no brief went
+out that day. The backup cron and the late-brief rule above narrow that
+gap; only the Worker closes it.
 
 One-time setup (the "Deploy scheduler Worker" workflow does the deploy;
 you create three tokens and store them as repository secrets):

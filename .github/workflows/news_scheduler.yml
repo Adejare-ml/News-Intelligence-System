@@ -6,7 +6,12 @@ on:
     # hour: GitHub drops scheduled runs most often at :00, when every repo's
     # cron fires at once (the 07:00 and 13:00 runs of 2 Nov 2026 never
     # started). scheduler_watchdog.yml starts any run that still goes missing.
+    # Which run sends the Morning Brief: scripts/morning_edition.py.
     - cron: "11 7 * * *"   # 8:11 AM Nigeria Time: the Morning Brief edition
+    # 9:37 AM: a backup for the morning slot. On 21 Dec 2026 GitHub dropped
+    # the 07:11 cron and both watchdog checks, and no brief went out. The
+    # guard skips this run when the morning run already did the work.
+    - cron: "37 8 * * *"
     - cron: "11 13 * * *"  # 2:11 PM Nigeria Time
     - cron: "11 17 * * *"  # 6:11 PM Nigeria Time
     - cron: "11 23 * * *"  # 11:11 PM Nigeria Time
@@ -57,12 +62,18 @@ jobs:
       contents: read
     outputs:
       go: ${{ steps.check.outputs.go }}
+      edition: ${{ steps.edition.outputs.edition }}
     steps:
-      - name: Checkout the guard script
-        if: github.event_name == 'schedule'
+      # The branch tip, not the commit this run was queued at: a run that
+      # waited behind another must see the marker that run just committed.
+      - name: Checkout the guard scripts and the last-sent marker
         uses: actions/checkout@v7
         with:
-          sparse-checkout: scripts/scheduler_guard.py
+          ref: ${{ github.ref }}
+          sparse-checkout: |
+            scripts/scheduler_guard.py
+            scripts/morning_edition.py
+            backend/app/static/data/digests/last_edition.json
           sparse-checkout-cone-mode: false
 
       - name: Skip a scheduled run when another run just did the work
@@ -85,6 +96,28 @@ jobs:
           cat decision.txt
           if grep -qx "go=false" decision.txt; then
             echo "Skipped: $(sed -n 's/^reason=//p' decision.txt)." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # The Morning Brief edition: a run started with email_edition, the
+      # "11 7" cron, or, while no brief has gone out today (Lagos time), any
+      # scheduled run from 08:00 to 17:59 Lagos -- so a dropped morning cron
+      # means a late brief, not none. Never twice in a Lagos day.
+      - name: Decide whether this run sends the Morning Brief
+        id: edition
+        if: steps.check.outputs.go == 'true'
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          EMAIL_EDITION: ${{ inputs.email_edition }}
+        run: |
+          set -euo pipefail
+          python3 scripts/morning_edition.py --event "$EVENT" --schedule "$SCHEDULE" \
+              --email-input "$EMAIL_EDITION" \
+              --marker backend/app/static/data/digests/last_edition.json > edition.txt
+          cat edition.txt >> "$GITHUB_OUTPUT"
+          cat edition.txt
+          if grep -qx "edition=true" edition.txt; then
+            echo "Morning Brief edition: $(sed -n 's/^reason=//p' edition.txt)." >> "$GITHUB_STEP_SUMMARY"
           fi
 
   run-pipeline:
@@ -179,12 +212,13 @@ jobs:
           # topic>) for phone push alerts on the same high-risk records.
           # Empty secret = clean skip. See docs/NOTIFICATIONS.md.
           NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
-          # The 07:00 UTC run (or a manual run with email_edition) builds
-          # the Morning Brief email edition, with one model call for its
-          # overview. Other runs write a preview of the next edition. The
-          # "since last email" marker moves only after a send succeeds
-          # (deploy-production below).
-          EMAIL_EDITION: ${{ (github.event.schedule == '11 7 * * *' || inputs.email_edition) && '1' || '' }}
+          # The Morning Brief run (the guard decides which: the morning
+          # slot, a manual run with email_edition, or a late run when the
+          # morning one went missing) builds the email edition, with one
+          # model call for its overview. Other runs write a preview of the
+          # next edition. The "since last email" marker moves only after a
+          # send succeeds (deploy-production below).
+          EMAIL_EDITION: ${{ needs.guard.outputs.edition == 'true' && '1' || '' }}
           FAILURE_REASON_FILE: ${{ runner.temp }}/failure-reason.txt
         run: |
           python run_pipeline.py
@@ -246,15 +280,16 @@ jobs:
           echo "::error::Push to $BRANCH was rejected four times."
           exit 1
 
-      # Morning email briefing: after the 07:00 UTC run (08:00 Lagos), or a
-      # manual run with email_edition (how the Worker starts that slot),
-      # composed from the data files this run just wrote. Opt-in via SMTP
-      # secrets -- the script exits 0 with a log line when they are unset.
+      # Morning email briefing: after the Morning Brief run (the 07:11 UTC
+      # slot, a manual run with email_edition -- how the Worker starts that
+      # slot -- or a late run the guard picked because the morning one went
+      # missing), composed from the data files this run just wrote. Opt-in
+      # via SMTP secrets -- the script exits 0 with a log line when unset.
       # continue-on-error because a mail-provider outage must not mark the
       # pipeline run red or file a pipeline-failure issue; the step's own
       # log still shows the failure. See docs/NOTIFICATIONS.md for setup.
       - name: Send the morning email briefing
-        if: github.event.schedule == '11 7 * * *' || inputs.email_edition
+        if: needs.guard.outputs.edition == 'true'
         continue-on-error: true
         env:
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
@@ -458,10 +493,11 @@ jobs:
   # started while this job waits behind a first, this job is cancelled.
   # Nothing is lost on the site (that promotion builds main, which already
   # has this run's data), but a morning run's Morning Brief is not sent:
-  # run the scheduler with email_edition to send it.
+  # the next scheduled run before 18:00 Lagos sends it, or run the
+  # scheduler with email_edition to send it now.
   deploy-production:
     name: Deploy production (cloudflare-pages)
-    needs: run-pipeline
+    needs: [guard, run-pipeline]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -533,7 +569,7 @@ jobs:
       # the run. See docs/CLOUDFLARE.md "Morning Brief email".
       - name: Email the Morning Brief to subscribers
         id: send
-        if: (github.event.schedule == '11 7 * * *' || inputs.email_edition) && steps.production.outputs.built == 'true'
+        if: needs.guard.outputs.edition == 'true' && steps.production.outputs.built == 'true'
         continue-on-error: true
         env:
           BRIEF_SEND_SECRET: ${{ secrets.BRIEF_SEND_SECRET }}
