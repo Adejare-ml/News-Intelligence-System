@@ -1,0 +1,381 @@
+{
+  "edition": "20261221-13453",
+  "preview": false,
+  "built_at": "2026-12-21 16:46:08",
+  "date": "Monday 21 December 2026",
+  "subject": "AURA alert · Mon 21 Dec · 33 stories, 2 risk alerts",
+  "preheader": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences · 33 stories, 2 risk alerts",
+  "since": "Wed 2 Dec, 05:29 Lagos",
+  "through_id": 13453,
+  "stats": {
+    "reports": 41,
+    "stories": 33,
+    "outlets": 11,
+    "risk_alerts": 2,
+    "public_money": 0,
+    "appointments": 2,
+    "ownership": 3
+  },
+  "nothing_in": [
+    "public-money decisions"
+  ],
+  "overview": [
+    {
+      "text": "NNPCL entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the Warri and Port Harcourt refineries; the consortium takes 51 per cent, NNPCL keeps 49 per cent.",
+      "card": 1,
+      "outlet": "Daily Post"
+    },
+    {
+      "text": "Premium Times asks who now owns the refineries after NNPC Limited's refinery deal, and raises questions about the money involved and accountability.",
+      "card": 5,
+      "outlet": "Premium Times"
+    },
+    {
+      "text": "NNPC and NMDPRA signed a memorandum of understanding to establish strategic petroleum reserves.",
+      "card": 7,
+      "outlet": "Vanguard"
+    },
+    {
+      "text": "Lagos Governor Babajide Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government after Abimbola Salu-Hundeyin resigned to contest the Lagos West senatorial seat.",
+      "card": 10,
+      "outlet": "Punch"
+    }
+  ],
+  "insights": [
+    {
+      "label": "Across stories",
+      "text": "NMDPRA appears in several reports: the N671 billion committed to gas projects through MDGIF, and a planned Gas Distribution Licence bid round in the first quarter of 2027 aimed at $30 billion of investment by 2030.",
+      "cards": [
+        8,
+        9
+      ],
+      "outlets": [
+        "Nairametrics",
+        "Nairametrics"
+      ]
+    },
+    {
+      "label": "What to watch",
+      "text": "With early works scheduled for the first quarter of 2027, will further detail emerge on how the refinery partnership's ownership and oversight are structured?",
+      "cards": [
+        1,
+        5
+      ],
+      "outlets": [
+        "Daily Post",
+        "Premium Times"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "Enemies of Nigeria against NNPCL's Warri, Port Harcourt refineries Chinese deal - CESJET",
+      "byline": "Daily Post · Sun 20 Dec, 14:04 Lagos",
+      "outlet": "Daily Post",
+      "what_happened": "NNPCL has entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the rehabilitation and commercial revival of the Warri and Port Harcourt refineries. Under the arrangement, the Chinese consortium will acquire a 51 per cent equity stake and take operational and technical leadership, while NNPCL retains 49 per cent.",
+      "key_facts": [
+        "NNPCL retains a 49 per cent national ownership interest under the Technical Equity Partnership.",
+        "Early works are scheduled to begin in the first quarter of 2027.",
+        "The partnership includes a Framework Agreement for a 2.4 million tonnes per annum methanol plant targeted for December 2030."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The article reports that critics point to incomplete public disclosures about New Future Investment Service Limited, the second consortium partner, while CESJET says the Sanjiang arm's ownership is traceable through Hong Kong Stock Exchange filings. Because the deal transfers majority equity and operational control of…"
+      ],
+      "ownership_caveat": "Ownership details as reported by Daily Post; not verified with CAC records.",
+      "named": [
+        "Nigerian National Petroleum Company Limited (NNPCL)",
+        "Sanjiang–New Future Consortium",
+        "China Sanjiang Fine Chemicals",
+        "New Future Investment Service Limited",
+        "Daewoo"
+      ],
+      "source": {
+        "outlet": "Daily Post",
+        "url": "https://dailypost.ng/2026/12/20/enemies-of-nigeria-against-nnpcls-warri-port-harcourt-refineries-chinese-deal-cesjet/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 55/100",
+      "headline": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences",
+      "byline": "ThisDay · Mon 21 Dec, 02:53 Lagos",
+      "outlet": "ThisDay",
+      "what_happened": "The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. NAICOM says it has cancelled the companies' administrations and appointed provisional liquidators and receiver-managers, and the firms have approached the courts.",
+      "key_facts": [
+        "NICON Insurance and Nigeria Reinsurance failed to transfer fresh capital into CBN escrow accounts for verification.",
+        "NAICOM appointed provisional liquidators and receiver-managers to take control of the two companies' assets.",
+        "The commission had recently taken steps towards prosecuting about 17 individuals arrested over fake motor insurance activities."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The revocations concern insurers' capital verification and AML/CFT compliance, which bear directly on policyholder claims and the stability of regulated insurance firms. The companies are contesting the decision in court, so the outcome remains open."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "National Insurance Commission (NAICOM)",
+        "NICON Insurance",
+        "Nigeria Reinsurance",
+        "African Alliance Insurance",
+        "Central Bank of Nigeria (CBN)"
+      ],
+      "source": {
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Regulation & enforcement",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts",
+      "byline": "Nairametrics · Mon 21 Dec, 12:36 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "The Manufacturers Association of Nigeria, BUA Cement, BUA Foods, Dangote-owned companies, Ardova Plc and 12 other major companies have filed a N700 billion damages suit against the Central Bank of Nigeria at the Federal High Court in Abuja. The plaintiffs challenge the CBN's cancellation of their FX forward contracts under the Retail Secondary Market Intervention Sales window without a hearing.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Manufacturers Association of Nigeria",
+        "BUA Cement Plc",
+        "BUA Foods Plc",
+        "Ardova Plc",
+        "Central Bank of Nigeria"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [
+        "Developing"
+      ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "Why we cancelled NICON, Nigeria Re Licences — NAICOM",
+      "byline": "Vanguard · Mon 21 Dec, 06:16 Lagos · latest of 2 reports from 1 outlet",
+      "outlet": "Vanguard",
+      "what_happened": "The National Insurance Commission (NAICOM) has explained that the licences of NICON Insurance and Nigeria Reinsurance were cancelled. The cancellations followed their failure to meet minimum capital requirements at the end of the recapitalisation exercise in July. Commissioner for Insurance Olusegun Ayo Omosehin gave details of the exercise.",
+      "key_facts": [
+        "NAICOM cancelled the licences of NICON Insurance and Nigeria Reinsurance.",
+        "Commissioner for Insurance Olusegun Ayo Omosehin gave details of the exercise."
+      ],
+      "timeline": [
+        "Sun 20 Dec, 19:03 · Vanguard: “Why we cancelled NICON, Nigeria Reinsurance licenses – NAICOM”",
+        "Mon 21 Dec, 06:16 · Vanguard: “Why we cancelled NICON, Nigeria Re Licences — NAICOM” (lead report)"
+      ],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "National Insurance Commission (NAICOM)",
+        "NICON Insurance",
+        "Nigeria Reinsurance",
+        "Olusegun Ayo Omosehin"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://www.vanguardngr.com/2026/12/why-we-cancelled-nicon-nigeria-re-licences-naicom/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Who owns the refineries now? The money and accountability questions behind NNPCL’s refinery deal, By Posi Olatubosun",
+      "byline": "Premium Times · Mon 21 Dec, 09:50 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Premium Times asks who now owns Nigeria's refineries following NNPC Limited's refinery deal, and raises questions about the money involved and accountability. The report centres on the ownership structure and oversight of state-linked refining assets.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [],
+      "ownership_caveat": "Ownership details as reported by Premium Times; not verified with CAC records.",
+      "named": [
+        "NNPC Limited",
+        "Posi Olatubosun"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUTVUYXhoZHJlM0lqUmVZeHBwQ0dkUmdrSDZ2TnJ0ZG1ENmVWeGpQU0dwTGVSSWhLMTRpZ1pOS1NzazFwei1mY3ZDdVVkR0RVbXozOEhIMmpwUzFqYkVOcGpxNVVOd09pbTJvRU5INXNNc3U2VkNIaXVnZzRxcjRQR1IwQ2J4MHZDV3htUjdBWDVleVZVQUpwZ0lYQndsRkp5ZDdaLURiUlBXN0M1V2NZWEpwRXlXNnU0TzY2SVlsb2RvU1NTVXpIWUVnWWVFNFp3ZWY0TklUd1l3Y3BWRE5nRFhldjNlZHRGTTJDY01JSnpRSENVbmww?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    }
+  ],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Other",
+      "text": "Two years after President Bola Tinubu endorsed a $2.5 billion agribusiness deal involving JBS, questions about the arrangement remain unanswered, according to Premium Times Nigeria.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTlBnNkdRN3VyMk1rdHpGNEhKODY5S2FtVTVPYTZDZUkxbXRYeVRNc2FGSWpad3dodG9INTVlNC1DUDVIVVh0STh1dzQ0cGdVbV9oVExrOEM5U1ZUanhRU1BDV3h0VlNqenR4bUFVR1NzTzV5VUdOdFJuYUVLeGNDem15SndtMHF4YjJJUEJZQnZvanRRUVBkWXBDRHl4ZGluSnNqZm1NTW0zZVlHSW9XSVdJNHBWeFlVdE9EeTJoZGg1MmlmN25waEtCeGs2UnpjREI1UUxvQUlTdTVpV1lieG9SZEM5Vy1TMWkzS3MyVUpvdGUzcXc?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian National Petroleum Company Limited (NNPC) and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) have signed a memorandum of understanding to establish strategic petroleum reserves.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE91WWMzS01JUThienlvNGdwV18xVlJWLTA2ZFV0aTZiUU96ODYtTy0tYi1YaTdWaDRhYjluSmUwZW5FMHIzckFGaXg1X3poTFBKTWxxVjhPOEpBRm9VVXp5cEtFOVNHRG4tbzJkcHJZRnQxSFBTYnNfck1ZdW1VMzNGQU1ja1lmUlgySkpnTmVzQ1FCMG1GYWlOSTdBaUZH?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Other",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has committed N671 billion to 31 gas infrastructure projects covering 205 assets through the Midstream and Downstream Gas Infrastructure Fund (MDGIF).",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/21/nmdpra-commits-n671-billion-to-31-gas-infrastructure-projects-targets-475m-scf-daily-supply/"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) plans to launch a Gas Distribution Licence bid round in the first quarter of 2027 to attract $30 billion in midstream and downstream gas investment by 2030.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/"
+    },
+    {
+      "n": 10,
+      "theme": "People",
+      "text": "Lagos State Governor Babajide Sanwo-Olu has appointed Dr Oyeyemi Ayoola, Special Adviser on Internal Audit, as Secretary to the State Government.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "n": 11,
+      "theme": "Ownership & capital",
+      "text": "Ibe Etea, chief internal audit and forensics services officer at MTN Nigeria Communications Plc, sold 348,000 ordinary shares for N258.5 million.",
+      "outlet": "BusinessDay",
+      "url": "https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/"
+    },
+    {
+      "n": 12,
+      "theme": "Other",
+      "text": "A board secretary of Fountain of Life has alleged that the company's internal crisis stems from a disagreement between Jimmy and Tolu.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUFl3MWh0ak5pcVI3MXJpMUUtUURKNmVacXRTOFRFVkhkSG1ubmpKTWRaeEdWUng3SlpxR0lIeWJ5WkJfZHkyUmoxSGxOWnpOem9yZWtjTEMwanBWRFVyTjFZY2Nka0N3UUZwOVpjeEVaTE5kTG1xYnc5cFVUTUc2OWhZY0ExRG5ZTzRlekJBc2tsYTNGMzN3ejBGU3RWempTdFExZHIxREFjcWRmemhoaHVuMGIyTUNWeEtlYkdIVUlfUTZESFdHNTRXRXNNWi1FR19yM1JwNEIwYkh1RE5ndEl0dXEyTi03?oc=5"
+    },
+    {
+      "n": 13,
+      "theme": "Regulation & enforcement",
+      "text": "The Economic and Financial Crimes Commission (EFCC) has taken a dispute over frozen bank accounts belonging to Achimugu to the Supreme Court.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFhtQUkxNE5QMm9pYUZqc1FjTDk4SXQ1Rk5QZkxTWDdpV3gtczVuVGNxQS04bzdRX2VfdzY0dXNyMGNkRThZX3NBcy11MnR0VDA5bTBoS0JWRUpCRXJ1Tmp2WE10WXNTVGVTZHdXdTkxNEtnQzJVc2ZLYkJVNzFnVGVleVJnM1A2U0dyNGxGdFhyREp5YjhKdklyQ011cGNwc2gxWEkzS2MyQlkxUFZtNGdZSVVUc1RyVEFTazdfM2M?oc=5"
+    },
+    {
+      "n": 14,
+      "theme": "Regulation & enforcement",
+      "text": "The National Insurance Commission (NAICOM) has justified its decision to cancel insurance agencies' registrations over failure to meet requirement standards.",
+      "outlet": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNek9LZnQ2RGFPS2JLQzRlcmpJYVdabTlzRXNwN0VQdkFON3BjYnQtdnhtSWFmakVVUTV5cE90YURjTmlsM3dfUm1LYjc3bkhWTFVsaXJjN0d1NjRSbXBUYkJvV1NlZGhWRndFRURSejVYNGExZDUzWW9nX1JjSmhWTWFKMFR5WXJWOVk4bE84dVFzVWNFRUxmTy0xTmhUazFna2c?oc=5"
+    },
+    {
+      "n": 15,
+      "theme": "Other",
+      "text": "NNPC has entered a partnership with China aimed at reviving Nigeria's ailing refineries.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzJUc2sxZHBqZk5TWTE3dEw2ekV3LWp4TXZOaEdvT2hPSXREek9CbXJVWnltZ3JZbGF3MFlBRk5RZUpxZWN5ZmVrek9JZmF1QXdoX0dOYlQySnBvVS1JMjJ6Um54ZHZYclVjaEN4bmJvWkRPZThGaWxRMXNIM1l0SHJsNy02SnExYzlLY21XZGt0ckpkR0dsMzBNME56VkE?oc=5"
+    }
+  ],
+  "also_more": 18,
+  "psc": [
+    {
+      "text": "Sanjiang–New Future Consortium reported as holding 51% of Port Harcourt Refining Company",
+      "outlet": "Punch",
+      "date": "Mon 21 Dec",
+      "url": "https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "Sanjiang–New Future Consortium reported as holding 51% of Warri Refining and Petrochemical Company",
+      "outlet": "Punch",
+      "date": "Mon 21 Dec",
+      "url": "https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "Sanjiang–New Future Consortium reported as holding 51% of Port Harcourt and Warri refineries",
+      "outlet": "The Guardian",
+      "date": "Mon 21 Dec",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5",
+      "confidence": "Full article"
+    }
+  ],
+  "psc_more": 0,
+  "psc_keys": [
+    "sanjiang new future consortium|port harcourt and warri refineries|https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5",
+    "sanjiang new future consortium|warri refining and petrochemical|https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+    "sanjiang new future consortium|port harcourt refining|https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/"
+  ],
+  "terms": [
+    {
+      "term": "PSC",
+      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
+    },
+    {
+      "term": "EFCC",
+      "meaning": "Economic and Financial Crimes Commission"
+    },
+    {
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NMDPRA",
+      "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
+  "engines": {
+    "extraction": [
+      "claude"
+    ],
+    "digest": "claude"
+  },
+  "health": {
+    "overview_dropped": 1,
+    "insights_dropped": 1
+  },
+  "site": "https://auranews.pages.dev"
+}
