@@ -62,10 +62,6 @@
       "label": "Babajide Sanwo-Olu"
     },
     {
-      "key": "bill melinda gates foundation",
-      "label": "Bill & Melinda Gates Foundation"
-    },
-    {
       "key": "bola tinubu",
       "label": "Bola Tinubu"
     },
@@ -338,6 +334,10 @@
       "label": "Mambilla Hydropower Project"
     },
     {
+      "key": "manufacturers association of",
+      "label": "Manufacturers Association of Nigeria"
+    },
+    {
       "key": "maritime administration and safety agency",
       "label": "Nigerian Maritime Administration and Safety Agency"
     },
@@ -354,6 +354,10 @@
       "label": "Microsoft"
     },
     {
+      "key": "midstream and downstream gas infrastructure fund",
+      "label": "Midstream and Downstream Gas Infrastructure Fund"
+    },
+    {
       "key": "midstream and downstream petroleum regulatory authority",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
     },
@@ -364,10 +368,6 @@
     {
       "key": "mtn communications",
       "label": "MTN Nigeria Communications Plc"
-    },
-    {
-      "key": "mtn foundation",
-      "label": "MTN Group Foundation"
     },
     {
       "key": "murtala mohammed",
@@ -1137,11 +1137,6 @@
       "weight": 2
     },
     {
-      "a": "bill melinda gates foundation",
-      "b": "mtn foundation",
-      "weight": 2
-    },
-    {
       "a": "bola tinubu",
       "b": "david umahi",
       "weight": 2
@@ -1194,6 +1189,11 @@
     {
       "a": "central bank of",
       "b": "lagos chamber of commerce and industry",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
+      "b": "manufacturers association of",
       "weight": 2
     },
     {
@@ -1607,6 +1607,21 @@
       "weight": 2
     },
     {
+      "a": "midstream and downstream gas infrastructure fund",
+      "b": "midstream and downstream petroleum regulatory authority",
+      "weight": 2
+    },
+    {
+      "a": "midstream and downstream gas infrastructure fund",
+      "b": "nnpc",
+      "weight": 2
+    },
+    {
+      "a": "midstream and downstream petroleum regulatory authority",
+      "b": "nnpc",
+      "weight": 2
+    },
+    {
       "a": "mtn communications",
       "b": "omatek ventures",
       "weight": 2
@@ -1797,5 +1812,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-21 10:46:20"
+  "generated": "2026-12-21 16:46:08"
 }
