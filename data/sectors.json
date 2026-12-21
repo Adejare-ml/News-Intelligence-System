@@ -2,13 +2,13 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 101,
-      "mentions": 366,
+      "companies": 115,
+      "mentions": 399,
       "risk": {
-        "Medium": 31,
-        "Low": 51,
+        "Medium": 32,
+        "Low": 54,
         "Critical": 2,
-        "High": 17
+        "High": 27
       },
       "inferred": 18
     },
@@ -25,10 +25,10 @@
     },
     {
       "industry": "General",
-      "companies": 83,
-      "mentions": 99,
+      "companies": 85,
+      "mentions": 101,
       "risk": {
-        "Low": 70,
+        "Low": 72,
         "Critical": 3,
         "High": 5,
         "Medium": 5
@@ -38,7 +38,7 @@
     {
       "industry": "Telecoms",
       "companies": 23,
-      "mentions": 81,
+      "mentions": 82,
       "risk": {
         "Low": 16,
         "Medium": 6,
@@ -71,7 +71,7 @@
     {
       "industry": "Fintech",
       "companies": 19,
-      "mentions": 31,
+      "mentions": 32,
       "risk": {
         "Medium": 5,
         "Low": 14
@@ -124,10 +124,10 @@
     {
       "industry": "Power",
       "companies": 16,
-      "mentions": 22,
+      "mentions": 23,
       "risk": {
-        "Low": 13,
-        "High": 3
+        "Low": 14,
+        "High": 2
       },
       "inferred": 14
     },
@@ -165,6 +165,15 @@
       "inferred": 10
     },
     {
+      "industry": "Diversified conglomerate",
+      "companies": 1,
+      "mentions": 15,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Healthcare",
       "companies": 14,
       "mentions": 15,
@@ -184,15 +193,6 @@
         "High": 2
       },
       "inferred": 4
-    },
-    {
-      "industry": "Diversified conglomerate",
-      "companies": 1,
-      "mentions": 14,
-      "risk": {
-        "Medium": 1
-      },
-      "inferred": 0
     },
     {
       "industry": "Financial Markets",
@@ -283,6 +283,15 @@
       "risk": {
         "Low": 5,
         "Medium": 2
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Engineering & Construction",
+      "companies": 2,
+      "mentions": 8,
+      "risk": {
+        "High": 2
       },
       "inferred": 0
     },
@@ -430,6 +439,15 @@
       "inferred": 0
     },
     {
+      "industry": "Chemicals",
+      "companies": 2,
+      "mentions": 4,
+      "risk": {
+        "High": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Finance",
       "companies": 2,
       "mentions": 4,
@@ -486,6 +504,15 @@
       "inferred": 0
     },
     {
+      "industry": "Steel",
+      "companies": 1,
+      "mentions": 4,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Animal Nutrition",
       "companies": 1,
       "mentions": 3,
@@ -513,6 +540,15 @@
       "inferred": 0
     },
     {
+      "industry": "Engineering Consulting",
+      "companies": 1,
+      "mentions": 3,
+      "risk": {
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal",
       "companies": 1,
       "mentions": 3,
@@ -532,15 +568,6 @@
     },
     {
       "industry": "Professional Services/Accounting",
-      "companies": 1,
-      "mentions": 3,
-      "risk": {
-        "Medium": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Steel/Manufacturing",
       "companies": 1,
       "mentions": 3,
       "risk": {
@@ -590,15 +617,6 @@
       "mentions": 2,
       "risk": {
         "Low": 2
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Engineering & Construction",
-      "companies": 2,
-      "mentions": 2,
-      "risk": {
-        "High": 2
       },
       "inferred": 0
     },
@@ -803,15 +821,6 @@
       "inferred": 0
     },
     {
-      "industry": "Chemicals",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "High": 1
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Civil Society",
       "companies": 1,
       "mentions": 1,
@@ -835,6 +844,15 @@
       "mentions": 1,
       "risk": {
         "Low": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Construction & Engineering",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
       },
       "inferred": 0
     },
@@ -1217,6 +1235,15 @@
       "inferred": 0
     },
     {
+      "industry": "Power Generation",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Private Equity",
       "companies": 1,
       "mentions": 1,
@@ -1329,9 +1356,9 @@
     "inferred": 177,
     "company_no_sector": 3,
     "public": 193,
-    "civil": 145,
+    "civil": 146,
     "not_entity": 358,
-    "unresolved": 80
+    "unresolved": 82
   },
-  "generated": "2026-12-21 10:25:12"
+  "generated": "2026-12-21 10:46:20"
 }

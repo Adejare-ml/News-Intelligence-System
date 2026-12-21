@@ -17,7 +17,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## Often named with
 
-- MTN Nigeria Communications Plc: 2 stories
+- [MTN Nigeria Communications Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/mtn-nigeria-communications-plc/): 2 stories
 - Omatek Ventures Plc: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.

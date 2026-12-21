@@ -6,7 +6,6 @@ Company or body · Oil & Gas
 
 - Mentions tracked: 22
 - Holdings: 2
-- Recent stories: 1
 - Last seen: 1 Dec 2026
 
 ## Who is reported to control it
@@ -17,10 +16,6 @@ Company or body · Oil & Gas
   Reported by [BusinessDay](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
-
-## In the news
-
-- [Dangote Refinery sets January 29, 2027 date for N2.05 trillion dividend payment](https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/) · Nairametrics · 2 Dec 2026
 
 ## Often named with
 

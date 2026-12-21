@@ -6,9 +6,12 @@ Mentioned in 5 reports tracked by AURA.
 
 - Mentions tracked: 5
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 31 Jul 2026
 
-AURA has no recent reporting on Trump yet.
+## In the news
+
+- [Visa-processing slowdown under Trump frustrates foreign artists: ‘a chilling effect on international culture’](https://www.theguardian.com/us-news/2026/dec/07/trump-visa-processing-slowdown-foreign-artists) · The Guardian · 7 Dec 2026
 
 ---
 

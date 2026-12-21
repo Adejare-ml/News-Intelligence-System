@@ -2,22 +2,26 @@
 
 Company or body · Diversified conglomerate
 
-Mentioned in 14 reports tracked by AURA.
+Mentioned in 15 reports tracked by AURA.
 
-- Mentions tracked: 14
+- Mentions tracked: 15
 - Holdings: 0
 - Recent stories: 1
 - Last seen: 21 Dec 2026
 
 ## In the news
 
-- [Yiaga to petition INEC over Electoral Act violations by Dangote, BUA as Kano APC defends donations](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0ZDNnNMSkw4NnhvZmx0Wm8wTjNQeVZxRWk2V2pqY2wwZDZ5ZF9MUEhjWmZkeWRwWVc5MktnUWE2eWxFbHlKY21CU0hqcllWUC1tTkJUZXlnM0pma25ZN3JUQk9CQ19PODVhU3hPRENaSWpnQ2lCck85cjV3ZDA1MG43MFhlcURwTmx1a2Jab244d2EyYkRCanZYZmdSNkg3MVlJQU5Zb2h3UkprZno2SkdETmlPRU1mNnljZG1kamFoeGViNFYyOFdLd1FMcndKMERVR21YY2xVUzAtd0g4Qm1ZNmFfdlh0cVE?oc=5) · Premium Times · 18 Dec 2026
+- [MAN backs Dangote’s push for regional power investment](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk1pTFY2WG8zQ0dRbDZvYlBpemU1SU93ZHBGTFRUS1FnZ3I2VzVMREJkemRPYTlJVVg1MURKRldfcS1SV1JSX2lreHMzNW5TUEhsQzRnRG11VGZKc3JpcnZsUXllYUpBQkYzdDNURjUyVFctMVFseGdyNUI2bHl6bFZ6WGgxeGJOVEtYUDVCTUNZU2wzZEw4?oc=5) · The Guardian Nigeria · 17 Dec 2026
 
 ## Often named with
 
 - Afreximbank: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
+
+## Appointments and departures
+
+- 21 Dec 2026: **Aliko Dangote**, role not given
 
 ---
 

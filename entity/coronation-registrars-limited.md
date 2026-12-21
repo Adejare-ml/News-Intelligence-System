@@ -6,12 +6,7 @@ Mentioned in 5 reports tracked by AURA.
 
 - Mentions tracked: 5
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 2 Dec 2026
-
-## In the news
-
-- [Dangote Refinery sets January 29, 2027 date for N2.05 trillion dividend payment](https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/) · Nairametrics · 2 Dec 2026
 
 ## Often named with
 

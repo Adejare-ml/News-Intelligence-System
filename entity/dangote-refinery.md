@@ -2,16 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 32 reports tracked by AURA.
+Mentioned in 33 reports tracked by AURA.
 
-- Mentions tracked: 32
+- Mentions tracked: 33
 - Holdings: 0
 - Recent stories: 1
-- Last seen: 2 Dec 2026
+- Last seen: 21 Dec 2026
 
 ## In the news
 
-- [Dangote Refinery sets January 29, 2027 date for N2.05 trillion dividend payment](https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/) · Nairametrics · 2 Dec 2026
+- [Dangote Refinery to unlock intra-African trade with $10b Afreximbank financing](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdC1IeG9XUlFyRktHUExZZFNsaWZXdWw2a19kMEg3Y2lXbzVjVmVpV09aN0VfUWJWZUNpX3ZzbEN6WV84S3dHU0pjXzVtZURFcDZ4cGNSUDZyWFdrRXRhckJ3OFlyemViSVkwbGZvUFF1RFJxQU9DNkJ6VUdGSGkzcEt3QzJsTnNLVXprOGlsSmZIbDhaN1Zxa2NZdE1nNXRPXzJ0ZV9ObDlvem1jbW9URVpFNV93aXc?oc=5) · The Guardian Nigeria · 17 Dec 2026
 
 ## Often named with
 

@@ -1,84 +1,91 @@
 {
   "window_days": 7,
-  "recent_articles": 54,
-  "previous_articles": 0,
+  "recent_articles": 95,
+  "previous_articles": 3,
   "rising": [
     {
-      "term": "gas",
-      "recent": 7,
-      "previous": 0,
-      "change": 7
-    },
-    {
       "term": "nnpc",
-      "recent": 7,
+      "recent": 24,
       "previous": 0,
-      "change": 7
+      "change": 24
     },
     {
-      "term": "efcc",
-      "recent": 5,
+      "term": "gas",
+      "recent": 14,
       "previous": 0,
-      "change": 5
+      "change": 14
     },
     {
-      "term": "nmdpra",
-      "recent": 5,
+      "term": "refineries",
+      "recent": 11,
       "previous": 0,
-      "change": 5
+      "change": 11
+    },
+    {
+      "term": "chinese",
+      "recent": 9,
+      "previous": 0,
+      "change": 9
     },
     {
       "term": "oil",
-      "recent": 5,
+      "recent": 9,
       "previous": 0,
-      "change": 5
+      "change": 9
     },
     {
       "term": "abuja",
-      "recent": 4,
+      "recent": 8,
       "previous": 0,
-      "change": 4
+      "change": 8
     },
     {
-      "term": "naicom",
-      "recent": 4,
+      "term": "akk",
+      "recent": 8,
       "previous": 0,
-      "change": 4
+      "change": 8
     },
     {
-      "term": "omokore",
-      "recent": 4,
+      "term": "first",
+      "recent": 8,
       "previous": 0,
-      "change": 4
+      "change": 8
     },
     {
-      "term": "arrests",
-      "recent": 3,
+      "term": "refinery",
+      "recent": 8,
       "previous": 0,
-      "change": 3
+      "change": 8
     },
     {
-      "term": "cng",
-      "recent": 3,
+      "term": "tinubu",
+      "recent": 8,
       "previous": 0,
-      "change": 3
+      "change": 8
     }
   ],
-  "falling": [],
+  "falling": [
+    {
+      "term": "projects",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    }
+  ],
   "categories": [
     {
       "category": "Government",
-      "recent": 37,
-      "previous": 0
+      "recent": 63,
+      "previous": 3
     },
     {
       "category": "Company",
-      "recent": 9,
+      "recent": 23,
       "previous": 0
     },
     {
       "category": "Legal",
-      "recent": 7,
+      "recent": 8,
       "previous": 0
     },
     {
@@ -88,5 +95,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-21 10:25:12"
+  "generated": "2026-12-21 10:46:18"
 }
