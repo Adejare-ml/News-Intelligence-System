@@ -1,0 +1,3 @@
+# Append-only eval samples: when a data commit is rebased onto a main that
+# gained lines too, keep both sides instead of letting either replace the other.
+evals/corpus/*.jsonl merge=union
