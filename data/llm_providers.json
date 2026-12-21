@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-21 02:01:00",
+  "providers": [
+    {
+      "name": "claude",
+      "configured": true,
+      "available": true,
+      "detail": "answered",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "name": "gemini",
+      "configured": true,
+      "available": true,
+      "detail": "key accepted",
+      "model": "gemini-flash-latest"
+    },
+    {
+      "name": "nvidia",
+      "configured": true,
+      "available": true,
+      "detail": "answered",
+      "model": "qwen/qwen4-35b-a3b"
+    },
+    {
+      "name": "ollama",
+      "configured": true,
+      "available": false,
+      "detail": "no credit left this period ($0.00 credit left); the free allowance resets monthly",
+      "model": null
+    },
+    {
+      "name": "openai",
+      "configured": false,
+      "available": false,
+      "detail": "not configured",
+      "model": null
+    }
+  ],
+  "tasks": {
+    "extract": [
+      "claude",
+      "nvidia"
+    ],
+    "report": [
+      "claude",
+      "nvidia",
+      "gemini"
+    ],
+    "digest": [
+      "claude",
+      "nvidia",
+      "gemini"
+    ]
+  }
+}

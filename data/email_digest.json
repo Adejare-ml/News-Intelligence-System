@@ -1,74 +1,78 @@
 {
-  "edition": "20261202-13031-preview",
+  "edition": "20261221-13155-preview",
   "preview": true,
-  "built_at": "2026-12-02 14:30:33",
-  "date": "Wednesday 2 December 2026",
-  "subject": "AURA · Wed 2 Dec · BREAKING: Dangote Refinery shares fall 6.2% in mid-day trading",
-  "preheader": "Also: Group calls for independent probe of $2.04bn NNPCL crude proceeds · 10 stories, 0 risk alerts",
+  "built_at": "2026-12-21 02:02:19",
+  "date": "Monday 21 December 2026",
+  "subject": "AURA alert · Mon 21 Dec · Why we cancelled NICON, Nigeria Reinsurance licenses – NAICOM",
+  "preheader": "Also: Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences · 15 stories, 2 risk alerts",
   "since": "Wed 2 Dec, 05:29 Lagos",
-  "through_id": 13031,
+  "through_id": 13155,
   "stats": {
-    "reports": 10,
-    "stories": 10,
-    "outlets": 6,
-    "risk_alerts": 0,
-    "public_money": 1,
-    "appointments": 0,
+    "reports": 17,
+    "stories": 15,
+    "outlets": 8,
+    "risk_alerts": 2,
+    "public_money": 0,
+    "appointments": 1,
     "ownership": 0
   },
   "nothing_in": [
-    "risk alerts",
-    "appointments",
+    "public-money decisions",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "Dangote Petroleum Refinery and Petrochemicals FZE shares fell 6.20% to N590 in morning trading on Wednesday, December 2, 2026, after gaining on their debut on the Nigerian Exchange.",
+      "text": "NNPCL has entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the rehabilitation and commercial revival of the Warri and Port Harcourt refineries.",
       "card": 1,
-      "outlet": "Nairametrics"
+      "outlet": "Daily Post"
     },
     {
-      "text": "A group has called for an independent investigation into $2.04bn in crude oil proceeds attributed to the Nigerian National Petroleum Company Limited (NNPCL).",
+      "text": "The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements.",
       "card": 2,
-      "outlet": "Vanguard"
+      "outlet": "ThisDay"
     },
     {
-      "text": "Former Vice President Atiku Abubakar has demanded the release of detained journalists Ojukwu and Soyombo.",
+      "text": "The National Insurance Commission (NAICOM) has explained why it cancelled the licences of NICON Insurance and Nigeria Reinsurance.",
       "card": 3,
-      "outlet": "Premium Times"
+      "outlet": "Vanguard"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "BREAKING: Dangote Refinery shares fall 6.2% in mid-day trading",
-      "byline": "Nairametrics · Wed 2 Dec, 12:09 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "Dangote Petroleum Refinery and Petrochemicals FZE shares fell 6.20% to N590 in morning trading on Wednesday, December 2, 2026, after gaining on their debut on the Nigerian Exchange. The stock remained 12.38% above its N525 IPO price at approximately 11:39 a.m.",
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "Enemies of Nigeria against NNPCL's Warri, Port Harcourt refineries Chinese deal - CESJET",
+      "byline": "Daily Post · Sun 20 Dec, 14:04 Lagos",
+      "outlet": "Daily Post",
+      "what_happened": "NNPCL has entered a Technical Equity Partnership with the Sanjiang–New Future Consortium for the rehabilitation and commercial revival of the Warri and Port Harcourt refineries. Under the arrangement, the Chinese consortium will acquire a 51 per cent equity stake and take operational and technical leadership, while NNPCL retains 49 per cent.",
       "key_facts": [
-        "Shares remained 12.38% above the N525 Initial Public Offering price.",
-        "Investors traded 15.07 million shares worth N9.12 billion across 11,466 trades by approximately 11:39 a.m.",
-        "Market capitalisation at N590 was approximately N74.02 trillion, compared with N78.91 trillion at N629."
+        "NNPCL retains a 49 per cent national ownership interest under the Technical Equity Partnership.",
+        "Early works are scheduled to begin in the first quarter of 2027.",
+        "The partnership includes a Framework Agreement for a 2.4 million tonnes per annum methanol plant targeted for December 2030."
       ],
       "timeline": [],
       "headline_only": false,
       "analysis": [
-        "Why it matters: The article reports a market price movement and trading data for a newly listed refinery, with no reported change in ownership, beneficial control, or directors. It is relevant to listed-company valuation and investor exposure on the Nigerian Exchange."
+        "Why it matters: The article reports that critics point to incomplete public disclosures about New Future Investment Service Limited, the second consortium partner, while CESJET says the Sanjiang arm's ownership is traceable through Hong Kong Stock Exchange filings. Because the deal transfers majority equity and operational control of…"
       ],
-      "ownership_caveat": "",
+      "ownership_caveat": "Ownership details as reported by Daily Post; not verified with CAC records.",
       "named": [
-        "Dangote Petroleum Refinery and Petrochemicals FZE",
-        "Nigerian Exchange"
+        "Nigerian National Petroleum Company Limited (NNPCL)",
+        "Sanjiang–New Future Consortium",
+        "China Sanjiang Fine Chemicals",
+        "New Future Investment Service Limited",
+        "Daewoo"
       ],
       "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/02/dangote-refinery-shares-fall-6-2-in-mid-day-trading/"
+        "outlet": "Daily Post",
+        "url": "https://dailypost.ng/2026/12/20/enemies-of-nigeria-against-nnpcls-warri-port-harcourt-refineries-chinese-deal-cesjet/"
       },
       "also_reported": [],
       "also_more": 0
@@ -76,165 +80,212 @@
     {
       "n": 2,
       "theme": "Regulation & enforcement",
-      "event_type": "Corruption",
+      "event_type": "Policy",
       "flags": [
-        "Allegation, not a finding"
+        "Alert"
       ],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 55/100",
-      "headline": "Group calls for independent probe of $2.04bn NNPCL crude proceeds",
-      "byline": "Vanguard · Wed 2 Dec, 12:33 Lagos",
-      "outlet": "Vanguard",
-      "what_happened": "A group has called for an independent investigation into $2.04bn in crude oil proceeds attributed to the Nigerian National Petroleum Company Limited (NNPCL). The demand concerns the handling and accounting of these revenues.",
-      "key_facts": [],
+      "alert": true,
+      "risk": "AURA risk rating: High · 55/100",
+      "headline": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences",
+      "byline": "ThisDay · Mon 21 Dec, 02:53 Lagos",
+      "outlet": "ThisDay",
+      "what_happened": "The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. NAICOM says it has cancelled the companies' administrations and appointed provisional liquidators and receiver-managers, and the firms have approached the courts.",
+      "key_facts": [
+        "NICON Insurance and Nigeria Reinsurance failed to transfer fresh capital into CBN escrow accounts for verification.",
+        "NAICOM appointed provisional liquidators and receiver-managers to take control of the two companies' assets.",
+        "The commission had recently taken steps towards prosecuting about 17 individuals arrested over fake motor insurance activities."
+      ],
       "timeline": [],
-      "headline_only": true,
+      "headline_only": false,
       "analysis": [
-        "As reported by Vanguard; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: The revocations concern insurers' capital verification and AML/CFT compliance, which bear directly on policyholder claims and the stability of regulated insurance firms. The companies are contesting the decision in court, so the outcome remains open."
       ],
       "ownership_caveat": "",
       "named": [
-        "Nigerian National Petroleum Company Limited"
+        "National Insurance Commission (NAICOM)",
+        "NICON Insurance",
+        "Nigeria Reinsurance",
+        "African Alliance Insurance",
+        "Central Bank of Nigeria (CBN)"
       ],
       "source": {
-        "outlet": "Vanguard",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEhPYk9Va1pGQ1lJRWlGYURlVnhwWWRCSl82ZFBUSzcxemloazI0VzBkVHd2VzI3VDNEdUJKOThnUlZCcEF0Y0tna1g1c2U5NlNvaU5OUzBLNmRnX21oZVJrdlJCcVR0QmxzRDhFaEJkNGRQbmd0cFNiUjN1aVZiOEZydHRId3lHem1mVzdVNEJjdmxvcXZGOFY2RTBZeEVWZU800gGoAUFVX3lxTE96aXNhUHB3T3g1WkhhcldnWElqNUtaM3ptN1RFZ2M1MFFjbDhiY19LaFpPWG9xNDdPN3NjTC0zMW40U2ttNU5tbUR4UDZBdWd4RzFXUHdxRWQtTnFub3ZHOE1aX1Z4a2FDRFZ1NjRQZmlJSVh4QWhYal90eWx3VFR1a1NjT2ZkVHJuWTBWNGFvUE91R25Xamp6cERGLVBiMGdWVzdtTEYzYg?oc=5"
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 3,
-      "theme": "Public money",
-      "event_type": "Procurement",
-      "flags": [
-        "Allegation, not a finding"
-      ],
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 45/100",
-      "headline": "Atiku demands release of detained journalists Ojukwu, Soyombo, calls for probe of N147m contract",
-      "byline": "Premium Times · Wed 2 Dec, 10:30 Lagos",
-      "outlet": "Premium Times",
-      "what_happened": "Former Vice President Atiku Abubakar has demanded the release of detained journalists Ojukwu and Soyombo. He also called for an investigation into a N147 million contract.",
-      "key_facts": [],
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "Why we cancelled NICON, Nigeria Reinsurance licenses – NAICOM",
+      "byline": "Vanguard · Sun 20 Dec, 19:03 Lagos",
+      "outlet": "Vanguard",
+      "what_happened": "The National Insurance Commission (NAICOM) has explained why it cancelled the licences of NICON Insurance and Nigeria Reinsurance. The regulator said both firms failed to meet minimum capital requirements at the close of the recapitalisation exercise in July.",
+      "key_facts": [
+        "NAICOM cancelled the licences of NICON Insurance and Nigeria Reinsurance."
+      ],
       "timeline": [],
-      "headline_only": true,
+      "headline_only": false,
       "analysis": [
-        "Why it matters: A call for a probe of a N147m contract raises public-money accountability questions, though the article does not state the awarding agency, contractor or the basis of the call.",
-        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: The licence cancellations show regulators enforcing minimum capital rules under the insurance recapitalisation exercise, which affects policyholders and the stability of the insurance market."
       ],
       "ownership_caveat": "",
       "named": [
-        "Atiku Abubakar"
+        "National Insurance Commission (NAICOM)",
+        "NICON Insurance",
+        "Nigeria Reinsurance"
       ],
       "source": {
-        "outlet": "Premium Times",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzhfdVhOMUpZZ2JyQ2Q1QTM2NXlTYi1XQnExMkRsUWVOa2hkMEtHR0tUVVRSLTdwVmlnNy1TcUI3WUE3cGZkM0c1SjRGZ1NNdTBJSnVoS1lFRHFrSTd6NkdMSkpTZWJpWi10OW5LMC1CNU1NNFBoNTgzaFBXVmNfWURpc0FoMzdVdHloc09KSTIxWmhGSjN0OHBnbzFmZmxTV3V5Q1pxQTA4NjQyd1lVaDdmRy1HMUpMMjlSd25SRXRNSHJWNWp0eFdNZ2NEcldrSklNN3diVkdReHE2OHE2RG15TE80dw?oc=5"
+        "outlet": "Vanguard",
+        "url": "https://www.vanguardngr.com/2026/12/why-we-cancelled-nicon-nigeria-reinsurance-licenses-naicom/"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 4,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "theme": "Other",
+      "event_type": "Other",
       "flags": [],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "SST urges National Assembly to enforce PIA, questions Ojulari’s leadership",
-      "byline": "The Guardian · Wed 2 Dec, 13:42 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "SST has urged the National Assembly to enforce the Petroleum Industry Act (PIA) and questioned the leadership of Ojulari. The call centres on compliance with the PIA in Nigeria's oil and gas sector.",
-      "key_facts": [
-        "SST questioned the leadership of Ojulari."
-      ],
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Two years after Tinubu endorsed JBS’ $2.5 billion agribusiness deal, questions remain unanswered",
+      "byline": "Premium Times · Sat 19 Dec, 09:09 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Two years after President Bola Tinubu endorsed a $2.5 billion agribusiness deal involving JBS, questions about the arrangement remain unanswered, according to Premium Times Nigeria. The article text provided contains only the headline, so no further details of the deal's terms or ownership are available.",
+      "key_facts": [],
       "timeline": [],
       "headline_only": true,
       "analysis": [
-        "Why it matters: The call for enforcement of the PIA and scrutiny of leadership in the oil sector bears on regulatory oversight of petroleum companies and public accountability in Nigeria's energy industry."
+        "Why it matters: A large foreign-linked agribusiness deal endorsed at presidential level that still has unanswered questions bears on public accountability and the transparency of who benefits from the arrangement."
       ],
       "ownership_caveat": "",
       "named": [
-        "National Assembly",
-        "Ojulari"
+        "JBS",
+        "Bola Tinubu"
       ],
       "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelNwNk4tY25xUmkxY0lqRFJCLThtWHljTXNxTE1UQmNVVEd2RXFyWkNIZmlmOUpvQnVaQUp5ZTdVTFNUd2ZCa21KOE85bTlYMU5xcnpjVlJ1S1NUY0pzLUFldWstbTVZektuY3dBRnpHb2lhY2h6TGpvOEJxZml5eHFobkszeXFmN2NjNlRLd08yQVR4MzZTVkZScUtybzFHTmc?oc=5"
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTlBnNkdRN3VyMk1rdHpGNEhKODY5S2FtVTVPYTZDZUkxbXRYeVRNc2FGSWpad3dodG9INTVlNC1DUDVIVVh0STh1dzQ0cGdVbV9oVExrOEM5U1ZUanhRU1BDV3h0VlNqenR4bUFVR1NzTzV5VUdOdFJuYUVLeGNDem15SndtMHF4YjJJUEJZQnZvanRRUVBkWXBDRHl4ZGluSnNqZm1NTW0zZVlHSW9XSVdJNHBWeFlVdE9EeTJoZGg1MmlmN25waEtCeGs2UnpjREI1UUxvQUlTdTVpV1lieG9SZEM5Vy1TMWkzS3MyVUpvdGUzcXc?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 5,
-      "theme": "Business",
-      "event_type": "Earnings",
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
       "flags": [
-        "Allegation, not a finding"
+        "Developing"
       ],
       "alert": false,
       "risk": "",
-      "headline": "Dangote Refinery sets January 29, 2027 date for N2.05 trillion dividend payment",
-      "byline": "Nairametrics · Wed 2 Dec, 10:52 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "Dangote Petroleum Refinery and Petrochemicals has fixed January 29, 2027 as the payment date for its N2.05 trillion interim dividend, announced after its listing on the Nigerian Exchange. Shareholders on the register as of January 15, 2027 will receive N16 per ordinary share, subject to withholding tax and formal approval.",
-      "key_facts": [
-        "Dividend relates to the period ended September 30, 2026."
+      "headline": "NNPC, NMDPRA sign MoU to establish strategic petroleum reserves",
+      "byline": "Vanguard · Sun 20 Dec, 07:53 Lagos · latest of 2 reports from 2 outlets",
+      "outlet": "Vanguard",
+      "what_happened": "The Nigerian National Petroleum Company (NNPC) and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) have signed a memorandum of understanding to establish strategic petroleum reserves. The article text provided contains only the headline, so no further terms or figures are reported.",
+      "key_facts": [],
+      "timeline": [
+        "Sat 19 Dec, 17:50 · Premium Times: “NNPC, NMDPRA sign MoU to establish national strategic petroleum reserve”",
+        "Sun 20 Dec, 07:53 · Vanguard: “NNPC, NMDPRA sign MoU to establish strategic petroleum reserves” (lead report)"
       ],
-      "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: The agreement is a state-level arrangement between a national oil company and its sector regulator, which bears on the security of petroleum supply and public oversight of the downstream sector."
       ],
       "ownership_caveat": "",
       "named": [
-        "Dangote Petroleum Refinery and Petrochemicals",
-        "Nigerian Exchange (NGX)",
-        "Coronation Registrars Limited"
+        "Nigerian National Petroleum Company",
+        "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
       ],
       "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/02/dangote-refinery-sets-january-29-2027-date-for-n2-05-trillion-dividend-payment/"
+        "outlet": "Vanguard",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE91WWMzS01JUThienlvNGdwV18xVlJWLTA2ZFV0aTZiUU96ODYtTy0tYi1YaTdWaDRhYjluSmUwZW5FMHIzckFGaXg1X3poTFBKTWxxVjhPOEpBRm9VVXp5cEtFOVNHRG4tbzJkcHJZRnQxSFBTYnNfck1ZdW1VMzNGQU1ja1lmUlgySkpnTmVzQ1FCMG1GYWlOSTdBaUZH0gGmAUFVX3lxTE1RQ1g4OWxYdDJVN0htXzRGZWxwSkZRamR5V2pjMGhsNm1mLW1nZGF3UlpDYzJnYm1oN19DRFZKekd6TzBLWVZBR3ZzVGRmWUhaWDFXRVVmZWo2X3ZGT1Z4elg1V2wwYmYzNlhibXJBeHd2dmxhZUdNMXZIVnBzM3Z0TURodXFuRlIwRnpnRGV0ZGItTW1nM3FEV0x6Q2VJczZ6MXpSVnc?oc=5"
       },
-      "also_reported": [],
+      "also_reported": [
+        {
+          "outlet": "Premium Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1VTUG5aOVp1bzk3dWlpQnBDdmxaa3lyWE5na3pOOEd3VWc4c0p4T2ZUZTZxX1hqUjJKbHN1Uk5JUFdlakIyaWJGWWljb29NaFVmak9qQ1pSVENzcnpjaDlwRmlkZE9wdThKMTI5R015cGJaTXBJbXZlTXhIcUx0MG9UTks3YUlPUl9fUFVyRkhfdDFwS2x3MHBuenBUNlV6dEEzb1o4VFRhN01uY1RfMnU2UzlvMUdRU2hNeGFWS0M5NEMyNTdaSVU3SWs3SVlQX1E?oc=5"
+        }
+      ],
       "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
-      "theme": "Other",
-      "text": "The Nigerian Electricity Regulatory Commission (NERC) has raised alarm that businesses are abandoning the national grid due to poor supply.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUR1SkJfbFFWdVp3eDByU1otTmhOeEN3UlI3a29pcEFqQjliZFRVSGN0cUlXVzBsQmFVZWNQaWFpRDFXaGh1ZjN5Qk5qRl9ObUFwZDNYZkFfY242Y29rNEprU0liTHdJUTRNSGdteHd4THZPWVhnc1ZMMTBYS0I4Z2ZWalBBYl81emdLOFFMRDBFVC1nMU5KYS0wSHVoRFZkZ3ltZHZjdGtZdG5sN2NyeG5fQ0F2cFE5RnZVOGw2ZVItZnZkR3NDckZJakExdlBEMFE?oc=5"
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled plans to attract $30 billion in investment into Nigeria's midstream and downstream gas infrastructure by 2030.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/nmdpra-targets-30bn-investment-in-gas-infrastructure-by-2030/"
     },
     {
       "n": 7,
-      "theme": "Other",
-      "text": "BUA Group Chairman Abdul Samad Rabiu said he looks forward to dollar dividends, in remarks directed at Aliko Dangote amid the listing of Dangote's refinery.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDNvQ2tEMzZRckxSTkRUY21pc1VUeGhDNVpjd2s2VDQxREl3SW1qaVpBb0V6RGR2WVVvSnRuLWNIQnpGcDNlZmROa1ZhLV9BMUdqX2pSSTVITng0MEg2bHBqVGZmM3ZlbVRzQ1VaeUFINDVZMU5LdTZRcmJUb2lOTG1uYXZNM1RFYnBmX0NhU09EaVA3Wmw1SENMczJQYkx3OGhRX0ZQWmJLZVJlcHRydkNCZEFLMXMxTFcwNTY0aXY0T3Q4dXhLVzYtcF84U0dINDNKWmRVWk1DZm1ldk1tczkxTDl3OTBoZGsw?oc=5"
+      "theme": "People",
+      "text": "Lagos State Governor Babajide Sanwo-Olu has appointed Dr Oyeyemi Ayoola, Special Adviser on Internal Audit, as Secretary to the State Government.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web"
     },
     {
       "n": 8,
       "theme": "Regulation & enforcement",
-      "text": "The Nigerian Content Development and Monitoring Board (NCDMB) announced a revolving financing facility of up to ₦100m for eligible host community contractors in the oil and gas industry.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/ncdmb-offers-host-community-contractors-%E2%82%A6100m-loans/"
+      "text": "The Economic and Financial Crimes Commission (EFCC) has taken a dispute over frozen bank accounts belonging to Achimugu to the Supreme Court.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFhtQUkxNE5QMm9pYUZqc1FjTDk4SXQ1Rk5QZkxTWDdpV3gtczVuVGNxQS04bzdRX2VfdzY0dXNyMGNkRThZX3NBcy11MnR0VDA5bTBoS0JWRUpCRXJ1Tmp2WE10WXNTVGVTZHdXdTkxNEtnQzJVc2ZLYkJVNzFnVGVleVJnM1A2U0dyNGxGdFhyREp5YjhKdklyQ011cGNwc2gxWEkzS2MyQlkxUFZtNGdZSVVUc1RyVEFTazdfM2M?oc=5"
     },
     {
       "n": 9,
-      "theme": "Regulation & enforcement",
-      "text": "Plateau State Governor Mutfwang presented a ₦708.6 billion 2027 budget to the Plateau State House of Assembly.",
-      "outlet": "Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGcwakNka2tYb24tc3dYR1AxOXRmYmFqT29JMmZHZm8zSUllRFIyMFp1X1o0SWlZU3dORExqeWp6bG5zN0o2S0tHNUQ3MUk1OFJwc0RsVC1uTHFfRERnZEtHT3F3RjZadGN1eGMtVlY5dGppdWs5M3BlU18tazAzRVZuUG4tdmxHdjNfUFVUTFdvV0VraVBtQ2RNUQ?oc=5"
+      "theme": "Other",
+      "text": "MTN Nigeria Communications Plc disclosed that its Chief Internal Audit and Forensics Services Officer, Ibe Etea, sold 348,000 ordinary shares in Lagos on 17 December 2026.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web"
     },
     {
       "n": 10,
       "theme": "Regulation & enforcement",
-      "text": "The Federal Government has introduced a new spousal residence permit framework for foreign spouses of Nigerians.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVZiN2w5aF9zWm01NExSV3cta2FJd1JTQ0swYWladnhHOXZuTzBROXQxak1oZXoyZFg3dVRqVm9EVmNPa2ZiVUpYNnNNdlFoWXFOam5JdGM2SDd3eTNBRDVXN0YyMXQ4ODFEc0xGQjlyLW9RUXpHR0lqZ1dZUVMwc3o0QTFXOHF4SlhRQXl5YTB4U0ZPcHlfOVZqNDZqLWhEdUJfTTlYMTBWR0Vab0o3R25Rc05DWXBMUWYtd21qQkpVTG9JVTgwOEw3WjctSVlNeTdHX05CYUVDQQ?oc=5"
+      "text": "The National Insurance Commission (NAICOM) has justified its decision to cancel insurance agencies' registrations over failure to meet requirement standards.",
+      "outlet": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNek9LZnQ2RGFPS2JLQzRlcmpJYVdabTlzRXNwN0VQdkFON3BjYnQtdnhtSWFmakVVUTV5cE90YURjTmlsM3dfUm1LYjc3bkhWTFVsaXJjN0d1NjRSbXBUYkJvV1NlZGhWRndFRURSejVYNGExZDUzWW9nX1JjSmhWTWFKMFR5WXJWOVk4bE84dVFzVWNFRUxmTy0xTmhUazFna2c?oc=5"
+    },
+    {
+      "n": 11,
+      "theme": "Other",
+      "text": "NNPC has entered a partnership with China aimed at reviving Nigeria's ailing refineries.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzJUc2sxZHBqZk5TWTE3dEw2ekV3LWp4TXZOaEdvT2hPSXREek9CbXJVWnltZ3JZbGF3MFlBRk5RZUpxZWN5ZmVrek9JZmF1QXdoX0dOYlQySnBvVS1JMjJ6Um54ZHZYclVjaEN4bmJvWkRPZThGaWxRMXNIM1l0SHJsNy02SnExYzlLY21XZGt0ckpkR0dsMzBNME56VkE?oc=5"
+    },
+    {
+      "n": 12,
+      "theme": "Other",
+      "text": "The ECOWAS Commission and the World Bank reviewed a $225 million electricity project covering two West African countries.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2ZVY3dCdEhoeG12b3BGX285SG5KTTZZZDNJb3A3NkdsNk53b0IyWkhuWXMyWFY0enNGbEJRM2RCOGxrS2c5bGltRXNkeDJYQl9ucmdCMExBY1Z4MnN3Z2UtWEJ6YVZkZHhGYkZYZ2N2OGlKcmVlMEswTmxxZmtmd1Q3NmR1V0hxNTg5TU5nMDFRblU0MzFpMEpSNDZXTUs1eERST0dfNEVWYTg?oc=5"
+    },
+    {
+      "n": 13,
+      "theme": "Regulation & enforcement",
+      "text": "Nigeria is planning to introduce petrol blended with up to 10% ethanol, a policy move that carries both opportunities and challenges.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFU1Vl9VQmZoTFY0WWVvWF9qYmVNZTdLc3ZpV3RYUWgzbFZaRmpreF9QOTduWlhWZ3p6THY0U05BRkk4bmJIUEFwbTVLVUVmZVBHX2VmRC1SWUNjdE1vOE9zWE9BQnlHdEJ3TVlTXzVCZU5JbmpwYVFBT1dCS0Y5SWlLRDByc1dtTGc4Smpjd1JMYU41UHFlNWE1N014OXl1TmRFNk8zRjJLZ3dqSjBDbjRjVC1oSklMZC1VSmpB?oc=5"
+    },
+    {
+      "n": 14,
+      "theme": "Other",
+      "text": "Stakeholders have raised concern over an influx of allegedly smuggled palm oil into Nigeria.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVElJUDhzM0NOcEpLUHFYSG1idDhYZnVxZzhHRVdVSFA5TkZVa2JpZzRONmFXYmhNYWhabHFRUWotQnFXRWlNdkgyelZWMW1KMTVBcV81RGRZSkFrMEpDNUk1RlRqdUc1cm1STFA3Mm0tUDRKQUd3ZDlGRkhrOGFBaE8tQnBMZTcyMlJkVGVPNXlPWmRUVzdoTDVWRDNwTGNkWlczUDJtVDV4VEpYZG9qeUJNRHk?oc=5"
+    },
+    {
+      "n": 15,
+      "theme": "Other",
+      "text": "Soname, a Nigerian aviation figure, has said that ValueJet's Boeing fleet expansion and IATA membership reflect the airline's natural growth.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWNQUl9iTUdnalhMeUFpckhUbksyRXVhYlQwQjZzZjIxRHFSSl96Q2JDcmZJNDhaVThHeVRaVnVETXZ2cy1XOVNkZmdLcWk1dmFPSlMwcEZfTmtVUG5UeGZHY0l3RVhUYTNXTFBWQzFYZzlDVDJkOTlHTVI4NXRCM1lSRzlhYzhSbkdIZFFnRWpINGpxTlFyUVZ4T1I4Zy1pWTE4?oc=5"
     }
   ],
   "also_more": 0,
@@ -243,12 +294,20 @@
   "psc_keys": [],
   "terms": [
     {
-      "term": "NGX",
-      "meaning": "Nigerian Exchange, the Lagos stock market"
+      "term": "EFCC",
+      "meaning": "Economic and Financial Crimes Commission"
     },
     {
-      "term": "IPO",
-      "meaning": "initial public offering, a company's first sale of shares to the public"
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NMDPRA",
+      "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
     },
     {
       "term": "AURA risk rating",

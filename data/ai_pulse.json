@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-02 14:30:27",
+  "generated": "2026-12-21 02:01:58",
   "models": [
     {
-      "id": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "task": "text-generation",
-      "likes": 1208,
-      "downloads": 3035
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 1119,
-      "downloads": 5610
+      "likes": 4327,
+      "downloads": 121760
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 3816,
-      "downloads": 286752
+      "likes": 2007,
+      "downloads": 20465
     },
     {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "task": "text-generation",
-      "likes": 1015,
-      "downloads": 881090
-    },
-    {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "task": "image-to-image",
-      "likes": 514,
-      "downloads": 5452
-    },
-    {
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "task": "",
-      "likes": 1292,
-      "downloads": 1105896
-    },
-    {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "task": "text-generation",
-      "likes": 406,
-      "downloads": 230289
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 1656,
-      "downloads": 4862336
+      "likes": 10937,
+      "downloads": 439362
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "task": "image-text-to-text",
+      "likes": 1095,
+      "downloads": 14907
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "task": "image-text-to-text",
+      "likes": 743,
+      "downloads": 5548
+    },
+    {
+      "id": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "task": "image-to-3d",
+      "likes": 648,
+      "downloads": 0
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "task": "text-generation",
+      "likes": 641,
+      "downloads": 265439
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "task": "image-text-to-text",
+      "likes": 4509,
+      "downloads": 15903735
     }
   ],
   "papers": [
     {
-      "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
-      "url": "https://huggingface.co/papers/2611.10746",
-      "upvotes": 1
-    },
-    {
-      "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
-      "url": "https://huggingface.co/papers/2612.00084",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://huggingface.co/papers/2612.23707",
       "upvotes": 2
     },
     {
-      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-      "url": "https://huggingface.co/papers/2612.02432",
-      "upvotes": 2
+      "title": "Surround: Camera-Controllable 360\u00b0 Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "url": "https://huggingface.co/papers/2612.22924",
+      "upvotes": 3
     },
     {
-      "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
-      "url": "https://huggingface.co/papers/2611.39630",
-      "upvotes": 10
-    },
-    {
-      "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
-      "url": "https://huggingface.co/papers/2611.36705",
-      "upvotes": 0
-    },
-    {
-      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-      "url": "https://huggingface.co/papers/2612.01881",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "url": "https://huggingface.co/papers/2612.27739",
       "upvotes": 1
+    },
+    {
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "upvotes": 14
+    },
+    {
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "upvotes": 12
+    },
+    {
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "upvotes": 54
     }
   ]
 }

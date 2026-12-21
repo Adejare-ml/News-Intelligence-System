@@ -6,7 +6,7 @@ Mentioned in 32 reports tracked by AURA.
 
 - Mentions tracked: 32
 - Holdings: 0
-- Recent stories: 10
+- Recent stories: 9
 - Last seen: 2 Dec 2026
 
 ## In the news
@@ -20,7 +20,7 @@ Mentioned in 32 reports tracked by AURA.
 
 ## Often named with
 
-- Nigerian Exchange Limited: 4 stories
+- Nigerian Exchange Limited: 2 stories
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 2 stories
 - [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
 

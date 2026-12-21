@@ -12,7 +12,6 @@ Mentioned in 11 reports tracked by AURA.
 
 - Independent National Electoral Commission: 5 stories
 - Festus Keyamo: 2 stories
-- Toyin Abraham: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

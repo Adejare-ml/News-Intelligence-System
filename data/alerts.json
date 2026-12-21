@@ -1,6 +1,38 @@
 {
   "alerts": [
     {
+      "date": "2026-12-21",
+      "title": "Enemies of Nigeria against NNPCL's Warri, Port Harcourt refineries Chinese deal - CESJET",
+      "url": "https://dailypost.ng/2026/12/20/enemies-of-nigeria-against-nnpcls-warri-port-harcourt-refineries-chinese-deal-cesjet/",
+      "source": "dailypost",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Nigerian National Petroleum Company Limited (NNPCL)",
+        "Sanjiang\u2013New Future Consortium",
+        "China Sanjiang Fine Chemicals",
+        "New Future Investment Service Limited",
+        "Daewoo",
+        "Tecnimont"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences",
+      "url": "https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/",
+      "source": "ThisDay",
+      "risk_score": 55,
+      "risk_level": "High",
+      "entities": [
+        "National Insurance Commission (NAICOM)",
+        "NICON Insurance",
+        "Nigeria Reinsurance",
+        "African Alliance Insurance",
+        "Central Bank of Nigeria (CBN)",
+        "Olusegun Ayo Omosehin"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "EXCLUSIVE: FCCPC objects Geregu, Amperion\u2019s suit challenging probe into \u2018$750 million transaction\u2019",
       "url": "https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/",
@@ -1215,210 +1247,8 @@
       "entities": [
         "Bauchi State Government"
       ]
-    },
-    {
-      "date": "2026-09-21",
-      "title": "EXCLUSIVE: EFCC sets up team to investigate Atiku, Malami, others named in ICC ruling on Mambilla deal - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjVvQ01aOGR6bmhrUVNHaDRyYlEwMzltYWlxS2R2Y1NablZ3aTFLbjNLX3k2SHgwQ1F1eEtDVjNTc01iZjFlMHZZNkQ2ZDFIeVBOOE43QzZkdkpNbEpiYVdDblU4ZUlBNlBlYmdMWVd6aTFXb2Z0STJZNkVreTZDUklhVmFqY0FzTmpnSHM4a2hBbEM3ekhuVlJ3SHdfLWZ3eDdSLWJEZ1YtSjJtVlJmZ1IybHJuclNxN2Q1VElHU1NmN1ZuWkllbHNUM21RY1BmbzVILURDSE0wNExZTE1GX1VEOVNLMnl3STlpQQ?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "International Chamber of Commerce",
-        "Atiku Abubakar",
-        "Abubakar Malami"
-      ]
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Mambilla: How Leno Adesanya\u2019s Sunrise Ltd framed alleged bribe payments to govt officials as \u201cNigerian Culture\u201d - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLTF1TWxZaFBrZUtlTTJNWkI2a0dqLW9IQmJGMS00V25xMUZmOHNsSXh3c2JEWEVQY0phNGVMYXhqa19WTDE4TzFPelpvaktGUkQ5OElOMTUyMENTTFdUUzJldXJzektNdGs0TXNMWWxBaXhlT3ZTS2U0d09aM2dyVkwyTVA4N2c1ZkJmZUVvX2dCMzVidFI0T25OWjU4UDFtWGRkQkFQbHpzUHEwcGpBaVpCU3NCaVR2UDgzbmVLNXl0aks1RHItSnQ0NVpBaDJsSFpBSEdiNml5NDFGUjIwSlJlcTlPdi1BNldSOUdnSHlWbm9IWXZV?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Sunrise Ltd"
-      ]
-    },
-    {
-      "date": "2026-09-20",
-      "title": "Mambilla: How Malami attempted to deceive Buhari, struck corrupt deals with Adesanya \u2013 ICC Tribunal - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMm13UGRnQU5nSkh2UzBXNHJSUGljMDcwRENjTm1sZExXYURydThtN2t3V3dDV3kya0VZdkQwMVVacGhYd0FaM01VczdPWVJ2N3RKMjdMWlA1aS1wVkVBYlh2Q29Hb1dDaW9GekJvenQydU1YMTVJb21aaDJnamV1OUVVa0FzMDF1MW9hVHl5WndJdkVlNTV2RjZrZDhYUVZQUkt4VjFpWG1wWE5tTkhyb2dBaGg1UTE5bFNnS2x1blprSlBSRWlFbm5kOUlLSWNUZ0ZubVlGbDE5SUtnRkYySkFaeEdpNHZmWEttX0RVNnhkUTQ?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "International Criminal Court (ICC)",
-        "Abubakar Malami",
-        "Muhammadu Buhari",
-        "Adesanya"
-      ]
-    },
-    {
-      "date": "2026-09-20",
-      "title": "$500,000 payment to Atiku\u2019s ex-wife raises \u2018significant red flags\u2019 in Mambilla dispute - ICC tribunal",
-      "url": "https://www.premiumtimesng.com/news/top-news/910627-500000-payment-to-atikus-ex-wife-raises-significant-red-flags-in-mambilla-dispute-icc-tribunal.html",
-      "source": "Premium Times",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Sunrise Power and Transmission Company Limited",
-        "Leno Adesanya"
-      ]
-    },
-    {
-      "date": "2026-09-20",
-      "title": "Atiku denies corruption verdict, but fails to address ICC tribunal\u2019s concerns over $500,000 payment",
-      "url": "https://www.premiumtimesng.com/business/business-news/910757-atiku-denies-corruption-verdict-but-fails-to-address-icc-tribunals-concerns-over-500000-payment.html",
-      "source": "Premium Times",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Sunrise Power",
-        "International Chamber of Commerce"
-      ]
-    },
-    {
-      "date": "2026-09-20",
-      "title": "EXCLUSIVE: Chinese business partners battle over control of Nigerian company - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbjRmUkRRLUx3V0pLUmYtay13bEp3eGZPMVY1UC1GbG9XZ0pqdGlvdkhONXZHS2lqd3Z3RlZjYUdTRi1ONlkwMzlnenpjUEd2STZkRHJuaUNvdi1BemRldWdQcHpEaE1VRnNqVWQxdEJRY1Zvb3NabFNleXd6UGo2anNPSWZQNzgtOXkySEdKSmtsQmlOVVdRSlloS29aWHlLdmk4ZWlfU2ZBWGNFNS1KTUFwUkJDdGJDNjRoclhmV2xFVVVselF1T3lsa0lpdw?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": []
-    },
-    {
-      "date": "2026-09-19",
-      "title": "$500,000 payment to Atiku\u2019s ex-wife raises \u2018significant red flags\u2019 in Mambilla dispute - ICC tribunal - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPek0zdlpoQ3U1OVNRX1V0WkctTjg2c0xXaUt0ZDJqVTYyaVNDaGg2TG1temFNRzVJcU1iRUNYVExIaWdsUENZdV9EcDdBMjBfSTFuejVTaXU4VGp1U29XRzJrZE44bnlPZnRkdWstRC10NHZramRYUGZjRkprQTNhZXVwU0hjT1VsbkJyLUVBdHRkMHkxVUZReFZwWHBjclNtZVg1Y3B0SWJpVGUxQTk3U1pXUUtvanRvZ0Y3V2hHbEdxNkNhNHZuOTdtcjBkN0txM2ZUQUx6Y1BPWnRmRWs2WlQ4Nlk1QQ?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "International Chamber of Commerce"
-      ]
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Remembering Kweku Amafegha and the saga of OPL 245, By Osmund Agbo - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGxuMVhXZlJHX1JsdmJCU3J3WnZHYlJGbFo4bEk4SklncTUzSDRKNmxUY0RnU1psWkFUVkFTT1NXUmVnOXQ1ZlVrUmQ3bmM1MkQ3ZFBwSWdxdHZ5UWdqZzFES1F3dU9OdUdsZnhwZXVrSkZ6QVJLWm1IZGNaMlZQamQzdEZ6cUNkM2JudXY5Nm9DLXZqME1ObXpGUzJ3LVVZVE00ZmxmVzBLczkyMjdpZkdsRlkwUkU?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 70,
-      "risk_level": "High",
-      "entities": [
-        "OPL 245"
-      ]
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Corruption, Customs\u00a0racketeering, govt infighting frustrating trade with Nigeria \u2014 US Report",
-      "url": "https://www.vanguardngr.com/2026/09/corruption-customs-racketeering-govt-infighting-frustrating-trade-with-nigeria-us-report/",
-      "source": "Vanguard",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Nigeria Customs Service"
-      ]
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Group urges FBI, EFCC to widen donor health funds probe - Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oWDdQUHlKRXVMSW1BbkZtRDdBSDc4d19vZjMxSG5fUmYxbzBDcURrYUhHazhqOTcwd1RzaDdETlFiM0lQS3FQVG5POHExUXBKSU1JNlRfa3J1U3BiTjdBUk10aTVlYkFRQ0tyU1R1a1JRWTFsOU5xYllobGxvcVk?oc=5",
-      "source": "Punch Newspapers",
-      "risk_score": 65,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "Federal Bureau of Investigation"
-      ]
-    },
-    {
-      "date": "2026-09-17",
-      "title": "Bring LG crypto thieves to justice",
-      "url": "https://punchng.com/bring-lg-crypto-thieves-to-justice/",
-      "source": "The Punch",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "Ola Olukoyede"
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Don\u2019t divert N85b French loan to your campaign, Alli warns Makinde - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRVJ4cWhSeU0ycmdDd3JKMDd4TnJlSHp3cGVLWDFkTTJnZWo2ZkQtdk1WZDNmY3Jabzg5b0dlZTlZeTNMdDRPWUpUamg0aTFRdTB5YlZ3TmMwRHd2UlpySDA1REFoREVna3IyV1F0b1FvRTB2QklVZW9PTWdhTzhxTURSaU5yNkpCTGN5WFZubW9sdUcz?oc=5",
-      "source": "The Guardian Nigeria News",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Government of Oyo State",
-        "Makinde",
-        "Alli"
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Fitch flags Nigeria\u2019s $5bn TRS over debt, liquidity risks - Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXZ1dVEtb1NiYi1NT0xfeU5kcXF5TUVKUXJZLUV1OFBoVDRIWjQ3bXBuN1FqX1luR0xNNEpwYjRrQU1fSEUzbENScWJUTGxVbGg1dDlXUnRabHNWc3Zacm9Wc2hfU0JYb1Z3dHNsb3I1NE9DV2cwU05LZERpTjRNUg?oc=5",
-      "source": "Punch Newspapers",
-      "risk_score": 65,
-      "risk_level": "High",
-      "entities": [
-        "Federal Government of Nigeria",
-        "Fitch Ratings"
-      ]
-    },
-    {
-      "date": "2026-09-15",
-      "title": "Petition against NAICOM to EFCC borders on criminal allegations, not civil matters says NICON, Nigeria Re - Cross River State News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGVRYUwwQnk3dzhrbmh6XzdKLWY3dml4anRpTk1VcWpVRGdYNmVPU1BRazNXQkdoTGtfeUVITW9OeFdZa2xaSkhxOHcxekNQVUVKSjJrblEwa19fV2daOEtFdnBlaW00RFExOFlwWExxNkFiNDZIZjFySXdXcGpwNDRHUS1IUmZLY0VzbzY2UkRrb19nLTJORnh2SFRJTjR2UnNIRVhsZW4xbDg2NWd3LUlpRjVSeVVpWnlRMUhFUktUc2t0RnZUVnNjQmE3c3FsRjhXUVo1bw?oc=5",
-      "source": "Cross River State News",
-      "risk_score": 65,
-      "risk_level": "High",
-      "entities": [
-        "National Insurance Commission",
-        "Economic and Financial Crimes Commission",
-        "NICON Insurance",
-        "Nigeria Reinsurance Corporation"
-      ]
-    },
-    {
-      "date": "2026-09-14",
-      "title": "\u2018Ghost\u2019 beneficiaries\u00a0beneficiaries of N33/7bn cash transfer",
-      "url": "https://www.vanguardngr.com/2026/09/ghost-beneficiaries-beneficiaries-of-n33-7bn-cash-transfer/",
-      "source": "Vanguard",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Federal Government of Nigeria"
-      ]
-    },
-    {
-      "date": "2026-09-14",
-      "title": "Lobbying: Fresh storm over dollars spent by Tinubu, Atiku in US",
-      "url": "https://www.vanguardngr.com/2026/09/lobbying-fresh-storm-over-dollars-spent-by-tinubu-atiku-in-us/",
-      "source": "Vanguard",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Bola Ahmed Tinubu",
-        "Atiku Abubakar"
-      ]
-    },
-    {
-      "date": "2026-09-14",
-      "title": "U.K.\u2019s acquittal should not halt Diezani\u2019s case, HEDA tells FG - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk0xSEdnYjcxN0w4S1IzdGdPNVpVbGdycElxdTY1NmVGMkhlbGZwNmRTeVUwVlRYazc4VW1ZMWlSZFhjUmNtYXdJamNBanJ5c3hqYVZTQ1RKLTUway1MUHB6dHQ0c202empkeWd1VVpIUmtwQmxTdVlhUGFWdkstR2NhOHdLalMwcGlURXhR?oc=5",
-      "source": "The Guardian Nigeria News",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Diezani Alison-Madueke"
-      ]
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-02 14:30:33"
+  "generated": "2026-12-21 02:02:18"
 }

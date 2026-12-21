@@ -6,13 +6,12 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 1 Dec 2026
 
 ## In the news
 
-- [FCCPC summons Air Peace, United Nigeria over festive airfare hikes](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjdKQm5lbTJHZGNjUTlKZC1ObGp1bEcwMXFTLTRGZU9JTUxaUEpVSFN2TmJkcGNKNGl5U3RGVzRwenY2M2dGSkFpNUpydzRwekRXRUZuZ09SWHdQbjZYTC1wNTV0RTYxRzI0MXNoYUphSUY5UmNEYklSU0VlcFRZclRQLUdJNDAtUkwtYi03MWNHc3V1M1RmSG94bC0xUVJSYnRKMHh0NHhXQWIwRzBPcGVvMkNtWDZKWkx0enhDWQ?oc=5) · Premium Times · 30 Nov 2026
-- [FCCPC summons Air Peace, United Nigeria Airlines over festive airfare hikes](https://nairametrics.com/2026/11/29/fccpc-summons-air-peace-united-nigeria-airlines-over-festive-airfare-hikes/) · Nairametrics · 29 Nov 2026
+- [Commission Summons Air Peace, United Nigeria Over Festive Fares](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZnJjS18xX0Jod2R1MDFiRFFsTXJWckx5bXJteXdMOWhTM0l1X0R6ZnYxS1MzZXdnakZMWloyZkJ5TlRQTEJpMS1qamc3bFJGM0ZWbUxlbm1EUUs4T3FIZnhNcWg1SXI3S0VkT0ozclJ0bUo1UUIzc3dnbmd2OUpNNmtHSWJwWGI1TXc?oc=5) · Voice of Nigeria · 30 Nov 2026
 
 ## Often named with
 

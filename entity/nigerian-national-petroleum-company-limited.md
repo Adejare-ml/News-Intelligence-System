@@ -18,11 +18,11 @@ Mentioned in 106 reports tracked by AURA.
 ## Often named with
 
 - House of Representatives: 5 stories
+- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 5 stories
 - Mele Kyari: 4 stories
 - Ogun State Government: 4 stories
 - Central Bank of Nigeria: 3 stories
-- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 3 stories
-- Ojulari: 3 stories
+- Bola Tinubu: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

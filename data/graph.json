@@ -121,6 +121,54 @@
       "risk": "High"
     },
     {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9aef00190386",
+      "label": "Lagos State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7d0b46bbd4a7",
+      "label": "World Bank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0b91738cec69",
+      "label": "ECOWAS",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e39961188247",
+      "label": "National Insurance Commission (NAICOM)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "1782ef485be0",
+      "label": "IATA",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "2a934fe81818",
+      "label": "Central Bank of Nigeria (CBN)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "38b03bbf0068",
       "label": "National Assembly",
       "type": "agency",
@@ -187,51 +235,69 @@
       "risk": "Low"
     },
     {
-      "id": "fa1f6b770d91",
-      "label": "Independent National Electoral Commission (INEC)",
-      "type": "agency",
+      "id": "bedf3e3e9be1",
+      "label": "Babajide Sanwo-Olu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "09f60485afe1",
-      "label": "Nigerian Exchange",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "ac6d2f0101c6",
-      "label": "Nigerian Exchange (NGX)",
-      "type": "agency",
+      "id": "21cc9643fecd",
+      "label": "Achimugu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "7dec2b369732",
-      "label": "Oyo State Police Command",
-      "type": "agency",
+      "id": "98f9507c8765",
+      "label": "Ibe Etea",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "6c81452afe86",
-      "label": "Chartered Institute of Taxation of Nigeria",
-      "type": "agency",
+      "id": "fd7d1376d4af",
+      "label": "MTN Nigeria Communications Plc",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "912d763b1f43",
-      "label": "Plateau State House of Assembly",
-      "type": "agency",
+      "id": "c3873ece9e31",
+      "label": "Uto Ukpanah",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "35cf8ac47c34",
-      "label": "Oil Producers Trade Section",
-      "type": "agency",
+      "id": "ca128408bed3",
+      "label": "Oyeyemi Ayoola",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "9aef00190386",
-      "label": "Lagos State Government",
-      "type": "agency",
+      "id": "c7b6ba47d330",
+      "label": "Abimbola Salu-Hundeyin",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "dc99d02d164e",
+      "label": "Soname",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "e41e91455537",
+      "label": "ValueJet",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "7ebad50dfc94",
+      "label": "Olusegun Ayo Omosehin",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -307,6 +373,12 @@
       "risk": "Low"
     },
     {
+      "id": "7dec2b369732",
+      "label": "Oyo State Police Command",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "dc0e7587980d",
       "label": "Torty Njoku",
       "type": "person",
@@ -367,76 +439,22 @@
       "risk": "Low"
     },
     {
-      "id": "d37d4d4232c0",
-      "label": "Ayo Olufemoye",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "22efb00940fe",
-      "label": "Uche Nnaji",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "98ed7735ceee",
-      "label": "Murtala Mohammed",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7713958d7913",
-      "label": "Keystone Bank Limited",
-      "type": "company",
-      "risk": "Low"
+      "id": "7726be4beb32",
+      "label": "Coronation Capital (Mauritius) Limited",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "6617740c0c1a",
       "label": "Femi Otedola",
-      "type": "person",
-      "risk": "Low"
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "7442ddb46b4f",
       "label": "Amperion Power Distribution Company Ltd",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "ed065b23fafc",
-      "label": "Abimbola Ojenike",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1f339bb72d16",
-      "label": "Mahmud Abubakar Magaji, SAN",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e09df38f8784",
-      "label": "Geregu Power Plc and Amperion Power Distribution Company Ltd",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d6ada495cb89",
-      "label": "Jude Chiemeka",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7726be4beb32",
-      "label": "Coronation Capital (Mauritius) Limited",
-      "type": "psc",
-      "risk": "High"
+      "risk": "Medium"
     },
     {
       "id": "79b900d59195",
@@ -595,12 +613,6 @@
       "risk": "Low"
     },
     {
-      "id": "0b91738cec69",
-      "label": "ECOWAS",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "2a8c3c8fb890",
       "label": "Sunrisal",
       "type": "company",
@@ -686,6 +698,54 @@
     }
   ],
   "edges": [
+    {
+      "id": "1e4b69d5e8fd",
+      "from": "bedf3e3e9be1",
+      "to": "9aef00190386",
+      "label": "Appointed as Governor of Lagos State"
+    },
+    {
+      "id": "599ed5bc3174",
+      "from": "1a17418ea885",
+      "to": "0c2be969618b",
+      "label": "Appointed as President of Nigeria"
+    },
+    {
+      "id": "ed0e81802eaf",
+      "from": "98f9507c8765",
+      "to": "fd7d1376d4af",
+      "label": "Appointed as Chief Internal Audit and Forensics Services Officer"
+    },
+    {
+      "id": "dbfd10e7c919",
+      "from": "c3873ece9e31",
+      "to": "fd7d1376d4af",
+      "label": "Appointed as Company Secretary"
+    },
+    {
+      "id": "56b1c5701dea",
+      "from": "ca128408bed3",
+      "to": "9aef00190386",
+      "label": "Appointed as Secretary to the State Government"
+    },
+    {
+      "id": "06f4850a7c14",
+      "from": "c7b6ba47d330",
+      "to": "9aef00190386",
+      "label": "Appointed as Secretary to the State Government"
+    },
+    {
+      "id": "27b9e46dae06",
+      "from": "dc99d02d164e",
+      "to": "e41e91455537",
+      "label": "Appointed as "
+    },
+    {
+      "id": "accfd8f146f4",
+      "from": "7ebad50dfc94",
+      "to": "e39961188247",
+      "label": "Appointed as Commissioner for Insurance/Chief Executive, National Insurance Commission"
+    },
     {
       "id": "f4c2e44d8180",
       "from": "261b654580ee",
@@ -775,54 +835,6 @@
       "from": "28a9ca01fe3f",
       "to": "c25544734c7e",
       "label": "Appointed as General Manager, Zonal Coordination, NCDMB"
-    },
-    {
-      "id": "5c90ab69c528",
-      "from": "d37d4d4232c0",
-      "to": "35cf8ac47c34",
-      "label": "Appointed as Representative of OPTS Subcommittee and Shell staff member"
-    },
-    {
-      "id": "3609cda17e09",
-      "from": "77c793dd24f7",
-      "to": "01ccce37119e",
-      "label": "Appointed as Chairman, Dangote Group"
-    },
-    {
-      "id": "29f4e49fc72f",
-      "from": "98ed7735ceee",
-      "to": "7713958d7913",
-      "label": "Appointed as Acting Managing Director/Chief Executive Officer"
-    },
-    {
-      "id": "3f403dd6dd56",
-      "from": "6617740c0c1a",
-      "to": "7442ddb46b4f",
-      "label": "Appointed as Former director and shareholder"
-    },
-    {
-      "id": "934650e16770",
-      "from": "ed065b23fafc",
-      "to": "f6ea64bf1db3",
-      "label": "Appointed as Counsel for FCCPC"
-    },
-    {
-      "id": "a6ba81d51785",
-      "from": "1f339bb72d16",
-      "to": "e09df38f8784",
-      "label": "Appointed as Lead counsel for plaintiffs"
-    },
-    {
-      "id": "6aa40bad4974",
-      "from": "d6ada495cb89",
-      "to": "ac6d2f0101c6",
-      "label": "Appointed as Chief Executive, NGX"
-    },
-    {
-      "id": "90368eda2c2d",
-      "from": "24fd8eb3802f",
-      "to": "ac6d2f0101c6",
-      "label": "Appointed as Group Chief Executive"
     },
     {
       "id": "28310c0ed538",
