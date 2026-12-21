@@ -6,7 +6,6 @@ Company or body · Insurance
 
 - Mentions tracked: 4
 - Holdings: 1
-- Recent stories: 1
 - Last seen: 2 Dec 2026
 
 ## Who is reported to control it
@@ -15,10 +14,6 @@ Company or body · Insurance
   Reported by [Nairametrics](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) and 1 more, not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
-
-## In the news
-
-- [Coronation Insurance delists from NGX, begins N2.88-per-share payout](https://nairametrics.com/2026/12/01/coronation-insurance-delists-from-ngx-begins-n2-88-per-share-payout/) · Nairametrics · 1 Dec 2026
 
 ## Appointments and departures
 

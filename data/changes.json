@@ -1,33 +1,55 @@
 {
   "new_companies": [
-    "African Alliance Insurance",
-    "China Sanjiang Fine Chemicals",
-    "Daewoo",
-    "New Future Investment Service Limited",
-    "Nigerian National Petroleum Company Limited (NNPCL)",
-    "Sanjiang\u2013New Future Consortium",
-    "Tecnimont"
+    "AKK Pipeline",
+    "Atlantic Energy Brass Development Limited",
+    "Atlantic Energy Drilling Concept Limited",
+    "NNPC Gas Marketing Limited",
+    "Omokore",
+    "Vision Gas and Power Limited"
   ],
   "new_people": [
-    "Abimbola Salu-Hundeyin",
-    "Achimugu",
-    "Ibe Etea",
-    "Olusegun Ayo Omosehin",
-    "Oyeyemi Ayoola",
-    "Soname",
-    "Uto Ukpanah"
+    "Abiye Membere",
+    "Agbese",
+    "First Lady of Nigeria",
+    "Lai Mohammed",
+    "Olusegun Omosehin",
+    "Omokore",
+    "Paul Ibe",
+    "Posi Olatubosun",
+    "Victor Briggs"
   ],
-  "psc_added": [],
+  "psc_added": [
+    {
+      "person": "Sanjiang\u2013New Future Consortium",
+      "company": "Port Harcourt and Warri refineries"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [],
+  "new_high_risk": [
+    {
+      "title": "$1.6bn oil fraud: EFCC arrests Omokore, hunts ex-NNPC chiefs",
+      "url": "https://punchng.com/1-6bn-oil-fraud-efcc-arrests-omokore-hunts-ex-nnpc-chiefs/",
+      "risk": 72.0
+    },
+    {
+      "title": "Atiku demands full disclosure, NASS scrutiny on refinery sale - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5",
+      "risk": 72.0
+    },
+    {
+      "title": "EFCC: Emefiele\u2019s aide allegedly received $400,000 before handing it to Ex-CBN Governor - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUM2MjEwdjJXWEFabUlTMTR1bGpZcy02bWt6RFdGbkFFZUtESm1HSElKZy1kRkVRd2cxaW5CdWhKRllLenlHakxFOXljelREWWJJbXV3bjZVYm5TeGFhN1RaXzI5dmVjMnY5bi1YU1pTNHc3VWN2dU1ydEhyc2RsRFpqTXhDMTdtclJiaUd3MW1VR3ZqdkQtdm5DTVNETUhKenlWUnpSQ1ZpRkxT?oc=5",
+      "risk": 70.0
+    }
+  ],
   "counts": {
-    "new_companies": 7,
-    "new_people": 7,
-    "psc_added": 0,
+    "new_companies": 6,
+    "new_people": 9,
+    "psc_added": 1,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 0
+    "new_high_risk": 3
   },
-  "generated": "2026-12-21 02:01:56"
+  "generated": "2026-12-21 10:25:04"
 }

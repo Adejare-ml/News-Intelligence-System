@@ -138,6 +138,10 @@
       "label": "Economic and Financial Crimes Commission"
     },
     {
+      "key": "economic and financial crimes commission efcc",
+      "label": "Economic and Financial Crimes Commission (EFCC)"
+    },
+    {
       "key": "effiong okon",
       "label": "Effiong Okon"
     },
@@ -266,6 +270,10 @@
       "label": "Ishaku"
     },
     {
+      "key": "jide omokore",
+      "label": "Jide Omokore"
+    },
+    {
       "key": "joint admissions and matriculation board",
       "label": "Joint Admissions and Matriculation Board"
     },
@@ -386,6 +394,10 @@
       "label": "Nigerian National Petroleum Company Limited"
     },
     {
+      "key": "national petroleum corporation",
+      "label": "Nigerian National Petroleum Corporation"
+    },
+    {
       "key": "national public assets management commission",
       "label": "National Public Assets Management Commission"
     },
@@ -418,6 +430,10 @@
       "label": "NNPC Limited"
     },
     {
+      "key": "nnpc gas marketing",
+      "label": "NNPC Gas Marketing Limited"
+    },
+    {
       "key": "ogun state government",
       "label": "Ogun State Government"
     },
@@ -444,6 +460,10 @@
     {
       "key": "olayemi cardoso",
       "label": "Olayemi Cardoso"
+    },
+    {
+      "key": "olusegun ayo omosehin",
+      "label": "Olusegun Ayo Omosehin"
     },
     {
       "key": "omatek ventures",
@@ -584,6 +604,10 @@
     {
       "key": "ups",
       "label": "UPS"
+    },
+    {
+      "key": "vision gas and power",
+      "label": "Vision Gas and Power Limited"
     }
   ],
   "edges": [
@@ -595,6 +619,11 @@
     {
       "a": "central bank of",
       "b": "socio economic rights and accountability project",
+      "weight": 6
+    },
+    {
+      "a": "midstream and downstream petroleum regulatory authority",
+      "b": "national petroleum company",
       "weight": 6
     },
     {
@@ -613,11 +642,6 @@
       "weight": 5
     },
     {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "national petroleum company",
-      "weight": 5
-    },
-    {
       "a": "airtel",
       "b": "mtn",
       "weight": 4
@@ -625,6 +649,16 @@
     {
       "a": "bola tinubu",
       "b": "federal government of",
+      "weight": 4
+    },
+    {
+      "a": "central bank of",
+      "b": "economic and financial crimes commission",
+      "weight": 4
+    },
+    {
+      "a": "central bank of",
+      "b": "godwin emefiele",
       "weight": 4
     },
     {
@@ -699,16 +733,6 @@
     },
     {
       "a": "central bank of",
-      "b": "economic and financial crimes commission",
-      "weight": 3
-    },
-    {
-      "a": "central bank of",
-      "b": "godwin emefiele",
-      "weight": 3
-    },
-    {
-      "a": "central bank of",
       "b": "jpmorgan",
       "weight": 3
     },
@@ -735,6 +759,11 @@
     {
       "a": "coronation registrars",
       "b": "olamide olajolo",
+      "weight": 3
+    },
+    {
+      "a": "dele oyewale",
+      "b": "economic and financial crimes commission",
       "weight": 3
     },
     {
@@ -818,8 +847,28 @@
       "weight": 3
     },
     {
+      "a": "national insurance commission naicom",
+      "b": "nicon insurance",
+      "weight": 3
+    },
+    {
+      "a": "national insurance commission naicom",
+      "b": "reinsurance",
+      "weight": 3
+    },
+    {
       "a": "national youth service corps",
       "b": "university of nsukka",
+      "weight": 3
+    },
+    {
+      "a": "nicon insurance",
+      "b": "reinsurance",
+      "weight": 3
+    },
+    {
+      "a": "nnpc gas marketing",
+      "b": "vision gas and power",
       "weight": 3
     },
     {
@@ -1073,11 +1122,6 @@
       "weight": 2
     },
     {
-      "a": "dele oyewale",
-      "b": "economic and financial crimes commission",
-      "weight": 2
-    },
-    {
       "a": "department of state services",
       "b": "pension reform task team",
       "weight": 2
@@ -1085,6 +1129,11 @@
     {
       "a": "diezani alison madueke",
       "b": "economic and financial crimes commission",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "godwin emefiele",
       "weight": 2
     },
     {
@@ -1110,6 +1159,11 @@
     {
       "a": "economic and financial crimes commission",
       "b": "state security service",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission efcc",
+      "b": "jide omokore",
       "weight": 2
     },
     {
@@ -1333,6 +1387,11 @@
       "weight": 2
     },
     {
+      "a": "jide omokore",
+      "b": "national petroleum corporation",
+      "weight": 2
+    },
+    {
       "a": "keystone bank",
       "b": "murtala mohammed",
       "weight": 2
@@ -1414,12 +1473,7 @@
     },
     {
       "a": "national insurance commission naicom",
-      "b": "nicon insurance",
-      "weight": 2
-    },
-    {
-      "a": "national insurance commission naicom",
-      "b": "reinsurance",
+      "b": "olusegun ayo omosehin",
       "weight": 2
     },
     {
@@ -1454,12 +1508,22 @@
     },
     {
       "a": "nicon insurance",
-      "b": "reinsurance",
+      "b": "olusegun ayo omosehin",
       "weight": 2
     },
     {
       "a": "olamide olajolo",
       "b": "securities and exchange commission",
+      "weight": 2
+    },
+    {
+      "a": "olusegun ayo omosehin",
+      "b": "reinsurance",
+      "weight": 2
+    },
+    {
+      "a": "oyo state government",
+      "b": "seyi makinde",
       "weight": 2
     },
     {
@@ -1503,5 +1567,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-21 02:02:18"
+  "generated": "2026-12-21 10:25:12"
 }

@@ -11,8 +11,8 @@ Mentioned in 11 reports tracked by AURA.
 
 ## In the news
 
+- [Who owns the refineries now? The money and accountability questions behind NNPCL’s refinery deal, By Posi Olatubosun](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUTVUYXhoZHJlM0lqUmVZeHBwQ0dkUmdrSDZ2TnJ0ZG1ENmVWeGpQU0dwTGVSSWhLMTRpZ1pOS1NzazFwei1mY3ZDdVVkR0RVbXozOEhIMmpwUzFqYkVOcGpxNVVOd09pbTJvRU5INXNNc3U2VkNIaXVnZzRxcjRQR1IwQ2J4MHZDV3htUjdBWDVleVZVQUpwZ0lYQndsRkp5ZDdaLURiUlBXN0M1V2NZWEpwRXlXNnU0TzY2SVlsb2RvU1NTVXpIWUVnWWVFNFp3ZWY0TklUd1l3Y3BWRE5nRFhldjNlZHRGTTJDY01JSnpRSENVbmww?oc=5) · Premium Times · 21 Dec 2026
 - [Enemies of Nigeria against NNPCL's Warri, Port Harcourt refineries Chinese deal](https://dailypost.ng/2026/12/20/enemies-of-nigeria-against-nnpcls-warri-port-harcourt-refineries-chinese-deal-cesjet/) · CESJET · 20 Dec 2026
-- [Group calls for independent probe of $2.04bn NNPCL crude proceeds](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEhPYk9Va1pGQ1lJRWlGYURlVnhwWWRCSl82ZFBUSzcxemloazI0VzBkVHd2VzI3VDNEdUJKOThnUlZCcEF0Y0tna1g1c2U5NlNvaU5OUzBLNmRnX21oZVJrdlJCcVR0QmxzRDhFaEJkNGRQbmd0cFNiUjN1aVZiOEZydHRId3lHem1mVzdVNEJjdmxvcXZGOFY2RTBZeEVWZU800gGoAUFVX3lxTE96aXNhUHB3T3g1WkhhcldnWElqNUtaM3ptN1RFZ2M1MFFjbDhiY19LaFpPWG9xNDdPN3NjTC0zMW40U2ttNU5tbUR4UDZBdWd4RzFXUHdxRWQtTnFub3ZHOE1aX1Z4a2FDRFZ1NjRQZmlJSVh4QWhYal90eWx3VFR1a1NjT2ZkVHJuWTBWNGFvUE91R25Xamp6cERGLVBiMGdWVzdtTEYzYg?oc=5) · Vanguard · 2 Dec 2026
 
 ## Appointments and departures
 

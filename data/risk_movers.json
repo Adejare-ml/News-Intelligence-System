@@ -1,8 +1,44 @@
 {
   "movers": [
     {
-      "key": "nicon insurance",
-      "label": "NICON Insurance",
+      "key": "sanjiang new future consortium",
+      "label": "Sanjiang\u2013New Future Consortium",
+      "recent_avg": 67.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "jide omokore",
+      "label": "Jide Omokore",
+      "recent_avg": 60.7,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 59.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "economic and financial crimes commission efcc",
+      "label": "Economic and Financial Crimes Commission (EFCC)",
+      "recent_avg": 55.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "olusegun ayo omosehin",
+      "label": "Olusegun Ayo Omosehin",
       "recent_avg": 45.0,
       "previous_avg": null,
       "delta": null,
@@ -10,9 +46,27 @@
       "previous_mentions": 0
     },
     {
+      "key": "nicon insurance",
+      "label": "NICON Insurance",
+      "recent_avg": 41.7,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
       "key": "reinsurance",
       "label": "Nigeria Reinsurance",
-      "recent_avg": 45.0,
+      "recent_avg": 41.7,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 35.0,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
@@ -21,16 +75,43 @@
     {
       "key": "national insurance commission naicom",
       "label": "National Insurance Commission (NAICOM)",
-      "recent_avg": 38.3,
+      "recent_avg": 32.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 5,
+      "previous_mentions": 0
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 29.4,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 5,
+      "previous_mentions": 0
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 23.3,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 3,
       "previous_mentions": 0
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 20.0,
+      "key": "vision gas and power",
+      "label": "Vision Gas and Power Limited",
+      "recent_avg": 16.7,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "nnpc gas marketing",
+      "label": "NNPC Gas Marketing Limited",
+      "recent_avg": 16.7,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 3,
@@ -39,10 +120,19 @@
     {
       "key": "midstream and downstream petroleum regulatory authority",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "recent_avg": 16.7,
+      "recent_avg": 15.8,
       "previous_avg": null,
       "delta": null,
-      "recent_mentions": 3,
+      "recent_mentions": 6,
+      "previous_mentions": 0
+    },
+    {
+      "key": "customs service",
+      "label": "Nigeria Customs Service",
+      "recent_avg": 12.5,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
       "previous_mentions": 0
     },
     {
@@ -65,5 +155,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-21 02:02:18"
+  "generated": "2026-12-21 10:25:12"
 }
