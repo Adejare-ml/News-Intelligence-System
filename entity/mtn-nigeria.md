@@ -11,7 +11,7 @@ Mentioned in 20 reports tracked by AURA.
 
 ## In the news
 
-- [Insider disposes of 348,000 MTN Nigeria shares](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 21 Dec 2026
+- [MTN Nigeria’s audit chief offloads 348,000 shares for N258.5m](https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/) · BusinessDay · 21 Dec 2026
 
 ## Appointments and departures
 
