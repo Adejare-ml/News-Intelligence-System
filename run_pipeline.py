@@ -1,3 +1,4 @@
+import math
 import os
 import sys
 import json
@@ -57,6 +58,39 @@ REJECT_PAUSE_SECONDS = 1.0
 # articles under that. excel_db also retries 429s with backoff, so the
 # owner can shorten it with EXTRACTION_SLEEP_SECONDS without a code change.
 ACCEPT_PAUSE_SECONDS = 4.0
+
+
+def cap_new_candidates(candidates, limit):
+    """At most `limit` new articles, newest first; all of them when unset.
+
+    For catch-up runs (MAX_NEW_ARTICLES): a run must finish inside the job's
+    90 minutes, and about 30s per accepted article allows ~150. What is left
+    over is not lost: its URLs are still new, so the next catch-up run with
+    the same window picks them up.
+    """
+    if limit in (None, ""):
+        return candidates
+    try:
+        value = float(limit)
+    except (TypeError, ValueError):
+        value = float("nan")
+    if not math.isfinite(value) or value < 1:
+        logger.warning("MAX_NEW_ARTICLES=%r is not a positive number; analysing every new article.", limit)
+        return candidates
+    limit = int(value)
+    if len(candidates) <= limit:
+        return candidates
+    from backend.app.services.ingestion import parse_feed_date
+
+    def when(item):
+        return parse_feed_date(item.get("published_at")) or datetime.min
+
+    ordered = sorted(candidates, key=when, reverse=True)
+    logger.info(
+        "Catch-up cap: analysing the newest %d of %d new article(s); run again with the "
+        "same window for the other %d.", limit, len(candidates), len(candidates) - limit,
+    )
+    return ordered[:limit]
 
 
 def accept_pause_seconds() -> float:
@@ -278,7 +312,7 @@ def run_pipeline(seed: bool = False):
             logger.warning(f"Quiet-cycle export failed: {exc}")
         return
         
-    candidates = new_candidates
+    candidates = cap_new_candidates(new_candidates, settings.MAX_NEW_ARTICLES)
 
     # Ask each configured LLM provider, once, whether it will answer this run
     # (llm_router): a provider whose key is rejected or that has no credit is
