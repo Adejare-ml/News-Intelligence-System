@@ -49,27 +49,10 @@ def check_guardian() -> tuple:
 
 OTHER_PREFIXES = (
     ("nvapi-", "an NVIDIA key"), ("AIza", "a Gemini key"), ("sk-proj-", "an OpenAI key"),
-    ("sk-", "an OpenAI-style key"), ("eyJ", "a login token (JWT), not an API key"),
+    ("sk-svcacct-", "an OpenAI key"), ("sk-admin-", "an OpenAI admin key"),
+    ("eyJ", "a login token (JWT), not an API key"),
     ("ghp_", "a GitHub token"), ("github_pat_", "a GitHub token"),
 )
-
-
-def bearer_works(raw: str) -> str:
-    """Whether the value works as a login token (Authorization: Bearer)."""
-    key = (raw or "").strip()
-    if not key or key.startswith("sk-ant-api"):
-        return ""
-    saved = os.environ.pop("ANTHROPIC_API_KEY", None)  # else the SDK sends it too
-    try:
-        import anthropic
-
-        anthropic.Anthropic(auth_token=key, timeout=15, max_retries=0).models.list(limit=1)
-        return "it works as a login token, not as an API key"
-    except Exception as exc:  # status only, never the text
-        return f"not as a login token either ({getattr(exc, 'status_code', type(exc).__name__)})"
-    finally:
-        if saved is not None:
-            os.environ["ANTHROPIC_API_KEY"] = saved
 
 
 def describe_anthropic_key(raw: str) -> str:
@@ -96,7 +79,7 @@ def describe_anthropic_key(raw: str) -> str:
     elif "=" in key[:40]:
         kind = "starts with NAME=: paste only the part after ="
     else:
-        kind = "does not look like an Anthropic key (should start sk-ant-api)"
+        kind = "not the usual Anthropic shape (sk-ant-api...)"
         other = next((label for prefix, label in OTHER_PREFIXES if key.startswith(prefix)), "")
         if other:
             kind += f"; it starts like {other}"
@@ -133,11 +116,13 @@ def main() -> int:
     for name, state, why, model in rows:
         print(f"{name:<{width}}  {state:<3} {why}" + (f"  [model {model}]" if model else ""))
     print()
-    shape = describe_anthropic_key(settings.ANTHROPIC_API_KEY or "")
-    bearer = bearer_works(settings.ANTHROPIC_API_KEY or "")
-    if bearer:
-        shape += f"; {bearer}"
-    print(f"Claude secret holds: {shape}")
+    # Describe the Claude secret only when it was rejected: a key that works
+    # needs no explanation, and key formats change.
+    claude = next((p for p in status["providers"] if p["name"] == "claude"), None)
+    shape = ""
+    if claude and claude["configured"] and not claude["available"]:
+        shape = describe_anthropic_key(settings.ANTHROPIC_API_KEY or "")
+        print(f"Claude secret holds: {shape}")
     print()
     for task, label in llm_router.TASK_NAMES.items():
         chain = ", ".join(llm_router.NAMES[p] for p in status["tasks"][task]) or "none"
@@ -149,7 +134,8 @@ def main() -> int:
             f.write("### API key check\n\n| Key | OK | Detail | Model |\n|---|---|---|---|\n")
             for name, state, why, model in rows:
                 f.write(f"| {name} | {state} | {why} | {model} |\n")
-            f.write(f"\nClaude secret holds: {shape}\n\n")
+            if shape:
+                f.write(f"\nClaude secret holds: {shape}\n\n")
     return 1 if rejected else 0
 
 
