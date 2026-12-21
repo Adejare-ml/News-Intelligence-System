@@ -46,6 +46,10 @@
       "label": "Amperion Power Distribution Company Limited"
     },
     {
+      "key": "andy odeh",
+      "label": "Andy Odeh"
+    },
+    {
       "key": "asset management corporation of",
       "label": "Asset Management Corporation of Nigeria"
     },
@@ -96,6 +100,10 @@
     {
       "key": "customs service",
       "label": "Nigerian Customs Service"
+    },
+    {
+      "key": "daewoo",
+      "label": "Daewoo"
     },
     {
       "key": "dangote",
@@ -238,6 +246,10 @@
       "label": "House of Representatives Committee on Host Communities"
     },
     {
+      "key": "ibe etea",
+      "label": "Ibe Etea"
+    },
+    {
       "key": "ibom deep seaport",
       "label": "Ibom Deep Seaport"
     },
@@ -280,6 +292,10 @@
     {
       "key": "jpmorgan",
       "label": "JPMorgan"
+    },
+    {
+      "key": "kbc process technology",
+      "label": "KBC Process Technology Limited"
     },
     {
       "key": "keystone bank",
@@ -478,6 +494,10 @@
       "label": "Oyo State Government"
     },
     {
+      "key": "paga",
+      "label": "Paga"
+    },
+    {
       "key": "peeyush karnani",
       "label": "Peeyush Karnani"
     },
@@ -490,6 +510,14 @@
       "label": "Pipeline Infrastructure Nigeria Limited"
     },
     {
+      "key": "port harcourt refinery",
+      "label": "Port Harcourt Refinery"
+    },
+    {
+      "key": "port harcourt refining company",
+      "label": "Port Harcourt Refining Company"
+    },
+    {
       "key": "presidential foreign intervention promotion council",
       "label": "Presidential Foreign Intervention Promotion Council"
     },
@@ -498,12 +526,24 @@
       "label": "Nigeria Reinsurance"
     },
     {
+      "key": "renaissance africa energy company",
+      "label": "Renaissance Africa Energy Company"
+    },
+    {
       "key": "revenue mobilisation allocation and fiscal commission",
       "label": "Revenue Mobilisation Allocation and Fiscal Commission"
     },
     {
       "key": "rmb",
       "label": "RMB Nigeria"
+    },
+    {
+      "key": "sanjiang chemicals",
+      "label": "Sanjiang Chemicals"
+    },
+    {
+      "key": "sanjiang new future consortium",
+      "label": "Sanjiang\u2013New Future Consortium"
     },
     {
       "key": "securities and exchange commission",
@@ -562,8 +602,16 @@
       "label": "Taraba State Government"
     },
     {
+      "key": "tayo oviosu",
+      "label": "Tayo Oviosu"
+    },
+    {
       "key": "tech revolution africa",
       "label": "Tech Revolution Africa"
+    },
+    {
+      "key": "tecnimont",
+      "label": "Tecnimont"
     },
     {
       "key": "temi popoola",
@@ -606,8 +654,20 @@
       "label": "UPS"
     },
     {
+      "key": "upstream petroleum regulatory commission",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission"
+    },
+    {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
+    },
+    {
+      "key": "warri refinery",
+      "label": "Warri Refinery"
+    },
+    {
+      "key": "warri refining and petrochemical company",
+      "label": "Warri Refining and Petrochemical Company"
     }
   ],
   "edges": [
@@ -632,6 +692,11 @@
       "weight": 5
     },
     {
+      "a": "bola tinubu",
+      "b": "national petroleum company",
+      "weight": 5
+    },
+    {
       "a": "exchange",
       "b": "securities and exchange commission",
       "weight": 5
@@ -644,6 +709,11 @@
     {
       "a": "airtel",
       "b": "mtn",
+      "weight": 4
+    },
+    {
+      "a": "andy odeh",
+      "b": "national petroleum company",
       "weight": 4
     },
     {
@@ -672,6 +742,11 @@
       "weight": 4
     },
     {
+      "a": "daewoo",
+      "b": "tecnimont",
+      "weight": 4
+    },
+    {
       "a": "dangote petroleum refinery",
       "b": "exchange ngx",
       "weight": 4
@@ -689,6 +764,11 @@
     {
       "a": "effiong okon",
       "b": "seplat energy",
+      "weight": 4
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "national petroleum company",
       "weight": 4
     },
     {
@@ -712,6 +792,11 @@
       "weight": 4
     },
     {
+      "a": "national petroleum company",
+      "b": "sanjiang new future consortium",
+      "weight": 4
+    },
+    {
       "a": "adeniyi adeyemi",
       "b": "independent corrupt practices and other related offences commission",
       "weight": 3
@@ -729,6 +814,36 @@
     {
       "a": "airtel",
       "b": "house of representatives",
+      "weight": 3
+    },
+    {
+      "a": "andy odeh",
+      "b": "daewoo",
+      "weight": 3
+    },
+    {
+      "a": "andy odeh",
+      "b": "kbc process technology",
+      "weight": 3
+    },
+    {
+      "a": "andy odeh",
+      "b": "sanjiang chemicals",
+      "weight": 3
+    },
+    {
+      "a": "andy odeh",
+      "b": "sanjiang new future consortium",
+      "weight": 3
+    },
+    {
+      "a": "andy odeh",
+      "b": "tecnimont",
+      "weight": 3
+    },
+    {
+      "a": "babajide sanwo olu",
+      "b": "lagos state government",
       "weight": 3
     },
     {
@@ -759,6 +874,21 @@
     {
       "a": "coronation registrars",
       "b": "olamide olajolo",
+      "weight": 3
+    },
+    {
+      "a": "daewoo",
+      "b": "kbc process technology",
+      "weight": 3
+    },
+    {
+      "a": "daewoo",
+      "b": "sanjiang chemicals",
+      "weight": 3
+    },
+    {
+      "a": "daewoo",
+      "b": "sanjiang new future consortium",
       "weight": 3
     },
     {
@@ -827,6 +957,16 @@
       "weight": 3
     },
     {
+      "a": "kbc process technology",
+      "b": "sanjiang chemicals",
+      "weight": 3
+    },
+    {
+      "a": "kbc process technology",
+      "b": "tecnimont",
+      "weight": 3
+    },
+    {
       "a": "livestock feeds",
       "b": "securities and exchange commission",
       "weight": 3
@@ -874,6 +1014,16 @@
     {
       "a": "ogunwuyi",
       "b": "oyo state government",
+      "weight": 3
+    },
+    {
+      "a": "sanjiang chemicals",
+      "b": "tecnimont",
+      "weight": 3
+    },
+    {
+      "a": "sanjiang new future consortium",
+      "b": "tecnimont",
       "weight": 3
     },
     {
@@ -962,6 +1112,16 @@
       "weight": 2
     },
     {
+      "a": "andy odeh",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "andy odeh",
+      "b": "warri refining and petrochemical company",
+      "weight": 2
+    },
+    {
       "a": "asset management corporation of",
       "b": "economic and financial crimes commission",
       "weight": 2
@@ -977,11 +1137,6 @@
       "weight": 2
     },
     {
-      "a": "babajide sanwo olu",
-      "b": "lagos state government",
-      "weight": 2
-    },
-    {
       "a": "bill melinda gates foundation",
       "b": "mtn foundation",
       "weight": 2
@@ -994,11 +1149,6 @@
     {
       "a": "bola tinubu",
       "b": "ibom deep seaport",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
-      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -1099,6 +1249,11 @@
     {
       "a": "customs service",
       "b": "midstream and downstream petroleum regulatory authority",
+      "weight": 2
+    },
+    {
+      "a": "daewoo",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -1212,11 +1367,6 @@
       "weight": 2
     },
     {
-      "a": "extractive industries transparency initiative",
-      "b": "national petroleum company",
-      "weight": 2
-    },
-    {
       "a": "federal competition and consumer protection commission",
       "b": "femi otedola",
       "weight": 2
@@ -1327,6 +1477,11 @@
       "weight": 2
     },
     {
+      "a": "ibe etea",
+      "b": "mtn communications",
+      "weight": 2
+    },
+    {
       "a": "ibrahim dikko",
       "b": "imoni akpofure",
       "weight": 2
@@ -1389,6 +1544,16 @@
     {
       "a": "jide omokore",
       "b": "national petroleum corporation",
+      "weight": 2
+    },
+    {
+      "a": "kbc process technology",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "kbc process technology",
+      "b": "sanjiang new future consortium",
       "weight": 2
     },
     {
@@ -1493,12 +1658,47 @@
     },
     {
       "a": "national petroleum company",
+      "b": "port harcourt refinery",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "renaissance africa energy company",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "sanjiang chemicals",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
       "b": "seplat energy",
       "weight": 2
     },
     {
       "a": "national petroleum company",
+      "b": "tecnimont",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
       "b": "totalenergies",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "upstream petroleum regulatory commission",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "warri refining and petrochemical company",
       "weight": 2
     },
     {
@@ -1527,6 +1727,11 @@
       "weight": 2
     },
     {
+      "a": "paga",
+      "b": "tayo oviosu",
+      "weight": 2
+    },
+    {
       "a": "peeyush karnani",
       "b": "securities and exchange commission",
       "weight": 2
@@ -1544,6 +1749,31 @@
     {
       "a": "peeyush karnani",
       "b": "uac of",
+      "weight": 2
+    },
+    {
+      "a": "port harcourt refinery",
+      "b": "warri refinery",
+      "weight": 2
+    },
+    {
+      "a": "port harcourt refining company",
+      "b": "sanjiang new future consortium",
+      "weight": 2
+    },
+    {
+      "a": "port harcourt refining company",
+      "b": "warri refining and petrochemical company",
+      "weight": 2
+    },
+    {
+      "a": "sanjiang chemicals",
+      "b": "sanjiang new future consortium",
+      "weight": 2
+    },
+    {
+      "a": "sanjiang new future consortium",
+      "b": "warri refining and petrochemical company",
       "weight": 2
     },
     {
@@ -1567,5 +1797,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-21 10:25:12"
+  "generated": "2026-12-21 10:46:20"
 }

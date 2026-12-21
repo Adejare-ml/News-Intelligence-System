@@ -67,6 +67,12 @@
       "risk": "Low"
     },
     {
+      "id": "866686ab0fd6",
+      "label": "Dangote Group",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
       "id": "452af0ea3b15",
       "label": "PDP",
       "type": "company",
@@ -77,12 +83,6 @@
       "label": "AI",
       "type": "company",
       "risk": "Low"
-    },
-    {
-      "id": "866686ab0fd6",
-      "label": "Dangote Group",
-      "type": "company",
-      "risk": "Medium"
     },
     {
       "id": "8e617358cf86",
@@ -121,6 +121,24 @@
       "risk": "High"
     },
     {
+      "id": "c25544734c7e",
+      "label": "Nigerian Content Development and Monitoring Board",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7301d85363bc",
+      "label": "Financial Reporting Council of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0bcaaf453cd3",
       "label": "Economic and Financial Crimes Commission",
       "type": "agency",
@@ -145,14 +163,32 @@
       "risk": "Low"
     },
     {
+      "id": "bbdd3227478f",
+      "label": "Niger Delta Development Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9aef00190386",
       "label": "Lagos State Government",
       "type": "agency",
       "risk": "Low"
     },
     {
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7d0b46bbd4a7",
       "label": "World Bank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
       "type": "agency",
       "risk": "Low"
     },
@@ -193,50 +229,26 @@
       "risk": "Low"
     },
     {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0b91738cec69",
       "label": "ECOWAS",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "a70f31de512b",
-      "label": "Ekiti State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "cc4a4d0f3e25",
-      "label": "Anambra State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "5ac1e4450b44",
-      "label": "National Health Insurance Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "5cdf8c992852",
-      "label": "Nigerian Air Force",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "fa1f6b770d91",
-      "label": "Independent National Electoral Commission (INEC)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "bd6061bf78f6",
-      "label": "Nigerian National Petroleum Corporation",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "514496e0e74c",
       "label": "Muhammadu Buhari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "325a5c8a1ef5",
+      "label": "Atiku Abubakar",
       "type": "person",
       "risk": "Low"
     },
@@ -283,6 +295,18 @@
       "risk": "Low"
     },
     {
+      "id": "f175b65f0351",
+      "label": "Tayo Oviosu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "37da868a45f1",
+      "label": "Paga",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "33e047d24b95",
       "label": "Dele Oyewale",
       "type": "person",
@@ -291,6 +315,12 @@
     {
       "id": "7fbdf9a2a1ef",
       "label": "Jide Omokore",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "e48ed3d21b8d",
+      "label": "Andy Odeh",
       "type": "person",
       "risk": "Low"
     },
@@ -367,6 +397,12 @@
       "risk": "Low"
     },
     {
+      "id": "bd6061bf78f6",
+      "label": "Nigerian National Petroleum Corporation",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "d1e2179b76b0",
       "label": "Abiye Membere",
       "type": "person",
@@ -385,33 +421,9 @@
       "risk": "Low"
     },
     {
-      "id": "325a5c8a1ef5",
-      "label": "Atiku Abubakar",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "db6205c37b39",
       "label": "Nigeria Government (former)",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "85916f1b082d",
-      "label": "Paul Ibe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b20d69b326b4",
-      "label": "Olusegun Omosehin",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "ee9994a734d7",
-      "label": "Lai Mohammed",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -423,6 +435,18 @@
     {
       "id": "3d6717668868",
       "label": "Port Harcourt and Warri refineries",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
+      "id": "f02694fc8ed7",
+      "label": "Warri Refining and Petrochemical Company",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
+      "id": "d22f1230fd19",
+      "label": "Port Harcourt Refining Company",
       "type": "company",
       "risk": "Medium"
     },
@@ -577,6 +601,12 @@
       "risk": "Medium"
     },
     {
+      "id": "c0882943ddd3",
+      "label": "China Harbour Engineering Company",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "6880425fa21a",
       "label": "Defence Headquarters",
       "type": "agency",
@@ -631,21 +661,9 @@
       "risk": "Low"
     },
     {
-      "id": "bbdd3227478f",
-      "label": "Niger Delta Development Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "ad9545949768",
       "label": "Construction firm (unnamed in article)",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
       "risk": "Low"
     },
     {
@@ -677,30 +695,6 @@
       "label": "Government of China",
       "type": "company",
       "risk": "Low"
-    },
-    {
-      "id": "5a98eb23f6f5",
-      "label": "Akwa Ibom State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "26e2ff8028c0",
-      "label": "Youth Beneficiaries",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1613f8dac921",
-      "label": "House of Representatives",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7f50eb5ca259",
-      "label": "Yobe State Government",
-      "type": "company",
-      "risk": "Low"
     }
   ],
   "edges": [
@@ -726,7 +720,7 @@
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President"
+      "label": "Appointed as President of Nigeria"
     },
     {
       "id": "234af74126a1",
@@ -735,10 +729,22 @@
       "label": "Appointed as Former Governor, Central Bank of Nigeria"
     },
     {
+      "id": "aa9a51059ab6",
+      "from": "f175b65f0351",
+      "to": "37da868a45f1",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
       "id": "b5cda71eebf2",
       "from": "33e047d24b95",
       "to": "0bcaaf453cd3",
       "label": "Appointed as Head of Media and Publicity"
+    },
+    {
+      "id": "37fb849cdfca",
+      "from": "e48ed3d21b8d",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Chief Corporate Communications Officer, NNPC"
     },
     {
       "id": "ed0e81802eaf",
@@ -801,21 +807,21 @@
       "label": "Appointed as Fourth Republic Vice President (former)"
     },
     {
-      "id": "ecb172f08af7",
-      "from": "85916f1b082d",
-      "to": "325a5c8a1ef5",
-      "label": "Appointed as Special Adviser on Media"
-    },
-    {
-      "id": "08208e27454d",
-      "from": "b20d69b326b4",
-      "to": "c06f2d9a3df8",
-      "label": "Appointed as Commissioner and Chief Executive Officer"
-    },
-    {
       "id": "96de700ce094",
       "from": "7b883f713984",
       "to": "3d6717668868",
+      "label": "PSC: 51%"
+    },
+    {
+      "id": "62dd2fd4bf07",
+      "from": "7b883f713984",
+      "to": "f02694fc8ed7",
+      "label": "PSC: 51%"
+    },
+    {
+      "id": "a46614bb198c",
+      "from": "7b883f713984",
+      "to": "d22f1230fd19",
       "label": "PSC: 51%"
     },
     {
@@ -915,6 +921,18 @@
       "label": "PSC: 6.5%"
     },
     {
+      "id": "89774ea10771",
+      "from": "c0882943ddd3",
+      "to": "0c2be969618b",
+      "label": "Contract Awardee"
+    },
+    {
+      "id": "f84c396333be",
+      "from": "7b883f713984",
+      "to": "f38bd75574f6",
+      "label": "Contract Awardee"
+    },
+    {
       "id": "c3dc7ff73d02",
       "from": "c13ef94ebd13",
       "to": "6880425fa21a",
@@ -966,18 +984,6 @@
       "id": "e93a110c1ab6",
       "from": "2cbc793c6023",
       "to": "b5da1d8370fd",
-      "label": "Contract Awardee"
-    },
-    {
-      "id": "c94e4c1b5c44",
-      "from": "26e2ff8028c0",
-      "to": "5a98eb23f6f5",
-      "label": "Contract Awardee"
-    },
-    {
-      "id": "0b3de92242bb",
-      "from": "7f50eb5ca259",
-      "to": "1613f8dac921",
       "label": "Contract Awardee"
     }
   ]

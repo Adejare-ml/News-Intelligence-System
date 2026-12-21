@@ -1,20 +1,20 @@
 {
-  "edition": "20261221-13202-preview",
+  "edition": "20261221-13327-preview",
   "preview": true,
-  "built_at": "2026-12-21 10:25:12",
+  "built_at": "2026-12-21 10:46:20",
   "date": "Monday 21 December 2026",
   "subject": "AURA alert · Mon 21 Dec · 37 stories, 3 risk alerts",
   "preheader": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences · 37 stories, 3 risk alerts",
   "since": "Wed 2 Dec, 05:29 Lagos",
-  "through_id": 13202,
+  "through_id": 13327,
   "stats": {
-    "reports": 42,
+    "reports": 43,
     "stories": 37,
-    "outlets": 9,
+    "outlets": 11,
     "risk_alerts": 3,
     "public_money": 0,
-    "appointments": 3,
-    "ownership": 1
+    "appointments": 4,
+    "ownership": 3
   },
   "nothing_in": [
     "public-money decisions"
@@ -253,24 +253,24 @@
     },
     {
       "n": 11,
+      "theme": "Ownership & capital",
+      "text": "Ibe Etea, chief internal audit and forensics services officer at MTN Nigeria Communications Plc, sold 348,000 ordinary shares for N258.5 million.",
+      "outlet": "BusinessDay",
+      "url": "https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/"
+    },
+    {
+      "n": 12,
       "theme": "Regulation & enforcement",
       "text": "The Economic and Financial Crimes Commission (EFCC) has taken a dispute over frozen bank accounts belonging to Achimugu to the Supreme Court.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFhtQUkxNE5QMm9pYUZqc1FjTDk4SXQ1Rk5QZkxTWDdpV3gtczVuVGNxQS04bzdRX2VfdzY0dXNyMGNkRThZX3NBcy11MnR0VDA5bTBoS0JWRUpCRXJ1Tmp2WE10WXNTVGVTZHdXdTkxNEtnQzJVc2ZLYkJVNzFnVGVleVJnM1A2U0dyNGxGdFhyREp5YjhKdklyQ011cGNwc2gxWEkzS2MyQlkxUFZtNGdZSVVUc1RyVEFTazdfM2M?oc=5"
     },
     {
-      "n": 12,
+      "n": 13,
       "theme": "Other",
       "text": "The National Insurance Commission (NAICOM) is prosecuting 17 persons over alleged involvement in fake insurance transactions.",
       "outlet": "Punch",
       "url": "https://punchng.com/naicom-prosecutes-17-over-fake-insurance/"
-    },
-    {
-      "n": 13,
-      "theme": "Other",
-      "text": "MTN Nigeria Communications Plc disclosed that its Chief Internal Audit and Forensics Services Officer, Ibe Etea, sold 348,000 ordinary shares in Lagos on 17 December 2026.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web"
     },
     {
       "n": 14,
@@ -290,6 +290,20 @@
   "also_more": 22,
   "psc": [
     {
+      "text": "Sanjiang–New Future Consortium reported as holding 51% of Port Harcourt Refining Company",
+      "outlet": "Punch",
+      "date": "Mon 21 Dec",
+      "url": "https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "Sanjiang–New Future Consortium reported as holding 51% of Warri Refining and Petrochemical Company",
+      "outlet": "Punch",
+      "date": "Mon 21 Dec",
+      "url": "https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+      "confidence": "Full article"
+    },
+    {
       "text": "Sanjiang–New Future Consortium reported as holding 51% of Port Harcourt and Warri refineries",
       "outlet": "The Guardian",
       "date": "Mon 21 Dec",
@@ -299,7 +313,9 @@
   ],
   "psc_more": 0,
   "psc_keys": [
-    "sanjiang new future consortium|port harcourt and warri refineries|https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5"
+    "sanjiang new future consortium|port harcourt and warri refineries|https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5",
+    "sanjiang new future consortium|warri refining and petrochemical|https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/",
+    "sanjiang new future consortium|port harcourt refining|https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/"
   ],
   "terms": [
     {
