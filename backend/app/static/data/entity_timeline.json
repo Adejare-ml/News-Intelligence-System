@@ -179,7 +179,7 @@
     {
       "key": "economic and financial crimes commission",
       "label": "Economic and Financial Crimes Commission",
-      "total_mentions": 105,
+      "total_mentions": 106,
       "points": [
         {
           "week": "2026-09-07",
@@ -252,13 +252,19 @@
           "mentions": 4,
           "avg_risk": 62.2,
           "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
         }
       ]
     },
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 88,
+      "total_mentions": 89,
       "points": [
         {
           "week": "2026-09-07",
@@ -343,6 +349,12 @@
           "mentions": 1,
           "avg_risk": 70.0,
           "max_risk": 70
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
         }
       ]
     },
@@ -676,6 +688,73 @@
       ]
     },
     {
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "total_mentions": 28,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 5,
+          "avg_risk": 27.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 4,
+          "avg_risk": 25.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 27.5,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 6,
+          "avg_risk": 13.7,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "government of",
       "label": "Government of Nigeria",
       "total_mentions": 27,
@@ -810,76 +889,9 @@
       ]
     },
     {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "total_mentions": 25,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 5,
-          "avg_risk": 27.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 4,
-          "avg_risk": 25.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 27.5,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "total_mentions": 22,
+      "total_mentions": 24,
       "points": [
         {
           "week": "2026-09-14",
@@ -931,8 +943,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 35.0,
+          "mentions": 4,
+          "avg_risk": 23.0,
           "max_risk": 55
         }
       ]
@@ -1232,6 +1244,61 @@
       ]
     },
     {
+      "key": "securities and exchange commission",
+      "label": "Securities and Exchange Commission, Nigeria",
+      "total_mentions": 15,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 40.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 3,
+          "avg_risk": 41.7,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 53.5,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
       "total_mentions": 14,
@@ -1314,55 +1381,6 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
-        }
-      ]
-    },
-    {
-      "key": "securities and exchange commission",
-      "label": "Securities and Exchange Commission, Nigeria",
-      "total_mentions": 14,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 2,
-          "avg_risk": 45.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 40.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 3,
-          "avg_risk": 41.7,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 2,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 53.5,
-          "max_risk": 72
         }
       ]
     },
@@ -1644,6 +1662,61 @@
       ]
     },
     {
+      "key": "upstream petroleum regulatory commission",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "total_mentions": 11,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 32.5,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 3,
+          "avg_risk": 15.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 72.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
+        }
+      ]
+    },
+    {
       "key": "socio economic rights and accountability project",
       "label": "Socio-Economic Rights and Accountability Project",
       "total_mentions": 11,
@@ -1720,55 +1793,6 @@
           "mentions": 2,
           "avg_risk": 55.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "upstream petroleum regulatory commission",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "total_mentions": 10,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 32.5,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 3,
-          "avg_risk": 15.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 72.0,
-          "max_risk": 72
         }
       ]
     },
@@ -4194,6 +4218,37 @@
       ]
     },
     {
+      "key": "manufacturers association of",
+      "label": "Manufacturers Association of Nigeria",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        }
+      ]
+    },
+    {
       "key": "meta",
       "label": "Meta",
       "total_mentions": 4,
@@ -5533,31 +5588,6 @@
       ]
     },
     {
-      "key": "manufacturers association of",
-      "label": "Manufacturers Association of Nigeria",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        }
-      ]
-    },
-    {
       "key": "ministry of finance",
       "label": "Ministry of Finance",
       "total_mentions": 3,
@@ -6354,6 +6384,25 @@
           "mentions": 2,
           "avg_risk": 17.5,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "bua foods",
+      "label": "BUA Foods Plc",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
         }
       ]
     },
@@ -7290,6 +7339,19 @@
       ]
     },
     {
+      "key": "midstream and downstream gas infrastructure fund",
+      "label": "Midstream and Downstream Gas Infrastructure Fund",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 11.0,
+          "max_risk": 12
+        }
+      ]
+    },
+    {
       "key": "ministry of aviation",
       "label": "Ministry of Aviation",
       "total_mentions": 2,
@@ -7563,39 +7625,7 @@
           "max_risk": 10
         }
       ]
-    },
-    {
-      "key": "natural resource governance institute",
-      "label": "Natural Resource Governance Institute",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 27.5,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "air",
-      "label": "Nigeria Air",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 85.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
     }
   ],
-  "generated": "2026-12-21 10:46:20"
+  "generated": "2026-12-21 16:46:08"
 }

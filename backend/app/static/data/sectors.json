@@ -2,10 +2,10 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 115,
-      "mentions": 399,
+      "companies": 116,
+      "mentions": 402,
       "risk": {
-        "Medium": 32,
+        "Medium": 33,
         "Low": 54,
         "Critical": 2,
         "High": 27
@@ -25,13 +25,13 @@
     },
     {
       "industry": "General",
-      "companies": 85,
-      "mentions": 101,
+      "companies": 86,
+      "mentions": 102,
       "risk": {
         "Low": 72,
         "Critical": 3,
         "High": 5,
-        "Medium": 5
+        "Medium": 6
       },
       "inferred": 0
     },
@@ -81,7 +81,7 @@
     {
       "industry": "Investment",
       "companies": 23,
-      "mentions": 28,
+      "mentions": 29,
       "risk": {
         "Low": 15,
         "Medium": 6,
@@ -101,6 +101,16 @@
       "inferred": 2
     },
     {
+      "industry": "Agriculture",
+      "companies": 16,
+      "mentions": 24,
+      "risk": {
+        "Medium": 5,
+        "Low": 11
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Energy",
       "companies": 15,
       "mentions": 24,
@@ -108,16 +118,6 @@
         "Medium": 6,
         "High": 4,
         "Low": 5
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Agriculture",
-      "companies": 16,
-      "mentions": 23,
-      "risk": {
-        "Medium": 5,
-        "Low": 11
       },
       "inferred": 0
     },
@@ -130,6 +130,17 @@
         "High": 2
       },
       "inferred": 14
+    },
+    {
+      "industry": "Manufacturing",
+      "companies": 14,
+      "mentions": 21,
+      "risk": {
+        "Low": 9,
+        "Medium": 3,
+        "High": 2
+      },
+      "inferred": 10
     },
     {
       "industry": "Media",
@@ -154,22 +165,22 @@
       "inferred": 6
     },
     {
-      "industry": "Manufacturing",
-      "companies": 14,
-      "mentions": 19,
-      "risk": {
-        "Low": 10,
-        "Medium": 2,
-        "High": 2
-      },
-      "inferred": 10
-    },
-    {
       "industry": "Diversified conglomerate",
       "companies": 1,
       "mentions": 15,
       "risk": {
         "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Financial Services",
+      "companies": 8,
+      "mentions": 15,
+      "risk": {
+        "Medium": 2,
+        "Low": 3,
+        "High": 3
       },
       "inferred": 0
     },
@@ -182,6 +193,17 @@
         "Medium": 1
       },
       "inferred": 4
+    },
+    {
+      "industry": "Professional Services",
+      "companies": 11,
+      "mentions": 15,
+      "risk": {
+        "Low": 8,
+        "High": 1,
+        "Medium": 2
+      },
+      "inferred": 5
     },
     {
       "industry": "Construction",
@@ -222,28 +244,6 @@
       "risk": {
         "High": 1,
         "Medium": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Professional Services",
-      "companies": 10,
-      "mentions": 14,
-      "risk": {
-        "Low": 8,
-        "High": 1,
-        "Medium": 1
-      },
-      "inferred": 5
-    },
-    {
-      "industry": "Financial Services",
-      "companies": 6,
-      "mentions": 13,
-      "risk": {
-        "Medium": 2,
-        "Low": 1,
-        "High": 3
       },
       "inferred": 0
     },
@@ -704,6 +704,15 @@
       "inferred": 0
     },
     {
+      "industry": "Testing & Inspection",
+      "companies": 2,
+      "mentions": 2,
+      "risk": {
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Tobacco",
       "companies": 1,
       "mentions": 2,
@@ -1055,6 +1064,15 @@
       "inferred": 0
     },
     {
+      "industry": "Investment Banking",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal/Maritime",
       "companies": 1,
       "mentions": 1,
@@ -1358,7 +1376,7 @@
     "public": 193,
     "civil": 146,
     "not_entity": 358,
-    "unresolved": 82
+    "unresolved": 83
   },
-  "generated": "2026-12-21 10:46:20"
+  "generated": "2026-12-21 16:46:08"
 }
