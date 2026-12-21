@@ -1,9 +1,9 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-21 16:45:31 (UTC)
-**Run Window:** 2026-12-21, all runs to 16:45 (run 5 of the day)
+**Generated on:** 2026-12-21 17:19:26 (UTC)
+**Run Window:** 2026-12-21, all runs to 17:19 (run 6 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 107
+- **Total Articles Processed:** 109
 - **High Risk Signals:** 12
 - **Appointments Logged:** 7
 - **Procurement Awards:** 9
@@ -11,25 +11,26 @@
 ---
 
 # Executive Intelligence Summary: Nigerian Corporate Transparency & MDAs
-**Report date:** 21 December 2026 | **Coverage:** all articles published on 21 December 2026 up to 16:45 (run 5 of the day)
+**Report date:** 21 December 2026 | **Coverage:** All articles published on 21 December 2026 up to 17:19 (run 6 of the day)
 
 ### Key Developments
-- **₦700bn FX suit:** MAN, BUA Cement, BUA Foods, Dangote-owned firms, Ardova and 12 others sued the CBN at the Federal High Court, Abuja. They challenge the cancellation of FX forward contracts without a hearing. ([Nairametrics](https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/))  
-- **CapitalSage Technology:** Its ₦28bn Series 4 commercial paper was 52.6% oversubscribed, with ₦34.10bn allotted under a ₦75bn programme. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcHNGQThGVzlsbEZyekVqODIwYTIwV1BHWFVjQjkxSlV3b09DRHVMeUJfSXRJQWx2U3ZMc1hyN3BEbjBUX2RtQ0g1em0yOVRsWHI2MnJBa2ZwdWVNZmJ2RTBfaVJvLU9ULWozeFV3LURZaWg5a0l3ZmgtUVpHcHJ3SGZKdjdBSTYwNnZ5SXpmbXlGbF9qRUVfTS1GZEM1Wkp6N01JdUs2OU1hb3dRbWJmcUJsTC1mUEwzam02ZlZoUTJVQzFDdlpESUR2VHVNSnBUX3NHMEtlQjNhLXFWdnRfVDBZTVlzSXFRRC0xTDE1aDJjbXJLQ2ctQzN4Qlc?oc=5))  
-- **MTN Nigeria insider sale:** Chief Internal Audit and Forensics Services Officer Ibe Etea sold 348,000 shares at an average ₦742.81 on 17 December. No change in control was reported. ([Punch](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web))  
-- **EFCC case:** A bank branch manager pleaded not guilty to an alleged ₦12.9m forex fraud. The case was adjourned to 11 January 2027. ([Punch](https://punchng.com/efcc-arraigns-bank-manager-over-alleged-n12-9m-forex-fraud/?utm_source=rss.punchng.com&utm_medium=web))  
+- **NMDPRA gas push:** The regulator plans a Gas Distribution Licence bid round in Q1 2027 and targets $30bn of midstream and downstream gas investment by 2030. It has committed ₦671bn to 31 projects covering 205 assets through the MDGIF, which it says leveraged ₦1.6tn in private capital. ([Nairametrics](https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/))  
+- **Strategic reserve and fuel quality:** NMDPRA also plans a 60-day strategic petroleum reserve and is strengthening nine testing laboratories plus a National Reference Laboratory. ([ThisDay](https://www.thisdaylive.com/2026/12/21/nmdpra-targets-30bn-investment-in-gas-distribution-set-for-2027-gdl-bid-round/))  
+- **Lithium refinery:** CMFC and Greta Minerals signed a Heads of Agreement to assess an 18,270-tonne lithium carbonate refinery. The project is preliminary, pending feasibility and financing. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUs4ZkhiVVNGMnpHNDBfbm5CUmZULVR3WVYyMklEN0ZGVllrajlxaGtMRUplenpFUmwzcmVJTVVQa3h6dUthRU51Y05EOTl6SHFOWmh2QkZjTEFjM1RUSjdCY3FXLVZNX0VySjVBX3liU254SzB5S1dIVXByT1N0Vi1HNA?oc=5))  
+- **MTN Nigeria insider dealing:** Chief Internal Audit officer Ibe Etea sold 348,000 shares at an average ₦742.81 on 17 December. The filing reports no change in control. ([Punch](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web))  
 - **FG inspected over 650 mine sites in 2026, targets 800 in 2027**. The Federal Government says it inspected more than 650 mine and quarry sites across Nigeria in 2026 for environmental compliance. ([Nairametrics](https://nairametrics.com/2026/12/21/fg-inspected-over-650-mine-sites-in-2026-targets-800-in-2027/))  
+- **CapitalSage commercial paper:** Its ₦28bn Series 4 issue was 52.6% oversubscribed, with ₦34.10bn allotted. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcHNGQThGVzlsbEZyekVqODIwYTIwV1BHWFVjQjkxSlV3b09DRHVMeUJfSXRJQWx2U3ZMc1hyN3BEbjBUX2RtQ0g1em0yOVRsWHI2MnJBa2ZwdWVNZmJ2RTBfaVJvLU9ULWozeFV3LURZaWg5a0l3ZmgtUVpHcHJ3SGZKdjdBSTYwNnZ5SXpmbXlGbF9qRUVfTS1GZEM1Wkp6N01JdUs2OU1hb3dRbWJmcUJsTC1mUEwzam02ZlZoUTJVQzFDdlpESUR2VHVNSnBUX3NHMEtlQjNhLXFWdnRfVDBZTVlzSXFRRC0xTDE1aDJjbXJLQ2ctQzN4Qlc?oc=5))  
 
 ### High Risk Alerts
-- **NICON Insurance and Nigeria Re:** NAICOM reaffirmed the revocation of both licences. It alleges they failed to move fresh capital into CBN escrow accounts and to meet AML/CFT requirements. Provisional liquidators and receiver-managers have been appointed, and the firms are contesting the decision in court. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
+- **Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences**. The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
 
 ### Beneficial Ownership & PSC Disclosures
-No significant-control holdings were recorded in any of the day's articles, so there are no PSC disclosures, PEP flags or pending filings to report.
+Nothing to report here today.
 
 ### Procurement & Board Changes
-- **Lagos SSG:** Governor Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government. He replaces Abimbola Salu-Hundeyin, who resigned to contest the Lagos West senatorial seat. ([Punch](https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web))  
-- **Fountain of Life:** A board secretary alleges the company's crisis is rooted in a disagreement between Jimmy and Tolu. The report was headline-based and gives no ownership details. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUFl3MWh0ak5pcVI3MXJpMUUtUURKNmVacXRTOFRFVkhkSG1ubmpKTWRaeEdWUng3SlpxR0lIeWJ5WkJfZHkyUmoxSGxOWnpOem9yZWtjTEMwanBWRFVyTjFZY2Nka0N3UUZwOVpjeEVaTE5kTG1xYnc5cFVUTUc2OWhZY0ExRG5ZTzRlekJBc2tsYTNGMzN3ejBGU3RWempTdFExZHIxREFjcWRmemhoaHVuMGIyTUNWeEtlYkdIVUlfUTZESFdHNTRXRXNNWi1FR19yM1JwNEIwYkh1RE5ndEl0dXEyTi03?oc=5))  
-- **NMDPRA plans 2027 gas distribution licence bid, targets $30bn investment**. The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) plans to launch a Gas Distribution Licence bid round in the first quarter of 2027 to attract $30 billion in midstream and downstream gas investment by 2030. ([Nairametrics](https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/))  
+- **Lagos SSG:** Governor Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government after Abimbola Salu-Hundeyin resigned to contest the Lagos West senatorial seat. ([Punch](https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences**. The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
+- **NMDPRA to open gas distribution licence bidding in 2027**. The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) says it will begin a bidding process for gas distribution licences in the first quarter of 2027. ([Vanguard](https://www.vanguardngr.com/2026/12/nmdpra-to-open-gas-distribution-licence-bidding-in-2027/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*

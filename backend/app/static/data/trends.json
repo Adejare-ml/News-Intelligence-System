@@ -1,6 +1,6 @@
 {
   "window_days": 7,
-  "recent_articles": 101,
+  "recent_articles": 103,
   "previous_articles": 4,
   "rising": [
     {
@@ -11,9 +11,9 @@
     },
     {
       "term": "gas",
-      "recent": 18,
+      "recent": 19,
       "previous": 0,
-      "change": 18
+      "change": 19
     },
     {
       "term": "refineries",
@@ -22,13 +22,19 @@
       "change": 11
     },
     {
-      "term": "chinese",
-      "recent": 9,
+      "term": "nmdpra",
+      "recent": 10,
       "previous": 0,
-      "change": 9
+      "change": 10
     },
     {
-      "term": "nmdpra",
+      "term": "targets",
+      "recent": 10,
+      "previous": 0,
+      "change": 10
+    },
+    {
+      "term": "chinese",
       "recent": 9,
       "previous": 0,
       "change": 9
@@ -40,7 +46,7 @@
       "change": 9
     },
     {
-      "term": "targets",
+      "term": "refinery",
       "recent": 9,
       "previous": 0,
       "change": 9
@@ -53,12 +59,6 @@
     },
     {
       "term": "akk",
-      "recent": 8,
-      "previous": 0,
-      "change": 8
-    },
-    {
-      "term": "first",
       "recent": 8,
       "previous": 0,
       "change": 8
@@ -87,12 +87,12 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 66,
+      "recent": 67,
       "previous": 3
     },
     {
       "category": "Company",
-      "recent": 24,
+      "recent": 25,
       "previous": 1
     },
     {
@@ -107,5 +107,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-21 16:46:07"
+  "generated": "2026-12-21 17:20:02"
 }
