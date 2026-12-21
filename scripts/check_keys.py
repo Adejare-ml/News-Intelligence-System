@@ -47,6 +47,62 @@ def check_guardian() -> tuple:
     return True, False, f"rejected (HTTP {response.status_code})"
 
 
+OTHER_PREFIXES = (
+    ("nvapi-", "an NVIDIA key"), ("AIza", "a Gemini key"), ("sk-proj-", "an OpenAI key"),
+    ("sk-svcacct-", "an OpenAI key"), ("sk-admin-", "an OpenAI admin key"),
+    ("eyJ", "a login token (JWT), not an API key"),
+    ("ghp_", "a GitHub token"), ("github_pat_", "a GitHub token"),
+)
+
+
+# A slow hash, so even 8 hex digits give nothing away. To fingerprint a copy:
+# python -c "import hashlib;k=input().strip();print(hashlib.pbkdf2_hmac('sha256',k.encode(),b'aura-key-fingerprint',200000).hex()[:8])"
+FINGERPRINT_SALT = b"aura-key-fingerprint"
+FINGERPRINT_ROUNDS = 200_000
+
+
+def describe_anthropic_key(raw: str) -> str:
+    """What kind of value the Claude secret holds, never the value itself.
+
+    A 401 on a key that works elsewhere usually means GitHub holds something
+    else: a Claude subscription token, an admin key, quotes, or a "NAME="
+    prefix. The fingerprint is 8 hex digits of a slow PBKDF2-SHA256 hash of
+    the key (see FINGERPRINT_SALT), so it can be compared with a known-good
+    copy without showing either.
+    """
+    import hashlib
+
+    key = (raw or "").strip()
+    if not key:
+        return "not set"
+    if key.startswith("sk-ant-api"):
+        kind = "Console API key (the right kind)"
+    elif key.startswith("sk-ant-oat"):
+        kind = "Claude subscription login token, not an API key: the API rejects it"
+    elif key.startswith("sk-ant-admin"):
+        kind = "Admin key: it manages the account and cannot call models"
+    elif key[:1] in "\"'":
+        kind = "starts with a quote mark: paste the key without quotes"
+    elif "=" in key[:40]:
+        kind = "starts with NAME=: paste only the part after ="
+    else:
+        kind = "not the usual Anthropic shape (sk-ant-api...)"
+        other = next((label for prefix, label in OTHER_PREFIXES if key.startswith(prefix)), "")
+        if other:
+            kind += f"; it starts like {other}"
+    notes = []
+    at = key.find("sk-ant-")
+    if at > 0:
+        notes.append(f"an Anthropic key starts {at} characters in, so something is pasted before it")
+    odd = sorted({c for c in key if not (c.isalnum() or c in "-_")})
+    if odd:
+        notes.append("contains " + " ".join(repr(c) for c in odd))
+    if any(c.isspace() for c in key):
+        notes.append("has a space or line break inside")
+    fingerprint = hashlib.pbkdf2_hmac("sha256", key.encode(), FINGERPRINT_SALT, FINGERPRINT_ROUNDS).hex()[:8]
+    return f"{kind}; {len(key)} characters; fingerprint {fingerprint}" + (f"; {', '.join(notes)}" if notes else "")
+
+
 def main() -> int:
     # Quiet: the SDKs log request URLs at INFO, and a Guardian URL carries its key.
     logging.basicConfig(level=logging.WARNING)
@@ -67,6 +123,14 @@ def main() -> int:
     for name, state, why, model in rows:
         print(f"{name:<{width}}  {state:<3} {why}" + (f"  [model {model}]" if model else ""))
     print()
+    # Describe the Claude secret only when it was rejected: a key that works
+    # needs no explanation, and key formats change.
+    claude = next((p for p in status["providers"] if p["name"] == "claude"), None)
+    shape = ""
+    if claude and claude["configured"] and not claude["available"]:
+        shape = describe_anthropic_key(settings.ANTHROPIC_API_KEY or "")
+        print(f"Claude secret holds: {shape}")
+    print()
     for task, label in llm_router.TASK_NAMES.items():
         chain = ", ".join(llm_router.NAMES[p] for p in status["tasks"][task]) or "none"
         print(f"{label}: {chain}")
@@ -77,7 +141,8 @@ def main() -> int:
             f.write("### API key check\n\n| Key | OK | Detail | Model |\n|---|---|---|---|\n")
             for name, state, why, model in rows:
                 f.write(f"| {name} | {state} | {why} | {model} |\n")
-            f.write("\n")
+            if shape:
+                f.write(f"\nClaude secret holds: {shape}\n\n")
     return 1 if rejected else 0
 
 

@@ -16,6 +16,14 @@ on:
         description: "Also build and send the Morning Brief email (when the morning run was missed or failed)"
         type: boolean
         default: false
+      backfill_days:
+        description: "Catch up after an outage: collect this many days back instead of 2 (max 31). Blank = normal run"
+        type: string
+        default: ""
+      max_articles:
+        description: "Catch-up only: most new articles this run analyses (blank = 120, which fits the 90-minute limit). For the rest, run again after this run finishes"
+        type: string
+        default: ""
 
 # Permissions are granted per job below: run-pipeline needs contents:write
 # (data commit) and issues:write (failure alerts); deploy-pages and
@@ -104,6 +112,12 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v7
+        with:
+          # The branch's current tip, not the commit the run was created on:
+          # a "Re-run" of an old run otherwise reads days-old data files
+          # (the email "since" marker, caches, counters) and writes them back
+          # over newer ones.
+          ref: ${{ github.ref }}
 
       - name: Setup Python
         uses: actions/setup-python@v7
@@ -130,6 +144,11 @@ jobs:
           GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          # Catch-up runs only (Run workflow form); blank on scheduled runs.
+          INGEST_LOOKBACK_DAYS: ${{ inputs.backfill_days }}
+          # A catch-up without a cap could outrun the 90-minute limit, and a
+          # timed-out job commits nothing, so a blank max_articles means 120.
+          MAX_NEW_ARTICLES: ${{ inputs.max_articles || (inputs.backfill_days && '120') || '' }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Optional: Claude first in every cascade (Haiku extraction and web
           # research agent, Sonnet brief/email). Empty secret = as before.
@@ -177,19 +196,55 @@ jobs:
         # the repo and the database silently diverged.
         if: success() || failure()
         id: autocommit
-        # Third-party actions pinned to commit SHAs so a moved tag cannot
-        # inject code into a workflow that holds a contents:write token
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
-        with:
-          commit_message: "Automated AURA database updates [skip ci]"
-          # evals/corpus/ belongs here too. run_pipeline.capture_eval_input
-          # samples article inputs into it on every run, and this pattern is
-          # what decides whether any of that survives: the runner's filesystem
-          # is discarded when the job ends, so a file outside the pattern is
-          # written and then thrown away. It was, on every run for two days --
-          # the capture worked and the samples evaporated, which made the claim
-          # that a corpus would accumulate on its own quietly false.
-          file_pattern: "backend/app/static/data/* evals/corpus/*"
+        # Plain git, not git-auto-commit-action: that action pushes without
+        # updating, so whenever main moved during the run (a merge, or a
+        # "Re-run" of an older run, as on 21 Dec 2026) the push was rejected
+        # as non-fast-forward and the run's exports were thrown away. Here
+        # the data commit is rebased onto the branch's latest tip before
+        # each push.
+        # Only bot data files are committed, so on a conflict this run's
+        # files win (in a rebase, "theirs" is the commit being replayed).
+        # evals/corpus/ belongs here too: run_pipeline.capture_eval_input
+        # samples article inputs into it on every run, and the runner's
+        # filesystem is discarded when the job ends.
+        env:
+          AUTHOR: ${{ github.actor }} <${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com>
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          paths=(backend/app/static/data)
+          [ -d evals/corpus ] && paths+=(evals/corpus)
+          git add -A -- "${paths[@]}"
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -q --author="$AUTHOR" -m "Automated AURA database updates [skip ci]"
+          # The branch the run was started from (main for every scheduled,
+          # Worker and watchdog run), never a hard-coded main: a run started
+          # from another branch must not push that branch's code to main.
+          BRANCH="$GITHUB_REF_NAME"
+          for attempt in 1 2 3 4; do
+            git fetch -q origin "$BRANCH"
+            if ! git merge-base --is-ancestor HEAD~1 "origin/$BRANCH"; then
+              echo "::error::This run's checkout is not part of $BRANCH any more (force-pushed?); not pushing."
+              exit 1
+            fi
+            if ! git rebase -q -X theirs "origin/$BRANCH"; then
+              git rebase --abort || true
+              echo "::error::Could not rebase the data commit onto main."
+              exit 1
+            fi
+            if git push -q origin "HEAD:refs/heads/$BRANCH"; then
+              echo "commit_hash=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+              echo "Pushed $(git rev-parse --short HEAD) to $BRANCH (attempt $attempt)."
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::Push to $BRANCH was rejected four times."
+          exit 1
 
       # Morning email briefing: after the 07:00 UTC run (08:00 Lagos), or a
       # manual run with email_edition (how the Worker starts that slot),

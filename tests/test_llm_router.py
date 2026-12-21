@@ -332,3 +332,23 @@ def test_alert_email_skips_without_smtp(monkeypatch, capsys):
     assert "skipping" in capsys.readouterr().out
     subject, body = mod.compose("failure", "https://run", "", "Claude: key rejected (401)")
     assert "failed" in subject and "key rejected" in body and "https://run" in body
+
+
+@pytest.mark.parametrize("raw,expect", [
+    ("sk-ant-api03-" + "a" * 95, "Console API key"),
+    ("sk-ant-oat01-" + "a" * 95, "subscription login token"),
+    ("sk-ant-admin01-" + "a" * 90, "Admin key"),
+    ('"sk-ant-api03-abc"', "quote"),
+    ("ANTHROPIC_API_KEY=sk-ant-api03-abc", "NAME="),
+    ("", "not set"),
+])
+def test_describe_anthropic_key_never_shows_the_key(raw, expect):
+    import importlib.util, pathlib
+    path = pathlib.Path(__file__).resolve().parents[1] / "scripts" / "check_keys.py"
+    spec = importlib.util.spec_from_file_location("check_keys", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    text = mod.describe_anthropic_key(raw)
+    assert expect in text
+    if raw:
+        assert raw.strip() not in text and "a" * 20 not in text

@@ -1,4 +1,5 @@
 import feedparser
+import math
 import requests
 import random
 import re
@@ -219,6 +220,30 @@ def http_get_with_retry(url: str, attempts: int = 3, base_delay: float = 2.0,
     raise last_exc  # pragma: no cover - loop always returns or raises
 
 
+DEFAULT_LOOKBACK_HOURS = 48
+MAX_LOOKBACK_DAYS = 31
+
+
+def lookback_hours() -> float:
+    """The freshness window in hours: 48, or INGEST_LOOKBACK_DAYS for a catch-up.
+
+    Clamped to 1 hour .. 31 days; anything unreadable means the default.
+    """
+    raw = getattr(settings, "INGEST_LOOKBACK_DAYS", None)
+    if raw in (None, ""):
+        return float(DEFAULT_LOOKBACK_HOURS)
+    try:
+        days = float(raw)
+    except (TypeError, ValueError):
+        days = float("nan")
+    if not math.isfinite(days) or days <= 0:
+        # Said out loud: a typo here would otherwise turn a catch-up into an
+        # ordinary 48h run that finishes green.
+        logger.warning("INGEST_LOOKBACK_DAYS=%r is not a positive number of days; using the normal 48h window.", raw)
+        return float(DEFAULT_LOOKBACK_HOURS)
+    return max(1.0, min(days, MAX_LOOKBACK_DAYS) * 24)
+
+
 def is_navigation_stub(title: Any, source: Any = None) -> bool:
     """True when a feed entry is site chrome rather than a story.
 
@@ -376,6 +401,11 @@ class NewsIngestionService:
         urls_processed = set()
         
         for q in queries:
+            # Google News ranks by relevance across all time; a catch-up run
+            # asks it for the whole window or most results fall outside it.
+            hours = lookback_hours()
+            if hours > DEFAULT_LOOKBACK_HOURS:
+                q = f"{q} when:{math.ceil(hours / 24)}d"
             url = f"https://news.google.com/rss/search?q={requests.utils.quote(q)}&hl=en-NG&gl=NG&ceid=NG:en"
             try:
                 # Fetch with an explicit timeout: feedparser's own URL fetching
@@ -572,8 +602,14 @@ class NewsIngestionService:
         try:
             r = http_get_with_retry(
                 "https://content.guardianapis.com/search",
+                # Newest first, from the start of the freshness window: the
+                # default order is relevance over all time, and anything
+                # older than the window is discarded below anyway.
                 params={"q": "Nigeria", "api-key": settings.GUARDIAN_API_KEY,
-                        "show-fields": "bodyText,thumbnail", "page-size": 25},
+                        "show-fields": "bodyText,thumbnail",
+                        "order-by": "newest",
+                        "from-date": (datetime.utcnow() - timedelta(hours=lookback_hours())).date().isoformat(),
+                        "page-size": 25 if lookback_hours() <= DEFAULT_LOOKBACK_HOURS else 100},
                 timeout=10,
             )
             if r.status_code == 200:
@@ -823,7 +859,8 @@ class NewsIngestionService:
         # rising count here means a feed changed its date format.
         # UTC, matching what parse_feed_date now returns for offset-carrying
         # dates. (Identical on the Actions runner, which is UTC already.)
-        limit_date = datetime.utcnow() - timedelta(hours=48)
+        window = lookback_hours()
+        limit_date = datetime.utcnow() - timedelta(hours=window)
         time_filtered = []
         undated = 0
         for art in nigerian_filtered:
@@ -836,15 +873,15 @@ class NewsIngestionService:
 
         if undated:
             logger.warning(
-                "Excluded %d article(s) with an unreadable publication date from the 48h window; "
-                "if this is climbing, a source changed its date format.", undated
+                "Excluded %d article(s) with an unreadable publication date from the %.0fh window; "
+                "if this is climbing, a source changed its date format.", undated, window
             )
 
 
         # 5. Fuzzy Title Deduplication
         distinct_articles = cls.fuzzy_deduplicate_articles(time_filtered)
 
-        logger.info(f"Filtered {len(all_articles)} raw entries to {len(nigerian_filtered)} strictly Nigerian, {len(time_filtered)} within 48h, and {len(distinct_articles)} distinct stories.")
+        logger.info(f"Filtered {len(all_articles)} raw entries to {len(nigerian_filtered)} strictly Nigerian, {len(time_filtered)} within {window:.0f}h, and {len(distinct_articles)} distinct stories.")
 
         # 6. Padding a thin cycle with invented articles is opt-in.
         #

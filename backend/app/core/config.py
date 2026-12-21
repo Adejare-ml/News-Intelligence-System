@@ -81,6 +81,13 @@ class Settings(BaseSettings):
     # putting invented stories into the register and the brief. run_pipeline's
     # explicit --seed mode is unaffected.
     SEED_DEMO_ARTICLES: bool = False
+    # Catch-up after an outage: how many days back to collect, and the most
+    # new articles one run analyses. Blank = the normal 48h window, no cap.
+    # Set per run from the "Run workflow" form (backfill_days, max_articles).
+    # Strings: a blank form field arrives as "", which a number type rejects
+    # (and that would stop every scheduled run). Parsed where they are used.
+    INGEST_LOOKBACK_DAYS: Optional[str] = None
+    MAX_NEW_ARTICLES: Optional[str] = None
     ALLOW_HEURISTIC_FALLBACK: bool = False
 
     # DSPy extraction.
