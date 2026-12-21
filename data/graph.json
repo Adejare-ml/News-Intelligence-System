@@ -79,16 +79,16 @@
       "risk": "Low"
     },
     {
-      "id": "8e617358cf86",
-      "label": "NBA",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "866686ab0fd6",
       "label": "Dangote Group",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "8e617358cf86",
+      "label": "NBA",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "f174114ad69e",
@@ -127,6 +127,24 @@
       "risk": "Low"
     },
     {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "c06f2d9a3df8",
+      "label": "National Insurance Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9aef00190386",
       "label": "Lagos State Government",
       "type": "agency",
@@ -139,8 +157,38 @@
       "risk": "Low"
     },
     {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "a61e97dc06d8",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "d9ca93fb64a5",
+      "label": "UNICEF",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "cab1be53cb3b",
+      "label": "Economic and Financial Crimes Commission (EFCC)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3a4a88456e84",
+      "label": "Oyo State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "782563a7c2d7",
+      "label": "Nigerian Communications Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -151,87 +199,51 @@
       "risk": "Low"
     },
     {
-      "id": "e39961188247",
-      "label": "National Insurance Commission (NAICOM)",
+      "id": "a70f31de512b",
+      "label": "Ekiti State Government",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "1782ef485be0",
-      "label": "IATA",
+      "id": "cc4a4d0f3e25",
+      "label": "Anambra State Government",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "2a934fe81818",
-      "label": "Central Bank of Nigeria (CBN)",
+      "id": "5ac1e4450b44",
+      "label": "National Health Insurance Authority",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "38b03bbf0068",
-      "label": "National Assembly",
+      "id": "5cdf8c992852",
+      "label": "Nigerian Air Force",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "c25544734c7e",
-      "label": "Nigerian Content Development and Monitoring Board",
+      "id": "fa1f6b770d91",
+      "label": "Independent National Electoral Commission (INEC)",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "8aeb2e3bdb2c",
-      "label": "Bank of Industry",
+      "id": "bd6061bf78f6",
+      "label": "Nigerian National Petroleum Corporation",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "7301d85363bc",
-      "label": "Financial Reporting Council of Nigeria",
-      "type": "agency",
+      "id": "514496e0e74c",
+      "label": "Muhammadu Buhari",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7f002a16ab95",
-      "label": "Cross River State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "1576ccbbc285",
-      "label": "Police Service Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "704512aa35e2",
-      "label": "Securities and Exchange Commission (SEC)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "8036ca4008f7",
-      "label": "Nigerian government",
-      "type": "agency",
+      "id": "f121c0e97820",
+      "label": "Seyi Makinde",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -241,8 +253,44 @@
       "risk": "Low"
     },
     {
+      "id": "9392713dc79b",
+      "label": "Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "18bc77b97b9c",
+      "label": "Festus Keyamo",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "95d781a28ec9",
+      "label": "Federal Ministry of Aviation and Aerospace Development",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "40ce4ff30275",
+      "label": "Godwin Emefiele",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "33e047d24b95",
+      "label": "Dele Oyewale",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "7fbdf9a2a1ef",
+      "label": "Jide Omokore",
       "type": "person",
       "risk": "Low"
     },
@@ -301,148 +349,94 @@
       "risk": "Low"
     },
     {
+      "id": "e39961188247",
+      "label": "National Insurance Commission (NAICOM)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d75d31a40255",
+      "label": "Atlantic Energy",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "033cc7aae4ba",
+      "label": "Victor Briggs",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d1e2179b76b0",
+      "label": "Abiye Membere",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "9e7119a66127",
+      "label": "Posi Olatubosun",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "559c3d11cf64",
+      "label": "Omokore",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "325a5c8a1ef5",
       "label": "Atiku Abubakar",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "261b654580ee",
-      "label": "Effiong Okon",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3caa890b2e67",
-      "label": "Registrar (unnamed)",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "eafd86cc4741",
-      "label": "Mary Agha",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7d890603e2a1",
-      "label": "Coronation Insurance Plc",
+      "id": "db6205c37b39",
+      "label": "Nigeria Government (former)",
       "type": "company",
       "risk": "Low"
     },
     {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
+      "id": "85916f1b082d",
+      "label": "Paul Ibe",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "3a323a0a601b",
-      "label": "Dangote Petroleum Refinery and Petrochemicals FZE",
+      "id": "b20d69b326b4",
+      "label": "Olusegun Omosehin",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "ee9994a734d7",
+      "label": "Lai Mohammed",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "7b883f713984",
+      "label": "Sanjiang\u2013New Future Consortium",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "3d6717668868",
+      "label": "Port Harcourt and Warri refineries",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d414b5834d05",
-      "label": "Umaru Kwairanga",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "54bed42485c9",
-      "label": "NGX Group",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "b6b7711b4066",
-      "label": "Emomotimi Agama",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "24fd8eb3802f",
-      "label": "Temi Popoola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "23982963bdcf",
-      "label": "Victor Fakorede",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7dec2b369732",
-      "label": "Oyo State Police Command",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "dc0e7587980d",
-      "label": "Torty Njoku",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "97522a16e84b",
-      "label": "Rabiu Olowo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8b4d6c678535",
-      "label": "Abdul Samad Rabiu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "5d536e4be003",
-      "label": "BUA Group",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "272acc6c7631",
-      "label": "Mutfwang",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d7ecacfbe05f",
-      "label": "Plateau State Government",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "9392713dc79b",
-      "label": "Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8f31874e57cb",
-      "label": "Not specified in article",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "b54af759a939",
-      "label": "Felix Ogbe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "28a9ca01fe3f",
-      "label": "Ifeanyi Okoha",
-      "type": "person",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "7726be4beb32",
       "label": "Coronation Capital (Mauritius) Limited",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "7d890603e2a1",
+      "label": "Coronation Insurance Plc",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "6617740c0c1a",
@@ -455,6 +449,12 @@
       "label": "Amperion Power Distribution Company Ltd",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "79b900d59195",
@@ -643,6 +643,12 @@
       "risk": "Low"
     },
     {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0c25b2dab487",
       "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
@@ -699,16 +705,40 @@
   ],
   "edges": [
     {
+      "id": "63dfe1afb291",
+      "from": "f121c0e97820",
+      "to": "3a4a88456e84",
+      "label": "Appointed as Governor, Oyo State"
+    },
+    {
       "id": "1e4b69d5e8fd",
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
       "label": "Appointed as Governor of Lagos State"
     },
     {
+      "id": "6b3fcf8a0e89",
+      "from": "18bc77b97b9c",
+      "to": "95d781a28ec9",
+      "label": "Appointed as Minister of Aviation and Aerospace Development"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
+      "label": "Appointed as President"
+    },
+    {
+      "id": "234af74126a1",
+      "from": "40ce4ff30275",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Former Governor, Central Bank of Nigeria"
+    },
+    {
+      "id": "b5cda71eebf2",
+      "from": "33e047d24b95",
+      "to": "0bcaaf453cd3",
+      "label": "Appointed as Head of Media and Publicity"
     },
     {
       "id": "ed0e81802eaf",
@@ -744,97 +774,49 @@
       "id": "accfd8f146f4",
       "from": "7ebad50dfc94",
       "to": "e39961188247",
-      "label": "Appointed as Commissioner for Insurance/Chief Executive, National Insurance Commission"
+      "label": "Appointed as Commissioner for Insurance"
     },
     {
-      "id": "f4c2e44d8180",
-      "from": "261b654580ee",
-      "to": "fed919ff18b8",
-      "label": "Appointed as Chief Executive Officer, Seplat Energy"
+      "id": "411d66c5d917",
+      "from": "7fbdf9a2a1ef",
+      "to": "d75d31a40255",
+      "label": "Appointed as Convicted oil businessman"
     },
     {
-      "id": "57668e92047c",
-      "from": "3caa890b2e67",
-      "to": "7f002a16ab95",
-      "label": "Appointed as Registrar"
+      "id": "f50b62257c0f",
+      "from": "033cc7aae4ba",
+      "to": "bd6061bf78f6",
+      "label": "Appointed as Former senior official"
     },
     {
-      "id": "74e175470981",
-      "from": "eafd86cc4741",
-      "to": "7d890603e2a1",
-      "label": "Appointed as Company Secretary"
+      "id": "e03d2f9f2806",
+      "from": "d1e2179b76b0",
+      "to": "bd6061bf78f6",
+      "label": "Appointed as Former senior official"
     },
     {
-      "id": "db1d1d8e31c1",
-      "from": "77c793dd24f7",
-      "to": "3a323a0a601b",
-      "label": "Appointed as Founder"
+      "id": "80e36692cdb7",
+      "from": "325a5c8a1ef5",
+      "to": "db6205c37b39",
+      "label": "Appointed as Fourth Republic Vice President (former)"
     },
     {
-      "id": "e9f12173328e",
-      "from": "d414b5834d05",
-      "to": "54bed42485c9",
-      "label": "Appointed as Chairman"
+      "id": "ecb172f08af7",
+      "from": "85916f1b082d",
+      "to": "325a5c8a1ef5",
+      "label": "Appointed as Special Adviser on Media"
     },
     {
-      "id": "c5ebe92cf44e",
-      "from": "b6b7711b4066",
-      "to": "704512aa35e2",
-      "label": "Appointed as Director-General"
+      "id": "08208e27454d",
+      "from": "b20d69b326b4",
+      "to": "c06f2d9a3df8",
+      "label": "Appointed as Commissioner and Chief Executive Officer"
     },
     {
-      "id": "eb1743efc627",
-      "from": "24fd8eb3802f",
-      "to": "54bed42485c9",
-      "label": "Appointed as Group Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "5db29ae39b56",
-      "from": "23982963bdcf",
-      "to": "7dec2b369732",
-      "label": "Appointed as Commissioner of Police, Oyo State Command"
-    },
-    {
-      "id": "344bd1bc7dc7",
-      "from": "dc0e7587980d",
-      "to": "1576ccbbc285",
-      "label": "Appointed as Head, Protocol and Public Relations"
-    },
-    {
-      "id": "7d9783ceceac",
-      "from": "97522a16e84b",
-      "to": "7301d85363bc",
-      "label": "Appointed as CEO"
-    },
-    {
-      "id": "53f50691b730",
-      "from": "8b4d6c678535",
-      "to": "5d536e4be003",
-      "label": "Appointed as Chairman, BUA Group"
-    },
-    {
-      "id": "39a257f6fc2e",
-      "from": "272acc6c7631",
-      "to": "d7ecacfbe05f",
-      "label": "Appointed as Governor of Plateau State"
-    },
-    {
-      "id": "64abd052bbca",
-      "from": "9392713dc79b",
-      "to": "8f31874e57cb",
-      "label": "Appointed as Leadership role not specified in article"
-    },
-    {
-      "id": "136f4c7cf8d9",
-      "from": "b54af759a939",
-      "to": "c25544734c7e",
-      "label": "Appointed as Executive Secretary, NCDMB"
-    },
-    {
-      "id": "542d20d06641",
-      "from": "28a9ca01fe3f",
-      "to": "c25544734c7e",
-      "label": "Appointed as General Manager, Zonal Coordination, NCDMB"
+      "id": "96de700ce094",
+      "from": "7b883f713984",
+      "to": "3d6717668868",
+      "label": "PSC: 51%"
     },
     {
       "id": "28310c0ed538",

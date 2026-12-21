@@ -1,12 +1,17 @@
 # Dangote Group
 
-Company or body · Oil & Gas
+Company or body · Diversified conglomerate
 
-Mentioned in 13 reports tracked by AURA.
+Mentioned in 14 reports tracked by AURA.
 
-- Mentions tracked: 13
+- Mentions tracked: 14
 - Holdings: 0
-- Last seen: 30 Nov 2026
+- Recent stories: 1
+- Last seen: 21 Dec 2026
+
+## In the news
+
+- [Yiaga to petition INEC over Electoral Act violations by Dangote, BUA as Kano APC defends donations](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0ZDNnNMSkw4NnhvZmx0Wm8wTjNQeVZxRWk2V2pqY2wwZDZ5ZF9MUEhjWmZkeWRwWVc5MktnUWE2eWxFbHlKY21CU0hqcllWUC1tTkJUZXlnM0pma25ZN3JUQk9CQ19PODVhU3hPRENaSWpnQ2lCck85cjV3ZDA1MG43MFhlcURwTmx1a2Jab244d2EyYkRCanZYZmdSNkg3MVlJQU5Zb2h3UkprZno2SkdETmlPRU1mNnljZG1kamFoeGViNFYyOFdLd1FMcndKMERVR21YY2xVUzAtd0g4Qm1ZNmFfdlh0cVE?oc=5) · Premium Times · 18 Dec 2026
 
 ## Often named with
 

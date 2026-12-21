@@ -6,12 +6,7 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 27 Nov 2026
-
-## In the news
-
-- [Keystone Bank assures smooth operations under new acting CEO](https://punchng.com/keystone-bank-assures-smooth-operations-under-new-acting-ceo/) · The Punch · 29 Nov 2026
 
 ## Often named with
 

@@ -11,7 +11,7 @@ Mentioned in 9 reports tracked by AURA.
 
 ## In the news
 
-- [INEC says 95% of non-sensitive materials for 2027 polls delivered](https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1JPVGIta0dydVJRaE8wTXZtZHZxSXZnOEIycVktc2pVWWJORHZLR1lobXRnOVBjUDRHU19Od3QxWFZobE5HazN5OWRmbk8xWXFmX0pDRU5RbWlpdWRpT1FmRGdlbWRnMmlCSHRieUJIOWs4TXpHUGctbjRiTGhCb0lFMGE0a2hUV0ZyMnlTb09IUXRJ?oc=5) · The Guardian Nigeria · 1 Dec 2026
+- [Yiaga to petition INEC over Electoral Act violations by Dangote, BUA as Kano APC defends donations](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0ZDNnNMSkw4NnhvZmx0Wm8wTjNQeVZxRWk2V2pqY2wwZDZ5ZF9MUEhjWmZkeWRwWVc5MktnUWE2eWxFbHlKY21CU0hqcllWUC1tTkJUZXlnM0pma25ZN3JUQk9CQ19PODVhU3hPRENaSWpnQ2lCck85cjV3ZDA1MG43MFhlcURwTmx1a2Jab244d2EyYkRCanZYZmdSNkg3MVlJQU5Zb2h3UkprZno2SkdETmlPRU1mNnljZG1kamFoeGViNFYyOFdLd1FMcndKMERVR21YY2xVUzAtd0g4Qm1ZNmFfdlh0cVE?oc=5) · Premium Times · 18 Dec 2026
 
 ---
 
