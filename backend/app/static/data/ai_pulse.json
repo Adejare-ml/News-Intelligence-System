@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-21 02:01:58",
+  "generated": "2026-12-21 10:25:06",
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 4327,
+      "likes": 4404,
       "downloads": 121760
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2007,
+      "likes": 2068,
       "downloads": 20465
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "task": "image-text-to-text",
-      "likes": 10937,
-      "downloads": 439362
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1095,
+      "likes": 1181,
       "downloads": 14907
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "task": "image-text-to-text",
+      "likes": 10988,
+      "downloads": 439362
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "task": "image-text-to-text",
-      "likes": 743,
+      "likes": 768,
       "downloads": 5548
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 648,
+      "likes": 671,
       "downloads": 0
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "task": "text-generation",
-      "likes": 641,
+      "likes": 667,
       "downloads": 265439
     },
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "task": "image-text-to-text",
-      "likes": 4509,
-      "downloads": 15903735
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "task": "text-generation",
+      "likes": 556,
+      "downloads": 4868
     }
   ],
   "papers": [
     {
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "url": "https://huggingface.co/papers/2612.23707",
-      "upvotes": 2
-    },
-    {
-      "title": "Surround: Camera-Controllable 360\u00b0 Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "url": "https://huggingface.co/papers/2612.22924",
-      "upvotes": 3
-    },
-    {
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "url": "https://huggingface.co/papers/2612.27739",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "url": "https://huggingface.co/papers/2612.30317",
       "upvotes": 1
     },
     {
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "url": "https://huggingface.co/papers/2612.28290",
-      "upvotes": 14
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "url": "https://huggingface.co/papers/2612.30467",
+      "upvotes": 2
     },
     {
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "url": "https://huggingface.co/papers/2612.29393",
-      "upvotes": 12
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://huggingface.co/papers/2612.30946",
+      "upvotes": 0
     },
     {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "upvotes": 54
+      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "url": "https://huggingface.co/papers/2612.30465",
+      "upvotes": 0
+    },
+    {
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "url": "https://huggingface.co/papers/2612.13841",
+      "upvotes": 3
+    },
+    {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "upvotes": 8
     }
   ]
 }

@@ -2,6 +2,52 @@
   "alerts": [
     {
       "date": "2026-12-21",
+      "title": "$1.6bn oil fraud: EFCC arrests Omokore, hunts ex-NNPC chiefs",
+      "url": "https://punchng.com/1-6bn-oil-fraud-efcc-arrests-omokore-hunts-ex-nnpc-chiefs/",
+      "source": "The Punch",
+      "risk_score": 72,
+      "risk_level": "High",
+      "entities": [
+        "Atlantic Energy Brass Development Limited",
+        "Atlantic Energy Drilling Concept Limited",
+        "Nigerian National Petroleum Corporation",
+        "Nigerian Petroleum Development Company",
+        "Economic and Financial Crimes Commission",
+        "Jide Omokore",
+        "Victor Briggs",
+        "Abiye Membere",
+        "Dele Oyewale"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Atiku demands full disclosure, NASS scrutiny on refinery sale - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVVyNXBoTUM1MEVvNTVsOEJQRkNYS2J4SnFDdXRibUt3akFEUGxFTjZ4TDluNGpGelJtdkRwRWY4aG5kNnU2b01XYU5iZFBxTU1XcDhOQkZJanVlMDlXcEJDR28wUjc5LXhyR1RpcExvODY0blVFNWJRU3NjRVhtbXJCMzJrZTNEc2daM1g5Yw?oc=5",
+      "source": "The Guardian Nigeria News",
+      "risk_score": 72,
+      "risk_level": "High",
+      "entities": [
+        "Nigeria National Petroleum Company Limited",
+        "Sanjiang\u2013New Future Consortium",
+        "Atiku Abubakar",
+        "Paul Ibe"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "EFCC: Emefiele\u2019s aide allegedly received $400,000 before handing it to Ex-CBN Governor - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUM2MjEwdjJXWEFabUlTMTR1bGpZcy02bWt6RFdGbkFFZUtESm1HSElKZy1kRkVRd2cxaW5CdWhKRllLenlHakxFOXljelREWWJJbXV3bjZVYm5TeGFhN1RaXzI5dmVjMnY5bi1YU1pTNHc3VWN2dU1ydEhyc2RsRFpqTXhDMTdtclJiaUd3MW1VR3ZqdkQtdm5DTVNETUhKenlWUnpSQ1ZpRkxT?oc=5",
+      "source": "The Guardian Nigeria News",
+      "risk_score": 70,
+      "risk_level": "High",
+      "entities": [
+        "Central Bank of Nigeria",
+        "Economic and Financial Crimes Commission",
+        "Godwin Emefiele"
+      ]
+    },
+    {
+      "date": "2026-12-21",
       "title": "Enemies of Nigeria against NNPCL's Warri, Port Harcourt refineries Chinese deal - CESJET",
       "url": "https://dailypost.ng/2026/12/20/enemies-of-nigeria-against-nnpcls-warri-port-harcourt-refineries-chinese-deal-cesjet/",
       "source": "dailypost",
@@ -1250,5 +1296,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-21 02:02:18"
+  "generated": "2026-12-21 10:25:12"
 }
