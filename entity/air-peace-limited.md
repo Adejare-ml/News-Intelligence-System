@@ -6,12 +6,9 @@ Mentioned in 7 reports tracked by AURA.
 
 - Mentions tracked: 7
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 1 Dec 2026
 
-## In the news
-
-- [FCCPC summons Air Peace, United Nigeria Airlines over festive airfare hikes](https://nairametrics.com/2026/11/29/fccpc-summons-air-peace-united-nigeria-airlines-over-festive-airfare-hikes/) · Nairametrics · 29 Nov 2026
+AURA has no recent reporting on Air Peace Limited yet.
 
 ---
 

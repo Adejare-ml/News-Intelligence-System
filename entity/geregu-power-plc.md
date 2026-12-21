@@ -6,7 +6,7 @@ Company or body · Power
 
 - Mentions tracked: 3
 - Holdings: 1
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 1 Dec 2026
 
 ## Who is reported to control it
@@ -19,7 +19,6 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 ## In the news
 
 - [EXCLUSIVE: FCCPC objects Geregu, Amperion’s suit challenging probe into ‘$750 million transaction’](https://nairametrics.com/2026/11/30/exclusive-fccpc-objects-geregu-amperions-suit-challenging-probe-into-750-million-transaction/) · Nairametrics · 30 Nov 2026
-- [EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe](https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/) · Nairametrics · 29 Nov 2026
 
 ---
 

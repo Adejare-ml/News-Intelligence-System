@@ -6,7 +6,12 @@ Mentioned in 20 reports tracked by AURA.
 
 - Mentions tracked: 20
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 15 Nov 2026
+
+## In the news
+
+- [Insider disposes of 348,000 MTN Nigeria shares](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 21 Dec 2026
 
 ## Appointments and departures
 
@@ -14,8 +19,6 @@ Mentioned in 20 reports tracked by AURA.
 - 11 Nov 2026: **Unnamed former 9mobile CEO**, Board Director (appointment)
 - 11 Nov 2026: **Unnamed former Etisalat executive**, Board Director (appointment)
 - 4 Nov 2026: **Unnamed former Etisalat boss**, Director (appointment)
-
-AURA has no recent reporting on MTN Nigeria yet.
 
 ---
 
