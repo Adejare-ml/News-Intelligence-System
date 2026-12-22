@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 119,
-      "mentions": 424,
+      "mentions": 425,
       "risk": {
         "Medium": 33,
         "Low": 55,
@@ -14,11 +14,11 @@
     },
     {
       "industry": "Banking",
-      "companies": 62,
-      "mentions": 133,
+      "companies": 63,
+      "mentions": 134,
       "risk": {
         "Critical": 1,
-        "Low": 51,
+        "Low": 52,
         "Medium": 10
       },
       "inferred": 23
@@ -37,10 +37,10 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 23,
-      "mentions": 83,
+      "companies": 24,
+      "mentions": 86,
       "risk": {
-        "Low": 16,
+        "Low": 17,
         "Medium": 6,
         "High": 1
       },
@@ -54,6 +54,18 @@
         "Medium": 9,
         "Low": 11,
         "High": 1
+      },
+      "inferred": 6
+    },
+    {
+      "industry": "Conglomerate",
+      "companies": 10,
+      "mentions": 36,
+      "risk": {
+        "Critical": 1,
+        "Low": 3,
+        "High": 2,
+        "Medium": 4
       },
       "inferred": 6
     },
@@ -91,11 +103,11 @@
     },
     {
       "industry": "Insurance",
-      "companies": 13,
+      "companies": 12,
       "mentions": 26,
       "risk": {
         "Low": 8,
-        "High": 4,
+        "High": 3,
         "Medium": 1
       },
       "inferred": 2
@@ -134,7 +146,7 @@
     {
       "industry": "Manufacturing",
       "companies": 13,
-      "mentions": 20,
+      "mentions": 22,
       "risk": {
         "Low": 8,
         "Medium": 3,
@@ -153,18 +165,6 @@
       "inferred": 17
     },
     {
-      "industry": "Conglomerate",
-      "companies": 9,
-      "mentions": 19,
-      "risk": {
-        "Critical": 1,
-        "Low": 3,
-        "High": 2,
-        "Medium": 3
-      },
-      "inferred": 6
-    },
-    {
       "industry": "Professional Services",
       "companies": 11,
       "mentions": 16,
@@ -174,15 +174,6 @@
         "Medium": 2
       },
       "inferred": 5
-    },
-    {
-      "industry": "Diversified conglomerate",
-      "companies": 1,
-      "mentions": 15,
-      "risk": {
-        "Medium": 1
-      },
-      "inferred": 0
     },
     {
       "industry": "Financial Services",
@@ -316,6 +307,16 @@
       "inferred": 0
     },
     {
+      "industry": "Payments",
+      "companies": 6,
+      "mentions": 7,
+      "risk": {
+        "High": 3,
+        "Low": 3
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Pharmaceuticals",
       "companies": 5,
       "mentions": 7,
@@ -383,6 +384,16 @@
       "inferred": 0
     },
     {
+      "industry": "Finance",
+      "companies": 3,
+      "mentions": 5,
+      "risk": {
+        "Low": 2,
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Hospitality",
       "companies": 5,
       "mentions": 5,
@@ -411,16 +422,6 @@
       "inferred": 0
     },
     {
-      "industry": "Payments",
-      "companies": 4,
-      "mentions": 5,
-      "risk": {
-        "High": 3,
-        "Low": 1
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Registrar Services",
       "companies": 1,
       "mentions": 5,
@@ -435,15 +436,6 @@
       "mentions": 4,
       "risk": {
         "High": 2
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Finance",
-      "companies": 2,
-      "mentions": 4,
-      "risk": {
-        "Low": 2
       },
       "inferred": 0
     },
@@ -641,6 +633,15 @@
       "inferred": 0
     },
     {
+      "industry": "Fintech / Payments",
+      "companies": 2,
+      "mentions": 2,
+      "risk": {
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Investment/Development Finance",
       "companies": 1,
       "mentions": 2,
@@ -673,6 +674,15 @@
       "mentions": 2,
       "risk": {
         "Low": 1,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Reinsurance",
+      "companies": 1,
+      "mentions": 2,
+      "risk": {
         "High": 1
       },
       "inferred": 0
@@ -931,15 +941,6 @@
     },
     {
       "industry": "Fertilizer",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Fintech / Payments",
       "companies": 1,
       "mentions": 1,
       "risk": {
@@ -1353,6 +1354,15 @@
       "inferred": 0
     },
     {
+      "industry": "Transportation / Electric Vehicles",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Venture Capital / Education",
       "companies": 1,
       "mentions": 1,
@@ -1366,9 +1376,9 @@
     "inferred": 177,
     "company_no_sector": 3,
     "public": 193,
-    "civil": 146,
+    "civil": 147,
     "not_entity": 358,
     "unresolved": 84
   },
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }
