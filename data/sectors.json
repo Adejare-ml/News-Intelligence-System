@@ -2,20 +2,20 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 119,
-      "mentions": 425,
+      "companies": 123,
+      "mentions": 436,
       "risk": {
         "Medium": 33,
-        "Low": 55,
+        "Low": 58,
         "Critical": 2,
-        "High": 29
+        "High": 30
       },
       "inferred": 18
     },
     {
       "industry": "Banking",
       "companies": 63,
-      "mentions": 134,
+      "mentions": 135,
       "risk": {
         "Critical": 1,
         "Low": 52,
@@ -25,10 +25,10 @@
     },
     {
       "industry": "General",
-      "companies": 87,
-      "mentions": 103,
+      "companies": 88,
+      "mentions": 104,
       "risk": {
-        "Low": 73,
+        "Low": 74,
         "Critical": 3,
         "High": 5,
         "Medium": 6
@@ -49,25 +49,24 @@
     {
       "industry": "Aviation",
       "companies": 21,
-      "mentions": 51,
+      "mentions": 52,
       "risk": {
         "Medium": 9,
         "Low": 11,
         "High": 1
       },
-      "inferred": 6
+      "inferred": 5
     },
     {
       "industry": "Conglomerate",
       "companies": 10,
-      "mentions": 36,
+      "mentions": 38,
       "risk": {
-        "Critical": 1,
+        "Medium": 5,
         "Low": 3,
-        "High": 2,
-        "Medium": 4
+        "High": 2
       },
-      "inferred": 6
+      "inferred": 5
     },
     {
       "industry": "Technology",
@@ -102,6 +101,17 @@
       "inferred": 20
     },
     {
+      "industry": "Agriculture",
+      "companies": 16,
+      "mentions": 26,
+      "risk": {
+        "Medium": 5,
+        "Low": 10,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Insurance",
       "companies": 12,
       "mentions": 26,
@@ -111,16 +121,6 @@
         "Medium": 1
       },
       "inferred": 2
-    },
-    {
-      "industry": "Agriculture",
-      "companies": 16,
-      "mentions": 25,
-      "risk": {
-        "Medium": 6,
-        "Low": 10
-      },
-      "inferred": 0
     },
     {
       "industry": "Energy",
@@ -134,6 +134,17 @@
       "inferred": 0
     },
     {
+      "industry": "Manufacturing",
+      "companies": 13,
+      "mentions": 23,
+      "risk": {
+        "Low": 8,
+        "High": 3,
+        "Medium": 2
+      },
+      "inferred": 9
+    },
+    {
       "industry": "Power",
       "companies": 16,
       "mentions": 23,
@@ -142,17 +153,6 @@
         "High": 2
       },
       "inferred": 14
-    },
-    {
-      "industry": "Manufacturing",
-      "companies": 13,
-      "mentions": 22,
-      "risk": {
-        "Low": 8,
-        "Medium": 3,
-        "High": 2
-      },
-      "inferred": 9
     },
     {
       "industry": "Media",
@@ -167,11 +167,11 @@
     {
       "industry": "Professional Services",
       "companies": 11,
-      "mentions": 16,
+      "mentions": 17,
       "risk": {
         "Low": 8,
-        "High": 1,
-        "Medium": 2
+        "High": 2,
+        "Medium": 1
       },
       "inferred": 5
     },
@@ -280,9 +280,10 @@
     {
       "industry": "Cement",
       "companies": 3,
-      "mentions": 8,
+      "mentions": 9,
       "risk": {
-        "Medium": 2,
+        "High": 1,
+        "Medium": 1,
         "Low": 1
       },
       "inferred": 0
@@ -1373,12 +1374,12 @@
     }
   ],
   "classified": {
-    "inferred": 177,
+    "inferred": 175,
     "company_no_sector": 3,
     "public": 193,
     "civil": 147,
-    "not_entity": 358,
-    "unresolved": 84
+    "not_entity": 357,
+    "unresolved": 85
   },
-  "generated": "2026-12-22 15:04:44"
+  "generated": "2026-12-22 20:02:07"
 }

@@ -145,11 +145,11 @@
   },
   {
     "Company": "BUA Cement Plc",
-    "Mention Count": 3,
-    "Last Seen": "2026-12-22 3:55",
+    "Mention Count": 4,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Cement",
-    "Risk Level": "Medium",
-    "First Seen": "2026-12-21 16:43"
+    "Risk Level": "High",
+    "First Seen": ""
   },
   {
     "Company": "EFCC",
@@ -265,11 +265,11 @@
   },
   {
     "Company": "BUA Group",
-    "Mention Count": 6,
-    "Last Seen": "2026-08-01 9:11",
-    "Industry": "General",
-    "Risk Level": "Critical",
-    "First Seen": ""
+    "Mention Count": 7,
+    "Last Seen": "2026-12-22 19:59",
+    "Industry": "Conglomerate",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-02 11:49"
   },
   {
     "Company": "WCS",
@@ -6321,7 +6321,7 @@
   },
   {
     "Company": "Nigerian National Petroleum Company Limited",
-    "Mention Count": 115,
+    "Mention Count": 116,
     "Last Seen": "2026-10-29 2:18",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
@@ -6736,10 +6736,10 @@
     "First Seen": ""
   },
   {
-    "Company": "UTM FLNG",
-    "Mention Count": 1,
-    "Last Seen": "2026-08-08 07:47",
-    "Industry": "General",
+    "Company": "UTM FLNG Limited",
+    "Mention Count": 3,
+    "Last Seen": "2026-12-22 20:00",
+    "Industry": "Oil & Gas",
     "Risk Level": "Low",
     "First Seen": ""
   },
@@ -6833,8 +6833,8 @@
   },
   {
     "Company": "Dangote Group",
-    "Mention Count": 16,
-    "Last Seen": "2026-12-22 15:01",
+    "Mention Count": 17,
+    "Last Seen": "2026-12-22 19:59",
     "Industry": "Conglomerate",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -6849,10 +6849,10 @@
   },
   {
     "Company": "Manufacturers Association of Nigeria",
-    "Mention Count": 8,
-    "Last Seen": "2026-12-22 15:01",
+    "Mention Count": 9,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Manufacturing",
-    "Risk Level": "Medium",
+    "Risk Level": "High",
     "First Seen": ""
   },
   {
@@ -6992,8 +6992,8 @@
     "First Seen": ""
   },
   {
-    "Company": "Nigerian National Petroleum Company Limited (NNPC)",
-    "Mention Count": 2,
+    "Company": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
+    "Mention Count": 3,
     "Last Seen": "2026-08-15 07:29",
     "Industry": "General",
     "Risk Level": "Low",
@@ -7057,8 +7057,8 @@
   },
   {
     "Company": "Nestoil",
-    "Mention Count": 2,
-    "Last Seen": "2026-10-28 13:47",
+    "Mention Count": 3,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Oil & Gas",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -7833,9 +7833,9 @@
   },
   {
     "Company": "RwandAir",
-    "Mention Count": 1,
-    "Last Seen": "2026-09-12 11:29",
-    "Industry": "General",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-22 19:59",
+    "Industry": "Aviation",
     "Risk Level": "Low",
     "First Seen": ""
   },
@@ -8433,8 +8433,8 @@
   },
   {
     "Company": "Access Bank Plc",
-    "Mention Count": 3,
-    "Last Seen": "2026-10-06 21:31",
+    "Mention Count": 4,
+    "Last Seen": "2026-12-22 20:00",
     "Industry": "Banking",
     "Risk Level": "Low",
     "First Seen": "2026-09-28 20:00"
@@ -9865,11 +9865,11 @@
   },
   {
     "Company": "BUA Foods Plc",
-    "Mention Count": 3,
-    "Last Seen": "2026-12-22 3:55",
+    "Mention Count": 4,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Agriculture",
-    "Risk Level": "Medium",
-    "First Seen": "2026-12-21 16:43"
+    "Risk Level": "High",
+    "First Seen": "2026-10-31 13:18"
   },
   {
     "Company": "Ecotutu",
@@ -11337,18 +11337,18 @@
   },
   {
     "Company": "Ardova Plc",
-    "Mention Count": 2,
-    "Last Seen": "2026-12-22 3:55",
+    "Mention Count": 3,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Oil & Gas",
-    "Risk Level": "Medium",
+    "Risk Level": "High",
     "First Seen": "2026-12-21 16:43"
   },
   {
     "Company": "Deloitte",
-    "Mention Count": 2,
-    "Last Seen": "2026-12-22 3:55",
+    "Mention Count": 3,
+    "Last Seen": "2026-12-22 19:58",
     "Industry": "Professional Services",
-    "Risk Level": "Medium",
+    "Risk Level": "High",
     "First Seen": "2026-12-21 16:43"
   },
   {
@@ -11502,5 +11502,37 @@
     "Industry": "Transportation / Electric Vehicles",
     "Risk Level": "Low",
     "First Seen": "2026-12-22 15:03"
+  },
+  {
+    "Company": "UTM",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-22 19:59",
+    "Industry": "Oil & Gas",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-22 19:59"
+  },
+  {
+    "Company": "UTM Offshore Limited",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-22 19:59",
+    "Industry": "Oil & Gas",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-22 19:59"
+  },
+  {
+    "Company": "SEPNU",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-22 20:00",
+    "Industry": "Oil & Gas",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-22 20:00"
+  },
+  {
+    "Company": "FHFL",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-22 20:00",
+    "Industry": "General",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-22 20:00"
   }
 ]

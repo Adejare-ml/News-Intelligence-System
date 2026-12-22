@@ -126,6 +126,10 @@
       "label": "Daewoo"
     },
     {
+      "key": "damian dodo",
+      "label": "Damian Dodo"
+    },
+    {
       "key": "dangote",
       "label": "Dangote Group"
     },
@@ -714,7 +718,7 @@
     {
       "a": "central bank of",
       "b": "olayemi cardoso",
-      "weight": 7
+      "weight": 8
     },
     {
       "a": "babajide sanwo olu",
@@ -757,6 +761,11 @@
       "weight": 5
     },
     {
+      "a": "central bank of",
+      "b": "manufacturers association of",
+      "weight": 5
+    },
+    {
       "a": "daewoo",
       "b": "tecnimont",
       "weight": 5
@@ -794,11 +803,6 @@
     {
       "a": "central bank of",
       "b": "keystone bank",
-      "weight": 4
-    },
-    {
-      "a": "central bank of",
-      "b": "manufacturers association of",
       "weight": 4
     },
     {
@@ -907,6 +911,96 @@
       "weight": 3
     },
     {
+      "a": "ardova",
+      "b": "bua cement",
+      "weight": 3
+    },
+    {
+      "a": "ardova",
+      "b": "bua foods",
+      "weight": 3
+    },
+    {
+      "a": "ardova",
+      "b": "central bank of",
+      "weight": 3
+    },
+    {
+      "a": "ardova",
+      "b": "deloitte",
+      "weight": 3
+    },
+    {
+      "a": "ardova",
+      "b": "inyang ekwo",
+      "weight": 3
+    },
+    {
+      "a": "ardova",
+      "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
+      "a": "bua",
+      "b": "dangote",
+      "weight": 3
+    },
+    {
+      "a": "bua cement",
+      "b": "bua foods",
+      "weight": 3
+    },
+    {
+      "a": "bua cement",
+      "b": "central bank of",
+      "weight": 3
+    },
+    {
+      "a": "bua cement",
+      "b": "deloitte",
+      "weight": 3
+    },
+    {
+      "a": "bua cement",
+      "b": "inyang ekwo",
+      "weight": 3
+    },
+    {
+      "a": "bua cement",
+      "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
+      "a": "bua foods",
+      "b": "central bank of",
+      "weight": 3
+    },
+    {
+      "a": "bua foods",
+      "b": "deloitte",
+      "weight": 3
+    },
+    {
+      "a": "bua foods",
+      "b": "inyang ekwo",
+      "weight": 3
+    },
+    {
+      "a": "bua foods",
+      "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
+      "a": "central bank of",
+      "b": "deloitte",
+      "weight": 3
+    },
+    {
+      "a": "central bank of",
+      "b": "inyang ekwo",
+      "weight": 3
+    },
+    {
       "a": "central bank of",
       "b": "jpmorgan",
       "weight": 3
@@ -957,6 +1051,16 @@
       "weight": 3
     },
     {
+      "a": "deloitte",
+      "b": "inyang ekwo",
+      "weight": 3
+    },
+    {
+      "a": "deloitte",
+      "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
       "a": "department of state services",
       "b": "economic and financial crimes commission",
       "weight": 3
@@ -964,11 +1068,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "godwin emefiele",
-      "weight": 3
-    },
-    {
-      "a": "economic and financial crimes commission",
-      "b": "maina",
       "weight": 3
     },
     {
@@ -1019,6 +1118,11 @@
     {
       "a": "house of representatives",
       "b": "mtn",
+      "weight": 3
+    },
+    {
+      "a": "inyang ekwo",
+      "b": "manufacturers association of",
       "weight": 3
     },
     {
@@ -1228,32 +1332,7 @@
     },
     {
       "a": "ardova",
-      "b": "bua cement",
-      "weight": 2
-    },
-    {
-      "a": "ardova",
-      "b": "bua foods",
-      "weight": 2
-    },
-    {
-      "a": "ardova",
-      "b": "central bank of",
-      "weight": 2
-    },
-    {
-      "a": "ardova",
-      "b": "deloitte",
-      "weight": 2
-    },
-    {
-      "a": "ardova",
-      "b": "inyang ekwo",
-      "weight": 2
-    },
-    {
-      "a": "ardova",
-      "b": "manufacturers association of",
+      "b": "damian dodo",
       "weight": 2
     },
     {
@@ -1318,32 +1397,12 @@
     },
     {
       "a": "bua",
-      "b": "dangote",
-      "weight": 2
-    },
-    {
-      "a": "bua cement",
-      "b": "bua foods",
-      "weight": 2
-    },
-    {
-      "a": "bua cement",
       "b": "central bank of",
       "weight": 2
     },
     {
       "a": "bua cement",
-      "b": "deloitte",
-      "weight": 2
-    },
-    {
-      "a": "bua cement",
-      "b": "inyang ekwo",
-      "weight": 2
-    },
-    {
-      "a": "bua cement",
-      "b": "manufacturers association of",
+      "b": "damian dodo",
       "weight": 2
     },
     {
@@ -1353,22 +1412,7 @@
     },
     {
       "a": "bua foods",
-      "b": "central bank of",
-      "weight": 2
-    },
-    {
-      "a": "bua foods",
-      "b": "deloitte",
-      "weight": 2
-    },
-    {
-      "a": "bua foods",
-      "b": "inyang ekwo",
-      "weight": 2
-    },
-    {
-      "a": "bua foods",
-      "b": "manufacturers association of",
+      "b": "damian dodo",
       "weight": 2
     },
     {
@@ -1378,7 +1422,12 @@
     },
     {
       "a": "central bank of",
-      "b": "deloitte",
+      "b": "damian dodo",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
+      "b": "dangote",
       "weight": 2
     },
     {
@@ -1394,11 +1443,6 @@
     {
       "a": "central bank of",
       "b": "international monetary fund",
-      "weight": 2
-    },
-    {
-      "a": "central bank of",
-      "b": "inyang ekwo",
       "weight": 2
     },
     {
@@ -1482,6 +1526,21 @@
       "weight": 2
     },
     {
+      "a": "damian dodo",
+      "b": "deloitte",
+      "weight": 2
+    },
+    {
+      "a": "damian dodo",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "damian dodo",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
       "a": "dangote",
       "b": "manufacturers association of",
       "weight": 2
@@ -1508,16 +1567,6 @@
     },
     {
       "a": "deloitte",
-      "b": "inyang ekwo",
-      "weight": 2
-    },
-    {
-      "a": "deloitte",
-      "b": "manufacturers association of",
-      "weight": 2
-    },
-    {
-      "a": "deloitte",
       "b": "ogunmuyiwa balogun",
       "weight": 2
     },
@@ -1529,6 +1578,11 @@
     {
       "a": "diezani alison madueke",
       "b": "economic and financial crimes commission",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "maina",
       "weight": 2
     },
     {
@@ -1798,11 +1852,6 @@
     },
     {
       "a": "inyang ekwo",
-      "b": "manufacturers association of",
-      "weight": 2
-    },
-    {
-      "a": "inyang ekwo",
       "b": "ogunmuyiwa balogun",
       "weight": 2
     },
@@ -2067,5 +2116,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-22 15:04:44"
+  "generated": "2026-12-22 20:02:07"
 }
