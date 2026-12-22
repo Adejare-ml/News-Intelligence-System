@@ -1,43 +1,37 @@
 {
   "window_days": 7,
-  "recent_articles": 103,
-  "previous_articles": 4,
+  "recent_articles": 111,
+  "previous_articles": 8,
   "rising": [
     {
       "term": "nnpc",
       "recent": 24,
-      "previous": 0,
-      "change": 24
+      "previous": 2,
+      "change": 22
     },
     {
       "term": "gas",
-      "recent": 19,
+      "recent": 20,
       "previous": 0,
-      "change": 19
+      "change": 20
     },
     {
       "term": "refineries",
-      "recent": 11,
+      "recent": 12,
       "previous": 0,
-      "change": 11
+      "change": 12
+    },
+    {
+      "term": "chinese",
+      "recent": 10,
+      "previous": 0,
+      "change": 10
     },
     {
       "term": "nmdpra",
       "recent": 10,
       "previous": 0,
       "change": 10
-    },
-    {
-      "term": "targets",
-      "recent": 10,
-      "previous": 0,
-      "change": 10
-    },
-    {
-      "term": "chinese",
-      "recent": 9,
-      "previous": 0,
-      "change": 9
     },
     {
       "term": "oil",
@@ -50,6 +44,12 @@
       "recent": 9,
       "previous": 0,
       "change": 9
+    },
+    {
+      "term": "targets",
+      "recent": 9,
+      "previous": 1,
+      "change": 8
     },
     {
       "term": "abuja",
@@ -78,6 +78,48 @@
       "change": -2
     },
     {
+      "term": "lng",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "lng project",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "nnpc revives",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "olokola",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "olokola lng",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "revives",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "revives olokola",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
       "term": "tender",
       "recent": 0,
       "previous": 2,
@@ -87,18 +129,18 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 67,
-      "previous": 3
+      "recent": 73,
+      "previous": 5
     },
     {
       "category": "Company",
-      "recent": 25,
-      "previous": 1
+      "recent": 26,
+      "previous": 2
     },
     {
       "category": "Legal",
-      "recent": 10,
-      "previous": 0
+      "recent": 11,
+      "previous": 1
     },
     {
       "category": "Other",
@@ -107,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:43"
 }

@@ -1,6 +1,44 @@
 {
   "alerts": [
     {
+      "date": "2026-12-22",
+      "title": "Emefiele allegedly received $400,000 from CBN contractor through associates \u2014 Witness",
+      "url": "https://www.premiumtimesng.com/news/top-news/933975-emefiele-allegedly-received-400000-from-cbn-contractor-through-associates-witness.html",
+      "source": "Premium Times",
+      "risk_score": 72,
+      "risk_level": "High",
+      "entities": [
+        "Central Bank of Nigeria",
+        "Economic and Financial Crimes Commission",
+        "Resource Computer Limited",
+        "Godwin Emefiele",
+        "Henry Omoile",
+        "John Adetola",
+        "John Ayoh",
+        "Eric Odoh",
+        "Victor Onyejiuwa"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "As Chinese investors take over refineries",
+      "url": "https://punchng.com/as-chinese-investors-take-over-refineries/",
+      "source": "The Punch",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Nigerian National Petroleum Company Limited",
+        "Sanjiang-New Future Consortium",
+        "Port Harcourt Refining Company",
+        "Warri Refining and Petrochemical Company",
+        "Economic and Financial Crimes Commission",
+        "Daewoo",
+        "Tecnimont",
+        "Ahmed Dikko",
+        "Jimoh Yisawu"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "title": "$1.6bn oil fraud: EFCC arrests Omokore, hunts ex-NNPC chiefs",
       "url": "https://punchng.com/1-6bn-oil-fraud-efcc-arrests-omokore-hunts-ex-nnpc-chiefs/",
@@ -1403,19 +1441,8 @@
       "entities": [
         "Atiku Abubakar"
       ]
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Witness details alleged transfers of Bauchi funds to private company in accountant-general\u2019s trial - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb0NiNUxKeEpqUjBkVmg2cmhzYmd0VHdVOHJURlAzWWJyQjhVNjQ4N3JJRWlNZENsTjhJNUd4U1ZIOHlCZ094YnFVRVBqZlEzZzVnS0tYNzVuX2hzRS1kMU5YRmNVNmE4TGJHX1pHSFhRODRtQjNGSmZab01HdW96N0U4d3d5OXg0NjM4bGstbkQ4TFZ2NUxjenhWNnIxSzJCbFlmeWJ5QUdyWFNVOTEzMkQza1Y4TXdZWndMWHVXWjk4Skw1Z3JVdnBJOXdPRXRjS29sMk8yLWJZeElCTElFUk9zYVdWN1NUNHc?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Bauchi State Government"
-      ]
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:45"
 }

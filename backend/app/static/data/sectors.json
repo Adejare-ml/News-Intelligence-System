@@ -2,13 +2,13 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 116,
-      "mentions": 402,
+      "companies": 119,
+      "mentions": 424,
       "risk": {
         "Medium": 33,
-        "Low": 54,
+        "Low": 55,
         "Critical": 2,
-        "High": 27
+        "High": 29
       },
       "inferred": 18
     },
@@ -38,7 +38,7 @@
     {
       "industry": "Telecoms",
       "companies": 23,
-      "mentions": 82,
+      "mentions": 83,
       "risk": {
         "Low": 16,
         "Medium": 6,
@@ -103,10 +103,10 @@
     {
       "industry": "Agriculture",
       "companies": 16,
-      "mentions": 24,
+      "mentions": 25,
       "risk": {
-        "Medium": 5,
-        "Low": 11
+        "Medium": 6,
+        "Low": 10
       },
       "inferred": 0
     },
@@ -133,14 +133,14 @@
     },
     {
       "industry": "Manufacturing",
-      "companies": 14,
-      "mentions": 21,
+      "companies": 13,
+      "mentions": 20,
       "risk": {
-        "Low": 9,
+        "Low": 8,
         "Medium": 3,
         "High": 2
       },
-      "inferred": 10
+      "inferred": 9
     },
     {
       "industry": "Media",
@@ -163,6 +163,17 @@
         "Medium": 3
       },
       "inferred": 6
+    },
+    {
+      "industry": "Professional Services",
+      "companies": 11,
+      "mentions": 16,
+      "risk": {
+        "Low": 8,
+        "High": 1,
+        "Medium": 2
+      },
+      "inferred": 5
     },
     {
       "industry": "Diversified conglomerate",
@@ -193,17 +204,6 @@
         "Medium": 1
       },
       "inferred": 4
-    },
-    {
-      "industry": "Professional Services",
-      "companies": 11,
-      "mentions": 15,
-      "risk": {
-        "Low": 8,
-        "High": 1,
-        "Medium": 2
-      },
-      "inferred": 5
     },
     {
       "industry": "Construction",
@@ -287,11 +287,12 @@
       "inferred": 0
     },
     {
-      "industry": "Engineering & Construction",
-      "companies": 2,
+      "industry": "Cement",
+      "companies": 3,
       "mentions": 8,
       "risk": {
-        "High": 2
+        "Medium": 2,
+        "Low": 1
       },
       "inferred": 0
     },
@@ -377,16 +378,6 @@
       "companies": 1,
       "mentions": 5,
       "risk": {
-        "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Cement",
-      "companies": 2,
-      "mentions": 5,
-      "risk": {
-        "Medium": 1,
         "Low": 1
       },
       "inferred": 0
@@ -559,6 +550,16 @@
       "inferred": 0
     },
     {
+      "industry": "Information Technology",
+      "companies": 3,
+      "mentions": 3,
+      "risk": {
+        "Low": 2,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal",
       "companies": 1,
       "mentions": 3,
@@ -636,15 +637,6 @@
       "mentions": 2,
       "risk": {
         "Medium": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Information Technology",
-      "companies": 2,
-      "mentions": 2,
-      "risk": {
-        "Low": 2
       },
       "inferred": 0
     },
@@ -1371,12 +1363,12 @@
     }
   ],
   "classified": {
-    "inferred": 178,
+    "inferred": 177,
     "company_no_sector": 3,
     "public": 193,
     "civil": 146,
     "not_entity": 358,
     "unresolved": 84
   },
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:45"
 }

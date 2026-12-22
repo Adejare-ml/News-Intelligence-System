@@ -1,134 +1,319 @@
 {
-  "edition": "20261221-13490-preview",
+  "edition": "20261222-13515-preview",
   "preview": true,
-  "built_at": "2026-12-21 17:20:02",
-  "date": "Monday 21 December 2026",
-  "subject": "AURA · Mon 21 Dec · Mining: Nigeria targets 18,270-tonne lithium refinery",
-  "preheader": "Also: NMDPRA to open gas distribution licence bidding in 2027 · 2 stories, 0 risk alerts",
+  "built_at": "2026-12-22 03:57:45",
+  "date": "Tuesday 22 December 2026",
+  "subject": "AURA alert · Tue 22 Dec · As Chinese investors take over refineries",
+  "preheader": "Also: MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals · 11 stories, 2 risk alerts",
   "since": "Mon 21 Dec, 17:46 Lagos",
-  "through_id": 13490,
+  "through_id": 13515,
   "stats": {
-    "reports": 2,
-    "stories": 2,
-    "outlets": 2,
-    "risk_alerts": 0,
+    "reports": 14,
+    "stories": 11,
+    "outlets": 7,
+    "risk_alerts": 2,
     "public_money": 0,
-    "appointments": 0,
+    "appointments": 2,
     "ownership": 0
   },
   "nothing_in": [
-    "risk alerts",
     "public-money decisions",
-    "appointments",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "Critical Minerals Financing Corporation Plc (CMFC) and Greta Minerals signed a Heads of Agreement to assess a lithium carbonate refinery with a proposed annual capacity of 18,270 tonnes.",
+      "text": "Testimony at the Lagos State Special Offences Court alleged that former CBN Governor Godwin Emefiele received $400,000 from a CBN contractor through his associates, according to an EFCC investigator.",
       "card": 1,
-      "outlet": "The Guardian"
+      "outlet": "Premium Times"
     },
     {
-      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) says it will begin a bidding process for gas distribution licences in the first quarter of 2027.",
+      "text": "Nigeria's NNPC is handing majority ownership and operational control of the Port Harcourt and Warri refineries to a Chinese-led consortium, the Sanjiang-New Future Consortium, under a Technical Equity Partnership.",
       "card": 2,
-      "outlet": "Vanguard"
+      "outlet": "Punch"
+    },
+    {
+      "text": "Manufacturers Association of Nigeria, BUA Cement, BUA Foods, Dangote-linked companies, Ardova Plc and 12 other firms have sued the Central Bank of Nigeria for N700 billion over the cancellation of their foreign exchange forward contracts.",
+      "card": 3,
+      "outlet": "ThisDay"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Mining: Nigeria targets 18,270-tonne lithium refinery",
-      "byline": "The Guardian · Mon 21 Dec, 17:47 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "Critical Minerals Financing Corporation Plc (CMFC) and Greta Minerals signed a Heads of Agreement to assess a lithium carbonate refinery with a proposed annual capacity of 18,270 tonnes. The agreement was signed at Resourcing Tomorrow 2026 in London, with the Federal Government of Nigeria and Women in Mining Africa in attendance.",
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
+      "flags": [
+        "Alert",
+        "Allegation, not a finding"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 72/100",
+      "headline": "Emefiele allegedly received $400,000 from CBN contractor through associates — Witness",
+      "byline": "Premium Times · Mon 21 Dec, 20:58 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Testimony at the Lagos State Special Offences Court alleged that former CBN Governor Godwin Emefiele received $400,000 from a CBN contractor through his associates, according to an EFCC investigator. The trial of Emefiele and co-defendant Henry Omoile continues, with the court adjourning to January 2027.",
       "key_facts": [
-        "CMFC and Greta Minerals signed a Heads of Agreement to assess a lithium carbonate refinery.",
-        "The agreement was signed during Resourcing Tomorrow 2026 in London.",
-        "The project remains at a preliminary development stage, pending feasibility and financing."
+        "Alvan Gurumnaan, the eighth prosecution witness, testified before the Lagos State Special Offences Court in Ikeja on Friday.",
+        "The court adjourned the case until 11, 14 and 19 January 2027 for continuation of trial."
       ],
       "timeline": [],
       "headline_only": false,
       "analysis": [
-        "Why it matters: The project targets local mineral processing and value addition, moving Nigeria away from raw mineral exports. The article describes the project as preliminary, so its economic impact remains unconfirmed."
+        "Why it matters: The allegations concern alleged receipt of contractor money by a former central bank governor, a matter of public money and integrity in CBN contracting. The payment remains allegations under trial, as reported by the EFCC witness.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
       ],
       "ownership_caveat": "",
       "named": [
-        "Critical Minerals Financing Corporation Plc",
-        "Greta Minerals",
-        "Women in Mining Africa",
-        "Richflood Group",
-        "Obadiah Simon Nkom"
+        "Central Bank of Nigeria",
+        "Economic and Financial Crimes Commission",
+        "Resource Computer Limited",
+        "Godwin Emefiele",
+        "Henry Omoile"
       ],
       "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUs4ZkhiVVNGMnpHNDBfbm5CUmZULVR3WVYyMklEN0ZGVllrajlxaGtMRUplenpFUmwzcmVJTVVQa3h6dUthRU51Y05EOTl6SHFOWmh2QkZjTEFjM1RUSjdCY3FXLVZNX0VySjVBX3liU254SzB5S1dIVXByT1N0Vi1HNA?oc=5"
+        "outlet": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933975-emefiele-allegedly-received-400000-from-cbn-contractor-through-associates-witness.html"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "As Chinese investors take over refineries",
+      "byline": "Punch · Mon 21 Dec, 01:23 Lagos",
+      "outlet": "Punch",
+      "what_happened": "Nigeria's NNPC is handing majority ownership and operational control of the Port Harcourt and Warri refineries to a Chinese-led consortium, the Sanjiang-New Future Consortium, under a Technical Equity Partnership. Under the arrangement, the investors will acquire 51 per cent equity in each refinery while NNPC retains 49 per cent.",
+      "key_facts": [
+        "Chinese investors will acquire 51 per cent equity in each refinery under the Technical Equity Partnership with the Sanjiang-New Future Consortium.",
+        "NNPC's 2025 audited accounts put combined carrying investment value of Port Harcourt and Warri at approximately N1.71 trillion.",
+        "Combined funding exposure to NNPC stood at approximately N6 trillion, with additional intercompany loan balances of N142.9 billion."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The transfer of majority control of public refineries to private investors, with undisclosed valuation and an unresolved N6 trillion NNPC funding exposure, raises questions about public money and transparency. The article argues the public has a right to know how the stake was valued and what happens to these…"
+      ],
+      "ownership_caveat": "Ownership details as reported by Punch; not verified with CAC records.",
+      "named": [
+        "Nigerian National Petroleum Company Limited",
+        "Sanjiang-New Future Consortium",
+        "Port Harcourt Refining Company",
+        "Warri Refining and Petrochemical Company",
+        "Economic and Financial Crimes Commission"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/as-chinese-investors-take-over-refineries/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "event_type": "Other",
       "flags": [
         "Developing"
       ],
       "alert": false,
-      "risk": "",
-      "headline": "NMDPRA to open gas distribution licence bidding in 2027",
-      "byline": "Vanguard · Mon 21 Dec, 18:03 Lagos · latest of 5 reports from 4 outlets",
-      "outlet": "Vanguard",
-      "what_happened": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) says it will begin a bidding process for gas distribution licences in the first quarter of 2027. The move is aimed at expanding access to gas across the country.",
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals",
+      "byline": "ThisDay · Tue 22 Dec, 04:22 Lagos · latest of 2 reports from 2 outlets",
+      "outlet": "ThisDay",
+      "what_happened": "Manufacturers Association of Nigeria, BUA Cement, BUA Foods, Dangote-linked companies, Ardova Plc and 12 other firms have sued the Central Bank of Nigeria for N700 billion over the cancellation of their foreign exchange forward contracts. The CBN has asked the Federal High Court in Abuja to dismiss the suit, arguing lack of jurisdiction and that it is statute-barred.",
       "key_facts": [
-        "NMDPRA will commence bidding for gas distribution licences in the first quarter of 2027.",
-        "The bidding is part of efforts to expand access to gas across the country.",
-        "NMDPRA plans to launch a Gas Distribution Licence bid round in the first quarter of 2027. (Nairametrics)",
-        "The authority targets $30 billion in midstream and downstream gas infrastructure investment by 2030. (Nairametrics)"
+        "The CBN's audit of RSMIS forward contracts was conducted by Deloitte from September 2023."
       ],
       "timeline": [
-        "Mon 21 Dec, 04:47 · ThisDay: “NMDPRA Targets $30bn Investment in Gas Distribution, Set for 2027 GDL Bid Round”",
-        "Mon 21 Dec, 12:37 · Premium Times: “NMDPRA targets $30bn investment in Nigeria’s gas distribution by 2030”",
-        "Mon 21 Dec, 17:14 · Nairametrics: “NMDPRA plans 2027 gas distribution licence bid, targets $30bn investment”",
-        "Mon 21 Dec, 18:03 · Vanguard: “NMDPRA to open gas distribution licence bidding in 2027” (lead report)"
+        "Mon 21 Dec, 12:36 · Nairametrics: “MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts”",
+        "Tue 22 Dec, 04:22 · ThisDay: “MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals” (lead report)"
       ],
       "headline_only": false,
       "analysis": [],
       "ownership_caveat": "",
       "named": [
-        "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+        "Manufacturers Association of Nigeria",
+        "BUA Cement Plc",
+        "BUA Foods Plc",
+        "Ardova Plc",
+        "Central Bank of Nigeria"
       ],
       "source": {
-        "outlet": "Vanguard",
-        "url": "https://www.vanguardngr.com/2026/12/nmdpra-to-open-gas-distribution-licence-bidding-in-2027/"
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/22/man-bua-dangote-13-others-sue-cbn-for-n700bn-over-cancelled-fx-deals/"
       },
       "also_reported": [
         {
           "outlet": "Nairametrics",
-          "url": "https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/"
-        },
-        {
-          "outlet": "Premium Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFhnczRpOFhCQ2RPVjE5T0t3bXFZREU5XzJUYnZsWks1ZTRTbnRxMmROY2ZIMGxrY0o1VF84d25rbm9MRWE1Ry1rWG5McDRmcFRQRnBRWWlqOVpGRjlVSVpSMHNKOUhjX3J6VVNNaFI3b1ZIakN6UEJkWEJjbm1YTWREbXFHd0tjUGZUYmtzakpjeTdiRHh1TmhYWHZCSDdnMDdXUWZQMVJ1dnJtWjl2LVI2N2R2SExhZlVhNWpOMTMtZGxmdC0yMlVGYV9VQQ?oc=5"
+          "url": "https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/"
         }
       ],
-      "also_more": 1
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "SEC vows tougher sanctions for capital market violators in 2027",
+      "byline": "Nairametrics · Mon 21 Dec, 19:12 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "The Securities and Exchange Commission (SEC) has promised tougher sanctions from 2027 against companies, capital market operators and investment fraudsters that deliberately breach Nigerian capital market rules. SEC Director General Dr. Emomotimi Agama said enforcement of the Investments and Securities Act (ISA) 2025 would be strengthened, with specific warnings to listed companies over the new NGX free-float requirements.",
+      "key_facts": [
+        "Revised NGX free-float rules take effect on January 4, 2027.",
+        "Premium and Main Board companies must maintain at least 20% free float under the new framework."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: Tougher enforcement and the new free-float and capital requirements affect how listed and licensed firms must disclose and distribute their shares, which bears directly on ownership transparency in the Nigerian market.",
+        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Securities and Exchange Commission",
+        "Nigerian Exchange (NGX)",
+        "Dangote Refinery",
+        "Emomotimi Agama"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/21/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [
+        "Developing"
+      ],
+      "alert": false,
+      "risk": "",
+      "headline": "NNPC/Seplat JV donates $6.16m airstrip, three aircraft to NAF",
+      "byline": "The Guardian · Mon 21 Dec, 04:00 Lagos · latest of 3 reports from 2 outlets",
+      "outlet": "The Guardian",
+      "what_happened": "The NNPC/Seplat joint venture has donated an airstrip and three aircraft to the Nigerian Air Force, valued at $6.16 million. The donation was reported by The Guardian Nigeria.",
+      "key_facts": [
+        "Donation includes the Eket Airstrip in Akwa Ibom State, two Beechcraft B1900D aircraft and one Beechcraft King Air 350 aircraft. (Punch)",
+        "Handover ceremony was held at the NNPC headquarters in Abuja. (Punch)",
+        "The joint venture will retain access to the Eket Airstrip for emergency operations, medical evacuations and exceptional logistics. (Punch)",
+        "NNPC and Seplat donated an airstrip and three aircraft to the Air Force. (Punch)"
+      ],
+      "timeline": [
+        "Sun 20 Dec, 18:18 · Punch: “NNPC, Seplat donate airstrip, three aircraft worth $6.16m to Air Force”",
+        "Mon 21 Dec, 00:24 · Punch: “NNPC, Seplat donate three aircraft, airstrip to Air Force”",
+        "Mon 21 Dec, 04:00 · The Guardian: “NNPC/Seplat JV donates $6.16m airstrip, three aircraft to NAF” (lead report)"
+      ],
+      "headline_only": true,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "NNPC",
+        "Seplat",
+        "Nigerian Air Force"
+      ],
+      "source": {
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENxcWprMnNsUk9ESVZjM0J3S3Nhd0dwUjA2UDBPWG9LdWtmczZ6Ql9yMUFELW1teFB6NGpMdkR6NldNRmdsd3h6RVVFc3N5dzZIclFkamRlSUloanZXQ2pOMXBNam9UWi1ZZmMxUV81STgzZWVKZHFVMTlUTzRyTF9FdzIyMkRIOGFfSjZ3?oc=5"
+      },
+      "also_reported": [
+        {
+          "outlet": "Punch",
+          "url": "https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/"
+        }
+      ],
+      "also_more": 0
     }
   ],
-  "also": [],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Other",
+      "text": "Critical Minerals Financing Corporation Plc (CMFC) and Greta Minerals signed a Heads of Agreement to assess a lithium carbonate refinery with a proposed annual capacity of 18,270 tonnes.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUs4ZkhiVVNGMnpHNDBfbm5CUmZULVR3WVYyMklEN0ZGVllrajlxaGtMRUplenpFUmwzcmVJTVVQa3h6dUthRU51Y05EOTl6SHFOWmh2QkZjTEFjM1RUSjdCY3FXLVZNX0VySjVBX3liU254SzB5S1dIVXByT1N0Vi1HNA?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "People",
+      "text": "Lagos State Governor Babajide Sanwo-Olu has named a new Lagos State Secretary as part of a reshuffle of top government officials.",
+      "outlet": "tori",
+      "url": "https://www.tori.ng/news/329310/sanwoolu-names-new-lagos-secretary-as-governor-res.html"
+    },
+    {
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) says it will begin a bidding process for gas distribution licences in the first quarter of 2027.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/nmdpra-to-open-gas-distribution-licence-bidding-in-2027/"
+    },
+    {
+      "n": 9,
+      "theme": "People",
+      "text": "Lagos State Governor Babajide Sanwo-Olu has appointed Dr Oyeyemi Ayoola, Special Adviser on Internal Audit, as Secretary to the State Government.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "NIPCO and regulators are investigating a gas incident at a Lagos outlet.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fOEdiZGlxU3RucjZqYWFkZE1iV2RuV2VpTnJpRk1zdkp0RjVCSDlRc3V5RXdsRVE2bGNyRUtHWkRhWlVsRkpRY0k3cGx0bHJZV3dVYUtsazJtSmlTOXR4bFhrcXh3UzZDcWtpUlZVdjEzd0RCci1OOExyaXU?oc=5"
+    },
+    {
+      "n": 11,
+      "theme": "Other",
+      "text": "Punch reports: Customs hand over N34.86m, stolen Hilux to EFCC, Adamawa police",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0htVWlTb1NDLWVyQ3Z2VUt2eDJWQ3lDWk9zVml1NDZCTUpMd2dEUFdCcDY2MnctUlZ0MDlyNXRnNUl0UHZXZU9jQWptc1p2RXRCQzZ0VzR4WkZHOU01Y3ppZ0lYa0VsbnBLbEJaZFF1NkNfRXA5MVBibHZlLTBHa3JHeTVVYlNmRV8xYVpVSQ?oc=5"
+    }
+  ],
   "also_more": 0,
   "psc": [],
   "psc_more": 0,
   "psc_keys": [],
   "terms": [
     {
+      "term": "EFCC",
+      "meaning": "Economic and Financial Crimes Commission"
+    },
+    {
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "SEC",
+      "meaning": "Securities and Exchange Commission"
+    },
+    {
+      "term": "NGX",
+      "meaning": "Nigerian Exchange, the Lagos stock market"
+    },
+    {
       "term": "NMDPRA",
       "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
     }
   ],
   "engines": {

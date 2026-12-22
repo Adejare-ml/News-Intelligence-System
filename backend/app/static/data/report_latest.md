@@ -1,36 +1,35 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-21 17:19:26 (UTC)
-**Run Window:** 2026-12-21, all runs to 17:19 (run 6 of the day)
+**Generated on:** 2026-12-22 03:57:18 (UTC)
+**Run Window:** 2026-12-22, all runs to 03:57 (run 1 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 109
-- **High Risk Signals:** 12
-- **Appointments Logged:** 7
-- **Procurement Awards:** 9
+- **Total Articles Processed:** 12
+- **High Risk Signals:** 2
+- **Appointments Logged:** 3
+- **Procurement Awards:** 1
 
 ---
 
-# Executive Intelligence Summary: Nigerian Corporate Transparency & MDAs
-**Report date:** 21 December 2026 | **Coverage:** All articles published on 21 December 2026 up to 17:19 (run 6 of the day)
+# Executive Intelligence Summary: Nigerian Corporate Transparency
+**Report date:** 22 December 2026 | **Coverage:** All articles published on 22 December 2026 up to 03:57 (run 1 of the day)
 
 ### Key Developments
-- **NMDPRA gas push:** The regulator plans a Gas Distribution Licence bid round in Q1 2027 and targets $30bn of midstream and downstream gas investment by 2030. It has committed ₦671bn to 31 projects covering 205 assets through the MDGIF, which it says leveraged ₦1.6tn in private capital. ([Nairametrics](https://nairametrics.com/2026/12/21/nmdpra-plans-2027-gas-distribution-licence-bid-targets-30bn-investment/))  
-- **Strategic reserve and fuel quality:** NMDPRA also plans a 60-day strategic petroleum reserve and is strengthening nine testing laboratories plus a National Reference Laboratory. ([ThisDay](https://www.thisdaylive.com/2026/12/21/nmdpra-targets-30bn-investment-in-gas-distribution-set-for-2027-gdl-bid-round/))  
-- **Lithium refinery:** CMFC and Greta Minerals signed a Heads of Agreement to assess an 18,270-tonne lithium carbonate refinery. The project is preliminary, pending feasibility and financing. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUs4ZkhiVVNGMnpHNDBfbm5CUmZULVR3WVYyMklEN0ZGVllrajlxaGtMRUplenpFUmwzcmVJTVVQa3h6dUthRU51Y05EOTl6SHFOWmh2QkZjTEFjM1RUSjdCY3FXLVZNX0VySjVBX3liU254SzB5S1dIVXByT1N0Vi1HNA?oc=5))  
-- **MTN Nigeria insider dealing:** Chief Internal Audit officer Ibe Etea sold 348,000 shares at an average ₦742.81 on 17 December. The filing reports no change in control. ([Punch](https://punchng.com/insider-disposes-of-348000-mtn-nigeria-shares/?utm_source=rss.punchng.com&utm_medium=web))  
-- **FG inspected over 650 mine sites in 2026, targets 800 in 2027**. The Federal Government says it inspected more than 650 mine and quarry sites across Nigeria in 2026 for environmental compliance. ([Nairametrics](https://nairametrics.com/2026/12/21/fg-inspected-over-650-mine-sites-in-2026-targets-800-in-2027/))  
-- **CapitalSage commercial paper:** Its ₦28bn Series 4 issue was 52.6% oversubscribed, with ₦34.10bn allotted. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcHNGQThGVzlsbEZyekVqODIwYTIwV1BHWFVjQjkxSlV3b09DRHVMeUJfSXRJQWx2U3ZMc1hyN3BEbjBUX2RtQ0g1em0yOVRsWHI2MnJBa2ZwdWVNZmJ2RTBfaVJvLU9ULWozeFV3LURZaWg5a0l3ZmgtUVpHcHJ3SGZKdjdBSTYwNnZ5SXpmbXlGbF9qRUVfTS1GZEM1Wkp6N01JdUs2OU1hb3dRbWJmcUJsTC1mUEwzam02ZlZoUTJVQzFDdlpESUR2VHVNSnBUX3NHMEtlQjNhLXFWdnRfVDBZTVlzSXFRRC0xTDE1aDJjbXJLQ2ctQzN4Qlc?oc=5))  
+- **FX forward dispute:** The Manufacturers Association of Nigeria (MAN), BUA Cement, BUA Foods, Dangote-linked firms, Ardova Plc and 12 other firms are suing the CBN for N700bn over cancelled FX forward contracts. The CBN wants the suit dismissed for lack of jurisdiction and as statute-barred. ([ThisDay](https://www.thisdaylive.com/2026/12/22/man-bua-dangote-13-others-sue-cbn-for-n700bn-over-cancelled-fx-deals/))  
+- **Market enforcement:** SEC promises tougher sanctions in 2027. Revised NGX free-float rules take effect on 4 January 2027, requiring at least 20% free float for Premium and Main Board companies. ([Nairametrics](https://nairametrics.com/2026/12/21/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/))  
+- **NNPC, Seplat donate three aircraft, airstrip to Air Force**. NNPC Limited and Seplat Energy, through their NNPC/Seplat joint venture, donated the Eket Airstrip in Akwa Ibom State and three aircraft worth approximately $6.16m to the Nigerian Air Force. ([The Punch](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/))  
+- **Insider disposes of 348,000 MTN Nigeria shares**. An insider disposed of 348,000 shares in MTN Nigeria, according to a Punch Newspapers report. ([Punch Newspapers](https://news.google.com/rss/articles/CBMidEFVX3lxTE50Sy1BOG5ZRnlxb1NNazVVRXM5dElxYjJLVDhlUHI1TkNDQW85RHpLeHFBYlExcm1xNldDNS1sUDFsZmQ0cHJQSTF5ZnlvejA4a1E0NnNXdmVnQlpMbU1GRXUxUnRMaTJfVEt5MGt0WXFia2pv?oc=5))  
 
 ### High Risk Alerts
-- **Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences**. The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
+- **Emefiele trial (risk 72):** An EFCC investigator-witness alleged that the former CBN Governor received $400,000 from a CBN contractor through associates. These are allegations under trial. The case is adjourned to 11, 14 and 19 January 2027. ([Premium Times](https://www.premiumtimesng.com/news/top-news/933975-emefiele-allegedly-received-400000-from-cbn-contractor-through-associates-witness.html))  
+- **Refinery equity transfer (risk 62):** Neither the valuation nor the terms are disclosed. NNPC's carrying investment is about N1.71 trillion, its combined funding exposure is about N6 trillion, and intercompany loans stand at N142.9 billion. ([The Punch](https://punchng.com/as-chinese-investors-take-over-refineries/))  
 
 ### Beneficial Ownership & PSC Disclosures
-Nothing to report here today.
+No verified significant-control holdings appear in today's data, so there are no PSC holders, percentages or pending filings to report.
 
 ### Procurement & Board Changes
-- **Lagos SSG:** Governor Sanwo-Olu appointed Dr Oyeyemi Ayoola as Secretary to the State Government after Abimbola Salu-Hundeyin resigned to contest the Lagos West senatorial seat. ([Punch](https://punchng.com/sanwo-olu-appoints-ayoola-new-lagos-ssg/?utm_source=rss.punchng.com&utm_medium=web))  
-- **Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences**. The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance, after both firms allegedly failed to move fresh capital into CBN escrow accounts and to satisfy AML/CFT requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/))  
-- **NMDPRA to open gas distribution licence bidding in 2027**. The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) says it will begin a bidding process for gas distribution licences in the first quarter of 2027. ([Vanguard](https://www.vanguardngr.com/2026/12/nmdpra-to-open-gas-distribution-licence-bidding-in-2027/))  
+- **Refinery rehabilitation:** The article references 2021 Federal Executive Council approvals of $1.5bn for Port Harcourt and $1.48bn for Warri ($897.68m) and Kaduna ($586.90m). It also mentions a proposed remobilisation of Daewoo and Tecnimont. ([The Punch](https://punchng.com/as-chinese-investors-take-over-refineries/))  
+- **Lagos appointments:** Governor Sanwo-Olu appointed Ayoola as Secretary to the State Government, named a commissioner and named five aides. Details are limited to headlines. ([Punch Newspapers](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZbmtNMzB6cU94akdNenBMNGFXREdmbjFzNktSaEh0UW1DMEk3RTA3NXhOdU1QNUxqZVlpRE5EUzJETnFHdjNFc1VYZVJXejhDYWwtR2dlWHYwMGtDOHFFZE11MmFDRlN6LXAwag?oc=5))  
+- **Customs hand over N34.86m, stolen Hilux to EFCC, Adamawa police**. The Nigeria Customs Service handed over N34.86 million and a stolen Hilux vehicle to the Economic and Financial Crimes Commission (EFCC) and the Adamawa State Police Command. ([Punch Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0htVWlTb1NDLWVyQ3Z2VUt2eDJWQ3lDWk9zVml1NDZCTUpMd2dEUFdCcDY2MnctUlZ0MDlyNXRnNUl0UHZXZU9jQWptc1p2RXRCQzZ0VzR4WkZHOU01Y3ppZ0lYa0VsbnBLbEJaZFF1NkNfRXA5MVBibHZlLTBHa3JHeTVVYlNmRV8xYVpVSQ?oc=5))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*
