@@ -10,7 +10,6 @@ Mentioned in 9 reports tracked by AURA.
 
 ## Often named with
 
-- AMNI: 2 stories
 - [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.

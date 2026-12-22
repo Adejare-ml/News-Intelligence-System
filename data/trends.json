@@ -1,13 +1,13 @@
 {
   "window_days": 7,
-  "recent_articles": 111,
-  "previous_articles": 8,
+  "recent_articles": 124,
+  "previous_articles": 10,
   "rising": [
     {
       "term": "nnpc",
       "recent": 24,
-      "previous": 2,
-      "change": 22
+      "previous": 3,
+      "change": 21
     },
     {
       "term": "gas",
@@ -34,22 +34,10 @@
       "change": 10
     },
     {
-      "term": "oil",
-      "recent": 9,
-      "previous": 0,
-      "change": 9
-    },
-    {
-      "term": "refinery",
-      "recent": 9,
-      "previous": 0,
-      "change": 9
-    },
-    {
       "term": "targets",
-      "recent": 9,
+      "recent": 10,
       "previous": 1,
-      "change": 8
+      "change": 9
     },
     {
       "term": "abuja",
@@ -59,6 +47,18 @@
     },
     {
       "term": "akk",
+      "recent": 8,
+      "previous": 0,
+      "change": 8
+    },
+    {
+      "term": "cbn",
+      "recent": 8,
+      "previous": 0,
+      "change": 8
+    },
+    {
+      "term": "first",
       "recent": 8,
       "previous": 0,
       "change": 8
@@ -129,17 +129,17 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 73,
-      "previous": 5
+      "recent": 74,
+      "previous": 7
     },
     {
       "category": "Company",
-      "recent": 26,
+      "recent": 32,
       "previous": 2
     },
     {
       "category": "Legal",
-      "recent": 11,
+      "recent": 17,
       "previous": 1
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-22 03:57:43"
+  "generated": "2026-12-22 15:04:43"
 }

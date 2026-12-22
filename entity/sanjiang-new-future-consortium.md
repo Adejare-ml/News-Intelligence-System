@@ -6,12 +6,7 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 21 Dec 2026
-
-## In the news
-
-- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 
 ## Often named with
 

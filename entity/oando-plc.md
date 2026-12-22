@@ -2,13 +2,17 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 6 reports tracked by AURA.
+Mentioned in 7 reports tracked by AURA.
 
-- Mentions tracked: 6
+- Mentions tracked: 7
 - Holdings: 0
 - Last seen: 27 Nov 2026
 
-AURA has no recent reporting on Oando Plc yet.
+## Often named with
+
+- [NNPC Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nnpc-limited/): 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ---
 

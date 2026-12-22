@@ -2,24 +2,25 @@
 
 Company or body · Telecoms
 
-Mentioned in 21 reports tracked by AURA.
+Mentioned in 22 reports tracked by AURA.
 
-- Mentions tracked: 21
+- Mentions tracked: 22
 - Holdings: 0
 - Recent stories: 2
 - Last seen: 22 Dec 2026
 
 ## In the news
 
+- [MTN, Airtel secure additional spectrum as NCC targets improved network quality](https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/) · Nairametrics · 22 Dec 2026
 - [Insider disposes of 348,000 MTN Nigeria shares](https://news.google.com/rss/articles/CBMidEFVX3lxTE50Sy1BOG5ZRnlxb1NNazVVRXM5dElxYjJLVDhlUHI1TkNDQW85RHpLeHFBYlExcm1xNldDNS1sUDFsZmQ0cHJQSTF5ZnlvejA4a1E0NnNXdmVnQlpMbU1GRXUxUnRMaTJfVEt5MGt0WXFia2pv?oc=5) · The Punch · 21 Dec 2026
-- [MTN Nigeria’s audit chief offloads 348,000 shares for N258.5m](https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/) · BusinessDay · 21 Dec 2026
 
 ## Often named with
 
-- [Airtel Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/airtel-nigeria/): 4 stories
+- [Airtel Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/airtel-nigeria/): 5 stories
 - House of Representatives: 3 stories
 - Glo: 2 stories
 - Globacom: 2 stories
+- Nigerian Communications Commission: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

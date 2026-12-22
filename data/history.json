@@ -1705,17 +1705,17 @@
     },
     {
       "date": "2026-12-22",
-      "runs": 1,
-      "articles": 12,
-      "high_risk": 2,
-      "appointments": 3,
-      "procurement": 1,
+      "runs": 2,
+      "articles": 27,
+      "high_risk": 4,
+      "appointments": 4,
+      "procurement": 3,
       "cascade_failures": 0,
-      "candidates": 1059,
-      "rejected": 40,
+      "candidates": 2106,
+      "rejected": 73,
       "undated": 0,
-      "run_seconds": 259
+      "run_seconds": 545
     }
   ],
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }

@@ -6,12 +6,9 @@ Mentioned in 5 reports tracked by AURA.
 
 - Mentions tracked: 5
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 18 Nov 2026
 
-## In the news
-
-- [NNPC revives $12bn Olokola LNG project, targets 2028 investment decision](https://punchng.com/nnpc-revives-12bn-olokola-lng-project-targets-2028-investment-decision/) · The Punch · 14 Dec 2026
+AURA has no recent reporting on Renaissance yet.
 
 ---
 

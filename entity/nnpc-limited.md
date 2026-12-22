@@ -19,6 +19,7 @@ Mentioned in 33 reports tracked by AURA.
 - Mele Kyari: 3 stories
 - Midstream and Downstream Gas Infrastructure Fund: 2 stories
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 2 stories
+- [Oando Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/oando-plc/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
