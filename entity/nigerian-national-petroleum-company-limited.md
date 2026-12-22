@@ -2,26 +2,26 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 112 reports tracked by AURA.
+Mentioned in 115 reports tracked by AURA.
 
-- Mentions tracked: 112
+- Mentions tracked: 115
 - Holdings: 0
 - Recent stories: 5
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
+- [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
+- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 - [Expert seeks 19% stake for Port Harcourt refinery host](https://punchng.com/expert-seeks-19-stake-for-port-harcourt-refinery-host/) · The Punch · 16 Dec 2026
 - [NNPC revives $12bn Olokola LNG project, targets 2028 investment decision](https://punchng.com/nnpc-revives-12bn-olokola-lng-project-targets-2028-investment-decision/) · The Punch · 14 Dec 2026
-- [Audit uncovers $3.67bn gap in oil revenue records](https://punchng.com/audit-uncovers-3-67bn-gap-in-oil-revenue-records/) · The Punch · 15 Dec 2026
-- [NEITI uncovers $3.67bn oil sector revenue discrepancies](https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/) · The Punch · 15 Dec 2026
-- [NNPC to give up control of Warri, Port Harcourt refineries](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/) · The Punch · 16 Dec 2026
 
 ## Appointments and departures
 
+- 22 Dec 2026: **Bayo Ojulari**, Group Chief Executive Officer, NNPC
 - 21 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
 - 21 Dec 2026: **Bashir Ojulari**, Group Chief Executive Officer, NNPC Limited
-- 18 Nov 2026: **Bayo Ojulari**, Group Chief Executive Officer
 - 11 Nov 2026: **Mele Kyari**, Group Chief Executive Officer
 - 6 Nov 2026: **Bashir Bayo Ojulari**, Group Chief Executive Officer, NNPC Limited
 

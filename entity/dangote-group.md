@@ -15,7 +15,7 @@ Mentioned in 15 reports tracked by AURA.
 
 ## Appointments and departures
 
-- 21 Dec 2026: **Aliko Dangote**, role not given
+- 22 Dec 2026: **Aliko Dangote**, Owner of Dangote-linked companies
 
 ---
 

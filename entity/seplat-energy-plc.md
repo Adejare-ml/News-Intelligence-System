@@ -4,9 +4,9 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 11
+- Mentions tracked: 13
 - Holdings: 1
-- Last seen: 17 Nov 2026
+- Last seen: 22 Dec 2026
 
 ## Who is reported to control it
 
@@ -17,7 +17,6 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## Appointments and departures
 
-- 2 Dec 2026: **Effiong Okon**, Chief Executive Officer, Seplat Energy
 - 17 Nov 2026: **Udoma Udo Udoma**, Chairman (resignation)
 
 ---

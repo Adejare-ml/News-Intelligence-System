@@ -91,6 +91,12 @@
       "risk": "Low"
     },
     {
+      "id": "fed919ff18b8",
+      "label": "Seplat Energy Plc",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
       "id": "f174114ad69e",
       "label": "Nigeria",
       "type": "company",
@@ -103,12 +109,6 @@
       "risk": "Critical"
     },
     {
-      "id": "fed919ff18b8",
-      "label": "Seplat Energy Plc",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
       "id": "283e1d4aa831",
       "label": "All Progressives Congress",
       "type": "company",
@@ -119,6 +119,54 @@
       "label": "Socio-Economic Rights and Accountability Project",
       "type": "company",
       "risk": "High"
+    },
+    {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9aef00190386",
+      "label": "Lagos State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "5cdf8c992852",
+      "label": "Nigerian Air Force",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ac6d2f0101c6",
+      "label": "Nigerian Exchange (NGX)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9fdc6fd6cc46",
+      "label": "Adamawa State Police Command",
+      "type": "agency",
+      "risk": "Low"
     },
     {
       "id": "c25544734c7e",
@@ -135,18 +183,6 @@
     {
       "id": "7301d85363bc",
       "label": "Financial Reporting Council of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0bcaaf453cd3",
-      "label": "Economic and Financial Crimes Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -169,20 +205,8 @@
       "risk": "Low"
     },
     {
-      "id": "9aef00190386",
-      "label": "Lagos State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "85a88efc62db",
       "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -195,12 +219,6 @@
     {
       "id": "ebba2aef82e9",
       "label": "Nigerian National Petroleum Company",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,21 +241,141 @@
       "risk": "Low"
     },
     {
-      "id": "3a4a88456e84",
-      "label": "Oyo State Government",
-      "type": "agency",
+      "id": "bedf3e3e9be1",
+      "label": "Babajide Sanwo-Olu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
-      "type": "agency",
+      "id": "40ce4ff30275",
+      "label": "Godwin Emefiele",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
+      "id": "261b654580ee",
+      "label": "Effiong Okon",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "686b21d53042",
+      "label": "Seplat Energy",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "0c6e44f7bf19",
+      "label": "Bayo Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "92d7e912a0d5",
+      "label": "Inyang Ekwo",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "33d3c13cc972",
+      "label": "Federal High Court",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "848fbcdb72f3",
+      "label": "Ahmed Dikko",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d22f1230fd19",
+      "label": "Port Harcourt Refining Company",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "34e541889069",
+      "label": "Jimoh Yisawu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "7ead61f85e05",
+      "label": "Warri Refinery",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "3ef7b6a8e6fe",
+      "label": "Henry Omoile",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "02c3612c8f36",
+      "label": "John Adetola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d713f70cf6b3",
+      "label": "John Ayoh",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "acc56de75567",
+      "label": "Eric Odoh",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "50dea84e770d",
+      "label": "Victor Onyejiuwa",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "18c873a850b9",
+      "label": "Resource Computer Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "5d3524bc8748",
+      "label": "Ogunmuyiwa Balogun",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b1999d359adf",
+      "label": "Damian Dodo",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "1e66374336c8",
+      "label": "Reuben Harbooson",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b6b7711b4066",
+      "label": "Emomotimi Agama",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b764a1300069",
+      "label": "Ayoola",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -259,9 +397,9 @@
       "risk": "Low"
     },
     {
-      "id": "bedf3e3e9be1",
-      "label": "Babajide Sanwo-Olu",
-      "type": "person",
+      "id": "3a4a88456e84",
+      "label": "Oyo State Government",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -289,12 +427,6 @@
       "risk": "Low"
     },
     {
-      "id": "40ce4ff30275",
-      "label": "Godwin Emefiele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "f175b65f0351",
       "label": "Tayo Oviosu",
       "type": "person",
@@ -303,126 +435,6 @@
     {
       "id": "37da868a45f1",
       "label": "Paga",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "33e047d24b95",
-      "label": "Dele Oyewale",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7fbdf9a2a1ef",
-      "label": "Jide Omokore",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e48ed3d21b8d",
-      "label": "Andy Odeh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "21cc9643fecd",
-      "label": "Achimugu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "98f9507c8765",
-      "label": "Ibe Etea",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "fd7d1376d4af",
-      "label": "MTN Nigeria Communications Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "c3873ece9e31",
-      "label": "Uto Ukpanah",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "ca128408bed3",
-      "label": "Oyeyemi Ayoola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c7b6ba47d330",
-      "label": "Abimbola Salu-Hundeyin",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "dc99d02d164e",
-      "label": "Soname",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e41e91455537",
-      "label": "ValueJet",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "7ebad50dfc94",
-      "label": "Olusegun Ayo Omosehin",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e39961188247",
-      "label": "National Insurance Commission (NAICOM)",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d75d31a40255",
-      "label": "Atlantic Energy",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "033cc7aae4ba",
-      "label": "Victor Briggs",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "bd6061bf78f6",
-      "label": "Nigerian National Petroleum Corporation",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d1e2179b76b0",
-      "label": "Abiye Membere",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "9e7119a66127",
-      "label": "Posi Olatubosun",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "559c3d11cf64",
-      "label": "Omokore",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "db6205c37b39",
-      "label": "Nigeria Government (former)",
       "type": "company",
       "risk": "Low"
     },
@@ -441,12 +453,6 @@
     {
       "id": "f02694fc8ed7",
       "label": "Warri Refining and Petrochemical Company",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "d22f1230fd19",
-      "label": "Port Harcourt Refining Company",
       "type": "company",
       "risk": "Medium"
     },
@@ -473,12 +479,6 @@
       "label": "Amperion Power Distribution Company Ltd",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
-      "type": "psc",
-      "risk": "High"
     },
     {
       "id": "79b900d59195",
@@ -601,6 +601,18 @@
       "risk": "Medium"
     },
     {
+      "id": "71c59636e7a3",
+      "label": "Federal Executive Council",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6a3ceb56b18a",
+      "label": "Daewoo and Tecnimont (proposed remobilisation)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "c0882943ddd3",
       "label": "China Harbour Engineering Company",
       "type": "company",
@@ -673,6 +685,12 @@
       "risk": "Low"
     },
     {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0c25b2dab487",
       "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
@@ -705,16 +723,100 @@
   ],
   "edges": [
     {
-      "id": "63dfe1afb291",
-      "from": "f121c0e97820",
-      "to": "3a4a88456e84",
-      "label": "Appointed as Governor, Oyo State"
-    },
-    {
       "id": "1e4b69d5e8fd",
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
       "label": "Appointed as Governor of Lagos State"
+    },
+    {
+      "id": "234af74126a1",
+      "from": "40ce4ff30275",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Former Governor, Central Bank of Nigeria"
+    },
+    {
+      "id": "61c34cbce265",
+      "from": "261b654580ee",
+      "to": "686b21d53042",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
+      "id": "f17d6ec81b5e",
+      "from": "0c6e44f7bf19",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Group Chief Executive Officer, NNPC"
+    },
+    {
+      "id": "ca505befe239",
+      "from": "77c793dd24f7",
+      "to": "866686ab0fd6",
+      "label": "Appointed as Owner of Dangote-linked companies"
+    },
+    {
+      "id": "3a05632f3037",
+      "from": "92d7e912a0d5",
+      "to": "33d3c13cc972",
+      "label": "Appointed as Judge, Federal High Court Abuja"
+    },
+    {
+      "id": "dfb59d11773e",
+      "from": "848fbcdb72f3",
+      "to": "d22f1230fd19",
+      "label": "Appointed as Former Managing Director, Port Harcourt Refining Company"
+    },
+    {
+      "id": "91ad73b9e52c",
+      "from": "34e541889069",
+      "to": "7ead61f85e05",
+      "label": "Appointed as Former Managing Director, Warri Refinery"
+    },
+    {
+      "id": "062922b37bcf",
+      "from": "02c3612c8f36",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Former executive assistant to Emefiele"
+    },
+    {
+      "id": "ba892535c3ad",
+      "from": "d713f70cf6b3",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Former director of information technology"
+    },
+    {
+      "id": "9545a52a8a21",
+      "from": "50dea84e770d",
+      "to": "18c873a850b9",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "6ea38cf3065f",
+      "from": "b1999d359adf",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Senior Advocate of Nigeria, counsel for CBN"
+    },
+    {
+      "id": "c806e7f62dfa",
+      "from": "1e66374336c8",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Deponent for CBN"
+    },
+    {
+      "id": "db28b90936ee",
+      "from": "b6b7711b4066",
+      "to": "0ea00150bb02",
+      "label": "Appointed as Director General, Securities and Exchange Commission"
+    },
+    {
+      "id": "50e871f9a28b",
+      "from": "b764a1300069",
+      "to": "9aef00190386",
+      "label": "Appointed as Secretary to the Lagos State Government (SSG)"
+    },
+    {
+      "id": "63dfe1afb291",
+      "from": "f121c0e97820",
+      "to": "3a4a88456e84",
+      "label": "Appointed as Governor, Oyo State"
     },
     {
       "id": "6b3fcf8a0e89",
@@ -729,88 +831,10 @@
       "label": "Appointed as President of Nigeria"
     },
     {
-      "id": "234af74126a1",
-      "from": "40ce4ff30275",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Former Governor, Central Bank of Nigeria"
-    },
-    {
       "id": "aa9a51059ab6",
       "from": "f175b65f0351",
       "to": "37da868a45f1",
       "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "b5cda71eebf2",
-      "from": "33e047d24b95",
-      "to": "0bcaaf453cd3",
-      "label": "Appointed as Head of Media and Publicity"
-    },
-    {
-      "id": "37fb849cdfca",
-      "from": "e48ed3d21b8d",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Chief Corporate Communications Officer, NNPC"
-    },
-    {
-      "id": "ed0e81802eaf",
-      "from": "98f9507c8765",
-      "to": "fd7d1376d4af",
-      "label": "Appointed as Chief Internal Audit and Forensics Services Officer"
-    },
-    {
-      "id": "dbfd10e7c919",
-      "from": "c3873ece9e31",
-      "to": "fd7d1376d4af",
-      "label": "Appointed as Company Secretary"
-    },
-    {
-      "id": "56b1c5701dea",
-      "from": "ca128408bed3",
-      "to": "9aef00190386",
-      "label": "Appointed as Secretary to the State Government"
-    },
-    {
-      "id": "06f4850a7c14",
-      "from": "c7b6ba47d330",
-      "to": "9aef00190386",
-      "label": "Appointed as Secretary to the State Government"
-    },
-    {
-      "id": "27b9e46dae06",
-      "from": "dc99d02d164e",
-      "to": "e41e91455537",
-      "label": "Appointed as "
-    },
-    {
-      "id": "accfd8f146f4",
-      "from": "7ebad50dfc94",
-      "to": "e39961188247",
-      "label": "Appointed as Commissioner for Insurance"
-    },
-    {
-      "id": "411d66c5d917",
-      "from": "7fbdf9a2a1ef",
-      "to": "d75d31a40255",
-      "label": "Appointed as Convicted oil businessman"
-    },
-    {
-      "id": "f50b62257c0f",
-      "from": "033cc7aae4ba",
-      "to": "bd6061bf78f6",
-      "label": "Appointed as Former senior official"
-    },
-    {
-      "id": "e03d2f9f2806",
-      "from": "d1e2179b76b0",
-      "to": "bd6061bf78f6",
-      "label": "Appointed as Former senior official"
-    },
-    {
-      "id": "80e36692cdb7",
-      "from": "325a5c8a1ef5",
-      "to": "db6205c37b39",
-      "label": "Appointed as Fourth Republic Vice President (former)"
     },
     {
       "id": "96de700ce094",
@@ -925,6 +949,12 @@
       "from": "539d727618e7",
       "to": "b35a4cc86b40",
       "label": "PSC: 6.5%"
+    },
+    {
+      "id": "a09ad54d8a52",
+      "from": "6a3ceb56b18a",
+      "to": "71c59636e7a3",
+      "label": "Contract Awardee"
     },
     {
       "id": "89774ea10771",

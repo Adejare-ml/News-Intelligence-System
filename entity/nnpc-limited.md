@@ -6,14 +6,13 @@ Mentioned in 33 reports tracked by AURA.
 
 - Mentions tracked: 33
 - Holdings: 0
-- Recent stories: 3
+- Recent stories: 2
 - Last seen: 21 Dec 2026
 
 ## In the news
 
+- [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
 - [NMDPRA commits N671 billion to 31 gas infrastructure projects, targets 475m scf daily supply](https://nairametrics.com/2026/12/21/nmdpra-commits-n671-billion-to-31-gas-infrastructure-projects-targets-475m-scf-daily-supply/) · Nairametrics · 21 Dec 2026
-- [NEITI uncovers $3.67bn oil sector revenue discrepancies](https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/) · The Punch · 15 Dec 2026
-- [NNPC to give up control of Warri, Port Harcourt refineries](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/) · The Punch · 16 Dec 2026
 
 ---
 

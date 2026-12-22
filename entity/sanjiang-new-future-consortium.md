@@ -2,16 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
 - Recent stories: 1
 - Last seen: 21 Dec 2026
 
 ## In the news
 
-- [NNPC to give up control of Warri, Port Harcourt refineries](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/) · The Punch · 16 Dec 2026
+- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 
 ## Contracts in the news
 

@@ -16,7 +16,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
-- [NNPC cedes 51% stakes in two refineries to Chinese consortium](https://news.google.com/rss/articles/CBMingFBVV95cUxPeUgyX2UyOEpva3BhcDhzN2docTFaM0tEcm41QzhTM1ppY09vRm43MTIyYUNWUko0dmFqMm91c3d3VUpyVmg0SV9zX1hfNHdQSGlUOTlfZHlRQXU1eEdOQXctNG1ZbklQcmNCVGZuVXp3blE4d0tyQ2ZVNjd0Z1V4LTRUVThtdnhtV1A3aUZqd1hFcXBxd2lOM0FCV0RjUdIBowFBVV95cUxPZzFld3ZRa29lemdMWmdtUjBBRWkxcGY3bHMySTkyUTJLb1hySXdLSEdlLWNXOThya1lZZU5HVDVhZmJ2SWRMVzBaM01EeFo1OFE2OU5GTHJXYUJnaXZ0azl4dHVkb25obUJEODJvcS05dlBiSjFnS19GZ2YxSnpYazhKN1BsRTJfWVRXSVdWZ283T2FaTWI2YkFrd2lKdGxzYkw4?oc=5) · Vanguard · 15 Dec 2026
+- [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
 
 ---
 

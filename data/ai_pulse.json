@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-21 17:19:57",
+  "generated": "2026-12-22 03:57:39",
   "models": [
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "task": "image-text-to-text",
-      "likes": 4465,
-      "downloads": 134345
-    },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2129,
+      "likes": 2245,
       "downloads": 24547
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "task": "image-text-to-text",
+      "likes": 4562,
+      "downloads": 134345
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1252,
+      "likes": 1344,
       "downloads": 24309
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11031,
+      "likes": 11132,
       "downloads": 455790
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "task": "image-text-to-text",
-      "likes": 780,
+      "likes": 826,
       "downloads": 6537
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 653,
+      "likes": 750,
       "downloads": 7907
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 696,
+      "likes": 776,
       "downloads": 0
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "task": "text-generation",
-      "likes": 686,
+      "likes": 747,
       "downloads": 302373
     }
   ],
   "papers": [
     {
-      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-      "url": "https://huggingface.co/papers/2612.22925",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "upvotes": 13
+    },
+    {
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.26994",
       "upvotes": 1
     },
     {
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "url": "https://huggingface.co/papers/2612.29448",
-      "upvotes": 1
+      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+      "url": "https://huggingface.co/papers/2612.19105",
+      "upvotes": 4
     },
     {
-      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-      "url": "https://huggingface.co/papers/2612.04365",
-      "upvotes": 1
+      "title": "Waifu2D: We Animate Illustrations For You",
+      "url": "https://huggingface.co/papers/2612.20310",
+      "upvotes": 0
     },
     {
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "url": "https://huggingface.co/papers/2612.31328",
-      "upvotes": 1
-    },
-    {
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "url": "https://huggingface.co/papers/2612.25872",
-      "upvotes": 8
-    },
-    {
-      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-      "url": "https://huggingface.co/papers/2612.30317",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "url": "https://huggingface.co/papers/2612.25624",
       "upvotes": 3
+    },
+    {
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "url": "https://huggingface.co/papers/2612.30218",
+      "upvotes": 0
     }
   ]
 }

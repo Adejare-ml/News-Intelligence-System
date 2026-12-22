@@ -20,10 +20,11 @@
     },
     {
       "name": "Federal Executive Council",
-      "contracts": 4,
+      "contracts": 5,
       "undisclosed": 2,
       "totals": {
-        "NGN": 1241300000000.0
+        "NGN": 1241300000000.0,
+        "USD": 1500000000.0
       }
     },
     {
@@ -1046,6 +1047,14 @@
       }
     },
     {
+      "name": "Daewoo and Tecnimont (proposed remobilisation)",
+      "contracts": 1,
+      "undisclosed": 0,
+      "totals": {
+        "USD": 1500000000.0
+      }
+    },
+    {
       "name": "EFCC",
       "contracts": 1,
       "undisclosed": 1,
@@ -1346,5 +1355,5 @@
       }
     }
   ],
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:45"
 }

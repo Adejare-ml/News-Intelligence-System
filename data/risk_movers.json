@@ -1,9 +1,36 @@
 {
   "movers": [
     {
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 25.0,
+      "previous_avg": 55.0,
+      "delta": -30.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 37.9,
+      "previous_avg": 32.5,
+      "delta": 5.4,
+      "recent_mentions": 21,
+      "previous_mentions": 2
+    },
+    {
       "key": "extractive industries transparency initiative",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "recent_avg": 72.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
+      "previous_mentions": 0
+    },
+    {
+      "key": "godwin emefiele",
+      "label": "Godwin Emefiele",
+      "recent_avg": 71.0,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
@@ -28,42 +55,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "daewoo",
-      "label": "Daewoo",
-      "recent_avg": 67.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 4,
-      "previous_mentions": 0
-    },
-    {
-      "key": "tecnimont",
-      "label": "Tecnimont",
-      "recent_avg": 67.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 4,
-      "previous_mentions": 0
-    },
-    {
-      "key": "port harcourt refining company",
-      "label": "Port Harcourt Refining Company",
-      "recent_avg": 67.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "warri refining and petrochemical company",
-      "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 67.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
       "key": "andy odeh",
       "label": "Andy Odeh",
       "recent_avg": 67.0,
@@ -73,12 +64,48 @@
       "previous_mentions": 0
     },
     {
-      "key": "sanjiang new future consortium",
-      "label": "Sanjiang\u2013New Future Consortium",
+      "key": "daewoo",
+      "label": "Daewoo",
       "recent_avg": 66.0,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 5,
+      "previous_mentions": 0
+    },
+    {
+      "key": "tecnimont",
+      "label": "Tecnimont",
+      "recent_avg": 66.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 5,
+      "previous_mentions": 0
+    },
+    {
+      "key": "sanjiang new future consortium",
+      "label": "Sanjiang\u2013New Future Consortium",
+      "recent_avg": 65.3,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 6,
+      "previous_mentions": 0
+    },
+    {
+      "key": "port harcourt refining company",
+      "label": "Port Harcourt Refining Company",
+      "recent_avg": 65.3,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "warri refining and petrochemical company",
+      "label": "Warri Refining and Petrochemical Company",
+      "recent_avg": 65.3,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
       "previous_mentions": 0
     },
     {
@@ -100,15 +127,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 58.8,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 5,
-      "previous_mentions": 0
-    },
-    {
       "key": "atiku abubakar",
       "label": "Atiku Abubakar",
       "recent_avg": 58.5,
@@ -118,12 +136,21 @@
       "previous_mentions": 0
     },
     {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 57.5,
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 57.9,
       "previous_avg": null,
       "delta": null,
-      "recent_mentions": 2,
+      "recent_mentions": 8,
+      "previous_mentions": 0
+    },
+    {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 55.5,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 4,
       "previous_mentions": 0
     },
     {
@@ -152,35 +179,8 @@
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
-    },
-    {
-      "key": "national petroleum company nnpc",
-      "label": "Nigerian National Petroleum Company Limited (NNPC)",
-      "recent_avg": 44.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "upstream petroleum regulatory commission",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "recent_avg": 42.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "nicon insurance",
-      "label": "NICON Insurance",
-      "recent_avg": 41.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:45"
 }
