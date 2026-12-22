@@ -2,15 +2,16 @@
 
 Company or body · Telecoms
 
-Mentioned in 20 reports tracked by AURA.
+Mentioned in 21 reports tracked by AURA.
 
-- Mentions tracked: 20
+- Mentions tracked: 21
 - Holdings: 0
-- Recent stories: 1
-- Last seen: 15 Nov 2026
+- Recent stories: 2
+- Last seen: 22 Dec 2026
 
 ## In the news
 
+- [Insider disposes of 348,000 MTN Nigeria shares](https://news.google.com/rss/articles/CBMidEFVX3lxTE50Sy1BOG5ZRnlxb1NNazVVRXM5dElxYjJLVDhlUHI1TkNDQW85RHpLeHFBYlExcm1xNldDNS1sUDFsZmQ0cHJQSTF5ZnlvejA4a1E0NnNXdmVnQlpMbU1GRXUxUnRMaTJfVEt5MGt0WXFia2pv?oc=5) · The Punch · 21 Dec 2026
 - [MTN Nigeria’s audit chief offloads 348,000 shares for N258.5m](https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/) · BusinessDay · 21 Dec 2026
 
 ## Often named with

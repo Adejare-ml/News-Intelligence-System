@@ -4,10 +4,10 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 2
+- Mentions tracked: 3
 - Holdings: 1
-- Recent stories: 1
-- Last seen: 21 Dec 2026
+- Recent stories: 2
+- Last seen: 22 Dec 2026
 
 ## Who is reported to control it
 
@@ -18,14 +18,17 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
-- [NNPC to give up control of Warri, Port Harcourt refineries](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/) · The Punch · 16 Dec 2026
+- [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
+- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 
 ## Often named with
 
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 3 stories
+- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 3 stories
+- [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 3 stories
 - Andy Odeh: 2 stories
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
-- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 2 stories
-- [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 2 stories
+- [Daewoo](https://adejare-ml.github.io/News-Intelligence-System/entity/daewoo/): 2 stories
+- [Tecnimont](https://adejare-ml.github.io/News-Intelligence-System/entity/tecnimont/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

@@ -22,6 +22,10 @@
       "label": "African Democratic Congress"
     },
     {
+      "key": "air force",
+      "label": "Nigerian Air Force"
+    },
+    {
       "key": "air peace",
       "label": "Air Peace Limited"
     },
@@ -50,6 +54,10 @@
       "label": "Andy Odeh"
     },
     {
+      "key": "ardova",
+      "label": "Ardova Plc"
+    },
+    {
       "key": "asset management corporation of",
       "label": "Asset Management Corporation of Nigeria"
     },
@@ -62,6 +70,10 @@
       "label": "Babajide Sanwo-Olu"
     },
     {
+      "key": "bayo ojulari",
+      "label": "Bayo Ojulari"
+    },
+    {
       "key": "bola tinubu",
       "label": "Bola Tinubu"
     },
@@ -72,6 +84,14 @@
     {
       "key": "british international investment",
       "label": "British International Investment"
+    },
+    {
+      "key": "bua cement",
+      "label": "BUA Cement Plc"
+    },
+    {
+      "key": "bua foods",
+      "label": "BUA Foods Plc"
     },
     {
       "key": "cardoso",
@@ -126,6 +146,10 @@
       "label": "Dele Oyewale"
     },
     {
+      "key": "deloitte",
+      "label": "Deloitte"
+    },
+    {
       "key": "department of state services",
       "label": "Department of State Services"
     },
@@ -160,6 +184,10 @@
     {
       "key": "electricity regulatory commission",
       "label": "Nigerian Electricity Regulatory Commission"
+    },
+    {
+      "key": "emomotimi agama",
+      "label": "Emomotimi Agama"
     },
     {
       "key": "etranzact international",
@@ -272,6 +300,10 @@
     {
       "key": "international monetary fund",
       "label": "International Monetary Fund"
+    },
+    {
+      "key": "inyang ekwo",
+      "label": "Inyang Ekwo"
     },
     {
       "key": "ishaku",
@@ -452,6 +484,10 @@
     {
       "key": "ogun state government",
       "label": "Ogun State Government"
+    },
+    {
+      "key": "ogunmuyiwa balogun",
+      "label": "Ogunmuyiwa Balogun"
     },
     {
       "key": "ogunwuyi",
@@ -677,6 +713,11 @@
       "weight": 7
     },
     {
+      "a": "babajide sanwo olu",
+      "b": "lagos state government",
+      "weight": 6
+    },
+    {
       "a": "central bank of",
       "b": "socio economic rights and accountability project",
       "weight": 6
@@ -697,6 +738,26 @@
       "weight": 5
     },
     {
+      "a": "central bank of",
+      "b": "economic and financial crimes commission",
+      "weight": 5
+    },
+    {
+      "a": "central bank of",
+      "b": "godwin emefiele",
+      "weight": 5
+    },
+    {
+      "a": "daewoo",
+      "b": "tecnimont",
+      "weight": 5
+    },
+    {
+      "a": "effiong okon",
+      "b": "seplat energy",
+      "weight": 5
+    },
+    {
       "a": "exchange",
       "b": "securities and exchange commission",
       "weight": 5
@@ -704,6 +765,11 @@
     {
       "a": "house of representatives",
       "b": "national petroleum company",
+      "weight": 5
+    },
+    {
+      "a": "national petroleum company",
+      "b": "sanjiang new future consortium",
       "weight": 5
     },
     {
@@ -723,16 +789,6 @@
     },
     {
       "a": "central bank of",
-      "b": "economic and financial crimes commission",
-      "weight": 4
-    },
-    {
-      "a": "central bank of",
-      "b": "godwin emefiele",
-      "weight": 4
-    },
-    {
-      "a": "central bank of",
       "b": "keystone bank",
       "weight": 4
     },
@@ -743,7 +799,7 @@
     },
     {
       "a": "daewoo",
-      "b": "tecnimont",
+      "b": "sanjiang new future consortium",
       "weight": 4
     },
     {
@@ -759,11 +815,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "nasir el rufai",
-      "weight": 4
-    },
-    {
-      "a": "effiong okon",
-      "b": "seplat energy",
       "weight": 4
     },
     {
@@ -793,7 +844,12 @@
     },
     {
       "a": "national petroleum company",
-      "b": "sanjiang new future consortium",
+      "b": "seplat energy",
+      "weight": 4
+    },
+    {
+      "a": "sanjiang new future consortium",
+      "b": "tecnimont",
       "weight": 4
     },
     {
@@ -842,13 +898,13 @@
       "weight": 3
     },
     {
-      "a": "babajide sanwo olu",
-      "b": "lagos state government",
+      "a": "central bank of",
+      "b": "jpmorgan",
       "weight": 3
     },
     {
       "a": "central bank of",
-      "b": "jpmorgan",
+      "b": "manufacturers association of",
       "weight": 3
     },
     {
@@ -883,12 +939,12 @@
     },
     {
       "a": "daewoo",
-      "b": "sanjiang chemicals",
+      "b": "national petroleum company",
       "weight": 3
     },
     {
       "a": "daewoo",
-      "b": "sanjiang new future consortium",
+      "b": "sanjiang chemicals",
       "weight": 3
     },
     {
@@ -899,6 +955,11 @@
     {
       "a": "department of state services",
       "b": "economic and financial crimes commission",
+      "weight": 3
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "godwin emefiele",
       "weight": 3
     },
     {
@@ -997,6 +1058,21 @@
       "weight": 3
     },
     {
+      "a": "national petroleum company",
+      "b": "port harcourt refining company",
+      "weight": 3
+    },
+    {
+      "a": "national petroleum company",
+      "b": "tecnimont",
+      "weight": 3
+    },
+    {
+      "a": "national petroleum company",
+      "b": "warri refining and petrochemical company",
+      "weight": 3
+    },
+    {
       "a": "national youth service corps",
       "b": "university of nsukka",
       "weight": 3
@@ -1017,13 +1093,23 @@
       "weight": 3
     },
     {
+      "a": "port harcourt refining company",
+      "b": "sanjiang new future consortium",
+      "weight": 3
+    },
+    {
+      "a": "port harcourt refining company",
+      "b": "warri refining and petrochemical company",
+      "weight": 3
+    },
+    {
       "a": "sanjiang chemicals",
       "b": "tecnimont",
       "weight": 3
     },
     {
       "a": "sanjiang new future consortium",
-      "b": "tecnimont",
+      "b": "warri refining and petrochemical company",
       "weight": 3
     },
     {
@@ -1067,6 +1153,16 @@
       "weight": 2
     },
     {
+      "a": "air force",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "air force",
+      "b": "seplat energy",
+      "weight": 2
+    },
+    {
       "a": "airtel",
       "b": "glo",
       "weight": 2
@@ -1079,6 +1175,11 @@
     {
       "a": "aliko dangote",
       "b": "dangote petroleum refinery",
+      "weight": 2
+    },
+    {
+      "a": "aliko dangote",
+      "b": "manufacturers association of",
       "weight": 2
     },
     {
@@ -1122,6 +1223,41 @@
       "weight": 2
     },
     {
+      "a": "ardova",
+      "b": "bua cement",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "bua foods",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "central bank of",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "deloitte",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
+      "a": "ardova",
+      "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
       "a": "asset management corporation of",
       "b": "economic and financial crimes commission",
       "weight": 2
@@ -1134,6 +1270,11 @@
     {
       "a": "axxela",
       "b": "rmb",
+      "weight": 2
+    },
+    {
+      "a": "bayo ojulari",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -1172,6 +1313,66 @@
       "weight": 2
     },
     {
+      "a": "bua cement",
+      "b": "bua foods",
+      "weight": 2
+    },
+    {
+      "a": "bua cement",
+      "b": "central bank of",
+      "weight": 2
+    },
+    {
+      "a": "bua cement",
+      "b": "deloitte",
+      "weight": 2
+    },
+    {
+      "a": "bua cement",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "bua cement",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
+      "a": "bua cement",
+      "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
+      "a": "bua foods",
+      "b": "central bank of",
+      "weight": 2
+    },
+    {
+      "a": "bua foods",
+      "b": "deloitte",
+      "weight": 2
+    },
+    {
+      "a": "bua foods",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "bua foods",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
+      "a": "bua foods",
+      "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
+      "b": "deloitte",
+      "weight": 2
+    },
+    {
       "a": "central bank of",
       "b": "gul khan",
       "weight": 2
@@ -1188,17 +1389,22 @@
     },
     {
       "a": "central bank of",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
       "b": "lagos chamber of commerce and industry",
       "weight": 2
     },
     {
       "a": "central bank of",
-      "b": "manufacturers association of",
+      "b": "murtala mohammed",
       "weight": 2
     },
     {
       "a": "central bank of",
-      "b": "murtala mohammed",
+      "b": "ogunmuyiwa balogun",
       "weight": 2
     },
     {
@@ -1248,17 +1454,32 @@
     },
     {
       "a": "customs service",
+      "b": "economic and financial crimes commission",
+      "weight": 2
+    },
+    {
+      "a": "customs service",
       "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
       "a": "daewoo",
-      "b": "national petroleum company",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "daewoo",
+      "b": "warri refining and petrochemical company",
       "weight": 2
     },
     {
       "a": "dangote refinery",
       "b": "exchange",
+      "weight": 2
+    },
+    {
+      "a": "dangote refinery",
+      "b": "exchange ngx",
       "weight": 2
     },
     {
@@ -1277,6 +1498,21 @@
       "weight": 2
     },
     {
+      "a": "deloitte",
+      "b": "inyang ekwo",
+      "weight": 2
+    },
+    {
+      "a": "deloitte",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
+      "a": "deloitte",
+      "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
       "a": "department of state services",
       "b": "pension reform task team",
       "weight": 2
@@ -1288,7 +1524,7 @@
     },
     {
       "a": "economic and financial crimes commission",
-      "b": "godwin emefiele",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -1322,6 +1558,11 @@
       "weight": 2
     },
     {
+      "a": "effiong okon",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
       "a": "ekiti state government",
       "b": "ekiti state house of assembly",
       "weight": 2
@@ -1329,6 +1570,11 @@
     {
       "a": "electricity regulatory commission",
       "b": "meter acquisition fund",
+      "weight": 2
+    },
+    {
+      "a": "emomotimi agama",
+      "b": "exchange ngx",
       "weight": 2
     },
     {
@@ -1354,6 +1600,11 @@
     {
       "a": "exchange",
       "b": "sunbeth agro holdco",
+      "weight": 2
+    },
+    {
+      "a": "exchange ngx",
+      "b": "securities and exchange commission",
       "weight": 2
     },
     {
@@ -1537,6 +1788,16 @@
       "weight": 2
     },
     {
+      "a": "inyang ekwo",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
+      "a": "inyang ekwo",
+      "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
       "a": "ishaku",
       "b": "taraba state government",
       "weight": 2
@@ -1599,6 +1860,11 @@
     {
       "a": "lwazi bam",
       "b": "mtn communications",
+      "weight": 2
+    },
+    {
+      "a": "manufacturers association of",
+      "b": "ogunmuyiwa balogun",
       "weight": 2
     },
     {
@@ -1678,11 +1944,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "port harcourt refining company",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
       "b": "renaissance africa energy company",
       "weight": 2
     },
@@ -1693,27 +1954,12 @@
     },
     {
       "a": "national petroleum company",
-      "b": "seplat energy",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
-      "b": "tecnimont",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
       "b": "totalenergies",
       "weight": 2
     },
     {
       "a": "national petroleum company",
       "b": "upstream petroleum regulatory commission",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
-      "b": "warri refining and petrochemical company",
       "weight": 2
     },
     {
@@ -1773,22 +2019,12 @@
     },
     {
       "a": "port harcourt refining company",
-      "b": "sanjiang new future consortium",
-      "weight": 2
-    },
-    {
-      "a": "port harcourt refining company",
-      "b": "warri refining and petrochemical company",
+      "b": "tecnimont",
       "weight": 2
     },
     {
       "a": "sanjiang chemicals",
       "b": "sanjiang new future consortium",
-      "weight": 2
-    },
-    {
-      "a": "sanjiang new future consortium",
-      "b": "warri refining and petrochemical company",
       "weight": 2
     },
     {
@@ -1810,7 +2046,12 @@
       "a": "sunbeth agro holdco",
       "b": "uac of",
       "weight": 2
+    },
+    {
+      "a": "tecnimont",
+      "b": "warri refining and petrochemical company",
+      "weight": 2
     }
   ],
-  "generated": "2026-12-21 17:20:02"
+  "generated": "2026-12-22 03:57:45"
 }

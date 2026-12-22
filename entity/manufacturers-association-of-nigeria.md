@@ -2,12 +2,12 @@
 
 Company or body · Manufacturing
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
 - Recent stories: 2
-- Last seen: 21 Dec 2026
+- Last seen: 22 Dec 2026
 
 ## In the news
 
@@ -16,7 +16,12 @@ Mentioned in 5 reports tracked by AURA.
 
 ## Often named with
 
-- Central Bank of Nigeria: 2 stories
+- Central Bank of Nigeria: 3 stories
+- Aliko Dangote: 2 stories
+- Ardova Plc: 2 stories
+- BUA Cement Plc: 2 stories
+- BUA Foods Plc: 2 stories
+- Deloitte: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

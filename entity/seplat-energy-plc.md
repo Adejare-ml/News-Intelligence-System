@@ -4,9 +4,9 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 11
+- Mentions tracked: 13
 - Holdings: 1
-- Last seen: 17 Nov 2026
+- Last seen: 22 Dec 2026
 
 ## Who is reported to control it
 
@@ -17,14 +17,14 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## Often named with
 
-- Effiong Okon: 4 stories
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
+- Effiong Okon: 5 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
+- Nigerian Air Force: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 
-- 2 Dec 2026: **Effiong Okon**, Chief Executive Officer, Seplat Energy
 - 17 Nov 2026: **Udoma Udo Udoma**, Chairman (resignation)
 
 ---

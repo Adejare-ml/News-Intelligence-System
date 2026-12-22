@@ -2,25 +2,25 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
 - Recent stories: 1
 - Last seen: 21 Dec 2026
 
 ## In the news
 
-- [NNPC to give up control of Warri, Port Harcourt refineries](https://punchng.com/nnpc-to-give-up-control-of-warri-port-harcourt-refineries/) · The Punch · 16 Dec 2026
+- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 
 ## Often named with
 
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 5 stories
+- [Daewoo](https://adejare-ml.github.io/News-Intelligence-System/entity/daewoo/): 4 stories
+- [Tecnimont](https://adejare-ml.github.io/News-Intelligence-System/entity/tecnimont/): 4 stories
 - Andy Odeh: 3 stories
-- Daewoo: 3 stories
-- Tecnimont: 3 stories
-- KBC Process Technology Limited: 2 stories
-- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 2 stories
+- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 3 stories
+- [Warri Refining and Petrochemical Company](https://adejare-ml.github.io/News-Intelligence-System/entity/warri-refining-and-petrochemical-company/): 3 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

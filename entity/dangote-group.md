@@ -21,7 +21,7 @@ Stories in the last 90 days that named both. Being named together is not a repor
 
 ## Appointments and departures
 
-- 21 Dec 2026: **Aliko Dangote**, role not given
+- 22 Dec 2026: **Aliko Dangote**, Owner of Dangote-linked companies
 
 ---
 

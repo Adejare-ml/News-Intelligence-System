@@ -11,7 +11,7 @@ Mentioned in 6 reports tracked by AURA.
 
 ## In the news
 
-- [Customs tops 2026 PEBEC business facilitation ranking with 98.6%](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUU1FVzFVR0RxM3RLSHpyb1dLa3UyV3NkREx0VWVyMXEtZ0F6dHZtZ3RaZ0FxRTZRRk1uaXdlQlVtLUI1NF9QdmFuZTFMYWhRNzB4SFNDX3ZOcWdFei1IR0hDY2Y1MFJ3MURkeUpoaWkzY3RReHhZbmtNVl96d1hBWEpla2tGdGJneGZRVWpvYVRZT2s?oc=5) · The Guardian Nigeria · 18 Dec 2026
+- [Customs hand over N34.86m, stolen Hilux to EFCC, Adamawa police](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0htVWlTb1NDLWVyQ3Z2VUt2eDJWQ3lDWk9zVml1NDZCTUpMd2dEUFdCcDY2MnctUlZ0MDlyNXRnNUl0UHZXZU9jQWptc1p2RXRCQzZ0VzR4WkZHOU01Y3ppZ0lYa0VsbnBLbEJaZFF1NkNfRXA5MVBibHZlLTBHa3JHeTVVYlNmRV8xYVpVSQ?oc=5) · The Punch · 21 Dec 2026
 
 ---
 
