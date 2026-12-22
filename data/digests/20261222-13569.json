@@ -1,0 +1,362 @@
+{
+  "edition": "20261222-13569",
+  "preview": false,
+  "built_at": "2026-12-22 15:04:44",
+  "date": "Tuesday 22 December 2026",
+  "subject": "AURA alert · Tue 22 Dec · As Chinese investors take over refineries",
+  "preheader": "23 stories, 3 risk alerts",
+  "since": "Mon 21 Dec, 17:46 Lagos",
+  "through_id": 13569,
+  "stats": {
+    "reports": 29,
+    "stories": 23,
+    "outlets": 8,
+    "risk_alerts": 3,
+    "public_money": 2,
+    "appointments": 3,
+    "ownership": 0
+  },
+  "nothing_in": [
+    "ownership and control reports"
+  ],
+  "overview": [
+    {
+      "text": "NNPC and Oando have sealed power deals covering 430MW of generation capacity; the headline also references $2.1bn in projected revenue.",
+      "card": 6,
+      "outlet": "Vanguard"
+    },
+    {
+      "text": "NICON Insurance and Nigeria Reinsurance have expressed reservations about NAICOM's recapitalisation exercise and are seeking judicial clarification on the statutory basis of the requirements.",
+      "card": 8,
+      "outlet": "ThisDay"
+    },
+    {
+      "text": "Kenya Commercial Bank Group has completed the acquisition of a minority stake in Pesapal Limited after receiving all required regulatory approvals.",
+      "card": 9,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "The NCC granted provisional approval for MTN Nigeria and Airtel Nigeria to acquire additional spectrum rights, aimed at expanding network capacity and easing congestion.",
+      "card": 10,
+      "outlet": "Nairametrics"
+    }
+  ],
+  "insights": [
+    {
+      "label": "What to watch",
+      "text": "The Pesapal stake is described as intended to expand KCB's digital payments operations. Is further detail on how it will serve businesses across Africa, particularly MSMEs, due?",
+      "cards": [
+        9
+      ],
+      "outlets": [
+        "Nairametrics"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
+      "flags": [
+        "Alert",
+        "Allegation, not a finding"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 72/100",
+      "headline": "Emefiele allegedly received $400,000 from CBN contractor through associates — Witness",
+      "byline": "Premium Times · Mon 21 Dec, 20:58 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Testimony at the Lagos State Special Offences Court alleged that former CBN Governor Godwin Emefiele received $400,000 from a CBN contractor through his associates, according to an EFCC investigator. The trial of Emefiele and co-defendant Henry Omoile continues, with the court adjourning to January 2027.",
+      "key_facts": [
+        "Alvan Gurumnaan, the eighth prosecution witness, testified before the Lagos State Special Offences Court in Ikeja on Friday.",
+        "The court adjourned the case until 11, 14 and 19 January 2027 for continuation of trial."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The allegations concern alleged receipt of contractor money by a former central bank governor, a matter of public money and integrity in CBN contracting. The payment remains allegations under trial, as reported by the EFCC witness.",
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Central Bank of Nigeria",
+        "Economic and Financial Crimes Commission",
+        "Resource Computer Limited",
+        "Godwin Emefiele",
+        "Henry Omoile"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/top-news/933975-emefiele-allegedly-received-400000-from-cbn-contractor-through-associates-witness.html"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "As Chinese investors take over refineries",
+      "byline": "Punch · Mon 21 Dec, 01:23 Lagos",
+      "outlet": "Punch",
+      "what_happened": "Nigeria's NNPC is handing majority ownership and operational control of the Port Harcourt and Warri refineries to a Chinese-led consortium, the Sanjiang-New Future Consortium, under a Technical Equity Partnership. Under the arrangement, the investors will acquire 51 per cent equity in each refinery while NNPC retains 49 per cent.",
+      "key_facts": [
+        "Chinese investors will acquire 51 per cent equity in each refinery under the Technical Equity Partnership with the Sanjiang-New Future Consortium.",
+        "NNPC's 2025 audited accounts put combined carrying investment value of Port Harcourt and Warri at approximately N1.71 trillion.",
+        "Combined funding exposure to NNPC stood at approximately N6 trillion, with additional intercompany loan balances of N142.9 billion."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The transfer of majority control of public refineries to private investors, with undisclosed valuation and an unresolved N6 trillion NNPC funding exposure, raises questions about public money and transparency. The article argues the public has a right to know how the stake was valued and what happens to these…"
+      ],
+      "ownership_caveat": "Ownership details as reported by Punch; not verified with CAC records.",
+      "named": [
+        "Nigerian National Petroleum Company Limited",
+        "Sanjiang-New Future Consortium",
+        "Port Harcourt Refining Company",
+        "Warri Refining and Petrochemical Company",
+        "Economic and Financial Crimes Commission"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/as-chinese-investors-take-over-refineries/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
+      "flags": [
+        "Alert",
+        "Allegation, not a finding"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB",
+      "byline": "Premium Times · Tue 22 Dec, 07:02 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Premium Times reports an investigation alleging that Peter Obi failed to declare interests in 12 companies to the Code of Conduct Bureau (CCB). The headline states the allegation, but the supplied text is limited to the headline and no further details are available.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Code of Conduct Bureau",
+        "Peter Obi"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXdjZ3VEcHNCR2swdm1VVG9lU0JLNkZWMEo2SzU5QXE5VjJGZUpxcS00SW95V2dzYkFYcFRuSWdFTndHY0hsX2VlT2ZmM18xYWRWWlZJaFlRS2lxeXloUGRCNDFJMlBtZXItVENmSGRWbzF6cEVEWnllaFpTcHJPUmc3dHJJWklLOUFtRWdsdXZJWDRJcXlnUEZTdXdqSEZUNzFtOVN0UWlpT3VIUXpxdk94bDRiWTlIc3RneU8xTUU3TUtCOHZCYUJMdW5oNnpvSVE?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Regulation & enforcement",
+      "event_type": "Other",
+      "flags": [
+        "Developing"
+      ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "MAN, 23 leading companies sue CBN over cancelled FX contracts",
+      "byline": "The Guardian · Tue 22 Dec, 04:51 Lagos · latest of 4 reports from 4 outlets",
+      "outlet": "The Guardian",
+      "what_happened": "The Manufacturers Association of Nigeria (MAN) and 23 leading companies have filed a lawsuit against the Central Bank of Nigeria (CBN) over the cancellation of foreign exchange contracts.",
+      "key_facts": [
+        "Earlier report (ThisDay, Tue 22 Dec): The CBN's audit of RSMIS forward contracts was conducted by Deloitte from September 2023."
+      ],
+      "timeline": [
+        "Mon 21 Dec, 12:36 · Nairametrics: “MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts”",
+        "Tue 22 Dec, 03:51 · Punch: “MAN, 13 firms sue CBN over cancelled forex contracts”",
+        "Tue 22 Dec, 04:22 · ThisDay: “MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals”",
+        "Tue 22 Dec, 04:51 · The Guardian: “MAN, 23 leading companies sue CBN over cancelled FX contracts” (lead report)"
+      ],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The case affects manufacturers' access to foreign exchange and the enforceability of CBN FX contracts, which bears on business planning and currency-market predictability."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Manufacturers Association of Nigeria (MAN)",
+        "Central Bank of Nigeria (CBN)"
+      ],
+      "source": {
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmEwYV80bnNHNVJ1VFVUOXhnZEpRdmlvNlVvMk1hRGR2RkFBVHJjVElBdnRna042cTJwbFlRdXFiTnpWR0pnenVsTEN6aGY4OEttM1JzdXBXU24xd3NXWmRfLWJ0a1BERC12UlZ0NGxkallYdnlCYU85RDBld2JudTNJQUs4ZDJHdXNkdkdiMA?oc=5"
+      },
+      "also_reported": [
+        {
+          "outlet": "ThisDay",
+          "url": "https://www.thisdaylive.com/2026/12/22/man-bua-dangote-13-others-sue-cbn-for-n700bn-over-cancelled-fx-deals/"
+        },
+        {
+          "outlet": "Punch",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0kwbFg0b2pCUldralRVQ1h6WVlNZFRkSUplNmVjSlpxMWVnVnNYTmlvRFdPQ3d0UnA4bGtDLUdSeFdtLVVPM3FUMXVNWTg4ZGpkMGgycHY2c0R3bFFRdjZITkJHOW11QWtuVzNLemN2a3JDNXAtM0NmeVNKRENkeUNB?oc=5"
+        }
+      ],
+      "also_more": 1
+    },
+    {
+      "n": 5,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "SEC vows tougher sanctions for capital market violators in 2027",
+      "byline": "Nairametrics · Mon 21 Dec, 19:12 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "The Securities and Exchange Commission (SEC) has promised tougher sanctions from 2027 against companies, capital market operators and investment fraudsters that deliberately breach Nigerian capital market rules. SEC Director General Dr. Emomotimi Agama said enforcement of the Investments and Securities Act (ISA) 2025 would be strengthened, with specific warnings to listed companies over the new NGX free-float requirements.",
+      "key_facts": [
+        "Revised NGX free-float rules take effect on January 4, 2027.",
+        "Premium and Main Board companies must maintain at least 20% free float under the new framework."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: Tougher enforcement and the new free-float and capital requirements affect how listed and licensed firms must disclose and distribute their shares, which bears directly on ownership transparency in the Nigerian market.",
+        "As reported by Nairametrics; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Securities and Exchange Commission",
+        "Nigerian Exchange (NGX)",
+        "Dangote Refinery",
+        "Emomotimi Agama"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/21/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    }
+  ],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Public money",
+      "text": "NNPC and Oando have sealed power deals covering 430MW of generation capacity.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUlhbW5HSXlEWDlwdEctV2dnSUVkdjNyM2V4UVNpeUtreTZidjNIcTdUb2dtbEIzTWRUdkRFSlpubmNCd0l1STdnN3QteXlXZF91V1EzNGZPZHBlTEtXbXB6bEMtRjRlcGwzNmNURV9lWVNTdVB6LU1RLW1sVEQtbW5QbU5ZSlZRWFpUX3ZaQ0xKWlhibENj0gGcAUFVX3lxTE1TWmFQU1FrX2RtWDZJRDVpZG5aY0M3TnZocWwxUWlLeVVmS3l1Y1BXX20tS0RxM2lld2NOOUdhSU92dkJld3hveXMxOGh2clhzOXlxdTA2YlZzMmIySks4NUV6Y0ZBdmdHMkdXWGZmZXJSY3hOM2RnTHJKQXVaejE0OGFvUy1DT1c2Z2N3UjB1QTIzd0dEY0pqcEo2Qw?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Regulation & enforcement",
+      "text": "The Central Bank of Nigeria has asked a court to dismiss a N700bn foreign exchange forward lawsuit brought by Dangote, BUA and the Manufacturers Association of Nigeria (MAN).",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejE4ZEsyYi1YZ01FZmEwak1jVGlNU29KeUlsLXRZUmdaU3VfTjlmTW9RX2NnWFQ2b3ZvWTNNMk91WUttZUFfLUpvTDNZTlVVWkZJT2lBNkZFay1wX3FOR2dRYkY0R3hWSDl4a0hDVnRZUWtKTm9Ld2FGZFIycXFraklPZ2xkdm9SNGVfbkhsMUk?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "NICON Insurance Limited and Nigeria Reinsurance Corporation have expressed reservations about aspects of the ongoing recapitalisation exercise introduced by the National Insurance Commission (NAICOM).",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/22/nicon-nigeria-re-challenge-naicoms-recapitalisation-requirements/"
+    },
+    {
+      "n": 9,
+      "theme": "Ownership & capital",
+      "text": "Kenya Commercial Bank Group has completed the acquisition of a minority stake in Kenyan payments company Pesapal Limited after receiving all required regulatory approvals.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/22/kcb-completes-acquisition-of-minority-stake-in-pesapal-to-expand-digital-payments/"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "The Nigerian Communications Commission has granted provisional approval for MTN Nigeria and Airtel Nigeria to acquire additional spectrum rights, aimed at expanding network capacity and easing congestion.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/"
+    },
+    {
+      "n": 11,
+      "theme": "Other",
+      "text": "The NNPC/Seplat joint venture has donated an airstrip and three aircraft to the Nigerian Air Force, valued at $6.16 million.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENxcWprMnNsUk9ESVZjM0J3S3Nhd0dwUjA2UDBPWG9LdWtmczZ6Ql9yMUFELW1teFB6NGpMdkR6NldNRmdsd3h6RVVFc3N5dzZIclFkamRlSUloanZXQ2pOMXBNam9UWi1ZZmMxUV81STgzZWVKZHFVMTlUTzRyTF9FdzIyMkRIOGFfSjZ3?oc=5"
+    },
+    {
+      "n": 12,
+      "theme": "Other",
+      "text": "Critical Minerals Financing Corporation Plc (CMFC) and Greta Minerals signed a Heads of Agreement to assess a lithium carbonate refinery with a proposed annual capacity of 18,270 tonnes.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUs4ZkhiVVNGMnpHNDBfbm5CUmZULVR3WVYyMklEN0ZGVllrajlxaGtMRUplenpFUmwzcmVJTVVQa3h6dUthRU51Y05EOTl6SHFOWmh2QkZjTEFjM1RUSjdCY3FXLVZNX0VySjVBX3liU254SzB5S1dIVXByT1N0Vi1HNA?oc=5"
+    },
+    {
+      "n": 13,
+      "theme": "Other",
+      "text": "AfriGO, Nigeria's domestic card scheme backed by the Central Bank of Nigeria, has taken its first major step into international payments through a partnership with UnionPay.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/22/afrigo-goes-global-partners-unionpay-to-extend-nigerian-card-acceptance-to-183-countries/"
+    },
+    {
+      "n": 14,
+      "theme": "Other",
+      "text": "Promoters of Coin Finance Company Limited have demanded N35,006,849.32 in accrued interest from the Central Bank of Nigeria on a N100 million statutory capital deposit refunded after the CBN suspended new finance company licensing.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/22/finance-house-promoters-demand-n35m-interest-from-cbn/"
+    },
+    {
+      "n": 15,
+      "theme": "People",
+      "text": "Several NGX-listed companies are preparing for leadership changes in 2027, with multiple chief executives and managing directors expected to step down as successors take office.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/22/new-ceos-chairman-set-to-take-over-at-ngx-listed-companies-in-2027/"
+    }
+  ],
+  "also_more": 8,
+  "psc": [],
+  "psc_more": 0,
+  "psc_keys": [],
+  "terms": [
+    {
+      "term": "EFCC",
+      "meaning": "Economic and Financial Crimes Commission"
+    },
+    {
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "SEC",
+      "meaning": "Securities and Exchange Commission"
+    },
+    {
+      "term": "NGX",
+      "meaning": "Nigerian Exchange, the Lagos stock market"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
+  "engines": {
+    "extraction": [
+      "claude"
+    ],
+    "digest": "claude"
+  },
+  "health": {
+    "overview_dropped": 1,
+    "insights_dropped": 1
+  },
+  "site": "https://auranews.pages.dev"
+}
