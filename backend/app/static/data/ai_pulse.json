@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-22 15:04:28",
+  "generated": "2026-12-22 20:01:58",
   "models": [
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2323,
+      "likes": 2361,
       "downloads": 29753
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "task": "image-text-to-text",
-      "likes": 4631,
-      "downloads": 152991
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1414,
+      "likes": 1450,
       "downloads": 36579
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "task": "image-text-to-text",
+      "likes": 4666,
+      "downloads": 152991
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11210,
+      "likes": 11254,
       "downloads": 475674
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 792,
+      "likes": 819,
       "downloads": 11344
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "task": "image-text-to-text",
-      "likes": 842,
+      "likes": 851,
       "downloads": 7771
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 814,
+      "likes": 827,
       "downloads": 68196
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "task": "text-generation",
-      "likes": 784,
+      "likes": 803,
       "downloads": 340642
     }
   ],
   "papers": [
     {
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33998",
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "url": "https://huggingface.co/papers/2612.31683",
       "upvotes": 0
     },
     {
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "url": "https://huggingface.co/papers/2612.29217",
-      "upvotes": 3
-    },
-    {
-      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-      "url": "https://huggingface.co/papers/2612.30011",
-      "upvotes": 4
-    },
-    {
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "url": "https://huggingface.co/papers/2612.33656",
-      "upvotes": 29
-    },
-    {
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "url": "https://huggingface.co/papers/2612.31817",
+      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+      "url": "https://huggingface.co/papers/2612.31846",
       "upvotes": 1
     },
     {
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "url": "https://huggingface.co/papers/2612.35160",
-      "upvotes": 6
+      "title": "ITDRBench: An Agent in a China Shop",
+      "url": "https://huggingface.co/papers/2612.18871",
+      "upvotes": 1
+    },
+    {
+      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2612.24815",
+      "upvotes": 1
+    },
+    {
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://huggingface.co/papers/2612.35519",
+      "upvotes": 2
+    },
+    {
+      "title": "Intellect-4",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "upvotes": 22
     }
   ]
 }

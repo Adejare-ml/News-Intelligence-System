@@ -1,31 +1,130 @@
 {
   "movers": [
     {
-      "key": "federal government of",
-      "label": "Federal Government of Nigeria",
-      "recent_avg": 25.0,
-      "previous_avg": 55.0,
-      "delta": -30.0,
+      "key": "national petroleum company nnpc",
+      "label": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
+      "recent_avg": 27.5,
+      "previous_avg": 72.0,
+      "delta": -44.5,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
+      "key": "port harcourt refinery",
+      "label": "Port Harcourt Refinery",
+      "recent_avg": 40.0,
+      "previous_avg": 72.0,
+      "delta": -32.0,
       "recent_mentions": 2,
       "previous_mentions": 1
     },
     {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 27.8,
-      "previous_avg": 45.0,
-      "delta": -17.2,
-      "recent_mentions": 8,
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 35.0,
+      "previous_avg": 55.0,
+      "delta": -20.0,
+      "recent_mentions": 3,
       "previous_mentions": 1
     },
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 35.7,
-      "previous_avg": 45.5,
-      "delta": -9.8,
-      "recent_mentions": 19,
-      "previous_mentions": 4
+      "recent_avg": 31.9,
+      "previous_avg": 47.3,
+      "delta": -15.4,
+      "recent_mentions": 18,
+      "previous_mentions": 7
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 24.7,
+      "previous_avg": 15.0,
+      "delta": 9.7,
+      "recent_mentions": 9,
+      "previous_mentions": 1
+    },
+    {
+      "key": "daewoo",
+      "label": "Daewoo",
+      "recent_avg": 64.5,
+      "previous_avg": 72.0,
+      "delta": -7.5,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
+      "key": "tecnimont",
+      "label": "Tecnimont",
+      "recent_avg": 64.5,
+      "previous_avg": 72.0,
+      "delta": -7.5,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 32.0,
+      "previous_avg": 25.0,
+      "delta": 7.0,
+      "recent_mentions": 6,
+      "previous_mentions": 3
+    },
+    {
+      "key": "port harcourt refining company",
+      "label": "Port Harcourt Refining Company",
+      "recent_avg": 67.0,
+      "previous_avg": 62.0,
+      "delta": 5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "warri refining and petrochemical company",
+      "label": "Warri Refining and Petrochemical Company",
+      "recent_avg": 67.0,
+      "previous_avg": 62.0,
+      "delta": 5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "sanjiang chemicals",
+      "label": "Sanjiang Chemicals",
+      "recent_avg": 67.0,
+      "previous_avg": 72.0,
+      "delta": -5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "kbc process technology",
+      "label": "KBC Process Technology Limited",
+      "recent_avg": 67.0,
+      "previous_avg": 72.0,
+      "delta": -5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "sanjiang new future consortium",
+      "label": "Sanjiang\u2013New Future Consortium",
+      "recent_avg": 66.0,
+      "previous_avg": 62.0,
+      "delta": 4.0,
+      "recent_mentions": 5,
+      "previous_mentions": 1
+    },
+    {
+      "key": "andy odeh",
+      "label": "Andy Odeh",
+      "recent_avg": 67.0,
+      "previous_avg": 67.0,
+      "delta": 0.0,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
       "key": "godwin emefiele",
@@ -34,87 +133,6 @@
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "sanjiang chemicals",
-      "label": "Sanjiang Chemicals",
-      "recent_avg": 68.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "kbc process technology",
-      "label": "KBC Process Technology Limited",
-      "recent_avg": 68.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "andy odeh",
-      "label": "Andy Odeh",
-      "recent_avg": 67.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 4,
-      "previous_mentions": 0
-    },
-    {
-      "key": "daewoo",
-      "label": "Daewoo",
-      "recent_avg": 66.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 5,
-      "previous_mentions": 0
-    },
-    {
-      "key": "tecnimont",
-      "label": "Tecnimont",
-      "recent_avg": 66.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 5,
-      "previous_mentions": 0
-    },
-    {
-      "key": "sanjiang new future consortium",
-      "label": "Sanjiang\u2013New Future Consortium",
-      "recent_avg": 65.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 6,
-      "previous_mentions": 0
-    },
-    {
-      "key": "port harcourt refining company",
-      "label": "Port Harcourt Refining Company",
-      "recent_avg": 65.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "warri refining and petrochemical company",
-      "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 65.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "warri refinery",
-      "label": "Warri Refinery",
-      "recent_avg": 63.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
       "previous_mentions": 0
     },
     {
@@ -154,33 +172,15 @@
       "previous_mentions": 0
     },
     {
-      "key": "port harcourt refinery",
-      "label": "Port Harcourt Refinery",
-      "recent_avg": 50.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "recent_avg": 46.1,
+      "recent_avg": 45.9,
       "previous_avg": null,
       "delta": null,
-      "recent_mentions": 9,
-      "previous_mentions": 0
-    },
-    {
-      "key": "central bank of cbn",
-      "label": "Central Bank of Nigeria (CBN)",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
+      "recent_mentions": 11,
       "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-22 15:04:44"
+  "generated": "2026-12-22 20:02:07"
 }
