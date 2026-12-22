@@ -2,6 +2,18 @@
   "alerts": [
     {
       "date": "2026-12-22",
+      "title": "Emefiele allegedly received $400,000 from CBN contractor through associates \u2014 Witness - Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWVLQWtmem82TGpsd0FVUWFCVnBuS01FUWtKVENEVzBCTWlGTnVzSk1HUEE2WXJNM1hTbUxITENRNVdsSWtGOThkNDMwdTMwWWM3cXhkYnJ3T2oxLU9TWFhXb3J1SXJkZkxaSWZoSm9IcVJIOFRkTlJaUXZOVnpxVTBKLTBYWUw1Mm1HOFFXSV9fbzY0Slh4SllKR0tjZGRmbEZ1MnBSY29NWVFlZFpOM2N2cURfYUZBSDNYRDFPcVhDaGNVOUlyenZ1ZEtWelVBTmdDdg?oc=5",
+      "source": "Premium Times Nigeria",
+      "risk_score": 78,
+      "risk_level": "High",
+      "entities": [
+        "Central Bank of Nigeria",
+        "Godwin Emefiele"
+      ]
+    },
+    {
+      "date": "2026-12-22",
       "title": "Emefiele allegedly received $400,000 from CBN contractor through associates \u2014 Witness",
       "url": "https://www.premiumtimesng.com/news/top-news/933975-emefiele-allegedly-received-400000-from-cbn-contractor-through-associates-witness.html",
       "source": "Premium Times",
@@ -36,6 +48,18 @@
         "Tecnimont",
         "Ahmed Dikko",
         "Jimoh Yisawu"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB - Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXdjZ3VEcHNCR2swdm1VVG9lU0JLNkZWMEo2SzU5QXE5VjJGZUpxcS00SW95V2dzYkFYcFRuSWdFTndHY0hsX2VlT2ZmM18xYWRWWlZJaFlRS2lxeXloUGRCNDFJMlBtZXItVENmSGRWbzF6cEVEWnllaFpTcHJPUmc3dHJJWklLOUFtRWdsdXZJWDRJcXlnUEZTdXdqSEZUNzFtOVN0UWlpT3VIUXpxdk94bDRiWTlIc3RneU8xTUU3TUtCOHZCYUJMdW5oNnpvSVE?oc=5",
+      "source": "Premium Times Nigeria",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Code of Conduct Bureau",
+        "Peter Obi"
       ]
     },
     {
@@ -1444,5 +1468,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }

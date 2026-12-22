@@ -1,16 +1,17 @@
 # Dangote Group
 
-Company or body · Diversified conglomerate
+Company or body · Conglomerate
 
-Mentioned in 15 reports tracked by AURA.
+Mentioned in 16 reports tracked by AURA.
 
-- Mentions tracked: 15
+- Mentions tracked: 16
 - Holdings: 0
-- Recent stories: 1
-- Last seen: 21 Dec 2026
+- Recent stories: 2
+- Last seen: 22 Dec 2026
 
 ## In the news
 
+- [CBN seeks dismissal of Dangote, BUA, MAN’s N700bn FX forward suit](https://news.google.com/rss/articles/CBMikAFBVV95cUxPejE4ZEsyYi1YZ01FZmEwak1jVGlNU29KeUlsLXRZUmdaU3VfTjlmTW9RX2NnWFQ2b3ZvWTNNMk91WUttZUFfLUpvTDNZTlVVWkZJT2lBNkZFay1wX3FOR2dRYkY0R3hWSDl4a0hDVnRZUWtKTm9Ld2FGZFIycXFraklPZ2xkdm9SNGVfbkhsMUk?oc=5) · The Punch · 22 Dec 2026
 - [MAN backs Dangote’s push for regional power investment](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk1pTFY2WG8zQ0dRbDZvYlBpemU1SU93ZHBGTFRUS1FnZ3I2VzVMREJkemRPYTlJVVg1MURKRldfcS1SV1JSX2lreHMzNW5TUEhsQzRnRG11VGZKc3JpcnZsUXllYUpBQkYzdDNURjUyVFctMVFseGdyNUI2bHl6bFZ6WGgxeGJOVEtYUDVCTUNZU2wzZEw4?oc=5) · The Guardian Nigeria · 17 Dec 2026
 
 ## Appointments and departures

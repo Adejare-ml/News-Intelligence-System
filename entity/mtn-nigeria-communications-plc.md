@@ -6,12 +6,7 @@ Mentioned in 5 reports tracked by AURA.
 
 - Mentions tracked: 5
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 21 Dec 2026
-
-## In the news
-
-- [MTN Nigeria’s audit chief offloads 348,000 shares for N258.5m](https://businessday.ng/companies/article/mtn-nigerias-audit-chief-offloads-348000-shares-for-n258-5m/) · BusinessDay · 21 Dec 2026
 
 ## Appointments and departures
 
@@ -23,6 +18,8 @@ Mentioned in 5 reports tracked by AURA.
 - 10 Nov 2026: **Lwazi Bam**, Non-executive director (appointment)
 - 10 Nov 2026: **Fabian Ajogwu**, Non-executive director (appointment)
 - 4 Nov 2026: **Fabian Ajogwu (SAN)**, Non-Executive Director (appointment)
+
+AURA has no recent reporting on MTN Nigeria Communications Plc yet.
 
 ---
 

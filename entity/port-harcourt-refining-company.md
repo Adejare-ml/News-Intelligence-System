@@ -6,7 +6,7 @@ Company or body · Oil & Gas
 
 - Mentions tracked: 3
 - Holdings: 1
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 22 Dec 2026
 
 ## Who is reported to control it
@@ -19,7 +19,6 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 ## In the news
 
 - [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
-- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
 
 ## Appointments and departures
 

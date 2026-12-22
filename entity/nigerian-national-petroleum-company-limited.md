@@ -6,16 +6,13 @@ Mentioned in 115 reports tracked by AURA.
 
 - Mentions tracked: 115
 - Holdings: 0
-- Recent stories: 5
+- Recent stories: 2
 - Last seen: 29 Oct 2026
 
 ## In the news
 
 - [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
 - [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
-- [BREAKING: NNPC to cede 51% stakes in Warri, Port Harcourt refineries to Chinese firms](https://punchng.com/breaking-nnpc-to-cede-51-stakes-in-warri-port-harcourt-refineries-to-chinese-firms/) · The Punch · 15 Dec 2026
-- [Expert seeks 19% stake for Port Harcourt refinery host](https://punchng.com/expert-seeks-19-stake-for-port-harcourt-refinery-host/) · The Punch · 16 Dec 2026
-- [NNPC revives $12bn Olokola LNG project, targets 2028 investment decision](https://punchng.com/nnpc-revives-12bn-olokola-lng-project-targets-2028-investment-decision/) · The Punch · 14 Dec 2026
 
 ## Appointments and departures
 

@@ -270,7 +270,7 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 91,
+      "total_mentions": 96,
       "points": [
         {
           "week": "2026-09-07",
@@ -358,9 +358,9 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 50.7,
-          "max_risk": 72
+          "mentions": 8,
+          "avg_risk": 43.1,
+          "max_risk": 78
         }
       ]
     },
@@ -428,7 +428,7 @@
     {
       "key": "lagos state government",
       "label": "Lagos State Government",
-      "total_mentions": 36,
+      "total_mentions": 37,
       "points": [
         {
           "week": "2026-09-14",
@@ -492,9 +492,9 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 11.7,
-          "max_risk": 15
+          "mentions": 4,
+          "avg_risk": 15.0,
+          "max_risk": 25
         }
       ]
     },
@@ -903,7 +903,7 @@
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "total_mentions": 24,
+      "total_mentions": 25,
       "points": [
         {
           "week": "2026-09-14",
@@ -955,8 +955,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 4,
-          "avg_risk": 23.0,
+          "mentions": 5,
+          "avg_risk": 25.4,
           "max_risk": 55
         }
       ]
@@ -1025,7 +1025,7 @@
     {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
-      "total_mentions": 19,
+      "total_mentions": 20,
       "points": [
         {
           "week": "2026-09-21",
@@ -1071,9 +1071,9 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 25
         }
       ]
     },
@@ -1458,6 +1458,49 @@
       ]
     },
     {
+      "key": "mtn",
+      "label": "MTN Nigeria",
+      "total_mentions": 13,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 3,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 3,
+          "avg_risk": 21.7,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "all progressives congress",
       "label": "All Progressives Congress",
       "total_mentions": 12,
@@ -1497,49 +1540,6 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "mtn",
-      "label": "MTN Nigeria",
-      "total_mentions": 12,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 3,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 3,
-          "avg_risk": 21.7,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
         }
       ]
     },
@@ -1784,6 +1784,61 @@
       ]
     },
     {
+      "key": "dangote",
+      "label": "Dangote Group",
+      "total_mentions": 10,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 2,
+          "avg_risk": 32.5,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 27.5,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "economic and financial crimes commission efcc",
       "label": "Economic and Financial Crimes Commission (EFCC)",
       "total_mentions": 10,
@@ -2002,55 +2057,6 @@
           "mentions": 1,
           "avg_risk": 85.0,
           "max_risk": 85
-        }
-      ]
-    },
-    {
-      "key": "dangote",
-      "label": "Dangote Group",
-      "total_mentions": 9,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 2,
-          "avg_risk": 32.5,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 27.5,
-          "max_risk": 45
         }
       ]
     },
@@ -2401,6 +2407,37 @@
       ]
     },
     {
+      "key": "manufacturers association of",
+      "label": "Manufacturers Association of Nigeria",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 4,
+          "avg_risk": 37.5,
+          "max_risk": 45
+        }
+      ]
+    },
+    {
       "key": "mele kyari",
       "label": "Mele Kyari",
       "total_mentions": 7,
@@ -2488,6 +2525,37 @@
       ]
     },
     {
+      "key": "airtel",
+      "label": "Airtel Nigeria",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "enugu state government",
       "label": "Enugu State Government",
       "total_mentions": 6,
@@ -2552,6 +2620,37 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
+        }
+      ]
+    },
+    {
+      "key": "godwin emefiele",
+      "label": "Godwin Emefiele",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 52.5,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 70.0,
+          "max_risk": 70
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 75.0,
+          "max_risk": 78
         }
       ]
     },
@@ -2671,6 +2770,43 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
+        }
+      ]
+    },
+    {
+      "key": "national insurance commission",
+      "label": "National Insurance Commission",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
         }
       ]
     },
@@ -2910,6 +3046,37 @@
       ]
     },
     {
+      "key": "oando",
+      "label": "Oando Plc",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "ojulari",
       "label": "Ojulari",
       "total_mentions": 6,
@@ -3104,31 +3271,6 @@
           "week": "2026-11-30",
           "mentions": 2,
           "avg_risk": 27.5,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "airtel",
-      "label": "Airtel Nigeria",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
           "max_risk": 35
         }
       ]
@@ -3415,37 +3557,6 @@
       ]
     },
     {
-      "key": "godwin emefiele",
-      "label": "Godwin Emefiele",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 52.5,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 70.0,
-          "max_risk": 70
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 72.0,
-          "max_risk": 72
-        }
-      ]
-    },
-    {
       "key": "kano state government",
       "label": "Kano State Government",
       "total_mentions": 5,
@@ -3608,33 +3719,27 @@
       ]
     },
     {
-      "key": "manufacturers association of",
-      "label": "Manufacturers Association of Nigeria",
+      "key": "nicon insurance",
+      "label": "NICON Insurance Limited",
       "total_mentions": 5,
       "points": [
         {
-          "week": "2026-09-21",
+          "week": "2026-09-14",
           "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
+          "avg_risk": 65.0,
+          "max_risk": 65
         },
         {
           "week": "2026-12-14",
           "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "avg_risk": 35.0,
+          "max_risk": 35
         },
         {
           "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 40.0,
-          "max_risk": 45
+          "mentions": 3,
+          "avg_risk": 38.3,
+          "max_risk": 55
         }
       ]
     },
@@ -3660,37 +3765,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "national insurance commission",
-      "label": "National Insurance Commission",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
         },
         {
           "week": "2026-12-14",
@@ -3797,31 +3871,6 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "oando",
-      "label": "Oando Plc",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 25.0,
-          "max_risk": 25
         }
       ]
     },
@@ -4035,6 +4084,31 @@
           "mentions": 1,
           "avg_risk": 8.0,
           "max_risk": 8
+        }
+      ]
+    },
+    {
+      "key": "code of conduct bureau",
+      "label": "Code of Conduct Bureau",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 85.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
         }
       ]
     },
@@ -4411,31 +4485,6 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "nicon insurance",
-      "label": "NICON Insurance",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 45.0,
-          "max_risk": 55
         }
       ]
     },
@@ -5085,6 +5134,31 @@
       ]
     },
     {
+      "key": "bua",
+      "label": "BUA Group",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "bola ahmed tinubu",
       "label": "Bola Ahmed Tinubu",
       "total_mentions": 3,
@@ -5106,25 +5180,6 @@
           "mentions": 1,
           "avg_risk": 45.0,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "code of conduct bureau",
-      "label": "Code of Conduct Bureau",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 85.0,
-          "max_risk": 85
         }
       ]
     },
@@ -6549,25 +6604,6 @@
       ]
     },
     {
-      "key": "bua",
-      "label": "BUA Group",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        }
-      ]
-    },
-    {
       "key": "bayo ojulari",
       "label": "Bayo Ojulari",
       "total_mentions": 2,
@@ -6724,6 +6760,19 @@
           "mentions": 2,
           "avg_risk": 17.5,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "central bank of cbn",
+      "label": "Central Bank of Nigeria (CBN)",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 55
         }
       ]
     },
@@ -7678,26 +7727,7 @@
           "max_risk": 60
         }
       ]
-    },
-    {
-      "key": "national agency for food and drug administration and control nafdac",
-      "label": "National Agency for Food and Drug Administration and Control (NAFDAC)",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 60.0,
-          "max_risk": 60
-        }
-      ]
     }
   ],
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }

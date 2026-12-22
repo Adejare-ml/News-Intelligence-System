@@ -42,10 +42,6 @@
       "label": "All Progressives Congress"
     },
     {
-      "key": "amni",
-      "label": "AMNI"
-    },
-    {
       "key": "amperion power distribution company",
       "label": "Amperion Power Distribution Company Limited"
     },
@@ -86,6 +82,10 @@
       "label": "British International Investment"
     },
     {
+      "key": "bua",
+      "label": "BUA Group"
+    },
+    {
       "key": "bua cement",
       "label": "BUA Cement Plc"
     },
@@ -100,6 +100,10 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria"
+    },
+    {
+      "key": "communications commission",
+      "label": "Nigerian Communications Commission"
     },
     {
       "key": "coronation capital mauritius",
@@ -334,10 +338,6 @@
       "label": "KuCoin Nigeria Limited"
     },
     {
-      "key": "lagos chamber of commerce and industry",
-      "label": "Lagos Chamber of Commerce and Industry"
-    },
-    {
       "key": "lagos state government",
       "label": "Lagos State Government"
     },
@@ -467,7 +467,7 @@
     },
     {
       "key": "nicon insurance",
-      "label": "NICON Insurance"
+      "label": "NICON Insurance Limited"
     },
     {
       "key": "nnaji",
@@ -480,6 +480,10 @@
     {
       "key": "nnpc gas marketing",
       "label": "NNPC Gas Marketing Limited"
+    },
+    {
+      "key": "oando",
+      "label": "Oando Plc"
     },
     {
       "key": "ogun state government",
@@ -719,6 +723,11 @@
     },
     {
       "a": "central bank of",
+      "b": "godwin emefiele",
+      "weight": 6
+    },
+    {
+      "a": "central bank of",
       "b": "socio economic rights and accountability project",
       "weight": 6
     },
@@ -726,6 +735,11 @@
       "a": "midstream and downstream petroleum regulatory authority",
       "b": "national petroleum company",
       "weight": 6
+    },
+    {
+      "a": "airtel",
+      "b": "mtn",
+      "weight": 5
     },
     {
       "a": "all progressives congress",
@@ -740,11 +754,6 @@
     {
       "a": "central bank of",
       "b": "economic and financial crimes commission",
-      "weight": 5
-    },
-    {
-      "a": "central bank of",
-      "b": "godwin emefiele",
       "weight": 5
     },
     {
@@ -773,11 +782,6 @@
       "weight": 5
     },
     {
-      "a": "airtel",
-      "b": "mtn",
-      "weight": 4
-    },
-    {
       "a": "andy odeh",
       "b": "national petroleum company",
       "weight": 4
@@ -790,6 +794,11 @@
     {
       "a": "central bank of",
       "b": "keystone bank",
+      "weight": 4
+    },
+    {
+      "a": "central bank of",
+      "b": "manufacturers association of",
       "weight": 4
     },
     {
@@ -900,11 +909,6 @@
     {
       "a": "central bank of",
       "b": "jpmorgan",
-      "weight": 3
-    },
-    {
-      "a": "central bank of",
-      "b": "manufacturers association of",
       "weight": 3
     },
     {
@@ -1164,6 +1168,11 @@
     },
     {
       "a": "airtel",
+      "b": "communications commission",
+      "weight": 2
+    },
+    {
+      "a": "airtel",
       "b": "glo",
       "weight": 2
     },
@@ -1185,11 +1194,6 @@
     {
       "a": "all progressives congress",
       "b": "festus keyamo",
-      "weight": 2
-    },
-    {
-      "a": "amni",
-      "b": "totalenergies",
       "weight": 2
     },
     {
@@ -1313,6 +1317,11 @@
       "weight": 2
     },
     {
+      "a": "bua",
+      "b": "dangote",
+      "weight": 2
+    },
+    {
       "a": "bua cement",
       "b": "bua foods",
       "weight": 2
@@ -1394,11 +1403,6 @@
     },
     {
       "a": "central bank of",
-      "b": "lagos chamber of commerce and industry",
-      "weight": 2
-    },
-    {
-      "a": "central bank of",
       "b": "murtala mohammed",
       "weight": 2
     },
@@ -1415,6 +1419,11 @@
     {
       "a": "central bank of",
       "b": "the alternative bank",
+      "weight": 2
+    },
+    {
+      "a": "communications commission",
+      "b": "mtn",
       "weight": 2
     },
     {
@@ -1473,6 +1482,11 @@
       "weight": 2
     },
     {
+      "a": "dangote",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
       "a": "dangote refinery",
       "b": "exchange",
       "weight": 2
@@ -1480,11 +1494,6 @@
     {
       "a": "dangote refinery",
       "b": "exchange ngx",
-      "weight": 2
-    },
-    {
-      "a": "dangote refinery",
-      "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
@@ -1973,6 +1982,11 @@
       "weight": 2
     },
     {
+      "a": "nnpc",
+      "b": "oando",
+      "weight": 2
+    },
+    {
       "a": "olamide olajolo",
       "b": "securities and exchange commission",
       "weight": 2
@@ -2053,5 +2067,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }

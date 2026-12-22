@@ -10,30 +10,30 @@
       "previous_mentions": 1
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 37.9,
-      "previous_avg": 32.5,
-      "delta": 5.4,
-      "recent_mentions": 21,
-      "previous_mentions": 2
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 27.8,
+      "previous_avg": 45.0,
+      "delta": -17.2,
+      "recent_mentions": 8,
+      "previous_mentions": 1
     },
     {
-      "key": "extractive industries transparency initiative",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "recent_avg": 72.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 35.7,
+      "previous_avg": 45.5,
+      "delta": -9.8,
+      "recent_mentions": 19,
+      "previous_mentions": 4
     },
     {
       "key": "godwin emefiele",
       "label": "Godwin Emefiele",
-      "recent_avg": 71.0,
+      "recent_avg": 73.3,
       "previous_avg": null,
       "delta": null,
-      "recent_mentions": 2,
+      "recent_mentions": 3,
       "previous_mentions": 0
     },
     {
@@ -145,15 +145,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 55.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 4,
-      "previous_mentions": 0
-    },
-    {
       "key": "economic and financial crimes commission efcc",
       "label": "Economic and Financial Crimes Commission (EFCC)",
       "recent_avg": 55.0,
@@ -172,8 +163,17 @@
       "previous_mentions": 0
     },
     {
-      "key": "olusegun ayo omosehin",
-      "label": "Olusegun Ayo Omosehin",
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 46.1,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 9,
+      "previous_mentions": 0
+    },
+    {
+      "key": "central bank of cbn",
+      "label": "Central Bank of Nigeria (CBN)",
       "recent_avg": 45.0,
       "previous_avg": null,
       "delta": null,
@@ -182,5 +182,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-22 03:57:45"
+  "generated": "2026-12-22 15:04:44"
 }
