@@ -139,6 +139,18 @@
       "risk": "Low"
     },
     {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "631735ae7f74",
+      "label": "Nigeria Police Force",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9aef00190386",
       "label": "Lagos State Government",
       "type": "agency",
@@ -151,14 +163,38 @@
       "risk": "Low"
     },
     {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
       "type": "agency",
       "risk": "Low"
     },
     {
+      "id": "e5c0e655148a",
+      "label": "Nigerian Civil Aviation Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "782563a7c2d7",
       "label": "Nigerian Communications Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a70f31de512b",
+      "label": "Ekiti State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9b023d5d7736",
+      "label": "Office of the Attorney General of the Federation",
       "type": "agency",
       "risk": "Low"
     },
@@ -181,6 +217,18 @@
       "risk": "Low"
     },
     {
+      "id": "bfc1f02f682e",
+      "label": "Delta State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "09e147601048",
+      "label": "Nigerian National Petroleum Company Limited (NNPC)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "ac6d2f0101c6",
       "label": "Nigerian Exchange (NGX)",
       "type": "agency",
@@ -193,56 +241,14 @@
       "risk": "Low"
     },
     {
-      "id": "9fdc6fd6cc46",
-      "label": "Adamawa State Police Command",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "c25544734c7e",
-      "label": "Nigerian Content Development and Monitoring Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7301d85363bc",
-      "label": "Financial Reporting Council of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "bbdd3227478f",
-      "label": "Niger Delta Development Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "85a88efc62db",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7d0b46bbd4a7",
-      "label": "World Bank",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "bedf3e3e9be1",
       "label": "Babajide Sanwo-Olu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "58c58351d674",
+      "label": "Olayemi Cardoso",
       "type": "person",
       "risk": "Low"
     },
@@ -397,45 +403,39 @@
       "risk": "Low"
     },
     {
+      "id": "6617740c0c1a",
+      "label": "Femi Otedola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "c0addca9068f",
+      "label": "Nestoil",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "dea6ca60d354",
+      "label": "Federal High Court, Abuja",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "c2535bad815d",
+      "label": "Abraham Aziegbe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fae424e07d99",
+      "label": "Access Bank",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "514496e0e74c",
       "label": "Muhammadu Buhari",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "325a5c8a1ef5",
-      "label": "Atiku Abubakar",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f121c0e97820",
-      "label": "Seyi Makinde",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3a4a88456e84",
-      "label": "Oyo State Government",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "9392713dc79b",
-      "label": "Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "18bc77b97b9c",
-      "label": "Festus Keyamo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "95d781a28ec9",
-      "label": "Federal Ministry of Aviation and Aerospace Development",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -467,12 +467,6 @@
       "label": "Coronation Insurance Plc",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "6617740c0c1a",
-      "label": "Femi Otedola",
-      "type": "psc",
-      "risk": "High"
     },
     {
       "id": "7442ddb46b4f",
@@ -601,6 +595,18 @@
       "risk": "Medium"
     },
     {
+      "id": "35a979b07df2",
+      "label": "NNPC/SEPNU joint venture",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b9936236eb57",
+      "label": "UTM FLNG",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "898242581825",
       "label": "Oando",
       "type": "company",
@@ -685,6 +691,12 @@
       "risk": "Low"
     },
     {
+      "id": "bbdd3227478f",
+      "label": "Niger Delta Development Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "ad9545949768",
       "label": "Construction firm (unnamed in article)",
       "type": "company",
@@ -721,6 +733,12 @@
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
       "label": "Appointed as Governor of Lagos State"
+    },
+    {
+      "id": "fd1604102e20",
+      "from": "58c58351d674",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as CBN Governor"
     },
     {
       "id": "234af74126a1",
@@ -786,7 +804,7 @@
       "id": "6ea38cf3065f",
       "from": "b1999d359adf",
       "to": "4c7e8211e98f",
-      "label": "Appointed as Senior Advocate of Nigeria, counsel for CBN"
+      "label": "Appointed as Counsel (SAN) for CBN"
     },
     {
       "id": "c806e7f62dfa",
@@ -819,16 +837,22 @@
       "label": "Appointed as Promoter"
     },
     {
-      "id": "63dfe1afb291",
-      "from": "f121c0e97820",
-      "to": "3a4a88456e84",
-      "label": "Appointed as Governor, Oyo State"
+      "id": "c9720ba2603a",
+      "from": "6617740c0c1a",
+      "to": "c0addca9068f",
+      "label": "Appointed as Chairperson"
     },
     {
-      "id": "6b3fcf8a0e89",
-      "from": "18bc77b97b9c",
-      "to": "95d781a28ec9",
-      "label": "Appointed as Minister of Aviation and Aerospace Development"
+      "id": "02e0834e5ada",
+      "from": "92d7e912a0d5",
+      "to": "dea6ca60d354",
+      "label": "Appointed as Judge, Federal High Court"
+    },
+    {
+      "id": "f88ee5a15673",
+      "from": "c2535bad815d",
+      "to": "fae424e07d99",
+      "label": "Appointed as Executive Director"
     },
     {
       "id": "96de700ce094",
@@ -943,6 +967,12 @@
       "from": "539d727618e7",
       "to": "b35a4cc86b40",
       "label": "PSC: 6.5%"
+    },
+    {
+      "id": "e0a65f84e315",
+      "from": "b9936236eb57",
+      "to": "35a979b07df2",
+      "label": "Contract Awardee"
     },
     {
       "id": "da23a225f078",

@@ -2,17 +2,19 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 115 reports tracked by AURA.
+Mentioned in 116 reports tracked by AURA.
 
-- Mentions tracked: 115
+- Mentions tracked: 116
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 4
 - Last seen: 29 Oct 2026
 
 ## In the news
 
+- [UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project](https://www.vanguardngr.com/2026/12/utm-flng-nnpc-seal-2-5bn-deal-for-nigerias-first-floating-lng-project/) · Vanguard · 22 Dec 2026
 - [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
 - [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
+- [NNPC delivers first gas to Abuja, targets Kaduna, Kano in 2027](https://punchng.com/nnpc-delivers-first-gas-to-abuja-targets-kaduna-kano-in-2027/) · The Punch · 16 Dec 2026
 
 ## Appointments and departures
 

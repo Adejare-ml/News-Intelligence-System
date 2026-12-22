@@ -2,17 +2,17 @@
 
 Company or body · Manufacturing
 
-Mentioned in 8 reports tracked by AURA.
+Mentioned in 9 reports tracked by AURA.
 
-- Mentions tracked: 8
+- Mentions tracked: 9
 - Holdings: 0
 - Recent stories: 3
 - Last seen: 22 Dec 2026
 
 ## In the news
 
-- [MAN, BUA, Dangote, 13 others slam CBN with N700 billion suit over ‘cancelled’ FX forward contracts](https://nairametrics.com/2026/12/21/man-bua-dangote-13-others-slam-cbn-with-n700-billion-suit-over-cancelled-fx-forward-contracts/) · Nairametrics · 21 Dec 2026
-- [CBN seeks dismissal of Dangote, BUA, MAN’s N700bn FX forward suit](https://news.google.com/rss/articles/CBMikAFBVV95cUxPejE4ZEsyYi1YZ01FZmEwak1jVGlNU29KeUlsLXRZUmdaU3VfTjlmTW9RX2NnWFQ2b3ZvWTNNMk91WUttZUFfLUpvTDNZTlVVWkZJT2lBNkZFay1wX3FOR2dRYkY0R3hWSDl4a0hDVnRZUWtKTm9Ld2FGZFIycXFraklPZ2xkdm9SNGVfbkhsMUk?oc=5) · The Punch · 22 Dec 2026
+- [CBN seeks dismissal of MAN, others, N700b suit over cancelled FX contracts](https://news.google.com/rss/articles/CBMinwFBVV95cUxONkpBbTE2WVpPTnJrSlZpdnVRNFgwQzVjbHM4RmZndXBEU0JPZ1IzMmxkbjNTd1h2NkloalRrOEtyczJzTlREMm00UnhDZlRKMWZjdXpQcW1paUJQSk9ic3BwbVRPRHhTcS1sWnJtdzZ4VV8tZUpnd3BUd0oybjN1YVRmRHRjMFNzN05WQmdxSE1mLWFTS1dGYXJoS0NqLTQ?oc=5) · The Guardian Nigeria · 22 Dec 2026
+- [MAN, 23 leading companies sue CBN over cancelled FX contracts](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmEwYV80bnNHNVJ1VFVUOXhnZEpRdmlvNlVvMk1hRGR2RkFBVHJjVElBdnRna042cTJwbFlRdXFiTnpWR0pnenVsTEN6aGY4OEttM1JzdXBXU24xd3NXWmRfLWJ0a1BERC12UlZ0NGxkallYdnlCYU85RDBld2JudTNJQUs4ZDJHdXNkdkdiMA?oc=5) · The Guardian Nigeria · 22 Dec 2026
 - [MAN backs Dangote’s push for regional power investment](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk1pTFY2WG8zQ0dRbDZvYlBpemU1SU93ZHBGTFRUS1FnZ3I2VzVMREJkemRPYTlJVVg1MURKRldfcS1SV1JSX2lreHMzNW5TUEhsQzRnRG11VGZKc3JpcnZsUXllYUpBQkYzdDNURjUyVFctMVFseGdyNUI2bHl6bFZ6WGgxeGJOVEtYUDVCTUNZU2wzZEw4?oc=5) · The Guardian Nigeria · 17 Dec 2026
 
 ## Appointments and departures

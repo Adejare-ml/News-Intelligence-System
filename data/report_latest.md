@@ -1,37 +1,38 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-22 15:03:58 (UTC)
-**Run Window:** 2026-12-22, all runs to 15:03 (run 2 of the day)
+**Generated on:** 2026-12-22 20:01:14 (UTC)
+**Run Window:** 2026-12-22, all runs to 20:01 (run 3 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 27
-- **High Risk Signals:** 4
-- **Appointments Logged:** 4
-- **Procurement Awards:** 3
+- **Total Articles Processed:** 42
+- **High Risk Signals:** 7
+- **Appointments Logged:** 5
+- **Procurement Awards:** 5
 
 ---
 
-# Executive Intelligence Summary: Nigerian Corporate Transparency and MDAs
-**Report date:** 22 December 2026 | **Coverage:** all articles published on 22 December 2026 up to 15:03 (run 2 of the day)
+# Nigerian Corporate Transparency Intelligence Brief
+**Report date:** 22 December 2026 | **Coverage:** All articles published on 22 December 2026 up to 20:01 (run 3 of the day)
 
 ### Key Developments
-- **CBN FX forward litigation:** MAN, BUA, Dangote-linked firms, Ardova Plc and others are suing the CBN for N700bn over cancelled FX forward contracts. The CBN has asked the Federal High Court in Abuja to dismiss the suit for lack of jurisdiction and as statute-barred. The CBN's audit of the forward contracts was conducted by Deloitte from September 2023. ([ThisDay](https://www.thisdaylive.com/2026/12/22/man-bua-dangote-13-others-sue-cbn-for-n700bn-over-cancelled-fx-deals/))  
-- **MAN, 13 firms sue CBN over cancelled forex contracts**. The Manufacturers Association of Nigeria (MAN) and 13 companies have sued the Central Bank of Nigeria (CBN) over the cancellation of forex contracts. ([Punch Newspapers](https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0kwbFg0b2pCUldralRVQ1h6WVlNZFRkSUplNmVjSlpxMWVnVnNYTmlvRFdPQ3d0UnA4bGtDLUdSeFdtLVVPM3FUMXVNWTg4ZGpkMGgycHY2c0R3bFFRdjZITkJHOW11QWtuVzNLemN2a3JDNXAtM0NmeVNKRENkeUNB?oc=5))  
-- **Spectrum:** The NCC gave provisional approval for MTN Nigeria and Airtel Nigeria to acquire additional spectrum. MTN will acquire rights held by Mafab Communications Limited. ([Nairametrics](https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/))  
-- **Insurance recapitalisation:** NICON Insurance and Nigeria Re have reservations about NAICOM's recapitalisation requirements and are seeking judicial clarification. ([ThisDay](https://www.thisdaylive.com/2026/12/22/nicon-nigeria-re-challenge-naicoms-recapitalisation-requirements/))  
-- **CBN dispute:** Coin Finance promoters demand N35,006,849.32 in interest on a N100m deposit refunded on 3 November 2026 after 475 days. They have given the CBN 14 days before they sue. ([ThisDay](https://www.thisdaylive.com/2026/12/22/finance-house-promoters-demand-n35m-interest-from-cbn/))  
-- **KCB completes acquisition of minority stake in Pesapal to expand digital payments**. Kenya Commercial Bank Group has completed the acquisition of a minority stake in Kenyan payments company Pesapal Limited after receiving all required regulatory approvals. ([Nairametrics](https://nairametrics.com/2026/12/22/kcb-completes-acquisition-of-minority-stake-in-pesapal-to-expand-digital-payments/))  
+- **MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals**. Manufacturers Association of Nigeria, BUA Cement, BUA Foods, Dangote-linked companies, Ardova Plc and 12 other firms have sued the Central Bank of Nigeria for N700 billion over the cancellation of their foreign exchange forward contracts. ([ThisDay](https://www.thisdaylive.com/2026/12/22/man-bua-dangote-13-others-sue-cbn-for-n700bn-over-cancelled-fx-deals/))  
+- **Spectrum:** The NCC gave provisional approval for MTN Nigeria and Airtel Nigeria to acquire more spectrum, including rights held by Mafab Communications. ([Nairametrics](https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/))  
+- **Insurance recapitalisation:** NICON Insurance and Nigeria Re are seeking judicial clarification on NAICOM's recapitalisation requirements. ([ThisDay](https://www.thisdaylive.com/2026/12/22/nicon-nigeria-re-challenge-naicoms-recapitalisation-requirements/))  
+- **Finance House Promoters Demand N35m Interest from CBN**. Promoters of Coin Finance Company Limited have demanded N35,006,849.32 in accrued interest from the Central Bank of Nigeria on a N100 million statutory capital deposit refunded after the CBN suspended new finance company licensing. ([ThisDay](https://www.thisdaylive.com/2026/12/22/finance-house-promoters-demand-n35m-interest-from-cbn/))  
 
 ### High Risk Alerts
-- **Emefiele (score 78):** A witness alleged that former CBN Governor Godwin Emefiele received $400,000 from a CBN contractor through associates. This is an unproven allegation based on testimony and a headline. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWVLQWtmem82TGpsd0FVUWFCVnBuS01FUWtKVENEVzBCTWlGTnVzSk1HUEE2WXJNM1hTbUxITENRNVdsSWtGOThkNDMwdTMwWWM3cXhkYnJ3T2oxLU9TWFhXb3J1SXJkZkxaSWZoSm9IcVJIOFRkTlJaUXZOVnpxVTBKLTBYWUw1Mm1HOFFXSV9fbzY0Slh4SllKR0tjZGRmbEZ1MnBSY29NWVFlZFpOM2N2cURfYUZBSDNYRDFPcVhDaGNVOUlyenZ1ZEtWelVBTmdDdg?oc=5))  
-- **Peter Obi (score 62):** Premium Times alleges he failed to declare interests in 12 companies to the Code of Conduct Bureau. Only the headline was available, so the allegation is unverified. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXdjZ3VEcHNCR2swdm1VVG9lU0JLNkZWMEo2SzU5QXE5VjJGZUpxcS00SW95V2dzYkFYcFRuSWdFTndHY0hsX2VlT2ZmM18xYWRWWlZJaFlRS2lxeXloUGRCNDFJMlBtZXItVENmSGRWbzF6cEVEWnllaFpTcHJPUmc3dHJJWklLOUFtRWdsdXZJWDRJcXlnUEZTdXdqSEZUNzFtOVN0UWlpT3VIUXpxdk94bDRiWTlIc3RneU8xTUU3TUtCOHZCYUJMdW5oNnpvSVE?oc=5))  
+- **Terrorism financing designations:** Nigeria designated seven individuals and four companies, and assets were reportedly frozen. The available text does not name them, so exposure cannot yet be assessed. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2RKQnZBcWlXREYxMTIxaW5SZ0hfcHZUR0ItZ21TUjRweVJnYmhzdElaUkx2Z3BDV21xU0F3cUtRdUViaDRla1VqTEh3SVE5ZTJFM2JTaFl6MndDd3Eycm4yOGFxcm9rajVLRkVwSVlmQWVMTVpZV3BEaXZmOHF4dGFOT00zSXhici1TUEN1MTh5TmN3MzJ3OG04TjhLREpxS0ktOXdNSnBuNnJkblc0VjJadXF0R2MwZ1VfaElwc1BqamFoTGs5RWl1d25DUQ?oc=5))  
+- **INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB**. Premium Times reports an investigation alleging that Peter Obi failed to declare interests in 12 companies to the Code of Conduct Bureau (CCB). ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXdjZ3VEcHNCR2swdm1VVG9lU0JLNkZWMEo2SzU5QXE5VjJGZUpxcS00SW95V2dzYkFYcFRuSWdFTndHY0hsX2VlT2ZmM18xYWRWWlZJaFlRS2lxeXloUGRCNDFJMlBtZXItVENmSGRWbzF6cEVEWnllaFpTcHJPUmc3dHJJWklLOUFtRWdsdXZJWDRJcXlnUEZTdXdqSEZUNzFtOVN0UWlpT3VIUXpxdk94bDRiWTlIc3RneU8xTUU3TUtCOHZCYUJMdW5oNnpvSVE?oc=5))  
+- **FX litigation:** The ₦700bn claim (₦200bn general and ₦500bn exemplary damages) follows a Deloitte audit that reportedly found $2.4bn in invalid claims out of about $7bn. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMinwFBVV95cUxONkpBbTE2WVpPTnJrSlZpdnVRNFgwQzVjbHM4RmZndXBEU0JPZ1IzMmxkbjNTd1h2NkloalRrOEtyczJzTlREMm00UnhDZlRKMWZjdXpQcW1paUJQSk9ic3BwbVRPRHhTcS1sWnJtdzZ4VV8tZUpnd3BUd0oybjN1YVRmRHRjMFNzN05WQmdxSE1mLWFTS1dGYXJoS0NqLTQ?oc=5))  
 
 ### Beneficial Ownership & PSC Disclosures
-Nothing to report here today.
+No holdings appeared in any article's significant-control field today, so there are no PSC disclosures, percentages, PEP flags or pending filings to report.
 
 ### Procurement & Board Changes
-- **NNPC and Oando:** Power deals covering 430MW were reported, with $2.1bn in projected revenue. Contract terms and ownership of the vehicles involved are not stated. ([Vanguard News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUlhbW5HSXlEWDlwdEctV2dnSUVkdjNyM2V4UVNpeUtreTZidjNIcTdUb2dtbEIzTWRUdkRFSlpubmNCd0l1STdnN3QteXlXZF91V1EzNGZPZHBlTEtXbXB6bEMtRjRlcGwzNmNURV9lWVNTdVB6LU1RLW1sVEQtbW5QbU5ZSlZRWFpUX3ZaQ0xKWlhibENj0gGcAUFVX3lxTE1TWmFQU1FrX2RtWDZJRDVpZG5aY0M3TnZocWwxUWlLeVVmS3l1Y1BXX20tS0RxM2lld2NOOUdhSU92dkJld3hveXMxOGh2clhzOXlxdTA2YlZzMmIySks4NUV6Y0ZBdmdHMkdXWGZmZXJSY3hOM2RnTHJKQXVaejE0OGFvUy1DT1c2Z2N3UjB1QTIzd0dEY0pqcEo2Qw?oc=5))  
-- **Lagos State:** It upgraded 27 primary health centres and procured 1.3 million malaria test kits. No contractor or value was disclosed. ([Punch Newspapers](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekh3QlJzc0JZSk93Z242RncwbmU5ZHMzMkp5dHJXRmVzRzBBOFVrd1BoZzgyVDZKWTVTbEdjLVp3Zl81d2prY3pVSTZJTGlELVhaeXhXWlpSTU13VUZxdXVHN3hQaGIzNnVpQVZkTWZXb3ZfTVdsMVdGbGkzUHY4bzFWRVBPMDhtVzl6RTNVOGZIV0Q1Tkxzdg?oc=5))  
-- **New CEOs, chairman set to take over at NGX-listed companies in 2027**. Several NGX-listed companies are preparing for leadership changes in 2027, with multiple chief executives and managing directors expected to step down as successors take office. ([Nairametrics](https://nairametrics.com/2026/12/22/new-ceos-chairman-set-to-take-over-at-ngx-listed-companies-in-2027/))  
+- **Ekiti brigade base:** Ekiti State approved ₦12.57bn for a new army brigade base and other projects. No contractor is named, so the award process needs scrutiny. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMiygFBVV95cUxORnJGd3dVdjRRRXhMekE5TkozZFF4MGYxdmtRclFubXgwMnYwS2RTdVBKVWRhVE1lNXAzSkJwWmtSWHpZZEk0WEFseEM4NE14d2dXTEVZaWRQd0JCYXhqcnd5U2hIdjl5VFUwUUxRSkV6cmNsOC15c2JUdEI4VEZXRUJqdC1kN214ZEZPbTNXNEg2aXhidVdNV3ZlUFRSc09SNG5FRmFoQk9PX0l1X1M3VGZVYlBVLTZJSFl2RHpKTjJ0eFp6UmNpNzZR?oc=5))  
+- **NNPC/SEPNU gas contract:** UTM FLNG is the counterparty to a 15-year wet gas sales agreement tied to the $2.5bn project. ([Premium Times](https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html))  
+- **NNPC–Oando power deals:** The headline reports 430MW of power deals and projected revenue of $2.1bn. Terms are not available. ([Vanguard News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUlhbW5HSXlEWDlwdEctV2dnSUVkdjNyM2V4UVNpeUtreTZidjNIcTdUb2dtbEIzTWRUdkRFSlpubmNCd0l1STdnN3QteXlXZF91V1EzNGZPZHBlTEtXbXB6bEMtRjRlcGwzNmNURV9lWVNTdVB6LU1RLW1sVEQtbW5QbU5ZSlZRWFpUX3ZaQ0xKWlhibENj0gGcAUFVX3lxTE1TWmFQU1FrX2RtWDZJRDVpZG5aY0M3TnZocWwxUWlLeVVmS3l1Y1BXX20tS0RxM2lld2NOOUdhSU92dkJld3hveXMxOGh2clhzOXlxdTA2YlZzMmIySks4NUV6Y0ZBdmdHMkdXWGZmZXJSY3hOM2RnTHJKQXVaejE0OGFvUy1DT1c2Z2N3UjB1QTIzd0dEY0pqcEo2Qw?oc=5))  
+- **Lagos health procurement:** Lagos upgraded 27 primary health centres and procured 1.3 million malaria test kits. No contractor or value is given. ([Punch Newspapers](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekh3QlJzc0JZSk93Z242RncwbmU5ZHMzMkp5dHJXRmVzRzBBOFVrd1BoZzgyVDZKWTVTbEdjLVp3Zl81d2prY3pVSTZJTGlELVhaeXhXWlpSTU13VUZxdXVHN3hQaGIzNnVpQVZkTWZXb3ZfTVdsMVdGbGkzUHY4bzFWRVBPMDhtVzl6RTNVOGZIV0Q1Tkxzdg?oc=5))  
+- **Access Bank names Abraham Aziegbe to executive director role**. Access Bank has named Abraham Aziegbe to an executive director role, according to a Premium Times Nigeria report. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWZJcldWSkNaVG9nc3FTVmR0ajFTQzR5SENBYmNoVGRfMjFwZXJ4eEhlUjUyQkNwMGJ5LXUta2Rzd3d1T05yU2hCSkh3UTRPRnFlSjB5djc5QmhlM3JVNUxmMmcya1RVdHZpRXhnZEtoS1N5ckJ6SUxDY0R3YnMxOW5xcl9ibjhnS2duZ0FfNDJXeWRzWE9kVGQyRVk2ampyOENCY0tpdGZXRFhnWWh1VnF4U1V0enlJ?oc=5))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*
