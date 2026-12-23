@@ -10,15 +10,6 @@
       "previous_mentions": 1
     },
     {
-      "key": "port harcourt refinery",
-      "label": "Port Harcourt Refinery",
-      "recent_avg": 40.0,
-      "previous_avg": 72.0,
-      "delta": -32.0,
-      "recent_mentions": 2,
-      "previous_mentions": 1
-    },
-    {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
       "recent_avg": 35.0,
@@ -30,19 +21,46 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 31.9,
-      "previous_avg": 47.3,
-      "delta": -15.4,
-      "recent_mentions": 18,
-      "previous_mentions": 7
+      "recent_avg": 30.8,
+      "previous_avg": 50.4,
+      "delta": -19.6,
+      "recent_mentions": 20,
+      "previous_mentions": 8
+    },
+    {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 55.9,
+      "previous_avg": 72.0,
+      "delta": -16.1,
+      "recent_mentions": 7,
+      "previous_mentions": 1
+    },
+    {
+      "key": "andy odeh",
+      "label": "Andy Odeh",
+      "recent_avg": 51.3,
+      "previous_avg": 67.0,
+      "delta": -15.7,
+      "recent_mentions": 3,
+      "previous_mentions": 2
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 35.4,
+      "previous_avg": 22.5,
+      "delta": 12.9,
+      "recent_mentions": 5,
+      "previous_mentions": 4
     },
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "recent_avg": 24.7,
+      "recent_avg": 24.2,
       "previous_avg": 15.0,
-      "delta": 9.7,
-      "recent_mentions": 9,
+      "delta": 9.2,
+      "recent_mentions": 10,
       "previous_mentions": 1
     },
     {
@@ -64,30 +82,21 @@
       "previous_mentions": 1
     },
     {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 32.0,
-      "previous_avg": 25.0,
-      "delta": 7.0,
-      "recent_mentions": 6,
-      "previous_mentions": 3
-    },
-    {
       "key": "port harcourt refining company",
       "label": "Port Harcourt Refining Company",
-      "recent_avg": 67.0,
+      "recent_avg": 67.3,
       "previous_avg": 62.0,
-      "delta": 5.0,
-      "recent_mentions": 2,
+      "delta": 5.3,
+      "recent_mentions": 3,
       "previous_mentions": 1
     },
     {
       "key": "warri refining and petrochemical company",
       "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 67.0,
+      "recent_avg": 67.3,
       "previous_avg": 62.0,
-      "delta": 5.0,
-      "recent_mentions": 2,
+      "delta": 5.3,
+      "recent_mentions": 3,
       "previous_mentions": 1
     },
     {
@@ -118,15 +127,6 @@
       "previous_mentions": 1
     },
     {
-      "key": "andy odeh",
-      "label": "Andy Odeh",
-      "recent_avg": 67.0,
-      "previous_avg": 67.0,
-      "delta": 0.0,
-      "recent_mentions": 2,
-      "previous_mentions": 2
-    },
-    {
       "key": "godwin emefiele",
       "label": "Godwin Emefiele",
       "recent_avg": 73.3,
@@ -154,15 +154,6 @@
       "previous_mentions": 0
     },
     {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 57.9,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 8,
-      "previous_mentions": 0
-    },
-    {
       "key": "economic and financial crimes commission efcc",
       "label": "Economic and Financial Crimes Commission (EFCC)",
       "recent_avg": 55.0,
@@ -174,13 +165,22 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "recent_avg": 45.9,
+      "recent_avg": 45.8,
       "previous_avg": null,
       "delta": null,
-      "recent_mentions": 11,
+      "recent_mentions": 12,
+      "previous_mentions": 0
+    },
+    {
+      "key": "central bank of cbn",
+      "label": "Central Bank of Nigeria (CBN)",
+      "recent_avg": 45.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
       "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-22 20:02:07"
+  "generated": "2026-12-23 03:22:43"
 }

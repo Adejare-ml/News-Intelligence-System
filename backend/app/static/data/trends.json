@@ -1,19 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 133,
-  "previous_articles": 16,
+  "recent_articles": 136,
+  "previous_articles": 19,
   "rising": [
     {
       "term": "gas",
-      "recent": 21,
+      "recent": 23,
       "previous": 0,
-      "change": 21
+      "change": 23
     },
     {
       "term": "nnpc",
-      "recent": 23,
+      "recent": 27,
       "previous": 8,
-      "change": 15
+      "change": 19
     },
     {
       "term": "first",
@@ -22,16 +22,16 @@
       "change": 12
     },
     {
-      "term": "cbn",
-      "recent": 10,
+      "term": "nmdpra",
+      "recent": 12,
       "previous": 0,
-      "change": 10
+      "change": 12
     },
     {
-      "term": "nmdpra",
-      "recent": 10,
+      "term": "cbn",
+      "recent": 11,
       "previous": 0,
-      "change": 10
+      "change": 11
     },
     {
       "term": "targets",
@@ -58,15 +58,45 @@
       "change": 8
     },
     {
-      "term": "nigeria\u2019s",
-      "recent": 8,
-      "previous": 1,
+      "term": "project",
+      "recent": 9,
+      "previous": 2,
       "change": 7
     }
   ],
   "falling": [
     {
+      "term": "chinese",
+      "recent": 4,
+      "previous": 6,
+      "change": -2
+    },
+    {
+      "term": "warri",
+      "recent": 3,
+      "previous": 5,
+      "change": -2
+    },
+    {
+      "term": "harcourt refineries",
+      "recent": 2,
+      "previous": 4,
+      "change": -2
+    },
+    {
+      "term": "warri port",
+      "recent": 2,
+      "previous": 4,
+      "change": -2
+    },
+    {
       "term": "chinese partners",
+      "recent": 0,
+      "previous": 2,
+      "change": -2
+    },
+    {
+      "term": "council",
       "recent": 0,
       "previous": 2,
       "change": -2
@@ -94,52 +124,22 @@
       "recent": 0,
       "previous": 2,
       "change": -2
-    },
-    {
-      "term": "nnpc revives",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "olokola",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "olokola lng",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "revival",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "revives",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 78,
-      "previous": 9
+      "recent": 79,
+      "previous": 11
     },
     {
       "category": "Company",
-      "recent": 35,
-      "previous": 6
+      "recent": 36,
+      "previous": 7
     },
     {
       "category": "Legal",
-      "recent": 19,
+      "recent": 20,
       "previous": 1
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-22 20:02:06"
+  "generated": "2026-12-23 03:22:43"
 }

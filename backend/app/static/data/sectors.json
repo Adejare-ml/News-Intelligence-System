@@ -3,12 +3,12 @@
     {
       "industry": "Oil & Gas",
       "companies": 123,
-      "mentions": 436,
+      "mentions": 443,
       "risk": {
-        "Medium": 33,
+        "Medium": 32,
         "Low": 58,
         "Critical": 2,
-        "High": 30
+        "High": 31
       },
       "inferred": 18
     },
@@ -25,13 +25,13 @@
     },
     {
       "industry": "General",
-      "companies": 88,
-      "mentions": 104,
+      "companies": 90,
+      "mentions": 106,
       "risk": {
         "Low": 74,
         "Critical": 3,
         "High": 5,
-        "Medium": 6
+        "Medium": 8
       },
       "inferred": 0
     },
@@ -60,7 +60,7 @@
     {
       "industry": "Conglomerate",
       "companies": 10,
-      "mentions": 38,
+      "mentions": 39,
       "risk": {
         "Medium": 5,
         "Low": 3,
@@ -1379,7 +1379,7 @@
     "public": 193,
     "civil": 147,
     "not_entity": 357,
-    "unresolved": 85
+    "unresolved": 87
   },
-  "generated": "2026-12-22 20:02:07"
+  "generated": "2026-12-23 03:22:43"
 }
