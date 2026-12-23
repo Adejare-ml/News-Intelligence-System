@@ -1,18 +1,18 @@
 {
-  "edition": "20261222-13615-preview",
+  "edition": "20261223-13651-preview",
   "preview": true,
-  "built_at": "2026-12-22 20:02:07",
-  "date": "Tuesday 22 December 2026",
-  "subject": "AURA alert · Tue 22 Dec · 12 stories, 3 risk alerts",
-  "preheader": "CBN seeks dismissal of MAN, others, N700b suit over cancelled FX contracts · 12 stories, 3 risk alerts",
+  "built_at": "2026-12-23 03:22:44",
+  "date": "Wednesday 23 December 2026",
+  "subject": "AURA alert · Wed 23 Dec · NNPC, NMDPRA disagree over refinery crude",
+  "preheader": "Also: CBN seeks dismissal of MAN, others, N700b suit over cancelled FX contracts · 15 stories, 4 risk alerts",
   "since": "Tue 22 Dec, 16:04 Lagos",
-  "through_id": 13615,
+  "through_id": 13651,
   "stats": {
-    "reports": 15,
-    "stories": 12,
-    "outlets": 5,
-    "risk_alerts": 3,
-    "public_money": 1,
+    "reports": 21,
+    "stories": 15,
+    "outlets": 6,
+    "risk_alerts": 4,
+    "public_money": 2,
     "appointments": 1,
     "ownership": 0
   },
@@ -21,25 +21,68 @@
   ],
   "overview": [
     {
-      "text": "The Central Bank of Nigeria has asked the Federal High Court in Abuja to dismiss a ₦700 billion suit filed by the Manufacturers Association of Nigeria and 23 other companies over the cancellation of their foreign exchange forward contracts.",
+      "text": "NEITI's 2024 Oil and Gas Industry Audit Report found conflicting records between NNPC and NMDPRA on about 2.25 million barrels of crude oil valued at $184.81m supplied to the Port Harcourt and Warri refineries in 2024.",
       "card": 1,
+      "outlet": "Punch"
+    },
+    {
+      "text": "The Central Bank of Nigeria has asked the Federal High Court in Abuja to dismiss a ₦700 billion suit filed by the Manufacturers Association of Nigeria and 23 other companies over the cancellation of their foreign exchange forward contracts.",
+      "card": 2,
       "outlet": "The Guardian"
     },
     {
       "text": "Nigeria has designated seven individuals and four companies over terrorism financing.",
-      "card": 2,
-      "outlet": "Premium Times"
-    },
-    {
-      "text": "The federal government has frozen the assets of seven individuals and four firms over alleged terrorism financing.",
       "card": 3,
-      "outlet": "The Guardian"
+      "outlet": "Premium Times"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [
+        "Alert",
+        "Developing"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 68/100",
+      "headline": "NNPC, NMDPRA disagree over refinery crude",
+      "byline": "Punch · Wed 23 Dec, 01:40 Lagos · latest of 2 reports from 1 outlet",
+      "outlet": "Punch",
+      "what_happened": "NEITI's 2024 Oil and Gas Industry Audit Report found conflicting records between NNPC and NMDPRA on about 2.25 million barrels of crude oil valued at $184.81m supplied to the Port Harcourt and Warri refineries in 2024. NEITI warned that unreconciled deliveries of this size could hide losses or misallocation under the domestic crude supply obligation.",
+      "key_facts": [
+        "NNPC recorded 1,983,002 barrels valued at $158m supplied to the Port Harcourt Refining Company in 2024.",
+        "NMDPRA recorded only 683,059 barrels received by the old Port Harcourt refinery and no receipts by the Warri refinery.",
+        "Seven refineries received a combined 91.21 million barrels of crude oil in 2024, about 33.7 per cent of installed capacity.",
+        "NNPC and NMDPRA disagree over refinery crude supply figures. (Punch)"
+      ],
+      "timeline": [
+        "Wed 23 Dec, 00:06 · Punch: “NNPC, NMDPRA disagree over refinery crude supply figures”",
+        "Wed 23 Dec, 01:40 · Punch: “NNPC, NMDPRA disagree over refinery crude” (lead report)"
+      ],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: Unreconciled crude volumes supplied under the domestic crude supply obligation raise questions about accountability for state-owned refinery supply and public crude revenue. NEITI's audit recommends cargo-by-cargo reconciliation using bills of lading, shore-tank receipts and refinery material balances."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigerian National Petroleum Company Limited",
+        "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+        "Nigerian Upstream Petroleum Regulatory Authority",
+        "Port Harcourt Refining Company",
+        "Warri Refining and Petrochemical Company"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -91,7 +134,7 @@
       "also_more": 1
     },
     {
-      "n": 2,
+      "n": 3,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
@@ -120,7 +163,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 4,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -151,49 +194,6 @@
       "also_more": 0
     },
     {
-      "n": 4,
-      "theme": "Regulation & enforcement",
-      "event_type": "Other",
-      "flags": [
-        "Developing"
-      ],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "FX Dispute: Dangote, BUA, 22 other companies file N700bn suit against CBN",
-      "byline": "Vanguard · Tue 22 Dec, 20:46 Lagos · latest of 2 reports from 2 outlets",
-      "outlet": "Vanguard",
-      "what_happened": "Twenty-four companies, including Dangote and BUA, have filed a N700 billion lawsuit against the Central Bank of Nigeria. The suit challenges the alleged unlawful cancellation of their foreign exchange forward contracts.",
-      "key_facts": [
-        "Twenty-four companies have instituted a N700 billion suit against the Central Bank of Nigeria (CBN).",
-        "The suit alleges unlawful cancellation of the companies' foreign exchange (FX) forward contracts."
-      ],
-      "timeline": [
-        "Tue 22 Dec, 10:45 · Punch: “CBN seeks dismissal of Dangote, BUA, MAN’s N700bn FX forward suit”",
-        "Tue 22 Dec, 20:46 · Vanguard: “FX Dispute: Dangote, BUA, 22 other companies file N700bn suit against CBN” (lead report)"
-      ],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The case pits large Nigerian corporates against the central bank over FX contracts, a matter with significant implications for business access to foreign exchange and public financial policy."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Dangote Group",
-        "BUA Group",
-        "Central Bank of Nigeria"
-      ],
-      "source": {
-        "outlet": "Vanguard",
-        "url": "https://www.vanguardngr.com/2026/12/fx-dispute-dangote-bua-22-other-companies-file-n700bn-suit-against-cbn/"
-      },
-      "also_reported": [
-        {
-          "outlet": "Punch",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejE4ZEsyYi1YZ01FZmEwak1jVGlNU29KeUlsLXRZUmdaU3VfTjlmTW9RX2NnWFQ2b3ZvWTNNMk91WUttZUFfLUpvTDNZTlVVWkZJT2lBNkZFay1wX3FOR2dRYkY0R3hWSDl4a0hDVnRZUWtKTm9Ld2FGZFIycXFraklPZ2xkdm9SNGVfbkhsMUk?oc=5"
-        }
-      ],
-      "also_more": 0
-    },
-    {
       "n": 5,
       "theme": "Other",
       "event_type": "Other",
@@ -202,36 +202,41 @@
       ],
       "alert": false,
       "risk": "",
-      "headline": "UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project",
-      "byline": "Vanguard · Tue 22 Dec, 20:52 Lagos · latest of 3 reports from 2 outlets",
-      "outlet": "Vanguard",
-      "what_happened": "UTM FLNG Limited and the Nigerian National Petroleum Company Limited (NNPC Ltd) have taken Final Investment Decision on a $2.5 billion floating liquefied natural gas project. The project is described as paving the way for Nigeria's first Floating LNG facility and is being developed in partnership with the Delta State Government.",
+      "headline": "NNPC, UTM commit $2.5bn to offshore gas project",
+      "byline": "Punch · Wed 23 Dec, 01:40 Lagos · latest of 4 reports from 3 outlets",
+      "outlet": "Punch",
+      "what_happened": "NNPC Limited and UTM FLNG Limited have taken a Final Investment Decision on a $2.5bn floating liquefied natural gas project, Nigeria's first floating gas processing facility. The project will have an overall production capacity of 1.8 million tonnes per annum and will process gas from the Yoho Field in OML 104.",
       "key_facts": [
-        "UTM FLNG Limited and NNPC Ltd have taken Final Investment Decision (FID) on a $2.5 billion floating LNG project.",
-        "The project is being developed in partnership with the Delta State Government.",
-        "The project is described as Nigeria's first Floating LNG facility.",
-        "The gas supply arrangement is backed by a 15-year Wet Gas Sales and Purchase Agreement (WGSPA). (Premium Times)"
+        "NNPC Limited and UTM FLNG Limited took a Final Investment Decision on a $2.5bn floating LNG project.",
+        "The facility will have an overall production capacity of 1.8 million tonnes per annum.",
+        "The facility will process approximately 200 million standard cubic feet of gas per day from the Yoho Field, OML 104.",
+        "The floating facility's sail-away to Nigeria is scheduled for the fourth quarter of 2030."
       ],
       "timeline": [
         "Tue 22 Dec, 18:06 · Vanguard: “NNPC, UTM take FID on $2.5bn floating LNG project”",
         "Tue 22 Dec, 19:04 · Premium Times: “NNPC, UTM reach $2.5bn FID on Nigeria’s first floating LNG project”",
-        "Tue 22 Dec, 20:52 · Vanguard: “UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project” (lead report)"
+        "Tue 22 Dec, 20:52 · Vanguard: “UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project”",
+        "Wed 23 Dec, 01:40 · Punch: “NNPC, UTM commit $2.5bn to offshore gas project” (lead report)"
       ],
       "headline_only": false,
-      "analysis": [
-        "Why it matters: The deal commits public energy company NNPC Ltd and a state government to a large gas infrastructure investment, so its ownership structure and terms will matter for public money and transparency."
-      ],
+      "analysis": [],
       "ownership_caveat": "",
       "named": [
+        "Nigerian National Petroleum Company Limited",
         "UTM FLNG Limited",
-        "Nigerian National Petroleum Company Limited (NNPC Ltd)",
-        "Delta State Government"
+        "Seplat Energy",
+        "Delta State Government",
+        "Bayo Ojulari"
       ],
       "source": {
-        "outlet": "Vanguard",
-        "url": "https://www.vanguardngr.com/2026/12/utm-flng-nnpc-seal-2-5bn-deal-for-nigerias-first-floating-lng-project/"
+        "outlet": "Punch",
+        "url": "https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/?utm_source=rss.punchng.com&utm_medium=web"
       },
       "also_reported": [
+        {
+          "outlet": "Vanguard",
+          "url": "https://www.vanguardngr.com/2026/12/utm-flng-nnpc-seal-2-5bn-deal-for-nigerias-first-floating-lng-project/"
+        },
         {
           "outlet": "Premium Times",
           "url": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html"
@@ -243,48 +248,69 @@
   "also": [
     {
       "n": 6,
+      "theme": "Regulation & enforcement",
+      "text": "Twenty-four companies, including Dangote and BUA, have filed a N700 billion lawsuit against the Central Bank of Nigeria.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/fx-dispute-dangote-bua-22-other-companies-file-n700bn-suit-against-cbn/"
+    },
+    {
+      "n": 7,
+      "theme": "Regulation & enforcement",
+      "text": "The Central Bank of Nigeria has challenged the jurisdiction of the Federal High Court in Abuja to hear a N700 billion suit filed by 22 companies, including subsidiaries of Dangote Group, Flour Mills of Nigeria and BUA Group.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/cbn-asks-court-to-decline-jurisdiction-over-suit-by-dangote-bua-22-others/"
+    },
+    {
+      "n": 8,
       "theme": "Other",
       "text": "UTM Offshore Limited, the Nigerian National Petroleum Company (NNPC) and the Delta State Government have reached a final investment decision on a $2.5bn floating liquefied natural gas (FLNG) project.",
       "outlet": "BusinessDay",
       "url": "https://businessday.ng/energy/article/utms-2-5bn-flng-final-investment-decision-signals-new-era-for-african-led-gas-development/"
     },
     {
-      "n": 7,
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "The National Pension Commission (PenCom) has warned employers that failure to meet statutory pension obligations could cost them Federal Government contracts, pension fund investments and other pension-industry business from 2027.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/pencom-threatens-pension-defaulters-with-2027-contract-restrictions/"
+    },
+    {
+      "n": 10,
       "theme": "Other",
       "text": "Nigeria's first floating LNG project has received a $2.5 billion investment decision, according to a headline published by The Eagle Online.",
       "outlet": "The Eagle Online",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVGM1NoQ25OeUJONnBXdFd6My1RTE9UdmdoWjlqdHBYRDFmSWNGeTZ2cDluUmJqcVZ4VWVmdHoyU0ZZMDduWDBESFVUWlJUWUtCQkQzQ3lnRVRBN3E0cDUzek9rTjl0dlRRYUE5MU9kRDJlR3lOWkZuMTMyVWxRRi11SmlTdjBqUkV6QlBVU2s1anVrZlVhdzF2Zmd5QQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 11,
       "theme": "Regulation & enforcement",
       "text": "Femi Otedola, Nestoil's chairperson, has requested that his prosecution be stopped, and the police and the Attorney General of the Federation (AGF) have opposed the application.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlVWOWpfZVJVblVheWxxQlkyLXZ0WnRIa2F0SzY3SXdWUC1idFJWcC05SW1PemRxRllvZ1B3WU5kSGlqTDdpLWZoczNGT2N4bXVaTjQtS1V3eHVoSDRFNGRzTnVCMzh0LVhBVXZuQVkycjJwSE9SRWVNNndwUXBFM0xuaDJ3WWlqb0RTUmJKc3ZzTG03REFrTG1wNGRsLWJqZ0lUbW1Zd241OUtTZTAyRmdSOUJHNWQ0V3VOREUtMENkYmE1WlMwSlQ3VQ?oc=5"
     },
     {
-      "n": 9,
+      "n": 12,
       "theme": "Public money",
       "text": "The Ekiti State Government has approved N12.57 billion for the construction of a new army brigade base and other projects.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnJGd3dVdjRRRXhMekE5TkozZFF4MGYxdmtRclFubXgwMnYwS2RTdVBKVWRhVE1lNXAzSkJwWmtSWHpZZEk0WEFseEM4NE14d2dXTEVZaWRQd0JCYXhqcnd5U2hIdjl5VFUwUUxRSkV6cmNsOC15c2JUdEI4VEZXRUJqdC1kN214ZEZPbTNXNEg2aXhidVdNV3ZlUFRSc09SNG5FRmFoQk9PX0l1X1M3VGZVYlBVLTZJSFl2RHpKTjJ0eFp6UmNpNzZR?oc=5"
     },
     {
-      "n": 10,
+      "n": 13,
       "theme": "People",
       "text": "Access Bank has named Abraham Aziegbe to an executive director role, according to a Premium Times Nigeria report.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWZJcldWSkNaVG9nc3FTVmR0ajFTQzR5SENBYmNoVGRfMjFwZXJ4eEhlUjUyQkNwMGJ5LXUta2Rzd3d1T05yU2hCSkh3UTRPRnFlSjB5djc5QmhlM3JVNUxmMmcya1RVdHZpRXhnZEtoS1N5ckJ6SUxDY0R3YnMxOW5xcl9ibjhnS2duZ0FfNDJXeWRzWE9kVGQyRVk2ampyOENCY0tpdGZXRFhnWWh1VnF4U1V0enlJ?oc=5"
     },
     {
-      "n": 11,
+      "n": 14,
       "theme": "Other",
       "text": "RwandAir has settled a ₦15 million fine imposed by the Nigerian Civil Aviation Authority (NCAA) over a damaged baggage complaint.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbUhwSFQyOUdSR1VNTjlPT1RPbTZBRWVQbFZCUlBnZVQtM1hCT2h1Z2plMlJzVzZsZkEyOXZrMTZRd3E1dnFMLVNLbGV1clZpVzlVUUJqTFZ5SDFxd05lYlBYOEJCemw3bXYzR1JSeFFoUlRsYWdfMWxJWW5rREtJNVczeXRrdnBlS25Xd3dqajJJRkNzSkJmTUVnRWFzMm4tUG4yMmFoYTJUZUJHY0dpVGpORFQwUDhkWnpfOHB0TjFkQi1BMHJ5OGJBaEg2Z1VZWFE?oc=5"
     },
     {
-      "n": 12,
+      "n": 15,
       "theme": "Other",
       "text": "FHFL has commissioned student housing projects in Akwa Ibom and Delta States.",
       "outlet": "Premium Times",
@@ -299,6 +325,10 @@
     {
       "term": "CBN",
       "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NMDPRA",
+      "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
     },
     {
       "term": "NNPC",

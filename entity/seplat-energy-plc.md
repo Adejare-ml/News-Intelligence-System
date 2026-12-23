@@ -4,9 +4,9 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 13
+- Mentions tracked: 14
 - Holdings: 1
-- Last seen: 22 Dec 2026
+- Last seen: 23 Dec 2026
 
 ## Who is reported to control it
 

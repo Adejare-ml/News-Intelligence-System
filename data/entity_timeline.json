@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 137,
+      "total_mentions": 140,
       "points": [
         {
           "week": "2026-09-14",
@@ -85,9 +85,9 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 35.7,
-          "max_risk": 62
+          "mentions": 6,
+          "avg_risk": 36.7,
+          "max_risk": 68
         }
       ]
     },
@@ -276,7 +276,7 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 98,
+      "total_mentions": 99,
       "points": [
         {
           "week": "2026-09-07",
@@ -364,8 +364,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 10,
-          "avg_risk": 43.5,
+          "mentions": 11,
+          "avg_risk": 43.6,
           "max_risk": 78
         }
       ]
@@ -566,6 +566,73 @@
       ]
     },
     {
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "total_mentions": 31,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 5,
+          "avg_risk": 27.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 4,
+          "avg_risk": 25.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 27.5,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 9,
+          "avg_risk": 20.6,
+          "max_risk": 68
+        }
+      ]
+    },
+    {
       "key": "bola tinubu",
       "label": "Bola Tinubu",
       "total_mentions": 30,
@@ -635,7 +702,7 @@
     {
       "key": "dangote refinery",
       "label": "Dangote Refinery",
-      "total_mentions": 29,
+      "total_mentions": 30,
       "points": [
         {
           "week": "2026-09-07",
@@ -699,76 +766,9 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "total_mentions": 29,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 5,
-          "avg_risk": 27.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 4,
-          "avg_risk": 25.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-05",
           "mentions": 2,
-          "avg_risk": 27.5,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 7,
-          "avg_risk": 13.1,
-          "max_risk": 15
+          "avg_risk": 51.5,
+          "max_risk": 68
         }
       ]
     },
@@ -909,7 +909,7 @@
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "total_mentions": 26,
+      "total_mentions": 27,
       "points": [
         {
           "week": "2026-09-14",
@@ -961,8 +961,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 6,
-          "avg_risk": 23.7,
+          "mentions": 7,
+          "avg_risk": 23.1,
           "max_risk": 55
         }
       ]
@@ -1796,6 +1796,55 @@
       ]
     },
     {
+      "key": "seplat energy",
+      "label": "Seplat Energy Plc",
+      "total_mentions": 11,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 2,
+          "avg_risk": 50.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "socio economic rights and accountability project",
       "label": "Socio-Economic Rights and Accountability Project",
       "total_mentions": 11,
@@ -1903,49 +1952,6 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "seplat energy",
-      "label": "Seplat Energy Plc",
-      "total_mentions": 10,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 2,
-          "avg_risk": 50.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
         }
       ]
     },
@@ -2240,6 +2246,37 @@
       ]
     },
     {
+      "key": "delta state government",
+      "label": "Delta State Government",
+      "total_mentions": 8,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 21.7,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "festus keyamo",
       "label": "Festus Keyamo",
       "total_mentions": 8,
@@ -2530,37 +2567,6 @@
       ]
     },
     {
-      "key": "delta state government",
-      "label": "Delta State Government",
-      "total_mentions": 7,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 22.5,
-          "max_risk": 25
-        }
-      ]
-    },
-    {
       "key": "mele kyari",
       "label": "Mele Kyari",
       "total_mentions": 7,
@@ -2570,6 +2576,49 @@
           "mentions": 7,
           "avg_risk": 48.3,
           "max_risk": 78
+        }
+      ]
+    },
+    {
+      "key": "national pension commission",
+      "label": "National Pension Commission",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
         }
       ]
     },
@@ -2632,6 +2681,31 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
+        }
+      ]
+    },
+    {
+      "key": "andy odeh",
+      "label": "Andy Odeh",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 4,
+          "avg_risk": 67.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
         }
       ]
     },
@@ -2927,43 +3001,6 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "national pension commission",
-      "label": "National Pension Commission",
-      "total_mentions": 6,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-16",
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
@@ -3436,21 +3473,27 @@
       ]
     },
     {
-      "key": "andy odeh",
-      "label": "Andy Odeh",
+      "key": "bua",
+      "label": "BUA Group",
       "total_mentions": 5,
       "points": [
         {
-          "week": "2026-11-23",
+          "week": "2026-11-30",
           "mentions": 1,
-          "avg_risk": 55.0,
-          "max_risk": 55
+          "avg_risk": 15.0,
+          "max_risk": 15
         },
         {
           "week": "2026-12-14",
-          "mentions": 4,
-          "avg_risk": 67.0,
-          "max_risk": 72
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 38.3,
+          "max_risk": 45
         }
       ]
     },
@@ -4211,31 +4254,6 @@
       ]
     },
     {
-      "key": "bua",
-      "label": "BUA Group",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
       "key": "code of conduct bureau",
       "label": "Code of Conduct Bureau",
       "total_mentions": 4,
@@ -4962,6 +4980,25 @@
       ]
     },
     {
+      "key": "port harcourt refining company",
+      "label": "Port Harcourt Refining Company",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 67.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 68
+        }
+      ]
+    },
+    {
       "key": "rmb",
       "label": "RMB Nigeria",
       "total_mentions": 4,
@@ -5100,6 +5137,25 @@
       ]
     },
     {
+      "key": "warri refining and petrochemical company",
+      "label": "Warri Refining and Petrochemical Company",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 67.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 68
+        }
+      ]
+    },
+    {
       "key": "west african examinations council",
       "label": "West African Examinations Council",
       "total_mentions": 4,
@@ -5229,6 +5285,31 @@
           "mentions": 3,
           "avg_risk": 45.0,
           "max_risk": 55
+        }
+      ]
+    },
+    {
+      "key": "bayo ojulari",
+      "label": "Bayo Ojulari",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
         }
       ]
     },
@@ -6206,25 +6287,6 @@
       ]
     },
     {
-      "key": "port harcourt refining company",
-      "label": "Port Harcourt Refining Company",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 67.0,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
-        }
-      ]
-    },
-    {
       "key": "revenue mobilisation allocation and fiscal commission",
       "label": "Revenue Mobilisation Allocation and Fiscal Commission",
       "total_mentions": 3,
@@ -6352,6 +6414,32 @@
       ]
     },
     {
+      "key": "utm",
+      "label": "UTM",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "uber",
       "label": "Uber",
       "total_mentions": 3,
@@ -6437,25 +6525,6 @@
           "mentions": 2,
           "avg_risk": 63.5,
           "max_risk": 72
-        }
-      ]
-    },
-    {
-      "key": "warri refining and petrochemical company",
-      "label": "Warri Refining and Petrochemical Company",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 67.0,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
         }
       ]
     },
@@ -6723,25 +6792,6 @@
           "week": "2026-09-14",
           "mentions": 2,
           "avg_risk": 17.5,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "bayo ojulari",
-      "label": "Bayo Ojulari",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
           "max_risk": 20
         }
       ]
@@ -7761,39 +7811,7 @@
           "max_risk": 45
         }
       ]
-    },
-    {
-      "key": "mutiu sunmonu",
-      "label": "Mutiu Sunmonu",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-23",
-          "mentions": 2,
-          "avg_risk": 50.0,
-          "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "ndc",
-      "label": "NDC",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2026-12-22 20:02:07"
+  "generated": "2026-12-23 03:22:43"
 }

@@ -2,15 +2,16 @@
 
 Company or body · Conglomerate
 
-Mentioned in 7 reports tracked by AURA.
+Mentioned in 8 reports tracked by AURA.
 
-- Mentions tracked: 7
+- Mentions tracked: 8
 - Holdings: 0
-- Recent stories: 1
-- Last seen: 22 Dec 2026
+- Recent stories: 2
+- Last seen: 23 Dec 2026
 
 ## In the news
 
+- [CBN asks court to decline jurisdiction over suit by Dangote, BUA, 22 others](https://www.vanguardngr.com/2026/12/cbn-asks-court-to-decline-jurisdiction-over-suit-by-dangote-bua-22-others/) · Vanguard · 22 Dec 2026
 - [FX Dispute: Dangote, BUA, 22 other companies file N700bn suit against CBN](https://www.vanguardngr.com/2026/12/fx-dispute-dangote-bua-22-other-companies-file-n700bn-suit-against-cbn/) · Vanguard · 22 Dec 2026
 
 ## Appointments and departures

@@ -11,8 +11,8 @@ Mentioned in 17 reports tracked by AURA.
 
 ## In the news
 
+- [CBN asks court to decline jurisdiction over suit by Dangote, BUA, 22 others](https://www.vanguardngr.com/2026/12/cbn-asks-court-to-decline-jurisdiction-over-suit-by-dangote-bua-22-others/) · Vanguard · 22 Dec 2026
 - [FX Dispute: Dangote, BUA, 22 other companies file N700bn suit against CBN](https://www.vanguardngr.com/2026/12/fx-dispute-dangote-bua-22-other-companies-file-n700bn-suit-against-cbn/) · Vanguard · 22 Dec 2026
-- [MAN backs Dangote’s push for regional power investment](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk1pTFY2WG8zQ0dRbDZvYlBpemU1SU93ZHBGTFRUS1FnZ3I2VzVMREJkemRPYTlJVVg1MURKRldfcS1SV1JSX2lreHMzNW5TUEhsQzRnRG11VGZKc3JpcnZsUXllYUpBQkYzdDNURjUyVFctMVFseGdyNUI2bHl6bFZ6WGgxeGJOVEtYUDVCTUNZU2wzZEw4?oc=5) · The Guardian Nigeria · 17 Dec 2026
 
 ## Appointments and departures
 
