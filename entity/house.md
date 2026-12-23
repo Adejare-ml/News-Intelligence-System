@@ -11,7 +11,7 @@ Mentioned in 6 reports tracked by AURA.
 
 ## In the news
 
-- [Finance House Promoters Demand N35m Interest from CBN](https://www.thisdaylive.com/2026/12/22/finance-house-promoters-demand-n35m-interest-from-cbn/) · ThisDay · 22 Dec 2026
+- [Osun Assembly raises Adeleke’s 2027 budget proposal by N49.8bn, approves N977.17bn](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdk9POE9zRUdaTVAxU3d1U1JhbkNNZTV3Q2RVQ2g2WnNNOVZ4Qk9ScnFUTUU3dnM1RGNJYXVIMGxQcjVlWW1pVGkwSkMxVTA0Z1NMM0liNi00dTBLUHU3cGNmWGtidFVWTGwyNGdpNTVsaTliODYteDh1WW9zbUktdTlTczVTQ1YzdkJyUXJWMXJxamF0SWluNjhJVHlWT1FtbFNOY2Npd0R2anRBc1B6SGhzUG5ZTkJtX3dCT1U1TzZ0RHUwVFllN2tXZDNZMlRCclRSLVR5WlJ3Rmdv?oc=5) · Premium Times · 23 Dec 2026
 
 ---
 

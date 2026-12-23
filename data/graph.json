@@ -61,16 +61,16 @@
       "risk": "Medium"
     },
     {
+      "id": "84ea71c20387",
+      "label": "First HoldCo Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "866686ab0fd6",
       "label": "Dangote Group",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "c0f6baef22e7",
-      "label": "First HoldCo",
-      "type": "company",
-      "risk": "Low"
     },
     {
       "id": "452af0ea3b15",
@@ -121,8 +121,20 @@
       "risk": "High"
     },
     {
+      "id": "7301d85363bc",
+      "label": "Financial Reporting Council of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "4c7e8211e98f",
       "label": "Central Bank of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
       "type": "agency",
       "risk": "Low"
     },
@@ -157,8 +169,26 @@
       "risk": "Low"
     },
     {
+      "id": "974789639094",
+      "label": "Debt Management Office",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "387e8dea8fb6",
       "label": "Nigerian Maritime Administration and Safety Agency",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e29340b992f3",
+      "label": "Federal Ministry of Finance",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "52180f36d24c",
+      "label": "Independent Corrupt Practices and Other Related Offences Commission (ICPC)",
       "type": "agency",
       "risk": "Low"
     },
@@ -199,39 +229,21 @@
       "risk": "Low"
     },
     {
-      "id": "fe0bc9447e28",
-      "label": "Manufacturers Association of Nigeria",
+      "id": "1d1ddf0582cf",
+      "label": "Nigerian Exchange (NGX) Limited",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "b558d605a3b9",
-      "label": "Nigerian Upstream Petroleum Regulatory Authority",
-      "type": "agency",
+      "id": "74b50235d11d",
+      "label": "Olusegun Alebiosu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "95493331b764",
-      "label": "Bayelsa State Ministry of Finance Incorporated",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "ef5604531e98",
-      "label": "Chartered Institute of Purchasing and Supply Management of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0bcaaf453cd3",
-      "label": "Economic and Financial Crimes Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "c06f2d9a3df8",
-      "label": "National Insurance Commission",
-      "type": "agency",
+      "id": "c3a3ff3f675f",
+      "label": "First Bank of Nigeria Limited",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -243,6 +255,18 @@
     {
       "id": "ebba2aef82e9",
       "label": "Nigerian National Petroleum Company",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "dce44e278bb0",
+      "label": "Adeleke",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b27f282d6347",
+      "label": "Osun State Government",
       "type": "company",
       "risk": "Low"
     },
@@ -379,6 +403,36 @@
       "risk": "Low"
     },
     {
+      "id": "449aad0f6db6",
+      "label": "David Mark",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "013d6b7e5f61",
+      "label": "African Democratic Congress (ADC)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "73e28446cc66",
+      "label": "Jimmy Odukoya",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "5fddcf461a86",
+      "label": "Fountain of Life",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "9dfa5a321cc4",
+      "label": "FirstBank",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "bedf3e3e9be1",
       "label": "Babajide Sanwo-Olu",
       "type": "person",
@@ -445,44 +499,14 @@
       "risk": "Low"
     },
     {
-      "id": "34e541889069",
-      "label": "Jimoh Yisawu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7ead61f85e05",
-      "label": "Warri Refinery",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "3ef7b6a8e6fe",
-      "label": "Henry Omoile",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "02c3612c8f36",
-      "label": "John Adetola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d713f70cf6b3",
-      "label": "John Ayoh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "acc56de75567",
-      "label": "Eric Odoh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "ec390d01f1ea",
       "label": "Olakunle Ade-Ojo",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "95493331b764",
+      "label": "Bayelsa State Ministry of Finance Incorporated",
       "type": "psc",
       "risk": "High"
     },
@@ -753,10 +777,22 @@
   ],
   "edges": [
     {
+      "id": "81825ebb40f4",
+      "from": "74b50235d11d",
+      "to": "c3a3ff3f675f",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
+    },
+    {
       "id": "6ae3ad6f7fb0",
       "from": "9392713dc79b",
       "to": "ebba2aef82e9",
       "label": "Appointed as Group Chief Executive Officer"
+    },
+    {
+      "id": "6bda361957ec",
+      "from": "dce44e278bb0",
+      "to": "b27f282d6347",
+      "label": "Appointed as Governor, Osun State"
     },
     {
       "id": "f17d6ec81b5e",
@@ -831,6 +867,24 @@
       "label": "Appointed as Enterprise Secretary"
     },
     {
+      "id": "3e029c7a405c",
+      "from": "449aad0f6db6",
+      "to": "013d6b7e5f61",
+      "label": "Appointed as ADC leader"
+    },
+    {
+      "id": "9a4475807f83",
+      "from": "73e28446cc66",
+      "to": "5fddcf461a86",
+      "label": "Appointed as "
+    },
+    {
+      "id": "b1c7a919632b",
+      "from": "74b50235d11d",
+      "to": "9dfa5a321cc4",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
+    },
+    {
       "id": "1e4b69d5e8fd",
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
@@ -871,24 +925,6 @@
       "from": "848fbcdb72f3",
       "to": "d22f1230fd19",
       "label": "Appointed as Former Managing Director, Port Harcourt Refining Company"
-    },
-    {
-      "id": "91ad73b9e52c",
-      "from": "34e541889069",
-      "to": "7ead61f85e05",
-      "label": "Appointed as Former Managing Director, Warri Refinery"
-    },
-    {
-      "id": "062922b37bcf",
-      "from": "02c3612c8f36",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Former executive assistant to Emefiele"
-    },
-    {
-      "id": "ba892535c3ad",
-      "from": "d713f70cf6b3",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Former director of information technology"
     },
     {
       "id": "83471df4d02f",

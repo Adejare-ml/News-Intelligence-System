@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 144,
+      "total_mentions": 147,
       "points": [
         {
           "week": "2026-09-14",
@@ -85,8 +85,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 10,
-          "avg_risk": 34.0,
+          "mentions": 13,
+          "avg_risk": 37.1,
           "max_risk": 68
         }
       ]
@@ -505,70 +505,9 @@
       ]
     },
     {
-      "key": "independent national electoral commission",
-      "label": "Independent National Electoral Commission",
-      "total_mentions": 33,
-      "points": [
-        {
-          "week": "2026-09-07",
-          "mentions": 1,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 3,
-          "avg_risk": 38.3,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 13,
-          "avg_risk": 32.7,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 4,
-          "avg_risk": 31.2,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 3,
-          "avg_risk": 31.7,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 5,
-          "avg_risk": 22.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        }
-      ]
-    },
-    {
       "key": "midstream and downstream petroleum regulatory authority",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "total_mentions": 32,
+      "total_mentions": 35,
       "points": [
         {
           "week": "2026-09-14",
@@ -626,9 +565,70 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 10,
-          "avg_risk": 20.0,
+          "mentions": 13,
+          "avg_risk": 26.3,
           "max_risk": 68
+        }
+      ]
+    },
+    {
+      "key": "independent national electoral commission",
+      "label": "Independent National Electoral Commission",
+      "total_mentions": 33,
+      "points": [
+        {
+          "week": "2026-09-07",
+          "mentions": 1,
+          "avg_risk": 65.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 3,
+          "avg_risk": 38.3,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 13,
+          "avg_risk": 32.7,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 4,
+          "avg_risk": 31.2,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 3,
+          "avg_risk": 31.7,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 5,
+          "avg_risk": 22.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
         }
       ]
     },
@@ -1986,6 +1986,31 @@
       ]
     },
     {
+      "key": "exchange ngx",
+      "label": "Nigerian Exchange (NGX) Limited",
+      "total_mentions": 10,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 7,
+          "avg_risk": 26.7,
+          "max_risk": 42
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "senate of",
       "label": "Senate of Nigeria",
       "total_mentions": 10,
@@ -2198,31 +2223,6 @@
           "mentions": 6,
           "avg_risk": 40.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "exchange ngx",
-      "label": "Nigerian Exchange (NGX)",
-      "total_mentions": 9,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 7,
-          "avg_risk": 26.7,
-          "max_risk": 42
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
         }
       ]
     },
@@ -3174,6 +3174,31 @@
       ]
     },
     {
+      "key": "extractive industries transparency initiative",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 72.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 58.5,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "lng",
       "label": "Nigeria LNG Limited",
       "total_mentions": 6,
@@ -3672,6 +3697,43 @@
       ]
     },
     {
+      "key": "debt management office",
+      "label": "Debt Management Office",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "effiong okon",
       "label": "Effiong Okon",
       "total_mentions": 5,
@@ -3718,6 +3780,74 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "financial reporting council of",
+      "label": "Financial Reporting Council of Nigeria",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 5.0,
+          "max_risk": 5
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        }
+      ]
+    },
+    {
+      "key": "firstbank",
+      "label": "FirstBank",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 11.0,
+          "max_risk": 12
         }
       ]
     },
@@ -4359,37 +4489,6 @@
       ]
     },
     {
-      "key": "debt management office",
-      "label": "Debt Management Office",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
       "key": "development bank of",
       "label": "Development Bank of Nigeria",
       "total_mentions": 4,
@@ -4505,37 +4604,6 @@
           "mentions": 1,
           "avg_risk": 55.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "financial reporting council of",
-      "label": "Financial Reporting Council of Nigeria",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 5.0,
-          "max_risk": 5
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
         }
       ]
     },
@@ -4843,25 +4911,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "extractive industries transparency initiative",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 72.0,
-          "max_risk": 72
         }
       ]
     },
@@ -5685,6 +5734,31 @@
       ]
     },
     {
+      "key": "federal ministry of finance",
+      "label": "Federal Ministry of Finance",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "federal ministry of power",
       "label": "Federal Ministry of Power",
       "total_mentions": 3,
@@ -5760,27 +5834,21 @@
       ]
     },
     {
-      "key": "firstbank",
-      "label": "FirstBank",
+      "key": "first holdco",
+      "label": "First HoldCo Plc",
       "total_mentions": 3,
       "points": [
         {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
           "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
+          "mentions": 2,
+          "avg_risk": 15.0,
           "max_risk": 20
         },
         {
-          "week": "2026-10-26",
+          "week": "2026-12-21",
           "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -6417,6 +6485,19 @@
       ]
     },
     {
+      "key": "olusegun alebiosu",
+      "label": "Olusegun Alebiosu",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 12.3,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "pz cussons",
       "label": "PZ Cussons Nigeria Plc",
       "total_mentions": 3,
@@ -6769,6 +6850,25 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "adeleke",
+      "label": "Adeleke",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
         }
       ]
     },
@@ -7336,25 +7436,6 @@
       ]
     },
     {
-      "key": "federal ministry of finance",
-      "label": "Federal Ministry of Finance",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
       "key": "federation account allocation committee",
       "label": "Federation Account Allocation Committee",
       "total_mentions": 2,
@@ -7438,15 +7519,21 @@
       ]
     },
     {
-      "key": "first holdco",
-      "label": "First HoldCo",
+      "key": "fountain of life",
+      "label": "Fountain of Life",
       "total_mentions": 2,
       "points": [
         {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
         }
       ]
     },
@@ -7838,58 +7925,7 @@
           "max_risk": 65
         }
       ]
-    },
-    {
-      "key": "maritime workers union of",
-      "label": "Maritime Workers' Union of Nigeria",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        }
-      ]
-    },
-    {
-      "key": "meter acquisition fund",
-      "label": "Meter Acquisition Fund",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "microsoft",
-      "label": "Microsoft",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2026-12-23 14:59:36"
+  "generated": "2026-12-23 19:40:43"
 }

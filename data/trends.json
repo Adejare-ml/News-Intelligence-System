@@ -1,13 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 150,
-  "previous_articles": 28,
+  "recent_articles": 161,
+  "previous_articles": 30,
   "rising": [
     {
+      "term": "nmdpra",
+      "recent": 15,
+      "previous": 0,
+      "change": 15
+    },
+    {
       "term": "gas",
-      "recent": 20,
-      "previous": 4,
-      "change": 16
+      "recent": 19,
+      "previous": 5,
+      "change": 14
     },
     {
       "term": "cbn",
@@ -16,25 +22,25 @@
       "change": 13
     },
     {
-      "term": "nmdpra",
+      "term": "refinery",
+      "recent": 14,
+      "previous": 2,
+      "change": 12
+    },
+    {
+      "term": "dangote",
       "recent": 12,
       "previous": 0,
       "change": 12
     },
     {
-      "term": "dangote",
-      "recent": 11,
-      "previous": 0,
+      "term": "nnpc",
+      "recent": 26,
+      "previous": 15,
       "change": 11
     },
     {
-      "term": "nnpc",
-      "recent": 24,
-      "previous": 14,
-      "change": 10
-    },
-    {
-      "term": "refinery",
+      "term": "project",
       "recent": 12,
       "previous": 2,
       "change": 10
@@ -46,19 +52,13 @@
       "change": 10
     },
     {
-      "term": "project",
-      "recent": 11,
-      "previous": 2,
-      "change": 9
-    },
-    {
       "term": "nigeria\u2019s",
       "recent": 9,
       "previous": 1,
       "change": 8
     },
     {
-      "term": "utm",
+      "term": "nnpc nmdpra",
       "recent": 8,
       "previous": 0,
       "change": 8
@@ -96,6 +96,12 @@
       "change": -4
     },
     {
+      "term": "first gas",
+      "recent": 2,
+      "previous": 5,
+      "change": -3
+    },
+    {
       "term": "harcourt",
       "recent": 2,
       "previous": 5,
@@ -118,36 +124,30 @@
       "recent": 1,
       "previous": 4,
       "change": -3
-    },
-    {
-      "term": "cedes",
-      "recent": 0,
-      "previous": 3,
-      "change": -3
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 82,
-      "previous": 18
+      "recent": 86,
+      "previous": 20
     },
     {
       "category": "Company",
-      "recent": 46,
+      "recent": 51,
       "previous": 9
     },
     {
       "category": "Legal",
-      "recent": 21,
+      "recent": 22,
       "previous": 1
     },
     {
       "category": "Other",
-      "recent": 1,
+      "recent": 2,
       "previous": 0
     }
   ],
   "social": [],
-  "generated": "2026-12-23 14:59:35"
+  "generated": "2026-12-23 19:40:41"
 }

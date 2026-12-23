@@ -19,22 +19,22 @@
       "previous_mentions": 1
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 29.6,
-      "previous_avg": 44.4,
-      "delta": -14.8,
-      "recent_mentions": 19,
-      "previous_mentions": 13
+      "key": "extractive industries transparency initiative",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "recent_avg": 58.5,
+      "previous_avg": 72.0,
+      "delta": -13.5,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "recent_avg": 21.2,
-      "previous_avg": 35.0,
-      "delta": -13.8,
-      "recent_mentions": 10,
-      "previous_mentions": 2
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 32.0,
+      "previous_avg": 44.4,
+      "delta": -12.4,
+      "recent_mentions": 22,
+      "previous_mentions": 13
     },
     {
       "key": "national petroleum company nnpc",
@@ -44,6 +44,15 @@
       "delta": -11.8,
       "recent_mentions": 3,
       "previous_mentions": 2
+    },
+    {
+      "key": "ojulari",
+      "label": "Ojulari",
+      "recent_avg": 17.5,
+      "previous_avg": 10.0,
+      "delta": 7.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
     },
     {
       "key": "daewoo",
@@ -71,6 +80,15 @@
       "delta": -6.2,
       "recent_mentions": 4,
       "previous_mentions": 5
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 22.4,
+      "previous_avg": 26.7,
+      "delta": -4.3,
+      "recent_mentions": 9,
+      "previous_mentions": 3
     },
     {
       "key": "port harcourt refining company",
@@ -161,26 +179,8 @@
       "delta": null,
       "recent_mentions": 3,
       "previous_mentions": 0
-    },
-    {
-      "key": "bua foods",
-      "label": "BUA Foods Plc",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "ardova",
-      "label": "Ardova Plc",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-23 14:59:36"
+  "generated": "2026-12-23 19:40:43"
 }
