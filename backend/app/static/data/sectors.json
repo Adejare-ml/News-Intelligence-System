@@ -2,10 +2,10 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 123,
-      "mentions": 451,
+      "companies": 124,
+      "mentions": 453,
       "risk": {
-        "Medium": 34,
+        "Medium": 35,
         "Low": 55,
         "Critical": 2,
         "High": 32
@@ -15,7 +15,7 @@
     {
       "industry": "Banking",
       "companies": 63,
-      "mentions": 134,
+      "mentions": 138,
       "risk": {
         "Critical": 1,
         "Low": 52,
@@ -25,10 +25,10 @@
     },
     {
       "industry": "General",
-      "companies": 91,
-      "mentions": 107,
+      "companies": 92,
+      "mentions": 109,
       "risk": {
-        "Low": 74,
+        "Low": 75,
         "Critical": 3,
         "High": 6,
         "Medium": 8
@@ -1384,11 +1384,11 @@
   ],
   "classified": {
     "inferred": 175,
-    "company_no_sector": 4,
+    "company_no_sector": 5,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 87
   },
-  "generated": "2026-12-23 14:59:36"
+  "generated": "2026-12-23 19:40:43"
 }
