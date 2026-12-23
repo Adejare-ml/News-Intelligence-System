@@ -20,6 +20,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 - Ajaokuta-Kaduna-Kano (AKK) gas pipeline: Nigerian National Petroleum Company Limited · The Punch · Value not reported
 - Obiafu-Obrikom-Oben (OB3) and Ajaokuta-Kaduna-Kano (AKK) gas pipelines: Nigerian National Petroleum Company Limited · The Punch · Value not reported
 - Technical Equity Partnership for rehabilitation and operation of Warri and Port Harcourt refineries, with 51 per cent equity transfer and planned methanol plant of 2.4 million tonnes per annum by 2030: Nigerian National Petroleum Company Limited → Sanjiang–New Future Consortium · The Punch · Value not reported
+- Floating LNG deal targeting 2031 production: Nigerian National Petroleum Company Limited → UTM · Vanguard · $2.5bn
 
 ---
 

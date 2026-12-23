@@ -1,22 +1,73 @@
 {
   "new_companies": [
-    "Dangote Group subsidiaries",
-    "Flour Mills of Nigeria"
+    "AIICO Insurance Plc",
+    "Aradel Holdings Plc",
+    "Arubiewe Farms Limited",
+    "Barclays Capital Securities Limited",
+    "Canon Properties & Investments Limited",
+    "Charles Enterprises LLC",
+    "Chrome Oil Services Limited",
+    "Consolidated Hallmark Holdings Plc",
+    "Custodian Investment Plc",
+    "Fortis Global Insurance Plc",
+    "Guinea Insurance Plc",
+    "Ibile Holdings Limited",
+    "International Energy Insurance Plc",
+    "Linkage Assurance Plc",
+    "Mutual Benefits Assurance Plc",
+    "NEM Insurance Plc",
+    "PZ Cussons Nigeria Plc",
+    "Regency Alliance Insurance Plc",
+    "Sovereign Trust Insurance Plc",
+    "UnionPay International"
   ],
   "new_people": [
-    "Julius Rone"
+    "Akin Ogunbiyi",
+    "Christian Meseko",
+    "Christian O. Meseko",
+    "Dele Ige",
+    "Eddie Efekoha",
+    "Emi Faloughi",
+    "Maxwell Ebibai",
+    "Wale Tinubu",
+    "Wole Oshin"
   ],
-  "psc_added": [],
+  "psc_added": [
+    {
+      "person": "Bayelsa State Ministry of Finance Incorporated",
+      "company": "Linkage Assurance Plc"
+    },
+    {
+      "person": "Chrome Oil Services Limited",
+      "company": "Guinea Insurance Plc"
+    },
+    {
+      "person": "Ibile Holdings Limited",
+      "company": "LASACO Assurance Plc"
+    },
+    {
+      "person": "Maxwell Ebibai",
+      "company": "Linkage Assurance Plc"
+    },
+    {
+      "person": "Olakunle Ade-Ojo",
+      "company": "Custodian Investment Plc"
+    },
+    {
+      "person": "Wole Oshin",
+      "company": "Custodian Investment Plc"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 2,
-    "new_people": 1,
-    "psc_added": 0,
+    "new_companies": 20,
+    "new_people": 9,
+    "psc_added": 6,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2026-12-23 03:22:38"
+  "generated": "2026-12-23 14:59:30"
 }

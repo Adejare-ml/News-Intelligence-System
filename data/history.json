@@ -1718,17 +1718,17 @@
     },
     {
       "date": "2026-12-23",
-      "runs": 1,
-      "articles": 6,
-      "high_risk": 1,
+      "runs": 2,
+      "articles": 29,
+      "high_risk": 2,
       "appointments": 0,
-      "procurement": 0,
+      "procurement": 3,
       "cascade_failures": 0,
-      "candidates": 1022,
-      "rejected": 34,
+      "candidates": 2055,
+      "rejected": 72,
       "undated": 0,
-      "run_seconds": 192
+      "run_seconds": 547
     }
   ],
-  "generated": "2026-12-23 03:22:43"
+  "generated": "2026-12-23 14:59:36"
 }

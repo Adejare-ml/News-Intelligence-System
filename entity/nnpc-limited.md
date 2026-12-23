@@ -2,17 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 33 reports tracked by AURA.
+Mentioned in 34 reports tracked by AURA.
 
-- Mentions tracked: 33
+- Mentions tracked: 34
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 21 Dec 2026
 
 ## In the news
 
-- [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
-- [NMDPRA commits N671 billion to 31 gas infrastructure projects, targets 475m scf daily supply](https://nairametrics.com/2026/12/21/nmdpra-commits-n671-billion-to-31-gas-infrastructure-projects-targets-475m-scf-daily-supply/) · Nairametrics · 21 Dec 2026
+- [NNPCL, partners take $2.5 billion FID on 1.8m-tonne gas project](https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVRmVUlhZlMyVHFnMktnRmc1c3dhUDVkZ1AxaHJ6V3MwWVdRQ3V6ekFRcFE4OWZEamNWM2ctdkUxelJ4YUtMZUp6bUpJeEdHbC1xTENPLWp4WHhFa1J4WXBZWFFCQXR6OWN0d2ttdGpHdXp1OGpVUkI3ek9JOXNKUTRjaUNZNTBnZVM4WmRoRWo?oc=5) · The Guardian Nigeria · 23 Dec 2026
 
 ## Often named with
 

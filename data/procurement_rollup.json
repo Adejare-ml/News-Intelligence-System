@@ -29,8 +29,8 @@
     },
     {
       "name": "Nigerian National Petroleum Company",
-      "contracts": 5,
-      "undisclosed": 3,
+      "contracts": 6,
+      "undisclosed": 4,
       "totals": {
         "USD": 20000000000.0,
         "NGN": 473800000000.0
@@ -313,6 +313,14 @@
       }
     },
     {
+      "name": "Nigerian National Petroleum Company Limited",
+      "contracts": 5,
+      "undisclosed": 4,
+      "totals": {
+        "USD": 2500000000.0
+      }
+    },
+    {
       "name": "Government of Nigeria",
       "contracts": 4,
       "undisclosed": 2,
@@ -322,12 +330,6 @@
     },
     {
       "name": "Niger Delta Development Commission",
-      "contracts": 4,
-      "undisclosed": 4,
-      "totals": {}
-    },
-    {
-      "name": "Nigerian National Petroleum Company Limited",
       "contracts": 4,
       "undisclosed": 4,
       "totals": {}
@@ -937,6 +939,14 @@
       "totals": {}
     },
     {
+      "name": "Oando",
+      "contracts": 2,
+      "undisclosed": 1,
+      "totals": {
+        "USD": 2100000000.0
+      }
+    },
+    {
       "name": "Pipeline Infrastructure Nigeria Limited",
       "contracts": 2,
       "undisclosed": 2,
@@ -1197,14 +1207,6 @@
       }
     },
     {
-      "name": "Oando",
-      "contracts": 1,
-      "undisclosed": 0,
-      "totals": {
-        "USD": 2100000000.0
-      }
-    },
-    {
       "name": "PINL",
       "contracts": 1,
       "undisclosed": 1,
@@ -1321,6 +1323,14 @@
       }
     },
     {
+      "name": "UTM",
+      "contracts": 1,
+      "undisclosed": 0,
+      "totals": {
+        "USD": 2500000000.0
+      }
+    },
+    {
       "name": "UTM FLNG",
       "contracts": 1,
       "undisclosed": 0,
@@ -1387,5 +1397,5 @@
       }
     }
   ],
-  "generated": "2026-12-23 03:22:43"
+  "generated": "2026-12-23 14:59:36"
 }
