@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23 14:53:21",
+  "checked_at": "2026-12-23 19:36:09",
   "providers": [
     {
       "name": "claude",
@@ -19,8 +19,8 @@
       "name": "nvidia",
       "configured": true,
       "available": true,
-      "detail": "answered",
-      "model": "qwen/qwen4-35b-a3b"
+      "detail": "check inconclusive (APITimeoutError); will still be tried",
+      "model": null
     },
     {
       "name": "ollama",
