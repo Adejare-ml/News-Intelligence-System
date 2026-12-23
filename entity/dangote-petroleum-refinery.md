@@ -6,6 +6,7 @@ Company or body · Oil & Gas
 
 - Mentions tracked: 22
 - Holdings: 2
+- Recent stories: 2
 - Last seen: 1 Dec 2026
 
 ## Who is reported to control it
@@ -16,6 +17,11 @@ Company or body · Oil & Gas
   Reported by [BusinessDay](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
+
+## In the news
+
+- [Dangote Refinery reviews measures to meet NGX’s new rule](https://punchng.com/dangote-refinery-reviews-measures-to-meet-ngxs-new-rule/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
+- [Dangote Refinery eyes 10% free float as NGX rule change looms](https://businessday.ng/companies/article/dangote-refinery-eyes-10-free-float-as-ngx-rule-change-looms/) · BusinessDay · 23 Dec 2026
 
 ## Appointments and departures
 

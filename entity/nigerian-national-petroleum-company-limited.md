@@ -2,21 +2,18 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 117 reports tracked by AURA.
+Mentioned in 118 reports tracked by AURA.
 
-- Mentions tracked: 117
+- Mentions tracked: 118
 - Holdings: 0
-- Recent stories: 6
+- Recent stories: 3
 - Last seen: 23 Dec 2026
 
 ## In the news
 
-- [NNPC, UTM take FID on $2.5bn floating LNG project](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXNsR2hCbzl2YnZzb3FrVXhubE1NNnpDNTl6MEd4SUo5Mlp2Z3BLdzJvdGVRQU5CWjI3bDhOQXFuM083WFp3ZlNBZ2YxeWFqRk1ycmZGV1ZsZWR5UWxuSWUtYUpPLW11ck9uMm4tOTdxWm04YmhRcFV0UTRNYm1HRmtGTGZsLWZ2dEoteNIBkgFBVV95cUxQcmxLVjdFRlJTZmV4eks3X190QkxINkZoZlI0VjJZWWxDT29YbDY1Xy11cXdjU2lsMElEV2lfV3lnNWZZWGt2QXNYaTYtTllhT2VzeFlZSVh1S05NYmNmVVRmc3cweWoxZUlNbktzR2xxQlE0NUg4MGFYX0w5WHBhRWlQajlpcXFfbUMtUVVrMFBXUQ?oc=5) · Vanguard · 22 Dec 2026
+- [Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out](https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/) · Rigzone · 22 Dec 2026
+- [NNPC, UTM seal $2.5bn floating LNG deal, target 2031 production](https://news.google.com/rss/articles/CBMingFBVV95cUxORzVNak4wUnVlRnNGbHBzcHM5ZzVCTG9JS1VJTnZ6MTRnWEpSUjdreHI1RG44MndTcXpmRUpqeEFidDc3Wk1kdUpFdGZ1WWZTdXJPSjVRdTVMWkxWdm9ZNGRpZ3UtWnJ2WUlNRHNNSmNfeEl6bkJScURvQ2Y4SG5TREZ5TG1ZMGRzWHlBNU5Kd3luSWtnTnlvN0tNR01xQdIBowFBVV95cUxNem9mV0VwakZkbF9yUV9vLW1NUlQyaTRWQkpINTFhR0s5ZnBRUl8wZzV5YlJBVVNUWDU2ZmdCLWM3bkEtenRnby0xY0NpWF9HeDlrazhmZ1djY2tUS3d5bHpraVZCbXBDc0ozbFpvNmtUc0kwUEFvUXp3dkxUWkVRMkFpdVRmQThNSEJDdmdBY0dyR1N3bHNkTXNjSDV0azF6Y2Vn?oc=5) · Vanguard · 23 Dec 2026
 - [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
-- [UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project](https://www.vanguardngr.com/2026/12/utm-flng-nnpc-seal-2-5bn-deal-for-nigerias-first-floating-lng-project/) · Vanguard · 22 Dec 2026
-- [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
-- [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
-- [NNPC delivers first gas to Abuja, targets Kaduna, Kano in 2027](https://punchng.com/nnpc-delivers-first-gas-to-abuja-targets-kaduna-kano-in-2027/) · The Punch · 16 Dec 2026
 
 ## Appointments and departures
 
@@ -33,6 +30,7 @@ Mentioned in 117 reports tracked by AURA.
 - Ajaokuta-Kaduna-Kano (AKK) gas pipeline: Nigerian National Petroleum Company Limited · The Punch · Value not reported
 - Obiafu-Obrikom-Oben (OB3) and Ajaokuta-Kaduna-Kano (AKK) gas pipelines: Nigerian National Petroleum Company Limited · The Punch · Value not reported
 - Technical Equity Partnership for rehabilitation and operation of Warri and Port Harcourt refineries, with 51 per cent equity transfer and planned methanol plant of 2.4 million tonnes per annum by 2030: Nigerian National Petroleum Company Limited → Sanjiang–New Future Consortium · The Punch · Value not reported
+- Floating LNG deal targeting 2031 production: Nigerian National Petroleum Company Limited → UTM · Vanguard · $2.5bn
 
 ---
 

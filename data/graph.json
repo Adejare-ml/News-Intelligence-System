@@ -61,16 +61,16 @@
       "risk": "Medium"
     },
     {
-      "id": "c0f6baef22e7",
-      "label": "First HoldCo",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "866686ab0fd6",
       "label": "Dangote Group",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "c0f6baef22e7",
+      "label": "First HoldCo",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "452af0ea3b15",
@@ -127,8 +127,44 @@
       "risk": "Low"
     },
     {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "a61e97dc06d8",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "02bcb5f5a7b4",
+      "label": "Jigawa State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6843b615b76a",
+      "label": "Federal Airports Authority of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "387e8dea8fb6",
+      "label": "Nigerian Maritime Administration and Safety Agency",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a75518830b0f",
+      "label": "National Information Technology Development Agency",
       "type": "agency",
       "risk": "Low"
     },
@@ -151,8 +187,38 @@
       "risk": "Low"
     },
     {
+      "id": "07e47c2db94f",
+      "label": "NIMASA",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "cd76249f84cf",
+      "label": "Nigerian Exchange Limited",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "fe0bc9447e28",
+      "label": "Manufacturers Association of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "b558d605a3b9",
       "label": "Nigerian Upstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "95493331b764",
+      "label": "Bayelsa State Ministry of Finance Incorporated",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ef5604531e98",
+      "label": "Chartered Institute of Purchasing and Supply Management of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -169,69 +235,15 @@
       "risk": "Low"
     },
     {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "agency",
+      "id": "9392713dc79b",
+      "label": "Ojulari",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "631735ae7f74",
-      "label": "Nigeria Police Force",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9aef00190386",
-      "label": "Lagos State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "e5c0e655148a",
-      "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a70f31de512b",
-      "label": "Ekiti State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9b023d5d7736",
-      "label": "Office of the Attorney General of the Federation",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "cf3ed84d35f7",
-      "label": "Code of Conduct Bureau",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "5cdf8c992852",
-      "label": "Nigerian Air Force",
-      "type": "agency",
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -259,9 +271,123 @@
       "risk": "Low"
     },
     {
+      "id": "d3d0eb08923b",
+      "label": "Wale Tinubu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "898242581825",
+      "label": "Oando",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "a1194acd699c",
+      "label": "Dele Ige",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "66bf6728a28a",
+      "label": "Fortis Global Insurance Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "704d57f507a6",
+      "label": "Maxwell Ebibai",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d1167d655949",
+      "label": "Linkage Assurance Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "5ea1f81421aa",
+      "label": "Wole Oshin",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b1a7b5617d68",
+      "label": "Custodian Investment Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "7843dca70c6f",
+      "label": "Emi Faloughi",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f7466886c157",
+      "label": "Sovereign Trust Insurance Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "52b77cf27061",
+      "label": "Eddie Efekoha",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f218334c9dd6",
+      "label": "Consolidated Hallmark Holdings Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "451364855c46",
+      "label": "Akin Ogunbiyi",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "752017849db4",
+      "label": "Mutual Benefits Assurance Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "f1aacf4d0819",
+      "label": "Christian O. Meseko",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "4e9a7269efb7",
+      "label": "Dangote Petroleum Refinery & Petrochemicals FZE",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "0e5226deb0dd",
+      "label": "Christian Meseko",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "3a323a0a601b",
+      "label": "Dangote Petroleum Refinery and Petrochemicals FZE",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "bedf3e3e9be1",
       "label": "Babajide Sanwo-Olu",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "9aef00190386",
+      "label": "Lagos State Government",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -355,82 +481,34 @@
       "risk": "Low"
     },
     {
-      "id": "50dea84e770d",
-      "label": "Victor Onyejiuwa",
-      "type": "person",
-      "risk": "Low"
+      "id": "ec390d01f1ea",
+      "label": "Olakunle Ade-Ojo",
+      "type": "psc",
+      "risk": "High"
     },
     {
-      "id": "18c873a850b9",
-      "label": "Resource Computer Limited",
+      "id": "7ccda7b674dc",
+      "label": "Chrome Oil Services Limited",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "d34741ba985d",
+      "label": "Guinea Insurance Plc",
       "type": "company",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
-      "id": "5d3524bc8748",
-      "label": "Ogunmuyiwa Balogun",
-      "type": "person",
-      "risk": "Low"
+      "id": "e9fcb7455bc8",
+      "label": "Ibile Holdings Limited",
+      "type": "psc",
+      "risk": "High"
     },
     {
-      "id": "b1999d359adf",
-      "label": "Damian Dodo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1e66374336c8",
-      "label": "Reuben Harbooson",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b6b7711b4066",
-      "label": "Emomotimi Agama",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b764a1300069",
-      "label": "Ayoola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "824d141c42df",
-      "label": "Peter Obi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "2d00466fe09a",
-      "label": "Christopher Itua",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "503cd0ca6b79",
-      "label": "Coin Finance Company Limited",
+      "id": "cd473a0eb606",
+      "label": "LASACO Assurance Plc",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "6617740c0c1a",
-      "label": "Femi Otedola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c0addca9068f",
-      "label": "Nestoil",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "dea6ca60d354",
-      "label": "Federal High Court, Abuja",
-      "type": "company",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "7b883f713984",
@@ -461,6 +539,12 @@
       "label": "Coronation Insurance Plc",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "6617740c0c1a",
+      "label": "Femi Otedola",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "7442ddb46b4f",
@@ -529,64 +613,10 @@
       "risk": "Medium"
     },
     {
-      "id": "3afd71cd31bc",
-      "label": "Sunbeth Treenuts and Sesame Limited",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "eb5a8434f1bd",
-      "label": "Tony Elumelu",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "640e7a002af9",
-      "label": "KDT Ibotta Holdings, LLC",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "945d12c56639",
-      "label": "Ibotta Inc",
+      "id": "b32d6491ce03",
+      "label": "UTM",
       "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "7d15f62e4dec",
-      "label": "Trademarks Global Concepts Limited",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "d1a36097dfe6",
-      "label": "eTranzact International Plc",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "c39669440f36",
-      "label": "Xenergi",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "3b8f4952bc8b",
-      "label": "Premier Paints Plc",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "539d727618e7",
-      "label": "International Finance Corporation",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "b35a4cc86b40",
-      "label": "Quickmart",
-      "type": "company",
-      "risk": "Medium"
+      "risk": "Low"
     },
     {
       "id": "35a979b07df2",
@@ -601,12 +631,6 @@
       "risk": "Low"
     },
     {
-      "id": "898242581825",
-      "label": "Oando",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "71c59636e7a3",
       "label": "Federal Executive Council",
       "type": "agency",
@@ -616,6 +640,12 @@
       "id": "6a3ceb56b18a",
       "label": "Daewoo and Tecnimont (proposed remobilisation)",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
       "risk": "Low"
     },
     {
@@ -723,6 +753,12 @@
   ],
   "edges": [
     {
+      "id": "6ae3ad6f7fb0",
+      "from": "9392713dc79b",
+      "to": "ebba2aef82e9",
+      "label": "Appointed as Group Chief Executive Officer"
+    },
+    {
       "id": "f17d6ec81b5e",
       "from": "0c6e44f7bf19",
       "to": "f38bd75574f6",
@@ -739,6 +775,60 @@
       "from": "57d26c2c4fb3",
       "to": "32fde4b6003d",
       "label": "Appointed as Group Managing Director and Chief Executive Officer, UTM FLNG Limited"
+    },
+    {
+      "id": "8a496170c37a",
+      "from": "d3d0eb08923b",
+      "to": "898242581825",
+      "label": "Appointed as "
+    },
+    {
+      "id": "9fcb4d8ef956",
+      "from": "a1194acd699c",
+      "to": "66bf6728a28a",
+      "label": "Appointed as MD/CEO, PAC Asset Management Limited"
+    },
+    {
+      "id": "f1a25d867035",
+      "from": "704d57f507a6",
+      "to": "d1167d655949",
+      "label": "Appointed as Commissioner for Finance, Bayelsa State"
+    },
+    {
+      "id": "4cff47cb782d",
+      "from": "5ea1f81421aa",
+      "to": "b1a7b5617d68",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "f4eb92a3481d",
+      "from": "7843dca70c6f",
+      "to": "f7466886c157",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "21556a9250ab",
+      "from": "52b77cf27061",
+      "to": "f218334c9dd6",
+      "label": "Appointed as Group CEO"
+    },
+    {
+      "id": "64a3137f7678",
+      "from": "451364855c46",
+      "to": "752017849db4",
+      "label": "Appointed as Board Chairman"
+    },
+    {
+      "id": "44160d7e7303",
+      "from": "f1aacf4d0819",
+      "to": "4e9a7269efb7",
+      "label": "Appointed as Enterprise Secretary"
+    },
+    {
+      "id": "37f11ae278bd",
+      "from": "0e5226deb0dd",
+      "to": "3a323a0a601b",
+      "label": "Appointed as Enterprise Secretary"
     },
     {
       "id": "1e4b69d5e8fd",
@@ -801,58 +891,40 @@
       "label": "Appointed as Former director of information technology"
     },
     {
-      "id": "9545a52a8a21",
-      "from": "50dea84e770d",
-      "to": "18c873a850b9",
-      "label": "Appointed as Managing Director"
+      "id": "83471df4d02f",
+      "from": "5ea1f81421aa",
+      "to": "b1a7b5617d68",
+      "label": "PSC: 29.53%"
     },
     {
-      "id": "6ea38cf3065f",
-      "from": "b1999d359adf",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Counsel (SAN) for CBN"
+      "id": "8386583c660e",
+      "from": "ec390d01f1ea",
+      "to": "b1a7b5617d68",
+      "label": "PSC: 19.54%"
     },
     {
-      "id": "c806e7f62dfa",
-      "from": "1e66374336c8",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Deponent for CBN"
+      "id": "aaeb547f168f",
+      "from": "704d57f507a6",
+      "to": "d1167d655949",
+      "label": "Significant influence or control"
     },
     {
-      "id": "db28b90936ee",
-      "from": "b6b7711b4066",
-      "to": "0ea00150bb02",
-      "label": "Appointed as Director General, Securities and Exchange Commission"
+      "id": "a339844a3ed1",
+      "from": "95493331b764",
+      "to": "d1167d655949",
+      "label": "PSC: 54.46%"
     },
     {
-      "id": "50e871f9a28b",
-      "from": "b764a1300069",
-      "to": "9aef00190386",
-      "label": "Appointed as Secretary to the Lagos State Government (SSG)"
+      "id": "22d5bc3d5297",
+      "from": "7ccda7b674dc",
+      "to": "d34741ba985d",
+      "label": "PSC: 58.65%"
     },
     {
-      "id": "017f8a28629b",
-      "from": "824d141c42df",
-      "to": "cf3ed84d35f7",
-      "label": "Appointed as Public official (as named in the headline)"
-    },
-    {
-      "id": "e0f882438bfd",
-      "from": "2d00466fe09a",
-      "to": "503cd0ca6b79",
-      "label": "Appointed as Promoter"
-    },
-    {
-      "id": "c9720ba2603a",
-      "from": "6617740c0c1a",
-      "to": "c0addca9068f",
-      "label": "Appointed as Chairperson"
-    },
-    {
-      "id": "02e0834e5ada",
-      "from": "92d7e912a0d5",
-      "to": "dea6ca60d354",
-      "label": "Appointed as Judge, Federal High Court"
+      "id": "9d5d7fb50d11",
+      "from": "e9fcb7455bc8",
+      "to": "cd473a0eb606",
+      "label": "PSC: 51%"
     },
     {
       "id": "96de700ce094",
@@ -933,40 +1005,16 @@
       "label": "PSC: 43%"
     },
     {
-      "id": "18308313419a",
-      "from": "3afd71cd31bc",
-      "to": "30a7ef8d2b51",
-      "label": "PSC: 73.29%"
+      "id": "79e7ec7b3787",
+      "from": "b32d6491ce03",
+      "to": "f38bd75574f6",
+      "label": "Contract Awardee"
     },
     {
-      "id": "849ad516e0fb",
-      "from": "eb5a8434f1bd",
-      "to": "fed919ff18b8",
-      "label": "PSC: 22.05%"
-    },
-    {
-      "id": "c4709d0863fb",
-      "from": "640e7a002af9",
-      "to": "945d12c56639",
-      "label": "PSC: 10%"
-    },
-    {
-      "id": "faeedb2e3a5c",
-      "from": "7d15f62e4dec",
-      "to": "d1a36097dfe6",
-      "label": "PSC: 56.18%"
-    },
-    {
-      "id": "2c78b3f2aed8",
-      "from": "c39669440f36",
-      "to": "3b8f4952bc8b",
-      "label": "PSC: 49.6%"
-    },
-    {
-      "id": "990674302105",
-      "from": "539d727618e7",
-      "to": "b35a4cc86b40",
-      "label": "PSC: 6.5%"
+      "id": "544074ea29a3",
+      "from": "898242581825",
+      "to": "ebba2aef82e9",
+      "label": "Contract Awardee"
     },
     {
       "id": "e0a65f84e315",

@@ -22,6 +22,10 @@
       "label": "African Democratic Congress"
     },
     {
+      "key": "afrigo",
+      "label": "AfriGO"
+    },
+    {
       "key": "air force",
       "label": "Nigerian Air Force"
     },
@@ -136,6 +140,14 @@
     {
       "key": "dangote petroleum refinery",
       "label": "Dangote Petroleum Refinery"
+    },
+    {
+      "key": "dangote petroleum refinery and petrochemicals fze",
+      "label": "Dangote Petroleum Refinery and Petrochemicals FZE"
+    },
+    {
+      "key": "dangote petroleum refinery petrochemicals fze",
+      "label": "Dangote Petroleum Refinery & Petrochemicals FZE"
     },
     {
       "key": "dangote refinery",
@@ -266,10 +278,6 @@
       "label": "Government of the United Kingdom"
     },
     {
-      "key": "government of the united states",
-      "label": "Government of the United States"
-    },
-    {
       "key": "gul khan",
       "label": "Gul Khan"
     },
@@ -364,10 +372,6 @@
     {
       "key": "ma am energy",
       "label": "MA'AM Energy Limited"
-    },
-    {
-      "key": "maina",
-      "label": "Maina"
     },
     {
       "key": "mambilla hydropower project",
@@ -706,6 +710,10 @@
       "label": "Nigerian Upstream Petroleum Regulatory Commission"
     },
     {
+      "key": "utm",
+      "label": "UTM"
+    },
+    {
       "key": "utm flng",
       "label": "UTM FLNG Limited"
     },
@@ -726,6 +734,11 @@
     {
       "a": "midstream and downstream petroleum regulatory authority",
       "b": "national petroleum company",
+      "weight": 9
+    },
+    {
+      "a": "exchange",
+      "b": "securities and exchange commission",
       "weight": 8
     },
     {
@@ -741,6 +754,11 @@
     {
       "a": "central bank of",
       "b": "godwin emefiele",
+      "weight": 6
+    },
+    {
+      "a": "central bank of",
+      "b": "manufacturers association of",
       "weight": 6
     },
     {
@@ -774,11 +792,6 @@
       "weight": 5
     },
     {
-      "a": "central bank of",
-      "b": "manufacturers association of",
-      "weight": 5
-    },
-    {
       "a": "daewoo",
       "b": "tecnimont",
       "weight": 5
@@ -786,11 +799,6 @@
     {
       "a": "effiong okon",
       "b": "seplat energy",
-      "weight": 5
-    },
-    {
-      "a": "exchange",
-      "b": "securities and exchange commission",
       "weight": 5
     },
     {
@@ -806,6 +814,16 @@
     {
       "a": "bola tinubu",
       "b": "federal government of",
+      "weight": 4
+    },
+    {
+      "a": "bua",
+      "b": "central bank of",
+      "weight": 4
+    },
+    {
+      "a": "bua",
+      "b": "dangote",
       "weight": 4
     },
     {
@@ -969,16 +987,6 @@
       "weight": 3
     },
     {
-      "a": "bua",
-      "b": "central bank of",
-      "weight": 3
-    },
-    {
-      "a": "bua",
-      "b": "dangote",
-      "weight": 3
-    },
-    {
       "a": "bua cement",
       "b": "bua foods",
       "weight": 3
@@ -1021,6 +1029,11 @@
     {
       "a": "bua foods",
       "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
+      "a": "central bank of",
+      "b": "dangote",
       "weight": 3
     },
     {
@@ -1076,6 +1089,11 @@
     {
       "a": "daewoo",
       "b": "sanjiang chemicals",
+      "weight": 3
+    },
+    {
+      "a": "dangote",
+      "b": "manufacturers association of",
       "weight": 3
     },
     {
@@ -1200,6 +1218,11 @@
     },
     {
       "a": "national petroleum company",
+      "b": "ojulari",
+      "weight": 3
+    },
+    {
+      "a": "national petroleum company",
       "b": "tecnimont",
       "weight": 3
     },
@@ -1276,6 +1299,11 @@
     {
       "a": "african democratic congress",
       "b": "independent national electoral commission",
+      "weight": 2
+    },
+    {
+      "a": "afrigo",
+      "b": "central bank of",
       "weight": 2
     },
     {
@@ -1414,6 +1442,11 @@
       "weight": 2
     },
     {
+      "a": "bua",
+      "b": "manufacturers association of",
+      "weight": 2
+    },
+    {
       "a": "bua cement",
       "b": "damian dodo",
       "weight": 2
@@ -1436,11 +1469,6 @@
     {
       "a": "central bank of",
       "b": "damian dodo",
-      "weight": 2
-    },
-    {
-      "a": "central bank of",
-      "b": "dangote",
       "weight": 2
     },
     {
@@ -1554,8 +1582,18 @@
       "weight": 2
     },
     {
-      "a": "dangote",
-      "b": "manufacturers association of",
+      "a": "dangote petroleum refinery and petrochemicals fze",
+      "b": "exchange",
+      "weight": 2
+    },
+    {
+      "a": "dangote petroleum refinery petrochemicals fze",
+      "b": "exchange",
+      "weight": 2
+    },
+    {
+      "a": "dangote petroleum refinery petrochemicals fze",
+      "b": "securities and exchange commission",
       "weight": 2
     },
     {
@@ -1566,11 +1604,6 @@
     {
       "a": "dangote refinery",
       "b": "exchange ngx",
-      "weight": 2
-    },
-    {
-      "a": "dangote refinery",
-      "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
@@ -1601,11 +1634,6 @@
     {
       "a": "diezani alison madueke",
       "b": "economic and financial crimes commission",
-      "weight": 2
-    },
-    {
-      "a": "economic and financial crimes commission",
-      "b": "maina",
       "weight": 2
     },
     {
@@ -1786,11 +1814,6 @@
     {
       "a": "google",
       "b": "microsoft",
-      "weight": 2
-    },
-    {
-      "a": "government of",
-      "b": "government of the united states",
       "weight": 2
     },
     {
@@ -2020,11 +2043,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "ojulari",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
       "b": "port harcourt refinery",
       "weight": 2
     },
@@ -2046,6 +2064,16 @@
     {
       "a": "national petroleum company",
       "b": "upstream petroleum regulatory commission",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "utm",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "utm flng",
       "weight": 2
     },
     {
@@ -2144,5 +2172,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-23 03:22:43"
+  "generated": "2026-12-23 14:59:36"
 }

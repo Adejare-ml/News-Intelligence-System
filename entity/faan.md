@@ -6,9 +6,12 @@ Mentioned in 10 reports tracked by AURA.
 
 - Mentions tracked: 10
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 2 Aug 2026
 
-AURA has no recent reporting on FAAN yet.
+## In the news
+
+- [Detty December: FAAN unveils 250-space car park, new roads at Lagos airport](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVJTTkhnSEJvRFpHd2kzOGphUFU2c3Q1b0xlelllN0FiQVpUbnQtX0t0VjQ5R21FZGowVWtjZmtQM1JIVmZkOHNpZDR6NjJJY3JZMW1yOU1oWl9xamVIQmFWc0tMeVFnU1N6eXMzQjI2b1dqY3ZRczJsY1pXWm9ZNU5wdU9oYlBzcmpGOGtRY0lvZnJvenlJcldibDlUb3c?oc=5) · The Punch · 23 Dec 2026
 
 ---
 

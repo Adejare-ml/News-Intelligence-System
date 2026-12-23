@@ -6,7 +6,7 @@ Company or body · Oil & Gas
 
 - Mentions tracked: 4
 - Holdings: 1
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 23 Dec 2026
 
 ## Who is reported to control it
@@ -19,7 +19,6 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 ## In the news
 
 - [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
-- [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
 
 ## Appointments and departures
 
