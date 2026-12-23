@@ -1,25 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 136,
-  "previous_articles": 19,
+  "recent_articles": 150,
+  "previous_articles": 28,
   "rising": [
     {
       "term": "gas",
-      "recent": 23,
-      "previous": 0,
-      "change": 23
+      "recent": 20,
+      "previous": 4,
+      "change": 16
     },
     {
-      "term": "nnpc",
-      "recent": 27,
-      "previous": 8,
-      "change": 19
-    },
-    {
-      "term": "first",
-      "recent": 12,
+      "term": "cbn",
+      "recent": 13,
       "previous": 0,
-      "change": 12
+      "change": 13
     },
     {
       "term": "nmdpra",
@@ -28,118 +22,124 @@
       "change": 12
     },
     {
-      "term": "cbn",
+      "term": "dangote",
       "recent": 11,
       "previous": 0,
       "change": 11
     },
     {
-      "term": "targets",
-      "recent": 10,
-      "previous": 1,
-      "change": 9
+      "term": "nnpc",
+      "recent": 24,
+      "previous": 14,
+      "change": 10
     },
     {
-      "term": "abuja",
-      "recent": 8,
-      "previous": 0,
-      "change": 8
-    },
-    {
-      "term": "akk",
-      "recent": 8,
-      "previous": 0,
-      "change": 8
+      "term": "refinery",
+      "recent": 12,
+      "previous": 2,
+      "change": 10
     },
     {
       "term": "lagos",
-      "recent": 8,
+      "recent": 10,
       "previous": 0,
-      "change": 8
+      "change": 10
     },
     {
       "term": "project",
-      "recent": 9,
+      "recent": 11,
       "previous": 2,
-      "change": 7
+      "change": 9
+    },
+    {
+      "term": "nigeria\u2019s",
+      "recent": 9,
+      "previous": 1,
+      "change": 8
+    },
+    {
+      "term": "utm",
+      "recent": 8,
+      "previous": 0,
+      "change": 8
     }
   ],
   "falling": [
     {
       "term": "chinese",
-      "recent": 4,
-      "previous": 6,
-      "change": -2
+      "recent": 2,
+      "previous": 8,
+      "change": -6
     },
     {
       "term": "warri",
-      "recent": 3,
-      "previous": 5,
-      "change": -2
+      "recent": 1,
+      "previous": 7,
+      "change": -6
+    },
+    {
+      "term": "refineries",
+      "recent": 4,
+      "previous": 8,
+      "change": -4
     },
     {
       "term": "harcourt refineries",
-      "recent": 2,
-      "previous": 4,
-      "change": -2
+      "recent": 1,
+      "previous": 5,
+      "change": -4
     },
     {
       "term": "warri port",
+      "recent": 1,
+      "previous": 5,
+      "change": -4
+    },
+    {
+      "term": "harcourt",
       "recent": 2,
+      "previous": 5,
+      "change": -3
+    },
+    {
+      "term": "port",
+      "recent": 2,
+      "previous": 5,
+      "change": -3
+    },
+    {
+      "term": "port harcourt",
+      "recent": 2,
+      "previous": 5,
+      "change": -3
+    },
+    {
+      "term": "refineries chinese",
+      "recent": 1,
       "previous": 4,
-      "change": -2
+      "change": -3
     },
     {
-      "term": "chinese partners",
+      "term": "cedes",
       "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "council",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "hails nnpc",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "invitation",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "invitation tender",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
-    },
-    {
-      "term": "nnpc chinese",
-      "recent": 0,
-      "previous": 2,
-      "change": -2
+      "previous": 3,
+      "change": -3
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 79,
-      "previous": 11
+      "recent": 82,
+      "previous": 18
     },
     {
       "category": "Company",
-      "recent": 36,
-      "previous": 7
+      "recent": 46,
+      "previous": 9
     },
     {
       "category": "Legal",
-      "recent": 20,
+      "recent": 21,
       "previous": 1
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-23 03:22:43"
+  "generated": "2026-12-23 14:59:35"
 }

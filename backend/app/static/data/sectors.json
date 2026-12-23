@@ -3,19 +3,19 @@
     {
       "industry": "Oil & Gas",
       "companies": 123,
-      "mentions": 443,
+      "mentions": 451,
       "risk": {
-        "Medium": 32,
-        "Low": 58,
+        "Medium": 34,
+        "Low": 55,
         "Critical": 2,
-        "High": 31
+        "High": 32
       },
-      "inferred": 18
+      "inferred": 17
     },
     {
       "industry": "Banking",
       "companies": 63,
-      "mentions": 135,
+      "mentions": 134,
       "risk": {
         "Critical": 1,
         "Low": 52,
@@ -25,12 +25,12 @@
     },
     {
       "industry": "General",
-      "companies": 90,
-      "mentions": 106,
+      "companies": 91,
+      "mentions": 107,
       "risk": {
         "Low": 74,
         "Critical": 3,
-        "High": 5,
+        "High": 6,
         "Medium": 8
       },
       "inferred": 0
@@ -38,7 +38,7 @@
     {
       "industry": "Telecoms",
       "companies": 24,
-      "mentions": 86,
+      "mentions": 87,
       "risk": {
         "Low": 17,
         "Medium": 6,
@@ -60,13 +60,23 @@
     {
       "industry": "Conglomerate",
       "companies": 10,
-      "mentions": 39,
+      "mentions": 41,
       "risk": {
         "Medium": 5,
         "Low": 3,
         "High": 2
       },
       "inferred": 5
+    },
+    {
+      "industry": "Insurance",
+      "companies": 23,
+      "mentions": 39,
+      "risk": {
+        "Low": 7,
+        "High": 16
+      },
+      "inferred": 1
     },
     {
       "industry": "Technology",
@@ -91,36 +101,25 @@
     },
     {
       "industry": "Investment",
-      "companies": 23,
-      "mentions": 29,
+      "companies": 25,
+      "mentions": 32,
       "risk": {
-        "Low": 15,
+        "Low": 16,
         "Medium": 6,
-        "High": 2
+        "High": 3
       },
-      "inferred": 20
+      "inferred": 22
     },
     {
       "industry": "Agriculture",
-      "companies": 16,
-      "mentions": 26,
+      "companies": 17,
+      "mentions": 27,
       "risk": {
         "Medium": 5,
         "Low": 10,
-        "High": 1
+        "High": 2
       },
       "inferred": 0
-    },
-    {
-      "industry": "Insurance",
-      "companies": 12,
-      "mentions": 26,
-      "risk": {
-        "Low": 8,
-        "High": 3,
-        "Medium": 1
-      },
-      "inferred": 2
     },
     {
       "industry": "Energy",
@@ -289,11 +288,41 @@
       "inferred": 0
     },
     {
+      "industry": "Payments",
+      "companies": 7,
+      "mentions": 9,
+      "risk": {
+        "High": 3,
+        "Low": 4
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Consumer Goods",
+      "companies": 2,
+      "mentions": 8,
+      "risk": {
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal/Non-Profit",
       "companies": 1,
       "mentions": 8,
       "risk": {
         "Critical": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Real Estate",
+      "companies": 8,
+      "mentions": 8,
+      "risk": {
+        "Medium": 3,
+        "Low": 4,
+        "High": 1
       },
       "inferred": 0
     },
@@ -308,16 +337,6 @@
       "inferred": 0
     },
     {
-      "industry": "Payments",
-      "companies": 6,
-      "mentions": 7,
-      "risk": {
-        "High": 3,
-        "Low": 3
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Pharmaceuticals",
       "companies": 5,
       "mentions": 7,
@@ -328,31 +347,12 @@
       "inferred": 0
     },
     {
-      "industry": "Real Estate",
-      "companies": 7,
-      "mentions": 7,
-      "risk": {
-        "Medium": 3,
-        "Low": 4
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Business Association",
       "companies": 2,
       "mentions": 6,
       "risk": {
         "Medium": 1,
         "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Consumer Goods",
-      "companies": 2,
-      "mentions": 6,
-      "risk": {
-        "Low": 2
       },
       "inferred": 0
     },
@@ -539,6 +539,15 @@
       "mentions": 3,
       "risk": {
         "High": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Financial Infrastructure",
+      "companies": 1,
+      "mentions": 3,
+      "risk": {
+        "Low": 1
       },
       "inferred": 0
     },
@@ -1375,11 +1384,11 @@
   ],
   "classified": {
     "inferred": 175,
-    "company_no_sector": 3,
+    "company_no_sector": 4,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 87
   },
-  "generated": "2026-12-23 03:22:43"
+  "generated": "2026-12-23 14:59:36"
 }
