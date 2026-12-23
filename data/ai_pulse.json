@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-22 20:01:58",
+  "generated": "2026-12-23 03:22:39",
   "models": [
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2361,
+      "likes": 2413,
       "downloads": 29753
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1450,
+      "likes": 1521,
       "downloads": 36579
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 4666,
+      "likes": 4736,
       "downloads": 152991
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11254,
+      "likes": 11324,
       "downloads": 475674
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 819,
+      "likes": 858,
       "downloads": 11344
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "task": "image-text-to-text",
-      "likes": 851,
+      "likes": 884,
       "downloads": 7771
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 827,
+      "likes": 877,
       "downloads": 68196
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "task": "text-generation",
-      "likes": 803,
+      "likes": 842,
       "downloads": 340642
     }
   ],
   "papers": [
     {
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "url": "https://huggingface.co/papers/2612.31683",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://huggingface.co/papers/2612.35523",
+      "upvotes": 1
+    },
+    {
+      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+      "url": "https://huggingface.co/papers/2612.35623",
       "upvotes": 0
     },
     {
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "url": "https://huggingface.co/papers/2612.31846",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "upvotes": 35
+    },
+    {
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "url": "https://huggingface.co/papers/2612.35476",
+      "upvotes": 5
+    },
+    {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "upvotes": 11
+    },
+    {
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "url": "https://huggingface.co/papers/2612.30173",
       "upvotes": 1
-    },
-    {
-      "title": "ITDRBench: An Agent in a China Shop",
-      "url": "https://huggingface.co/papers/2612.18871",
-      "upvotes": 1
-    },
-    {
-      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-      "url": "https://huggingface.co/papers/2612.24815",
-      "upvotes": 1
-    },
-    {
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "url": "https://huggingface.co/papers/2612.35519",
-      "upvotes": 2
-    },
-    {
-      "title": "Intellect-4",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "upvotes": 22
     }
   ]
 }

@@ -5,6 +5,7 @@ Person or holder
 Nigerian National Petroleum Company Limited owns 6.5% of Dangote Petroleum Refinery.
 
 - Holdings: 1
+- Recent stories: 1
 
 ## What they’re reported to control
 
@@ -12,6 +13,10 @@ Nigerian National Petroleum Company Limited owns 6.5% of Dangote Petroleum Refin
   Reported by [BusinessDay](https://businessday.ng/news/article/dangote-refinery-boosts-ngx-retail-base-by-historic-136/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
+
+## In the news
+
+- [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
 
 ## Contracts in the news
 

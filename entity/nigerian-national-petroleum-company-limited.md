@@ -2,15 +2,17 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 116 reports tracked by AURA.
+Mentioned in 117 reports tracked by AURA.
 
-- Mentions tracked: 116
+- Mentions tracked: 117
 - Holdings: 0
-- Recent stories: 4
-- Last seen: 29 Oct 2026
+- Recent stories: 6
+- Last seen: 23 Dec 2026
 
 ## In the news
 
+- [NNPC, UTM take FID on $2.5bn floating LNG project](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXNsR2hCbzl2YnZzb3FrVXhubE1NNnpDNTl6MEd4SUo5Mlp2Z3BLdzJvdGVRQU5CWjI3bDhOQXFuM083WFp3ZlNBZ2YxeWFqRk1ycmZGV1ZsZWR5UWxuSWUtYUpPLW11ck9uMm4tOTdxWm04YmhRcFV0UTRNYm1HRmtGTGZsLWZ2dEoteNIBkgFBVV95cUxQcmxLVjdFRlJTZmV4eks3X190QkxINkZoZlI0VjJZWWxDT29YbDY1Xy11cXdjU2lsMElEV2lfV3lnNWZZWGt2QXNYaTYtTllhT2VzeFlZSVh1S05NYmNmVVRmc3cweWoxZUlNbktzR2xxQlE0NUg4MGFYX0w5WHBhRWlQajlpcXFfbUMtUVVrMFBXUQ?oc=5) · Vanguard · 22 Dec 2026
+- [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
 - [UTM FLNG, NNPC seal $2.5bn deal for Nigeria’s first floating LNG project](https://www.vanguardngr.com/2026/12/utm-flng-nnpc-seal-2-5bn-deal-for-nigerias-first-floating-lng-project/) · Vanguard · 22 Dec 2026
 - [NNPC, Seplat donate three aircraft, airstrip to Air Force](https://punchng.com/nnpc-seplat-donate-three-aircraft-airstrip-to-air-force/) · The Punch · 20 Dec 2026
 - [As Chinese investors take over refineries](https://punchng.com/as-chinese-investors-take-over-refineries/) · The Punch · 21 Dec 2026
@@ -18,19 +20,19 @@ Mentioned in 116 reports tracked by AURA.
 
 ## Often named with
 
-- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 6 stories
+- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 8 stories
+- Andy Odeh: 5 stories
 - Bola Tinubu: 5 stories
 - House of Representatives: 5 stories
 - [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 5 stories
-- Andy Odeh: 4 stories
 - Mele Kyari: 4 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 
-- 22 Dec 2026: **Bayo Ojulari**, Group Chief Executive Officer, NNPC
-- 21 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
+- 23 Dec 2026: **Bayo Ojulari**, Group Chief Executive Officer, NNPC
+- 23 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
 - 21 Dec 2026: **Bashir Ojulari**, Group Chief Executive Officer, NNPC Limited
 - 11 Nov 2026: **Mele Kyari**, Group Chief Executive Officer
 - 6 Nov 2026: **Bashir Bayo Ojulari**, Group Chief Executive Officer, NNPC Limited

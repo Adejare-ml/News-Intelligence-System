@@ -158,6 +158,10 @@
       "label": "Deloitte"
     },
     {
+      "key": "delta state government",
+      "label": "Delta State Government"
+    },
+    {
       "key": "department of state services",
       "label": "Department of State Services"
     },
@@ -702,6 +706,10 @@
       "label": "Nigerian Upstream Petroleum Regulatory Commission"
     },
     {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited"
+    },
+    {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
     },
@@ -716,9 +724,14 @@
   ],
   "edges": [
     {
+      "a": "midstream and downstream petroleum regulatory authority",
+      "b": "national petroleum company",
+      "weight": 8
+    },
+    {
       "a": "central bank of",
       "b": "olayemi cardoso",
-      "weight": 8
+      "weight": 7
     },
     {
       "a": "babajide sanwo olu",
@@ -736,11 +749,6 @@
       "weight": 6
     },
     {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "national petroleum company",
-      "weight": 6
-    },
-    {
       "a": "airtel",
       "b": "mtn",
       "weight": 5
@@ -748,6 +756,11 @@
     {
       "a": "all progressives congress",
       "b": "independent national electoral commission",
+      "weight": 5
+    },
+    {
+      "a": "andy odeh",
+      "b": "national petroleum company",
       "weight": 5
     },
     {
@@ -789,11 +802,6 @@
       "a": "national petroleum company",
       "b": "sanjiang new future consortium",
       "weight": 5
-    },
-    {
-      "a": "andy odeh",
-      "b": "national petroleum company",
-      "weight": 4
     },
     {
       "a": "bola tinubu",
@@ -857,7 +865,22 @@
     },
     {
       "a": "national petroleum company",
+      "b": "port harcourt refining company",
+      "weight": 4
+    },
+    {
+      "a": "national petroleum company",
       "b": "seplat energy",
+      "weight": 4
+    },
+    {
+      "a": "national petroleum company",
+      "b": "warri refining and petrochemical company",
+      "weight": 4
+    },
+    {
+      "a": "port harcourt refining company",
+      "b": "warri refining and petrochemical company",
       "weight": 4
     },
     {
@@ -938,6 +961,16 @@
     {
       "a": "ardova",
       "b": "manufacturers association of",
+      "weight": 3
+    },
+    {
+      "a": "bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 3
+    },
+    {
+      "a": "bua",
+      "b": "central bank of",
       "weight": 3
     },
     {
@@ -1046,6 +1079,11 @@
       "weight": 3
     },
     {
+      "a": "dangote refinery",
+      "b": "national petroleum company",
+      "weight": 3
+    },
+    {
       "a": "dele oyewale",
       "b": "economic and financial crimes commission",
       "weight": 3
@@ -1068,11 +1106,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "godwin emefiele",
-      "weight": 3
-    },
-    {
-      "a": "economic and financial crimes commission",
-      "b": "ola olukoyede",
       "weight": 3
     },
     {
@@ -1167,17 +1200,7 @@
     },
     {
       "a": "national petroleum company",
-      "b": "port harcourt refining company",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
       "b": "tecnimont",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
-      "b": "warri refining and petrochemical company",
       "weight": 3
     },
     {
@@ -1203,11 +1226,6 @@
     {
       "a": "port harcourt refining company",
       "b": "sanjiang new future consortium",
-      "weight": 3
-    },
-    {
-      "a": "port harcourt refining company",
-      "b": "warri refining and petrochemical company",
       "weight": 3
     },
     {
@@ -1357,7 +1375,7 @@
     },
     {
       "a": "bayo ojulari",
-      "b": "national petroleum company",
+      "b": "seplat energy",
       "weight": 2
     },
     {
@@ -1393,11 +1411,6 @@
     {
       "a": "british international investment",
       "b": "okra",
-      "weight": 2
-    },
-    {
-      "a": "bua",
-      "b": "central bank of",
       "weight": 2
     },
     {
@@ -1557,7 +1570,7 @@
     },
     {
       "a": "dangote refinery",
-      "b": "national petroleum company",
+      "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
@@ -1568,6 +1581,16 @@
     {
       "a": "deloitte",
       "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
+      "a": "delta state government",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "delta state government",
+      "b": "utm flng",
       "weight": 2
     },
     {
@@ -1593,6 +1616,11 @@
     {
       "a": "economic and financial crimes commission",
       "b": "ng eagle",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "ola olukoyede",
       "weight": 2
     },
     {
@@ -2116,5 +2144,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-22 20:02:07"
+  "generated": "2026-12-23 03:22:43"
 }

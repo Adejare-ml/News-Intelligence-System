@@ -4,9 +4,9 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 13
+- Mentions tracked: 14
 - Holdings: 1
-- Last seen: 22 Dec 2026
+- Last seen: 23 Dec 2026
 
 ## Who is reported to control it
 
@@ -19,6 +19,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 - Effiong Okon: 5 stories
 - [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
+- Bayo Ojulari: 2 stories
 - Nigerian Air Force: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.

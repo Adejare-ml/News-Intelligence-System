@@ -19,16 +19,16 @@
       "risk": "Low"
     },
     {
+      "id": "9ed3f0f5bb2d",
+      "label": "Dangote Refinery",
+      "type": "company",
+      "risk": "High"
+    },
+    {
       "id": "8580350f87e8",
       "label": "EFCC",
       "type": "company",
       "risk": "Critical"
-    },
-    {
-      "id": "9ed3f0f5bb2d",
-      "label": "Dangote Refinery",
-      "type": "company",
-      "risk": "Medium"
     },
     {
       "id": "d911eb1cbbc7",
@@ -85,16 +85,16 @@
       "risk": "Low"
     },
     {
-      "id": "8e617358cf86",
-      "label": "NBA",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "fed919ff18b8",
       "label": "Seplat Energy Plc",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "8e617358cf86",
+      "label": "NBA",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "f174114ad69e",
@@ -121,14 +121,44 @@
       "risk": "High"
     },
     {
-      "id": "0bcaaf453cd3",
-      "label": "Economic and Financial Crimes Commission",
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b1dce9fc27e0",
+      "label": "National Pension Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6eac15c47af6",
+      "label": "NNPC",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "bfc1f02f682e",
+      "label": "Delta State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b558d605a3b9",
+      "label": "Nigerian Upstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -159,12 +189,6 @@
     {
       "id": "0ea00150bb02",
       "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "ebba2aef82e9",
-      "label": "Nigerian National Petroleum Company",
       "type": "agency",
       "risk": "Low"
     },
@@ -211,33 +235,27 @@
       "risk": "Low"
     },
     {
-      "id": "6eac15c47af6",
-      "label": "NNPC",
-      "type": "agency",
+      "id": "0c6e44f7bf19",
+      "label": "Bayo Ojulari",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "bfc1f02f682e",
-      "label": "Delta State Government",
-      "type": "agency",
+      "id": "e48ed3d21b8d",
+      "label": "Andy Odeh",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "09e147601048",
-      "label": "Nigerian National Petroleum Company Limited (NNPC)",
-      "type": "agency",
+      "id": "57d26c2c4fb3",
+      "label": "Julius Rone",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "ac6d2f0101c6",
-      "label": "Nigerian Exchange (NGX)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "2a934fe81818",
-      "label": "Central Bank of Nigeria (CBN)",
-      "type": "agency",
+      "id": "32fde4b6003d",
+      "label": "UTM FLNG Limited",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -268,12 +286,6 @@
       "id": "686b21d53042",
       "label": "Seplat Energy",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "0c6e44f7bf19",
-      "label": "Bayo Ojulari",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -418,24 +430,6 @@
       "id": "dea6ca60d354",
       "label": "Federal High Court, Abuja",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "c2535bad815d",
-      "label": "Abraham Aziegbe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "fae424e07d99",
-      "label": "Access Bank",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "514496e0e74c",
-      "label": "Muhammadu Buhari",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -729,6 +723,24 @@
   ],
   "edges": [
     {
+      "id": "f17d6ec81b5e",
+      "from": "0c6e44f7bf19",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Group Chief Executive Officer, NNPC"
+    },
+    {
+      "id": "37fb849cdfca",
+      "from": "e48ed3d21b8d",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Chief Corporate Communications Officer, NNPC"
+    },
+    {
+      "id": "4656c82559a5",
+      "from": "57d26c2c4fb3",
+      "to": "32fde4b6003d",
+      "label": "Appointed as Group Managing Director and Chief Executive Officer, UTM FLNG Limited"
+    },
+    {
       "id": "1e4b69d5e8fd",
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
@@ -751,12 +763,6 @@
       "from": "261b654580ee",
       "to": "686b21d53042",
       "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "f17d6ec81b5e",
-      "from": "0c6e44f7bf19",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Group Chief Executive Officer, NNPC"
     },
     {
       "id": "ca505befe239",
@@ -847,12 +853,6 @@
       "from": "92d7e912a0d5",
       "to": "dea6ca60d354",
       "label": "Appointed as Judge, Federal High Court"
-    },
-    {
-      "id": "f88ee5a15673",
-      "from": "c2535bad815d",
-      "to": "fae424e07d99",
-      "label": "Appointed as Executive Director"
     },
     {
       "id": "96de700ce094",
