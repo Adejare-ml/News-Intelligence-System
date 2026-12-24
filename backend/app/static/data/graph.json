@@ -73,6 +73,12 @@
       "risk": "Medium"
     },
     {
+      "id": "fed919ff18b8",
+      "label": "Seplat Energy Plc",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
       "id": "452af0ea3b15",
       "label": "PDP",
       "type": "company",
@@ -83,12 +89,6 @@
       "label": "AI",
       "type": "company",
       "risk": "Low"
-    },
-    {
-      "id": "fed919ff18b8",
-      "label": "Seplat Energy Plc",
-      "type": "company",
-      "risk": "Medium"
     },
     {
       "id": "8e617358cf86",
@@ -121,6 +121,72 @@
       "risk": "High"
     },
     {
+      "id": "c25544734c7e",
+      "label": "Nigerian Content Development and Monitoring Board",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "fa6306528d39",
+      "label": "Nigerian Ports Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "387e8dea8fb6",
+      "label": "Nigerian Maritime Administration and Safety Agency",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "50598d105317",
+      "label": "National Information Technology Development Agency (NITDA)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "bfc1f02f682e",
+      "label": "Delta State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b558d605a3b9",
+      "label": "Nigerian Upstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "024e2ebecc2b",
+      "label": "Maritime Workers Union of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3fda84b58265",
+      "label": "Nigeria Security and Civil Defence Corps (NSCDC)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7301d85363bc",
       "label": "Financial Reporting Council of Nigeria",
       "type": "agency",
@@ -133,12 +199,6 @@
       "risk": "Low"
     },
     {
-      "id": "85a88efc62db",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "0ea00150bb02",
       "label": "Securities and Exchange Commission",
       "type": "agency",
@@ -147,12 +207,6 @@
     {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a61e97dc06d8",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
       "type": "agency",
       "risk": "Low"
     },
@@ -175,63 +229,75 @@
       "risk": "Low"
     },
     {
-      "id": "387e8dea8fb6",
-      "label": "Nigerian Maritime Administration and Safety Agency",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "e29340b992f3",
       "label": "Federal Ministry of Finance",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "52180f36d24c",
-      "label": "Independent Corrupt Practices and Other Related Offences Commission (ICPC)",
-      "type": "agency",
+      "id": "0c6e44f7bf19",
+      "label": "Bayo Ojulari",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "a75518830b0f",
-      "label": "National Information Technology Development Agency",
-      "type": "agency",
+      "id": "e48ed3d21b8d",
+      "label": "Andy Odeh",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "b1dce9fc27e0",
-      "label": "National Pension Commission",
-      "type": "agency",
+      "id": "57d26c2c4fb3",
+      "label": "Julius Rone",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "6eac15c47af6",
-      "label": "NNPC",
-      "type": "agency",
+      "id": "32fde4b6003d",
+      "label": "UTM FLNG Limited",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "bfc1f02f682e",
-      "label": "Delta State Government",
-      "type": "agency",
+      "id": "339bcc2f9ab1",
+      "label": "Oniha Erazua",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "07e47c2db94f",
-      "label": "NIMASA",
-      "type": "agency",
+      "id": "bb66affc5c54",
+      "label": "Olusegun Alebiosun",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "cd76249f84cf",
-      "label": "Nigerian Exchange Limited",
-      "type": "agency",
+      "id": "c30b86e8caa9",
+      "label": "First Bank of Nigeria",
+      "type": "company",
       "risk": "Low"
     },
     {
-      "id": "1d1ddf0582cf",
-      "label": "Nigerian Exchange (NGX) Limited",
-      "type": "agency",
+      "id": "48653b7bc83f",
+      "label": "Shola Adeoye",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "26e235b48d7a",
+      "label": "Kachifu Inuwa Abdullahi",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "585a5cba91b7",
+      "label": "Safara Lawal",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "a6e71f7b3924",
+      "label": "Abdullahi Gambo",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -267,30 +333,6 @@
     {
       "id": "b27f282d6347",
       "label": "Osun State Government",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "0c6e44f7bf19",
-      "label": "Bayo Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "e48ed3d21b8d",
-      "label": "Andy Odeh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "57d26c2c4fb3",
-      "label": "Julius Rone",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "32fde4b6003d",
-      "label": "UTM FLNG Limited",
       "type": "company",
       "risk": "Low"
     },
@@ -445,60 +487,6 @@
       "risk": "Low"
     },
     {
-      "id": "58c58351d674",
-      "label": "Olayemi Cardoso",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "40ce4ff30275",
-      "label": "Godwin Emefiele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "261b654580ee",
-      "label": "Effiong Okon",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "686b21d53042",
-      "label": "Seplat Energy",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "92d7e912a0d5",
-      "label": "Inyang Ekwo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "33d3c13cc972",
-      "label": "Federal High Court",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "848fbcdb72f3",
-      "label": "Ahmed Dikko",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d22f1230fd19",
-      "label": "Port Harcourt Refining Company",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "ec390d01f1ea",
       "label": "Olakunle Ade-Ojo",
       "type": "psc",
@@ -553,6 +541,12 @@
       "risk": "Medium"
     },
     {
+      "id": "d22f1230fd19",
+      "label": "Port Harcourt Refining Company",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
       "id": "7726be4beb32",
       "label": "Coronation Capital (Mauritius) Limited",
       "type": "psc",
@@ -575,6 +569,12 @@
       "label": "Amperion Power Distribution Company Ltd",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "79b900d59195",
@@ -652,6 +652,12 @@
       "id": "b9936236eb57",
       "label": "UTM FLNG",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "6eac15c47af6",
+      "label": "NNPC",
+      "type": "agency",
       "risk": "Low"
     },
     {
@@ -777,6 +783,60 @@
   ],
   "edges": [
     {
+      "id": "f17d6ec81b5e",
+      "from": "0c6e44f7bf19",
+      "to": "f38bd75574f6",
+      "label": "Appointed as NNPC Group Chief Executive Officer"
+    },
+    {
+      "id": "37fb849cdfca",
+      "from": "e48ed3d21b8d",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Chief Corporate Communications Officer"
+    },
+    {
+      "id": "4656c82559a5",
+      "from": "57d26c2c4fb3",
+      "to": "32fde4b6003d",
+      "label": "Appointed as Group Managing Director and Chief Executive Officer"
+    },
+    {
+      "id": "97883355bd01",
+      "from": "339bcc2f9ab1",
+      "to": "024e2ebecc2b",
+      "label": "Appointed as Secretary-General, Maritime Workers Union of Nigeria"
+    },
+    {
+      "id": "30b5bdf47148",
+      "from": "bb66affc5c54",
+      "to": "c30b86e8caa9",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
+    },
+    {
+      "id": "7a17bfab94fb",
+      "from": "48653b7bc83f",
+      "to": "3fda84b58265",
+      "label": "Appointed as Lagos State NSCDC Commandant (as implied by headline)"
+    },
+    {
+      "id": "cd5ea6a84a5a",
+      "from": "26e235b48d7a",
+      "to": "50598d105317",
+      "label": "Appointed as Director General"
+    },
+    {
+      "id": "3b2d3da6f5ab",
+      "from": "585a5cba91b7",
+      "to": "50598d105317",
+      "label": "Appointed as Director Human Resource Management"
+    },
+    {
+      "id": "31453f4fe288",
+      "from": "a6e71f7b3924",
+      "to": "50598d105317",
+      "label": "Appointed as Head IT Clearance"
+    },
+    {
       "id": "81825ebb40f4",
       "from": "74b50235d11d",
       "to": "c3a3ff3f675f",
@@ -793,24 +853,6 @@
       "from": "dce44e278bb0",
       "to": "b27f282d6347",
       "label": "Appointed as Governor, Osun State"
-    },
-    {
-      "id": "f17d6ec81b5e",
-      "from": "0c6e44f7bf19",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Group Chief Executive Officer, NNPC"
-    },
-    {
-      "id": "37fb849cdfca",
-      "from": "e48ed3d21b8d",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Chief Corporate Communications Officer, NNPC"
-    },
-    {
-      "id": "4656c82559a5",
-      "from": "57d26c2c4fb3",
-      "to": "32fde4b6003d",
-      "label": "Appointed as Group Managing Director and Chief Executive Officer, UTM FLNG Limited"
     },
     {
       "id": "8a496170c37a",
@@ -889,42 +931,6 @@
       "from": "bedf3e3e9be1",
       "to": "9aef00190386",
       "label": "Appointed as Governor of Lagos State"
-    },
-    {
-      "id": "fd1604102e20",
-      "from": "58c58351d674",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as CBN Governor"
-    },
-    {
-      "id": "234af74126a1",
-      "from": "40ce4ff30275",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Former Governor, Central Bank of Nigeria"
-    },
-    {
-      "id": "61c34cbce265",
-      "from": "261b654580ee",
-      "to": "686b21d53042",
-      "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "ca505befe239",
-      "from": "77c793dd24f7",
-      "to": "866686ab0fd6",
-      "label": "Appointed as Owner of Dangote-linked companies"
-    },
-    {
-      "id": "3a05632f3037",
-      "from": "92d7e912a0d5",
-      "to": "33d3c13cc972",
-      "label": "Appointed as Judge, Federal High Court Abuja"
-    },
-    {
-      "id": "dfb59d11773e",
-      "from": "848fbcdb72f3",
-      "to": "d22f1230fd19",
-      "label": "Appointed as Former Managing Director, Port Harcourt Refining Company"
     },
     {
       "id": "83471df4d02f",

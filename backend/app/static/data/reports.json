@@ -1,24 +1,5 @@
 [
   {
-    "Date": "2026-10-20",
-    "Total Articles": 12,
-    "High Risk": 2,
-    "Appointments": 0,
-    "Procurement": 0,
-    "Cascade Failures": 0,
-    "Run Seconds": 168,
-    "Generated": "2026-10-20 20:23:40",
-    "Archive File": "report_20261020_202340.md",
-    "Candidates": 1063,
-    "Rejected": 17,
-    "Undated": 0,
-    "Stubs": 37,
-    "Nigerian": 480,
-    "Fresh": 148,
-    "Distinct": 146,
-    "Content": ""
-  },
-  {
     "Date": "2026-10-21",
     "Total Articles": 6,
     "High Risk": 1,
@@ -2277,6 +2258,25 @@
     "Nigerian": 432,
     "Fresh": 143,
     "Distinct": 140,
+    "Content": ""
+  },
+  {
+    "Date": "2026-12-24",
+    "Total Articles": 6,
+    "High Risk": 1,
+    "Appointments": 2,
+    "Procurement": 0,
+    "Cascade Failures": 0,
+    "Run Seconds": 161,
+    "Generated": "2026-12-24 03:15:17",
+    "Archive File": "report_20261224_031517.md",
+    "Candidates": 1033,
+    "Rejected": 21,
+    "Undated": 0,
+    "Stubs": 22,
+    "Nigerian": 412,
+    "Fresh": 117,
+    "Distinct": 116,
     "Content": ""
   }
 ]

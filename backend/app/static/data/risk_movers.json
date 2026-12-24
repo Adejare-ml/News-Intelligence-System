@@ -1,13 +1,22 @@
 {
   "movers": [
     {
-      "key": "federal government of",
-      "label": "Federal Government of Nigeria",
-      "recent_avg": 35.0,
-      "previous_avg": 55.0,
-      "delta": -20.0,
-      "recent_mentions": 3,
+      "key": "upstream petroleum regulatory commission",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "recent_avg": 16.0,
+      "previous_avg": 72.0,
+      "delta": -56.0,
+      "recent_mentions": 2,
       "previous_mentions": 1
+    },
+    {
+      "key": "andy odeh",
+      "label": "Andy Odeh",
+      "recent_avg": 20.0,
+      "previous_avg": 67.0,
+      "delta": -47.0,
+      "recent_mentions": 2,
+      "previous_mentions": 4
     },
     {
       "key": "economic and financial crimes commission",
@@ -21,20 +30,11 @@
     {
       "key": "extractive industries transparency initiative",
       "label": "Nigeria Extractive Industries Transparency Initiative",
-      "recent_avg": 58.5,
+      "recent_avg": 59.7,
       "previous_avg": 72.0,
-      "delta": -13.5,
-      "recent_mentions": 2,
+      "delta": -12.3,
+      "recent_mentions": 3,
       "previous_mentions": 2
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 32.0,
-      "previous_avg": 44.4,
-      "delta": -12.4,
-      "recent_mentions": 22,
-      "previous_mentions": 13
     },
     {
       "key": "national petroleum company nnpc",
@@ -44,6 +44,33 @@
       "delta": -11.8,
       "recent_mentions": 3,
       "previous_mentions": 2
+    },
+    {
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 45.0,
+      "previous_avg": 35.0,
+      "delta": 10.0,
+      "recent_mentions": 2,
+      "previous_mentions": 2
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 33.1,
+      "previous_avg": 43.0,
+      "delta": -9.9,
+      "recent_mentions": 23,
+      "previous_mentions": 14
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 23.3,
+      "previous_avg": 32.8,
+      "delta": -9.5,
+      "recent_mentions": 3,
+      "previous_mentions": 6
     },
     {
       "key": "ojulari",
@@ -73,40 +100,31 @@
       "previous_mentions": 3
     },
     {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 26.2,
-      "previous_avg": 32.4,
-      "delta": -6.2,
-      "recent_mentions": 4,
-      "previous_mentions": 5
-    },
-    {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "recent_avg": 22.4,
-      "previous_avg": 26.7,
-      "delta": -4.3,
-      "recent_mentions": 9,
-      "previous_mentions": 3
-    },
-    {
       "key": "port harcourt refining company",
       "label": "Port Harcourt Refining Company",
-      "recent_avg": 65.0,
+      "recent_avg": 64.0,
       "previous_avg": 67.0,
-      "delta": -2.0,
-      "recent_mentions": 2,
+      "delta": -3.0,
+      "recent_mentions": 3,
       "previous_mentions": 2
     },
     {
       "key": "warri refining and petrochemical company",
       "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 65.0,
+      "recent_avg": 64.0,
       "previous_avg": 67.0,
-      "delta": -2.0,
-      "recent_mentions": 2,
+      "delta": -3.0,
+      "recent_mentions": 3,
       "previous_mentions": 2
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 23.4,
+      "previous_avg": 23.8,
+      "delta": -0.4,
+      "recent_mentions": 8,
+      "previous_mentions": 4
     },
     {
       "key": "sanjiang new future consortium",
@@ -124,6 +142,15 @@
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 3,
+      "previous_mentions": 0
+    },
+    {
+      "key": "upstream petroleum regulatory authority",
+      "label": "Nigerian Upstream Petroleum Regulatory Authority",
+      "recent_avg": 65.0,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 2,
       "previous_mentions": 0
     },
     {
@@ -152,35 +179,8 @@
       "delta": null,
       "recent_mentions": 2,
       "previous_mentions": 0
-    },
-    {
-      "key": "central bank of cbn",
-      "label": "Central Bank of Nigeria (CBN)",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "olusegun ayo omosehin",
-      "label": "Olusegun Ayo Omosehin",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "bua cement",
-      "label": "BUA Cement Plc",
-      "recent_avg": 45.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-23 19:40:43"
+  "generated": "2026-12-24 03:15:43"
 }
