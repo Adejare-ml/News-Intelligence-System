@@ -70,6 +70,10 @@
       "label": "Babajide Sanwo-Olu"
     },
     {
+      "key": "bashir ojulari",
+      "label": "Bashir Ojulari"
+    },
+    {
       "key": "bayo ojulari",
       "label": "Bayo Ojulari"
     },
@@ -186,10 +190,6 @@
       "label": "Diezani Alison-Madueke"
     },
     {
-      "key": "dp world",
-      "label": "DP World"
-    },
-    {
       "key": "economic and financial crimes commission",
       "label": "Economic and Financial Crimes Commission"
     },
@@ -256,6 +256,10 @@
     {
       "key": "firstbank",
       "label": "FirstBank"
+    },
+    {
+      "key": "gas aggregation company",
+      "label": "Gas Aggregation Company Nigeria Limited"
     },
     {
       "key": "geregu power",
@@ -326,6 +330,14 @@
       "label": "Independent National Electoral Commission"
     },
     {
+      "key": "indorama eleme petrochemicals",
+      "label": "Indorama Eleme Petrochemicals Limited"
+    },
+    {
+      "key": "indorama universal pte",
+      "label": "Indorama Universal PTE Limited"
+    },
+    {
       "key": "international monetary fund",
       "label": "International Monetary Fund"
     },
@@ -388,6 +400,10 @@
     {
       "key": "mambilla hydropower project",
       "label": "Mambilla Hydropower Project"
+    },
+    {
+      "key": "manish mundra",
+      "label": "Manish Mundra"
     },
     {
       "key": "manufacturers association of",
@@ -762,6 +778,11 @@
       "weight": 8
     },
     {
+      "a": "andy odeh",
+      "b": "national petroleum company",
+      "weight": 7
+    },
+    {
       "a": "central bank of",
       "b": "olayemi cardoso",
       "weight": 7
@@ -770,11 +791,6 @@
       "a": "extractive industries transparency initiative",
       "b": "national petroleum company",
       "weight": 7
-    },
-    {
-      "a": "andy odeh",
-      "b": "national petroleum company",
-      "weight": 6
     },
     {
       "a": "babajide sanwo olu",
@@ -809,6 +825,16 @@
     {
       "a": "bola tinubu",
       "b": "national petroleum company",
+      "weight": 5
+    },
+    {
+      "a": "bua",
+      "b": "central bank of",
+      "weight": 5
+    },
+    {
+      "a": "bua",
+      "b": "dangote",
       "weight": 5
     },
     {
@@ -872,12 +898,7 @@
       "weight": 4
     },
     {
-      "a": "bua",
-      "b": "central bank of",
-      "weight": 4
-    },
-    {
-      "a": "bua",
+      "a": "central bank of",
       "b": "dangote",
       "weight": 4
     },
@@ -1058,11 +1079,6 @@
     },
     {
       "a": "central bank of",
-      "b": "dangote",
-      "weight": 3
-    },
-    {
-      "a": "central bank of",
       "b": "deloitte",
       "weight": 3
     },
@@ -1194,6 +1210,11 @@
     {
       "a": "federal competition and consumer protection commission",
       "b": "sunbeth treenuts and sesame",
+      "weight": 3
+    },
+    {
+      "a": "firstbank",
+      "b": "olusegun alebiosu",
       "weight": 3
     },
     {
@@ -1423,7 +1444,27 @@
     },
     {
       "a": "andy odeh",
+      "b": "gas aggregation company",
+      "weight": 2
+    },
+    {
+      "a": "andy odeh",
+      "b": "indorama eleme petrochemicals",
+      "weight": 2
+    },
+    {
+      "a": "andy odeh",
+      "b": "indorama universal pte",
+      "weight": 2
+    },
+    {
+      "a": "andy odeh",
       "b": "julius rone",
+      "weight": 2
+    },
+    {
+      "a": "andy odeh",
+      "b": "manish mundra",
       "weight": 2
     },
     {
@@ -1469,6 +1510,11 @@
     {
       "a": "axxela",
       "b": "rmb",
+      "weight": 2
+    },
+    {
+      "a": "bashir ojulari",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -1747,11 +1793,6 @@
       "weight": 2
     },
     {
-      "a": "dp world",
-      "b": "ogun state government",
-      "weight": 2
-    },
-    {
       "a": "economic and financial crimes commission",
       "b": "national petroleum company",
       "weight": 2
@@ -1897,8 +1938,18 @@
       "weight": 2
     },
     {
-      "a": "firstbank",
-      "b": "olusegun alebiosu",
+      "a": "gas aggregation company",
+      "b": "indorama eleme petrochemicals",
+      "weight": 2
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "indorama universal pte",
+      "weight": 2
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "manish mundra",
       "weight": 2
     },
     {
@@ -2014,6 +2065,21 @@
     {
       "a": "independent national electoral commission",
       "b": "socio economic rights and accountability project",
+      "weight": 2
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "indorama universal pte",
+      "weight": 2
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "manish mundra",
+      "weight": 2
+    },
+    {
+      "a": "indorama universal pte",
+      "b": "manish mundra",
       "weight": 2
     },
     {
@@ -2332,5 +2398,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-24 03:15:43"
+  "generated": "2026-12-24 14:55:25"
 }

@@ -11,8 +11,8 @@ Mentioned in 10 reports tracked by AURA.
 
 ## In the news
 
+- [Detty December: FAAN unveils 250-space car park, new roads at Lagos airport](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb3BWbV9XQlJQOC1mSkVCLXRUNUhTak1sWWszaVZzNWNPeG0yeTZRanVTU2YzeUg3a04weXU4QXpJblVVbHA1b2hIWTFnNnhjQXdhdGVWMWNIVlo5Ny1TUkZsOWU0LU1MQmIyc1VoOUxZVkRpQi1OZ2dNYy1FeEQzZEZ6dXhOSVZoQjZldHlMRndmU2RsTmptVGNn?oc=5) · The Punch · 23 Dec 2026
 - [FAAN tops ICPC’S 2026 anti-corruption, transparency rankings](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGpac1l0N1ZETWVWWFZzU0lxVkVZT000TEZyQ05MRGZGNzQwYW1XTUFFQ1lZUFJmWWYtR3k3OG9yckIxM2hhdVhxVDRIMGEzaUdMRHlwamk3NVdfTnBCNVg5UTQ3aHdaRXVVTnhZc3padGo2YjZCcjR0dE5ZUmthT0libWppSld3MGhHdVRhVVM0eFR5YU8xNjJBb0EzV0JUNFJ4UlB0R0pEbkVRVUdWb3JKWHRjQQ?oc=5) · The Guardian Nigeria · 23 Dec 2026
-- [Detty December: FAAN unveils 250-space car park, new roads at Lagos airport](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVJTTkhnSEJvRFpHd2kzOGphUFU2c3Q1b0xlelllN0FiQVpUbnQtX0t0VjQ5R21FZGowVWtjZmtQM1JIVmZkOHNpZDR6NjJJY3JZMW1yOU1oWl9xamVIQmFWc0tMeVFnU1N6eXMzQjI2b1dqY3ZRczJsY1pXWm9ZNU5wdU9oYlBzcmpGOGtRY0lvZnJvenlJcldibDlUb3c?oc=5) · The Punch · 23 Dec 2026
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 03:12:50",
+  "checked_at": "2026-12-24 14:50:55",
   "providers": [
     {
       "name": "claude",
@@ -19,7 +19,7 @@
       "name": "nvidia",
       "configured": true,
       "available": true,
-      "detail": "check inconclusive (HTTP 502); will still be tried",
+      "detail": "check inconclusive (APITimeoutError); will still be tried",
       "model": null
     },
     {

@@ -2,11 +2,11 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 124,
-      "mentions": 460,
+      "companies": 125,
+      "mentions": 464,
       "risk": {
         "Medium": 35,
-        "Low": 55,
+        "Low": 56,
         "Critical": 2,
         "High": 32
       },
@@ -15,7 +15,7 @@
     {
       "industry": "Banking",
       "companies": 63,
-      "mentions": 139,
+      "mentions": 140,
       "risk": {
         "Critical": 1,
         "Low": 52,
@@ -60,7 +60,7 @@
     {
       "industry": "Conglomerate",
       "companies": 10,
-      "mentions": 41,
+      "mentions": 43,
       "risk": {
         "Medium": 5,
         "Low": 3,
@@ -70,10 +70,10 @@
     },
     {
       "industry": "Insurance",
-      "companies": 23,
-      "mentions": 39,
+      "companies": 24,
+      "mentions": 40,
       "risk": {
-        "Low": 7,
+        "Low": 8,
         "High": 16
       },
       "inferred": 1
@@ -90,6 +90,17 @@
       "inferred": 23
     },
     {
+      "industry": "Investment",
+      "companies": 27,
+      "mentions": 34,
+      "risk": {
+        "Low": 18,
+        "Medium": 6,
+        "High": 3
+      },
+      "inferred": 22
+    },
+    {
       "industry": "Fintech",
       "companies": 19,
       "mentions": 32,
@@ -98,17 +109,6 @@
         "Low": 14
       },
       "inferred": 7
-    },
-    {
-      "industry": "Investment",
-      "companies": 25,
-      "mentions": 32,
-      "risk": {
-        "Low": 16,
-        "Medium": 6,
-        "High": 3
-      },
-      "inferred": 22
     },
     {
       "industry": "Agriculture",
@@ -175,6 +175,17 @@
       "inferred": 5
     },
     {
+      "industry": "Financial Markets",
+      "companies": 8,
+      "mentions": 15,
+      "risk": {
+        "Low": 6,
+        "Medium": 1,
+        "High": 1
+      },
+      "inferred": 6
+    },
+    {
       "industry": "Financial Services",
       "companies": 8,
       "mentions": 15,
@@ -205,17 +216,6 @@
         "High": 2
       },
       "inferred": 4
-    },
-    {
-      "industry": "Financial Markets",
-      "companies": 8,
-      "mentions": 14,
-      "risk": {
-        "Low": 6,
-        "Medium": 1,
-        "High": 1
-      },
-      "inferred": 6
     },
     {
       "industry": "Logistics",
@@ -419,6 +419,15 @@
       "mentions": 5,
       "risk": {
         "Low": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Petrochemicals",
+      "companies": 3,
+      "mentions": 5,
+      "risk": {
+        "Low": 3
       },
       "inferred": 0
     },
@@ -1085,6 +1094,15 @@
       "inferred": 0
     },
     {
+      "industry": "Legal Services",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal/Maritime",
       "companies": 1,
       "mentions": 1,
@@ -1399,5 +1417,5 @@
     "not_entity": 357,
     "unresolved": 87
   },
-  "generated": "2026-12-24 03:15:43"
+  "generated": "2026-12-24 14:55:25"
 }
