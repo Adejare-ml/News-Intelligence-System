@@ -1,19 +1,19 @@
 {
-  "edition": "20261223-13761-preview",
+  "edition": "20261224-13799-preview",
   "preview": true,
-  "built_at": "2026-12-23 19:40:43",
-  "date": "Wednesday 23 December 2026",
-  "subject": "AURA alert · Wed 23 Dec · Dangote Refinery to review shareholding structure",
-  "preheader": "Also: NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records · 9 stories, 1 risk alert",
+  "built_at": "2026-12-24 03:15:43",
+  "date": "Thursday 24 December 2026",
+  "subject": "AURA alert · Thu 24 Dec · Dangote Refinery to review shareholding structure",
+  "preheader": "Also: NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records · 12 stories, 1 risk alert",
   "since": "Wed 23 Dec, 15:59 Lagos",
-  "through_id": 13761,
+  "through_id": 13799,
   "stats": {
-    "reports": 13,
-    "stories": 9,
-    "outlets": 4,
+    "reports": 19,
+    "stories": 12,
+    "outlets": 6,
     "risk_alerts": 1,
     "public_money": 2,
-    "appointments": 1,
+    "appointments": 3,
     "ownership": 0
   },
   "nothing_in": [
@@ -31,9 +31,9 @@
       "outlet": "Vanguard"
     },
     {
-      "text": "The Osun State House of Assembly raised Governor Adeleke's 2027 budget proposal by N49.8 billion and approved a total budget of N977.17 billion.",
+      "text": "Maritime workers threaten to shut nation’s ports, jetties, terminals, petition NIMASA",
       "card": 3,
-      "outlet": "Premium Times"
+      "outlet": "Vanguard"
     }
   ],
   "insights": [],
@@ -112,6 +112,42 @@
     {
       "n": 3,
       "theme": "Regulation & enforcement",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Maritime workers threaten to shut nation’s ports, jetties, terminals, petition NIMASA",
+      "byline": "Vanguard · Wed 23 Dec, 20:32 Lagos",
+      "outlet": "Vanguard",
+      "what_happened": "The Maritime Workers Union of Nigeria (MWUN) has petitioned NIMASA to intervene in an unresolved unionisation dispute with Fenog Nigeria Limited at Warri Port, Delta State, and has threatened nationwide industrial action at ports, terminals, jetties and oil and gas platforms.",
+      "key_facts": [
+        "MWUN threatened to shut ports, terminals, jetties and oil and gas platforms nationwide over a dispute involving Fenog Nigeria Limited at Warri Port.",
+        "MWUN petitioned NIMASA Director-General seeking regulatory intervention on unionisation of workers at Fenog Nigeria Limited's Ugbuwangue, Warri operations.",
+        "The NPA Port Manager, Delta Ports, Warri convened an emergency meeting scheduled for August 28, 2026, involving NIMASA, MWUN and Fenog."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The dispute concerns workers' union rights at a maritime operator whose activities could disrupt port and offshore operations, and it has been escalated to multiple regulators. The article does not include Fenog's response to the union's claims."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Maritime Workers Union of Nigeria",
+        "Fenog Nigeria Limited",
+        "Nigerian Maritime Administration and Safety Agency",
+        "Nigerian Ports Authority",
+        "Oniha Erazua"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcE4xNVdkak1ZbFVWcUJwSUE5amY2a0swbm81UHdkazh0Z3RyMFdtX1pLRkpfVmM3TGNQTFpwX2MxcVY2UUtBN245ZnB1SkVONGIwS2pwUmlzLVhlaGtnVkRmUC1YN0NHcjFzNWtid1AzLTg3a2pEY1JDSHd5Y0hraGNnU2dCb1JNQVZKMGFLRUFFQTJTQndFZXdVT19mT2lNb053WHhya0VLTV9HMWNWdG5LMW1nOFYtNWfSAb8BQVVfeXFMTW1INFUzUTBmcTdVems3THJVek1rcjFaUXEzLUVCbTRmcWgzWVVIMUtqc3BJN2dRT3RIaHlVXzVwY2lMcnc3TzdnNy1pY3RSODF3WEFSc3NVcktkeElvRlBJcjlVTko3NkRVRjI4c2VtMml6T0VtbGpZMkh0Nnd6YkFDWHV4NmZFc2hhWU81UGtjckxKRUFhREFiRmx0R2ZRdDUwQVFqTWN4RGMyQkRXUkVtWVB6alZTUWhSVEgyMms?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [],
       "alert": false,
@@ -139,7 +175,7 @@
       "also_more": 0
     },
     {
-      "n": 4,
+      "n": 5,
       "theme": "Regulation & enforcement",
       "event_type": "Other",
       "flags": [],
@@ -167,77 +203,53 @@
       },
       "also_reported": [],
       "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "People",
-      "event_type": "Appointment",
-      "flags": [
-        "Developing"
-      ],
-      "alert": false,
-      "risk": "",
-      "headline": "FirstBank Announces Three-Year Tenure Renewal for Olusegun Alebiosu as MD/CEO",
-      "byline": "Nairametrics · Wed 23 Dec, 20:32 Lagos · latest of 3 reports from 2 outlets",
-      "outlet": "Nairametrics",
-      "what_happened": "FirstBank has announced that its Board of Directors approved the renewal of Olusegun Alebiosu's appointment as Managing Director/Chief Executive Officer for another three-year term. The bank said the renewal follows a positive assessment of his leadership and progress under his stewardship. Alebiosu was first appointed substantive MD/CEO in June 2024.",
-      "key_facts": [
-        "FirstBank renewed the appointment of Olusegun Alebiosu as MD/CEO for another three-year term.",
-        "The renewal was approved by the Board of Directors.",
-        "Alebiosu was appointed substantive MD/CEO in June 2024.",
-        "Alebiosu served as Executive Director, Chief Risk Officer and Executive Compliance Officer from January 2022 to April 2024."
-      ],
-      "timeline": [
-        "Wed 23 Dec, 16:22 · Nairametrics: “FirstBank extends CEO Olusegun Alebiosu’s tenure by three years”",
-        "Wed 23 Dec, 20:12 · Vanguard: “FirstBank renews Alebiosu’s tenure as MD/CEO for three years”",
-        "Wed 23 Dec, 20:32 · Nairametrics: “FirstBank Announces Three-Year Tenure Renewal for Olusegun Alebiosu as MD/CEO” (lead report)"
-      ],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The renewal of a bank chief executive's mandate affects leadership continuity at a major Nigerian lender. The article does not disclose any shareholding or significant-control information."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "FirstBank",
-        "Olusegun Alebiosu"
-      ],
-      "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/23/firstbank-announces-three-year-tenure-renewal-for-olusegun-alebiosu-as-md-ceo/"
-      },
-      "also_reported": [
-        {
-          "outlet": "Vanguard",
-          "url": "https://www.vanguardngr.com/2026/12/firstbank-renews-alebiosus-tenure-as-md-ceo-for-three-years/"
-        }
-      ],
-      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
-      "theme": "Other",
-      "text": "The Maritime Workers Union of Nigeria (MWUN) has threatened to shut down the nation's ports, terminals, jetties, and oil and gas platforms over an unresolved labour dispute involving Fenog Nigeria Limited at Warri Port.",
-      "outlet": "Vanguard",
-      "url": "https://www.vanguardngr.com/2026/12/maritime-workers-threaten-to-shut-nations-ports-jetties-terminals-petition-nimasa/"
+      "theme": "People",
+      "text": "First Bank has approved a three-year tenure renewal for Olusegun Alebiosun as Managing Director and Chief Executive Officer.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2w2a3hzS3EtSi16VkRWTEROWm5lUS1XTjVpem9aQVB5Y3Y1a1ZLM2FlekJLU1ZDalAycVE5RU9WakU2Q2tPZldsWmI2SFY1TXVYeHR6dkk0Z1VzVXZ0bU9SUmhlaVdrOTAxdlNFa2I3dUJLR25GaEVDcm5rbUp3R3ZfY3RuWVp4Mjg5TDFvMklOUkFVbURBVWlvc2xRUF9qeDZ6anB2S25fTU5GamRSWS1tOV9iOWdSeVBtV0d3Yk9NSElHWlBGbW9wZTUyX1hmd3dLMlpLVUgyRmM?oc=5"
     },
     {
       "n": 7,
+      "theme": "People",
+      "text": "FirstBank has announced that its Board of Directors approved the renewal of Olusegun Alebiosu's appointment as Managing Director/Chief Executive Officer for another three-year term.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/23/firstbank-announces-three-year-tenure-renewal-for-olusegun-alebiosu-as-md-ceo/"
+    },
+    {
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "The National Information Technology Development Agency (NITDA) is reviewing Nigeria's IT clearance guidelines to strengthen the digital economy.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/"
+    },
+    {
+      "n": 9,
       "theme": "Public money",
       "text": "The Guardian reports: FAAN tops ICPC’S 2026 anti-corruption, transparency rankings",
       "outlet": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGpac1l0N1ZETWVWWFZzU0lxVkVZT000TEZyQ05MRGZGNzQwYW1XTUFFQ1lZUFJmWWYtR3k3OG9yckIxM2hhdVhxVDRIMGEzaUdMRHlwamk3NVdfTnBCNVg5UTQ3aHdaRXVVTnhZc3padGo2YjZCcjR0dE5ZUmthT0libWppSld3MGhHdVRhVVM0eFR5YU8xNjJBb0EzV0JUNFJ4UlB0R0pEbkVRVUdWb3JKWHRjQQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 10,
       "theme": "Other",
       "text": "The Secretary of Fountain of Life defended Jimmy Odukoya and linked a tape row to a power tussle within the church.",
       "outlet": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU96ZFduY0ZrMkk4c1NXb085MW4yU0tOS0k2OG9mX3R0OHR3ZmFubVN5SldBNVVlUnVySXhQRkxYYXREMGMya3J1LUNzVm1fUDdfU3RMMENIT1FwemJsWVYyVVVOSThtNEpDZm0xTWhkR0xIWW15MW5xQ0xPY185MkZqLXZGNTl5TDB4alRfczdLOG9uTkFza1ZrVkgyZzVCaEtMdHNIa00?oc=5"
     },
     {
-      "n": 9,
+      "n": 11,
+      "theme": "People",
+      "text": "The Nigeria Security and Civil Defence Corps (NSCDC) has a new commandant in Lagos State, according to a Punch Newspapers headline.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GWnc1LW1TNXVPcW9OVUt6SjBIY2I3T1JrT3JraE1NMmdxdFdjdlZ4RVRueGktdzh1NDFjXzE5di1BLTJlZm5TUGVMUXZyNHRia0xUX0tXTWlyZW1mcWROWWNn?oc=5"
+    },
+    {
+      "n": 12,
       "theme": "Other",
       "text": "The Financial Reporting Council of Nigeria (FRC) has launched Project OMNI, a new digital regulatory management platform.",
       "outlet": "Nairametrics",
@@ -264,6 +276,14 @@
     {
       "term": "NNPC",
       "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "NIMASA",
+      "meaning": "Nigerian Maritime Administration and Safety Agency"
+    },
+    {
+      "term": "NITDA",
+      "meaning": "National Information Technology Development Agency"
     },
     {
       "term": "AURA risk rating",

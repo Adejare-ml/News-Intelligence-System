@@ -1,19 +1,25 @@
 {
   "window_days": 7,
-  "recent_articles": 161,
-  "previous_articles": 30,
+  "recent_articles": 163,
+  "previous_articles": 34,
   "rising": [
     {
       "term": "nmdpra",
-      "recent": 15,
+      "recent": 16,
       "previous": 0,
-      "change": 15
+      "change": 16
+    },
+    {
+      "term": "nnpc",
+      "recent": 28,
+      "previous": 15,
+      "change": 13
     },
     {
       "term": "gas",
       "recent": 19,
-      "previous": 5,
-      "change": 14
+      "previous": 6,
+      "change": 13
     },
     {
       "term": "cbn",
@@ -22,46 +28,40 @@
       "change": 13
     },
     {
-      "term": "refinery",
-      "recent": 14,
-      "previous": 2,
-      "change": 12
-    },
-    {
       "term": "dangote",
       "recent": 12,
       "previous": 0,
       "change": 12
     },
     {
-      "term": "nnpc",
-      "recent": 26,
-      "previous": 15,
+      "term": "project",
+      "recent": 13,
+      "previous": 2,
       "change": 11
     },
     {
-      "term": "project",
-      "recent": 12,
-      "previous": 2,
-      "change": 10
-    },
-    {
       "term": "lagos",
-      "recent": 10,
+      "recent": 11,
       "previous": 0,
-      "change": 10
+      "change": 11
     },
     {
-      "term": "nigeria\u2019s",
-      "recent": 9,
-      "previous": 1,
-      "change": 8
+      "term": "refinery",
+      "recent": 13,
+      "previous": 4,
+      "change": 9
     },
     {
       "term": "nnpc nmdpra",
-      "recent": 8,
+      "recent": 9,
       "previous": 0,
-      "change": 8
+      "change": 9
+    },
+    {
+      "term": "utm",
+      "recent": 9,
+      "previous": 0,
+      "change": 9
     }
   ],
   "falling": [
@@ -76,6 +76,24 @@
       "recent": 1,
       "previous": 7,
       "change": -6
+    },
+    {
+      "term": "harcourt",
+      "recent": 1,
+      "previous": 6,
+      "change": -5
+    },
+    {
+      "term": "port",
+      "recent": 1,
+      "previous": 6,
+      "change": -5
+    },
+    {
+      "term": "port harcourt",
+      "recent": 1,
+      "previous": 6,
+      "change": -5
     },
     {
       "term": "refineries",
@@ -102,25 +120,7 @@
       "change": -3
     },
     {
-      "term": "harcourt",
-      "recent": 2,
-      "previous": 5,
-      "change": -3
-    },
-    {
-      "term": "port",
-      "recent": 2,
-      "previous": 5,
-      "change": -3
-    },
-    {
-      "term": "port harcourt",
-      "recent": 2,
-      "previous": 5,
-      "change": -3
-    },
-    {
-      "term": "refineries chinese",
+      "term": "gas abuja",
       "recent": 1,
       "previous": 4,
       "change": -3
@@ -130,16 +130,16 @@
     {
       "category": "Government",
       "recent": 86,
-      "previous": 20
+      "previous": 23
     },
     {
       "category": "Company",
-      "recent": 51,
-      "previous": 9
+      "recent": 52,
+      "previous": 10
     },
     {
       "category": "Legal",
-      "recent": 22,
+      "recent": 23,
       "previous": 1
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-23 19:40:41"
+  "generated": "2026-12-24 03:15:43"
 }

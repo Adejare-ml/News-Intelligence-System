@@ -4,10 +4,10 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 4
+- Mentions tracked: 5
 - Holdings: 1
 - Recent stories: 1
-- Last seen: 23 Dec 2026
+- Last seen: 24 Dec 2026
 
 ## Who is reported to control it
 
@@ -22,12 +22,12 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## Often named with
 
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
-- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 4 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 5 stories
+- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 5 stories
 - [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 3 stories
 - Andy Odeh: 2 stories
 - [Daewoo](https://adejare-ml.github.io/News-Intelligence-System/entity/daewoo/): 2 stories
-- [Tecnimont](https://adejare-ml.github.io/News-Intelligence-System/entity/tecnimont/): 2 stories
+- [Dangote Refinery](https://adejare-ml.github.io/News-Intelligence-System/entity/dangote-refinery/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

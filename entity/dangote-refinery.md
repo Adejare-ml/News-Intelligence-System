@@ -2,12 +2,12 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 35 reports tracked by AURA.
+Mentioned in 36 reports tracked by AURA.
 
-- Mentions tracked: 35
+- Mentions tracked: 36
 - Holdings: 0
 - Recent stories: 4
-- Last seen: 23 Dec 2026
+- Last seen: 24 Dec 2026
 
 ## In the news
 
@@ -18,9 +18,12 @@ Mentioned in 35 reports tracked by AURA.
 
 ## Often named with
 
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 3 stories
 - Nigerian Exchange (NGX) Limited: 2 stories
 - Nigerian Exchange Limited: 2 stories
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 2 stories
+- Nigerian Midstream and Downstream Petroleum Regulatory Authority: 2 stories
+- Nigerian Upstream Petroleum Regulatory Authority: 2 stories
+- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

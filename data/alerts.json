@@ -1,6 +1,23 @@
 {
   "alerts": [
     {
+      "date": "2026-12-24",
+      "title": "NNPC, NMDPRA disagree over refinery crude",
+      "url": "https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/",
+      "source": "The Punch",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Nigerian National Petroleum Company Limited",
+        "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+        "Nigerian Upstream Petroleum Regulatory Authority",
+        "Nigeria Extractive Industries Transparency Initiative",
+        "Port Harcourt Refining Company",
+        "Warri Refining and Petrochemical Company",
+        "Dangote Refinery"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "title": "NNPC, NMDPRA disagree over refinery crude",
       "url": "https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web",
@@ -1513,46 +1530,8 @@
         "Integrity and Medicare Policy Initiative",
         "Atiku Abubakar"
       ]
-    },
-    {
-      "date": "2026-09-24",
-      "title": "EFCC declares Maina, ex-pension chair wanted",
-      "url": "https://businessday.ng/news/article/efcc-declares-maina-ex-pension-chair-wanted/",
-      "source": "businessday",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "National Pension Commission",
-        "Maina"
-      ]
-    },
-    {
-      "date": "2026-09-24",
-      "title": "EFCC declares ex-pension boss Maina wanted again",
-      "url": "https://punchng.com/efcc-declares-ex-pension-boss-maina-wanted-again/",
-      "source": "The Punch",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "Presidential Task Force on Pension Reforms",
-        "Abdularasheed Maina"
-      ]
-    },
-    {
-      "date": "2026-09-24",
-      "title": "EFCC declares ex-pension boss Maina wanted | - theeagleonline.com.ng",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RYTk1dTFQQzRkYU9FY2cyNW1MQ0c1S3NyWXFNSG9JaU91RnRvNGo1TVgxS1VOM2c1ZDZfb2ozUjBQMVdINHp0U2ZsOTA0V2VGSGtjNjZUMUFVM0tlOVp4a2F2eWhsTjNpRFkzVkFydmpIMzB1MEJobWpfM1lCZw?oc=5",
-      "source": "theeagleonline.com.ng",
-      "risk_score": 70,
-      "risk_level": "High",
-      "entities": [
-        "Economic and Financial Crimes Commission",
-        "Maina"
-      ]
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-23 19:40:43"
+  "generated": "2026-12-24 03:15:43"
 }

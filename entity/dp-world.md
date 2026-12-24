@@ -10,7 +10,7 @@ Mentioned in 5 reports tracked by AURA.
 
 ## Often named with
 
-- Ogun State Government: 3 stories
+- Ogun State Government: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
