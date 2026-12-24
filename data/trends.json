@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 165,
-  "previous_articles": 41,
+  "recent_articles": 166,
+  "previous_articles": 44,
   "rising": [
     {
       "term": "nmdpra",
@@ -16,21 +16,15 @@
       "change": 14
     },
     {
+      "term": "lagos",
+      "recent": 13,
+      "previous": 0,
+      "change": 13
+    },
+    {
       "term": "nnpc",
       "recent": 29,
-      "previous": 17,
-      "change": 12
-    },
-    {
-      "term": "lagos",
-      "recent": 12,
-      "previous": 0,
-      "change": 12
-    },
-    {
-      "term": "gas",
-      "recent": 18,
-      "previous": 7,
+      "previous": 18,
       "change": 11
     },
     {
@@ -44,6 +38,12 @@
       "recent": 12,
       "previous": 1,
       "change": 11
+    },
+    {
+      "term": "gas",
+      "recent": 17,
+      "previous": 8,
+      "change": 9
     },
     {
       "term": "nnpc nmdpra",
@@ -130,17 +130,17 @@
     {
       "category": "Government",
       "recent": 85,
-      "previous": 27
+      "previous": 28
     },
     {
       "category": "Company",
-      "recent": 54,
-      "previous": 13
+      "recent": 56,
+      "previous": 14
     },
     {
       "category": "Legal",
-      "recent": 24,
-      "previous": 1
+      "recent": 23,
+      "previous": 2
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-24 14:55:25"
+  "generated": "2026-12-24 19:35:19"
 }

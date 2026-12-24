@@ -18,7 +18,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
-- [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 23 Dec 2026
+- [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/) · The Punch · 22 Dec 2026
 
 ## Appointments and departures
 
