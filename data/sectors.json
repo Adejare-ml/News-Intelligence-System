@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 124,
-      "mentions": 453,
+      "mentions": 460,
       "risk": {
         "Medium": 35,
         "Low": 55,
@@ -15,20 +15,20 @@
     {
       "industry": "Banking",
       "companies": 63,
-      "mentions": 138,
+      "mentions": 139,
       "risk": {
         "Critical": 1,
         "Low": 52,
         "Medium": 10
       },
-      "inferred": 23
+      "inferred": 22
     },
     {
       "industry": "General",
-      "companies": 92,
-      "mentions": 109,
+      "companies": 91,
+      "mentions": 108,
       "risk": {
-        "Low": 75,
+        "Low": 74,
         "Critical": 3,
         "High": 6,
         "Medium": 8
@@ -671,6 +671,15 @@
     },
     {
       "industry": "Legal/Arbitration",
+      "companies": 1,
+      "mentions": 2,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Maritime Services",
       "companies": 1,
       "mentions": 2,
       "risk": {
@@ -1383,12 +1392,12 @@
     }
   ],
   "classified": {
-    "inferred": 175,
-    "company_no_sector": 5,
+    "inferred": 174,
+    "company_no_sector": 4,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 87
   },
-  "generated": "2026-12-23 19:40:43"
+  "generated": "2026-12-24 03:15:43"
 }

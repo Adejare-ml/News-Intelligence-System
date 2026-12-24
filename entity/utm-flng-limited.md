@@ -2,12 +2,12 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
 - Recent stories: 1
-- Last seen: 23 Dec 2026
+- Last seen: 24 Dec 2026
 
 ## In the news
 
@@ -15,7 +15,7 @@ Mentioned in 5 reports tracked by AURA.
 
 ## Appointments and departures
 
-- 23 Dec 2026: **Julius Rone**, Group Managing Director and Chief Executive Officer, UTM FLNG Limited
+- 24 Dec 2026: **Julius Rone**, Group Managing Director and Chief Executive Officer
 
 ---
 
