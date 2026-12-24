@@ -330,6 +330,10 @@
       "label": "Independent National Electoral Commission"
     },
     {
+      "key": "indorama",
+      "label": "Indorama"
+    },
+    {
       "key": "indorama eleme petrochemicals",
       "label": "Indorama Eleme Petrochemicals Limited"
     },
@@ -2068,6 +2072,11 @@
       "weight": 2
     },
     {
+      "a": "indorama",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
       "a": "indorama eleme petrochemicals",
       "b": "indorama universal pte",
       "weight": 2
@@ -2398,5 +2407,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-24 14:55:25"
+  "generated": "2026-12-24 19:35:19"
 }

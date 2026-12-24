@@ -29,10 +29,10 @@
     },
     {
       "name": "Nigerian National Petroleum Company",
-      "contracts": 6,
+      "contracts": 7,
       "undisclosed": 4,
       "totals": {
-        "USD": 20000000000.0,
+        "USD": 21650000000.0,
         "NGN": 473800000000.0
       }
     },
@@ -1157,6 +1157,14 @@
       "totals": {}
     },
     {
+      "name": "Indorama",
+      "contracts": 1,
+      "undisclosed": 0,
+      "totals": {
+        "USD": 1650000000.0
+      }
+    },
+    {
       "name": "Julius Berger",
       "contracts": 1,
       "undisclosed": 1,
@@ -1397,5 +1405,5 @@
       }
     }
   ],
-  "generated": "2026-12-24 14:55:25"
+  "generated": "2026-12-24 19:35:19"
 }
