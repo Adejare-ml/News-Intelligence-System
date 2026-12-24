@@ -1,32 +1,34 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-24 03:15:17 (UTC)
-**Run Window:** 2026-12-24, all runs to 03:15 (run 1 of the day)
+**Generated on:** 2026-12-24 14:54:47 (UTC)
+**Run Window:** 2026-12-24, all runs to 14:54 (run 2 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 6
+- **Total Articles Processed:** 15
 - **High Risk Signals:** 1
-- **Appointments Logged:** 2
+- **Appointments Logged:** 4
 - **Procurement Awards:** 0
 
 ---
 
-# Executive Intelligence Summary: Nigerian Corporate Transparency and MDAs
-**Report date:** 24 December 2026 | **Coverage:** All articles published on 24 December 2026 up to 03:15 (run 1 of the day)
+# Executive Summary: Nigerian Corporate Transparency & MDA Watch
+**Report date:** 24 December 2026 | **Coverage:** all articles published on 24 December 2026 up to 14:54 (run 2 of the day)
 
 ### Key Developments
-- **NNPC and UTM FLNG Limited** took a Final Investment Decision on a $2.5bn floating LNG project. It has 1.8 million tonnes per annum capacity and will process about 200 million standard cubic feet of gas per day from the Yoho Field in OML 104, operated by Seplat Energy. Sail-away is scheduled for Q4 2030. ([The Punch](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/))  
-- **NITDA** is reviewing its 2026 IT clearance guidelines to improve transparency and reduce duplication of federal IT spending. The proposals would bring licensed compliance assurance firms into project oversight. ([ThisDay](https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/))  
-- **The Maritime Workers Union of Nigeria (MWUN)** petitioned NIMASA over a unionisation dispute with Fenog Nigeria Limited at Warri Port. It threatened nationwide port, terminal and jetty shutdowns. The article carries no response from Fenog. ([Vanguard News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcE4xNVdkak1ZbFVWcUJwSUE5amY2a0swbm81UHdkazh0Z3RyMFdtX1pLRkpfVmM3TGNQTFpwX2MxcVY2UUtBN245ZnB1SkVONGIwS2pwUmlzLVhlaGtnVkRmUC1YN0NHcjFzNWtid1AzLTg3a2pEY1JDSHd5Y0hraGNnU2dCb1JNQVZKMGFLRUFFQTJTQndFZXdVT19mT2lNb053WHhya0VLTV9HMWNWdG5LMW1nOFYtNWfSAb8BQVVfeXFMTW1INFUzUTBmcTdVems3THJVek1rcjFaUXEzLUVCbTRmcWgzWVVIMUtqc3BJN2dRT3RIaHlVXzVwY2lMcnc3TzdnNy1pY3RSODF3WEFSc3NVcktkeElvRlBJcjlVTko3NkRVRjI4c2VtMml6T0VtbGpZMkh0Nnd6YkFDWHV4NmZFc2hhWU81UGtjckxKRUFhREFiRmx0R2ZRdDUwQVFqTWN4RGMyQkRXUkVtWVB6alZTUWhSVEgyMms?oc=5))  
+- **NNPC–Indorama methanol deal:** NNPC Limited and Indorama Universal PTE Limited signed Heads of Terms and a Framework Agreement for the proposed $1.65bn Meliora Methanol Project in Eleme, Rivers State. The plant would produce 1.75 million MTPA and use about 170 million scf of gas daily over 20 years. It has not reached Final Investment Decision and remains subject to definitive agreements and approvals. Gas sourcing is to be coordinated with GACN. ([Premium Times](https://www.premiumtimesng.com/business/business-news/934566-nnpc-indorama-sign-1-65bn-deal-for-methanol-plant.html))  
+- **CBN jurisdiction challenge:** The CBN has asked a court to decline jurisdiction over a suit by Dangote, BUA and 22 others. The headline-only report gives no detail on the claims. ([Vanguard News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFp4VFJuU0NFLV8xRzAtbTUyeWkycDRoaEhSNmlTdEFsZ1FOZ2NISEVEc1FLUmdjcnJCMW42OGZIQUQySUJFVnY0a1dSaTFodUVPZnV5cEhqQ0pFX1Nwb3d1VlVsdkxUYkhhNk1vVkRKcXBnVDNyN2VaVFIwT0JKQVltZVpLVU5kZGtqOGRzOE5nREYtNUhaRmFIOWxtUmFXNmFONzhMS2pubjREYXJ30gG0AUFVX3lxTFB1NFlZclhXU3JraVlTUzJqQ3RyM09jbzFvWEc3VEVYY1JlelNKSUJheGVKdWtkQVJxbzhnM1FyQlA0OVlZcUlYNEV1Z0xwazZCME9WbFhLUGtaUHpPTU9hNmRVLU5JcHdXRkIyWEJobi16X0VaSjdLbFBURGdfeGFkWDR2dlIzTi01QXFmQjgxNGVhdGQ4dWh0S2pVMXl5RkdkcHlEQmlEdUNNaXNuQVBQN3dWSw?oc=5))  
+- **FRC reforms:** The Financial Reporting Council plans to expand to 10 directorates and open six zonal offices. It has also launched a digital compliance and enforcement platform. Both reports are headline-only. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUlFWFRFa1pMUzlQbmFHZzZxU0JsaUJETUQxeXBCbFRwMC1fXzdBVElWZG5Bd2RtWXFnS212MEI4Wmh3VE1FdTJ4Ulo2dE4yNzBXVUN6NnhWdFFxbUxmWGRxZTUwVGNVVF8yeHh5OFloc0cyV01oT2VRTFlJRE9za29MMDdqUjJENmxTVzZBMFh4LUxQSzVkY2NwUXVsMzFiNldlSQ?oc=5))  
+- **FAAN:** The agency unveiled a 250-space car park and new roads at Lagos airport. No cost or contractor details were reported. ([Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb3BWbV9XQlJQOC1mSkVCLXRUNUhTak1sWWszaVZzNWNPeG0yeTZRanVTU2YzeUg3a04weXU4QXpJblVVbHA1b2hIWTFnNnhjQXdhdGVWMWNIVlo5Ny1TUkZsOWU0LU1MQmIyc1VoOUxZVkRpQi1OZ2dNYy1FeEQzZEZ6dXhOSVZoQjZldHlMRndmU2RsTmptVGNn?oc=5))  
 
 ### High Risk Alerts
-- **NNPC and NMDPRA records conflict on crude supplied to the state refineries.** NEITI's 2024 audit found 2,249,613 barrels, valued at about $184.81m, unreconciled: 1,299,943 barrels for Port Harcourt and 949,670 for Warri. ([The Punch](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/))  
+No high-risk items today.
 
 ### Beneficial Ownership & PSC Disclosures
 Nothing to report here today.
 
 ### Procurement & Board Changes
-- **First Bank of Nigeria** approved a three-year tenure renewal for Olusegun Alebiosun as MD and CEO. This rests on headline-only reporting. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2w2a3hzS3EtSi16VkRWTEROWm5lUS1XTjVpem9aQVB5Y3Y1a1ZLM2FlekJLU1ZDalAycVE5RU9WakU2Q2tPZldsWmI2SFY1TXVYeHR6dkk0Z1VzVXZ0bU9SUmhlaVdrOTAxdlNFa2I3dUJLR25GaEVDcm5rbUp3R3ZfY3RuWVp4Mjg5TDFvMklOUkFVbURBVWlvc2xRUF9qeDZ6anB2S25fTU5GamRSWS1tOV9iOWdSeVBtV0d3Yk9NSElHWlBGbW9wZTUyX1hmd3dLMlpLVUgyRmM?oc=5))  
-- **NSCDC** has a new Lagos commandant, with Shola Adeoye reported as resuming. Details are limited because this is headline-only reporting. ([Punch Newspapers](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GWnc1LW1TNXVPcW9OVUt6SjBIY2I3T1JrT3JraE1NMmdxdFdjdlZ4RVRueGktdzh1NDFjXzE5di1BLTJlZm5TUGVMUXZyNHRia0xUX0tXTWlyZW1mcWROWWNn?oc=5))  
+- **Veritas Kapital Assurance:** Three non-executive directors were named: Prof. Fatima Waziri-Azi and Mrs. Kenechi Ezezika (both independent), and Ms. Karen Omodolapo Falade. The appointments take effect 28 January 2027, pending NAICOM approval and shareholder ratification. The insurer posted a ₦3.64bn pre-tax loss for the nine months to September 2026, and no shareholding change was reported. ([Nairametrics](https://nairametrics.com/2026/12/24/veritas-kapital-assurance-appoints-three-directors-to-strengthen-board-oversight/))  
+- **FirstBank:** The board renewed Olusegun Alebiosu's MD/CEO appointment for three more years. He has been substantive MD/CEO since June 2024. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQjRIQVhCYzY1MWJNZVFkcVoxc3BFWTJsWWs1eTFMU2JpcHZYUEZoM0ZZcTN2b2tPXzBVLUVmNVU5ZWlzaEtHN0lXeW9UWm1sUVdsZnJYaGhaZHk5Mm1EaXpYMUVLMy1tSWx5NFE0UE5xRjdhczZtWFZaTDA5QklabnZycUJiZzAwMkZhcWQwaE9LQUtjdHk5bVZXR3pveEFzS0pCTlF5WnpVNVJmUVhmcnVCN2VOTk9xX0hNbS1yMFNkSGFXQUhaWA?oc=5))  
+- **NITDA Reviews IT Clearance Guidelines to Enhance Digital Economy**. The National Information Technology Development Agency (NITDA) is reviewing Nigeria's IT clearance guidelines to strengthen the digital economy. ([ThisDay](https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*

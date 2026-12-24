@@ -15,8 +15,44 @@
       "recent_avg": 20.0,
       "previous_avg": 67.0,
       "delta": -47.0,
-      "recent_mentions": 2,
+      "recent_mentions": 4,
       "previous_mentions": 4
+    },
+    {
+      "key": "dangote refinery",
+      "label": "Dangote Refinery",
+      "recent_avg": 55.0,
+      "previous_avg": 15.0,
+      "delta": 40.0,
+      "recent_mentions": 3,
+      "previous_mentions": 1
+    },
+    {
+      "key": "manufacturers association of",
+      "label": "Manufacturers Association of Nigeria",
+      "recent_avg": 40.0,
+      "previous_avg": 10.0,
+      "delta": 30.0,
+      "recent_mentions": 6,
+      "previous_mentions": 1
+    },
+    {
+      "key": "dangote",
+      "label": "Dangote Group",
+      "recent_avg": 35.0,
+      "previous_avg": 10.0,
+      "delta": 25.0,
+      "recent_mentions": 5,
+      "previous_mentions": 1
+    },
+    {
+      "key": "national petroleum company nnpc",
+      "label": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
+      "recent_avg": 25.0,
+      "previous_avg": 44.0,
+      "delta": -19.0,
+      "recent_mentions": 2,
+      "previous_mentions": 3
     },
     {
       "key": "economic and financial crimes commission",
@@ -37,15 +73,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "national petroleum company nnpc",
-      "label": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
-      "recent_avg": 31.7,
-      "previous_avg": 43.5,
-      "delta": -11.8,
-      "recent_mentions": 3,
-      "previous_mentions": 2
-    },
-    {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
       "recent_avg": 45.0,
@@ -55,15 +82,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 33.1,
-      "previous_avg": 43.0,
-      "delta": -9.9,
-      "recent_mentions": 23,
-      "previous_mentions": 14
-    },
-    {
       "key": "bola tinubu",
       "label": "Bola Tinubu",
       "recent_avg": 23.3,
@@ -71,6 +89,24 @@
       "delta": -9.5,
       "recent_mentions": 3,
       "previous_mentions": 6
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 32.8,
+      "previous_avg": 41.1,
+      "delta": -8.3,
+      "recent_mentions": 24,
+      "previous_mentions": 15
+    },
+    {
+      "key": "communications commission",
+      "label": "Nigerian Communications Commission",
+      "recent_avg": 17.5,
+      "previous_avg": 25.0,
+      "delta": -7.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
     },
     {
       "key": "ojulari",
@@ -100,6 +136,15 @@
       "previous_mentions": 3
     },
     {
+      "key": "financial reporting council of",
+      "label": "Financial Reporting Council of Nigeria",
+      "recent_avg": 11.7,
+      "previous_avg": 15.0,
+      "delta": -3.3,
+      "recent_mentions": 3,
+      "previous_mentions": 1
+    },
+    {
       "key": "port harcourt refining company",
       "label": "Port Harcourt Refining Company",
       "recent_avg": 64.0,
@@ -120,10 +165,10 @@
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "recent_avg": 23.4,
+      "recent_avg": 23.6,
       "previous_avg": 23.8,
-      "delta": -0.4,
-      "recent_mentions": 8,
+      "delta": -0.2,
+      "recent_mentions": 9,
       "previous_mentions": 4
     },
     {
@@ -134,53 +179,8 @@
       "delta": 0.0,
       "recent_mentions": 3,
       "previous_mentions": 3
-    },
-    {
-      "key": "godwin emefiele",
-      "label": "Godwin Emefiele",
-      "recent_avg": 73.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "upstream petroleum regulatory authority",
-      "label": "Nigerian Upstream Petroleum Regulatory Authority",
-      "recent_avg": 65.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "jide omokore",
-      "label": "Jide Omokore",
-      "recent_avg": 60.7,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "atiku abubakar",
-      "label": "Atiku Abubakar",
-      "recent_avg": 58.5,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
-    },
-    {
-      "key": "economic and financial crimes commission efcc",
-      "label": "Economic and Financial Crimes Commission (EFCC)",
-      "recent_avg": 55.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-24 03:15:43"
+  "generated": "2026-12-24 14:55:25"
 }
