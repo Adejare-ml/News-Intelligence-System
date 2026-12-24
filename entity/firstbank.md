@@ -2,12 +2,12 @@
 
 Company or body · Banking
 
-Mentioned in 7 reports tracked by AURA.
+Mentioned in 8 reports tracked by AURA.
 
-- Mentions tracked: 7
+- Mentions tracked: 8
 - Holdings: 0
 - Recent stories: 1
-- Last seen: 23 Dec 2026
+- Last seen: 24 Dec 2026
 
 ## In the news
 
@@ -15,13 +15,13 @@ Mentioned in 7 reports tracked by AURA.
 
 ## Often named with
 
-- Olusegun Alebiosu: 2 stories
+- Olusegun Alebiosu: 3 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 
-- 23 Dec 2026: **Olusegun Alebiosu**, Managing Director and Chief Executive Officer (appointment)
+- 24 Dec 2026: **Olusegun Alebiosu**, Managing Director/Chief Executive Officer (appointment)
 
 ---
 

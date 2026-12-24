@@ -265,8 +265,8 @@
   },
   {
     "Company": "BUA Group",
-    "Mention Count": 9,
-    "Last Seen": "2026-12-23 14:55",
+    "Mention Count": 10,
+    "Last Seen": "2026-12-24 14:52",
     "Industry": "Conglomerate",
     "Risk Level": "Medium",
     "First Seen": "2026-12-02 11:49"
@@ -473,7 +473,7 @@
   },
   {
     "Company": "NNPC Limited",
-    "Mention Count": 34,
+    "Mention Count": 35,
     "Last Seen": "2026-12-21 10:20",
     "Industry": "Oil & Gas",
     "Risk Level": "Medium",
@@ -5568,8 +5568,8 @@
     "First Seen": ""
   },
   {
-    "Company": "NASD",
-    "Mention Count": 1,
+    "Company": "NASD Plc",
+    "Mention Count": 2,
     "Last Seen": "2026-07-30 09:38",
     "Industry": "General",
     "Risk Level": "Low",
@@ -6313,16 +6313,16 @@
   },
   {
     "Company": "FirstBank",
-    "Mention Count": 7,
-    "Last Seen": "2026-12-23 19:39",
+    "Mention Count": 8,
+    "Last Seen": "2026-12-24 14:53",
     "Industry": "Banking",
     "Risk Level": "Low",
     "First Seen": ""
   },
   {
     "Company": "Nigerian National Petroleum Company Limited",
-    "Mention Count": 121,
-    "Last Seen": "2026-12-24 03:14",
+    "Mention Count": 122,
+    "Last Seen": "2026-12-24 14:52",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
     "First Seen": ""
@@ -6738,7 +6738,7 @@
   {
     "Company": "UTM FLNG Limited",
     "Mention Count": 6,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Oil & Gas",
     "Risk Level": "Low",
     "First Seen": "2026-12-22 19:59"
@@ -6833,8 +6833,8 @@
   },
   {
     "Company": "Dangote Group",
-    "Mention Count": 18,
-    "Last Seen": "2026-12-23 14:55",
+    "Mention Count": 19,
+    "Last Seen": "2026-12-24 14:52",
     "Industry": "Conglomerate",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -6866,7 +6866,7 @@
   {
     "Company": "Seplat Energy Plc",
     "Mention Count": 15,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Oil & Gas",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -7242,7 +7242,7 @@
   {
     "Company": "Dangote Refinery",
     "Mention Count": 36,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
     "First Seen": ""
@@ -7810,7 +7810,7 @@
   {
     "Company": "First Bank of Nigeria Limited",
     "Mention Count": 3,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Banking",
     "Risk Level": "Low",
     "First Seen": ""
@@ -11170,7 +11170,7 @@
   {
     "Company": "Port Harcourt Refining Company",
     "Mention Count": 5,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
     "First Seen": "2026-12-21 10:37"
@@ -11178,7 +11178,7 @@
   {
     "Company": "Warri Refining and Petrochemical Company",
     "Mention Count": 5,
-    "Last Seen": "2026-12-24 03:14",
+    "Last Seen": "2026-12-24 3:14",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
     "First Seen": "2026-12-21 10:37"
@@ -11706,9 +11706,73 @@
   {
     "Company": "Fenog Nigeria Limited",
     "Mention Count": 2,
-    "Last Seen": "2026-12-24 03:13",
+    "Last Seen": "2026-12-24 3:13",
     "Industry": "Maritime Services",
     "Risk Level": "Medium",
     "First Seen": "2026-12-23 19:38"
+  },
+  {
+    "Company": "Indorama",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-24 14:52",
+    "Industry": "Petrochemicals",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:52"
+  },
+  {
+    "Company": "Indorama Universal PTE Limited",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-24 14:52",
+    "Industry": "Petrochemicals",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:52"
+  },
+  {
+    "Company": "Indorama Eleme Petrochemicals Limited",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-24 14:52",
+    "Industry": "Petrochemicals",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:52"
+  },
+  {
+    "Company": "Gas Aggregation Company Nigeria Limited",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-24 14:52",
+    "Industry": "Oil & Gas",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:52"
+  },
+  {
+    "Company": "Veritas Kapital Assurance Plc",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-24 14:53",
+    "Industry": "Insurance",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:53"
+  },
+  {
+    "Company": "Trinitas Capital Limited",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-24 14:53",
+    "Industry": "Investment",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:53"
+  },
+  {
+    "Company": "Lighthouse Capital Limited",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-24 14:53",
+    "Industry": "Investment",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:53"
+  },
+  {
+    "Company": "OAKE Legal",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-24 14:53",
+    "Industry": "Legal Services",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-24 14:53"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 163,
-  "previous_articles": 34,
+  "recent_articles": 165,
+  "previous_articles": 41,
   "rising": [
     {
       "term": "nmdpra",
@@ -10,28 +10,28 @@
       "change": 16
     },
     {
-      "term": "nnpc",
-      "recent": 28,
-      "previous": 15,
-      "change": 13
-    },
-    {
-      "term": "gas",
-      "recent": 19,
-      "previous": 6,
-      "change": 13
-    },
-    {
       "term": "cbn",
-      "recent": 13,
+      "recent": 14,
       "previous": 0,
-      "change": 13
+      "change": 14
     },
     {
-      "term": "dangote",
+      "term": "nnpc",
+      "recent": 29,
+      "previous": 17,
+      "change": 12
+    },
+    {
+      "term": "lagos",
       "recent": 12,
       "previous": 0,
       "change": 12
+    },
+    {
+      "term": "gas",
+      "recent": 18,
+      "previous": 7,
+      "change": 11
     },
     {
       "term": "project",
@@ -40,16 +40,10 @@
       "change": 11
     },
     {
-      "term": "lagos",
-      "recent": 11,
-      "previous": 0,
+      "term": "dangote",
+      "recent": 12,
+      "previous": 1,
       "change": 11
-    },
-    {
-      "term": "refinery",
-      "recent": 13,
-      "previous": 4,
-      "change": 9
     },
     {
       "term": "nnpc nmdpra",
@@ -62,6 +56,12 @@
       "recent": 9,
       "previous": 0,
       "change": 9
+    },
+    {
+      "term": "nigeria\u2019s",
+      "recent": 9,
+      "previous": 1,
+      "change": 8
     }
   ],
   "falling": [
@@ -76,6 +76,12 @@
       "recent": 1,
       "previous": 7,
       "change": -6
+    },
+    {
+      "term": "first gas",
+      "recent": 1,
+      "previous": 6,
+      "change": -5
     },
     {
       "term": "harcourt",
@@ -102,44 +108,38 @@
       "change": -4
     },
     {
+      "term": "akk",
+      "recent": 2,
+      "previous": 6,
+      "change": -4
+    },
+    {
+      "term": "akk pipeline",
+      "recent": 1,
+      "previous": 5,
+      "change": -4
+    },
+    {
       "term": "harcourt refineries",
       "recent": 1,
       "previous": 5,
       "change": -4
-    },
-    {
-      "term": "warri port",
-      "recent": 1,
-      "previous": 5,
-      "change": -4
-    },
-    {
-      "term": "first gas",
-      "recent": 2,
-      "previous": 5,
-      "change": -3
-    },
-    {
-      "term": "gas abuja",
-      "recent": 1,
-      "previous": 4,
-      "change": -3
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 86,
-      "previous": 23
+      "recent": 85,
+      "previous": 27
     },
     {
       "category": "Company",
-      "recent": 52,
-      "previous": 10
+      "recent": 54,
+      "previous": 13
     },
     {
       "category": "Legal",
-      "recent": 23,
+      "recent": 24,
       "previous": 1
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-24 03:15:43"
+  "generated": "2026-12-24 14:55:25"
 }
