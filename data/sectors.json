@@ -25,10 +25,10 @@
     },
     {
       "industry": "General",
-      "companies": 91,
-      "mentions": 108,
+      "companies": 92,
+      "mentions": 109,
       "risk": {
-        "Low": 74,
+        "Low": 75,
         "Critical": 3,
         "High": 6,
         "Medium": 8
@@ -37,10 +37,10 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 24,
-      "mentions": 87,
+      "companies": 25,
+      "mentions": 88,
       "risk": {
-        "Low": 17,
+        "Low": 18,
         "Medium": 6,
         "High": 1
       },
@@ -49,7 +49,7 @@
     {
       "industry": "Aviation",
       "companies": 21,
-      "mentions": 52,
+      "mentions": 53,
       "risk": {
         "Medium": 9,
         "Low": 11,
@@ -376,6 +376,16 @@
       "inferred": 0
     },
     {
+      "industry": "Petrochemicals",
+      "companies": 3,
+      "mentions": 6,
+      "risk": {
+        "Medium": 1,
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Capital Markets",
       "companies": 1,
       "mentions": 5,
@@ -419,15 +429,6 @@
       "mentions": 5,
       "risk": {
         "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Petrochemicals",
-      "companies": 3,
-      "mentions": 5,
-      "risk": {
-        "Low": 3
       },
       "inferred": 0
     },
@@ -616,6 +617,16 @@
       "inferred": 0
     },
     {
+      "industry": "Automotive",
+      "companies": 2,
+      "mentions": 2,
+      "risk": {
+        "Medium": 1,
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Banking/Financial Services",
       "companies": 2,
       "mentions": 2,
@@ -793,15 +804,6 @@
       "mentions": 1,
       "risk": {
         "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Automotive",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "Medium": 1
       },
       "inferred": 0
     },
@@ -1067,6 +1069,15 @@
       "inferred": 0
     },
     {
+      "industry": "Industrial, Technology and Mobility",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Infrastructure/Aviation",
       "companies": 1,
       "mentions": 1,
@@ -1198,6 +1209,15 @@
       "mentions": 1,
       "risk": {
         "High": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Mobility",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
       },
       "inferred": 0
     },
@@ -1400,6 +1420,24 @@
       "inferred": 0
     },
     {
+      "industry": "Vehicle Engineering",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Vehicle Finance",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Venture Capital / Education",
       "companies": 1,
       "mentions": 1,
@@ -1415,7 +1453,7 @@
     "public": 193,
     "civil": 147,
     "not_entity": 357,
-    "unresolved": 87
+    "unresolved": 88
   },
-  "generated": "2026-12-24 14:55:25"
+  "generated": "2026-12-24 19:35:19"
 }

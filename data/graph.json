@@ -175,6 +175,12 @@
       "risk": "Low"
     },
     {
+      "id": "e5c0e655148a",
+      "label": "Nigerian Civil Aviation Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "6843b615b76a",
       "label": "Federal Airports Authority of Nigeria",
       "type": "agency",
@@ -231,12 +237,6 @@
     {
       "id": "02bcb5f5a7b4",
       "label": "Jigawa State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "974789639094",
-      "label": "Debt Management Office",
       "type": "agency",
       "risk": "Low"
     },
@@ -367,94 +367,94 @@
       "risk": "Low"
     },
     {
+      "id": "01b788c049c1",
+      "label": "Folashade Alli",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "20c5c0e14d15",
+      "label": "Hybrid Motors Nigeria Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d883a38349e5",
+      "label": "Adeleke Adegoriola Alex-Adedipe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "22e3fa76e5a0",
+      "label": "Paul Abiagam",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "872da45f62f5",
+      "label": "Chinwe Iloghalu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "ada727cddda4",
+      "label": "Jubril Arogundade",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "0b32e2f9ca46",
+      "label": "John Williams",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "13595a3494b4",
+      "label": "GSMA",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "f790aefa93ea",
+      "label": "Vivek Badrinath",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "c3a3ff3f675f",
       "label": "First Bank of Nigeria Limited",
       "type": "company",
       "risk": "Low"
     },
     {
-      "id": "9392713dc79b",
-      "label": "Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "dce44e278bb0",
-      "label": "Adeleke",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b27f282d6347",
-      "label": "Osun State Government",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d3d0eb08923b",
-      "label": "Wale Tinubu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "898242581825",
-      "label": "Oando",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "a1194acd699c",
-      "label": "Dele Ige",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "66bf6728a28a",
-      "label": "Fortis Global Insurance Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "704d57f507a6",
-      "label": "Maxwell Ebibai",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d1167d655949",
-      "label": "Linkage Assurance Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "5ea1f81421aa",
       "label": "Wole Oshin",
-      "type": "person",
-      "risk": "Low"
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "b1a7b5617d68",
       "label": "Custodian Investment Plc",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "7843dca70c6f",
-      "label": "Emi Faloughi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f7466886c157",
-      "label": "Sovereign Trust Insurance Plc",
-      "type": "company",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "ec390d01f1ea",
       "label": "Olakunle Ade-Ojo",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "704d57f507a6",
+      "label": "Maxwell Ebibai",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "d1167d655949",
+      "label": "Linkage Assurance Plc",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "95493331b764",
@@ -601,8 +601,20 @@
       "risk": "Medium"
     },
     {
+      "id": "62a60d6a1a0b",
+      "label": "Indorama",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "b32d6491ce03",
       "label": "UTM",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "898242581825",
+      "label": "Oando",
       "type": "company",
       "risk": "Low"
     },
@@ -731,18 +743,6 @@
       "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
       "risk": "Low"
-    },
-    {
-      "id": "ab4dcffbf2e5",
-      "label": "Lagos Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "3e32a23488ab",
-      "label": "Unnamed firm owned by Lagos Councillor",
-      "type": "company",
-      "risk": "Low"
     }
   ],
   "edges": [
@@ -849,52 +849,52 @@
       "label": "Appointed as Non-Executive Director"
     },
     {
+      "id": "5b2b72f703fb",
+      "from": "01b788c049c1",
+      "to": "20c5c0e14d15",
+      "label": "Appointed as Chairman, Board of Directors"
+    },
+    {
+      "id": "997c5175f559",
+      "from": "d883a38349e5",
+      "to": "20c5c0e14d15",
+      "label": "Appointed as Director, Legal and Governance"
+    },
+    {
+      "id": "0dd9faf38a3a",
+      "from": "22e3fa76e5a0",
+      "to": "20c5c0e14d15",
+      "label": "Appointed as Director, Finance"
+    },
+    {
+      "id": "0f140c0007ac",
+      "from": "872da45f62f5",
+      "to": "20c5c0e14d15",
+      "label": "Appointed as Director, Strategy and Growth"
+    },
+    {
+      "id": "71a6d5eba34f",
+      "from": "ada727cddda4",
+      "to": "20c5c0e14d15",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
+      "id": "9fc90a92aa51",
+      "from": "0b32e2f9ca46",
+      "to": "13595a3494b4",
+      "label": "Appointed as Chief Marketing Officer"
+    },
+    {
+      "id": "b7822dc33193",
+      "from": "f790aefa93ea",
+      "to": "13595a3494b4",
+      "label": "Appointed as Director-General"
+    },
+    {
       "id": "81825ebb40f4",
       "from": "74b50235d11d",
       "to": "c3a3ff3f675f",
       "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "6ae3ad6f7fb0",
-      "from": "9392713dc79b",
-      "to": "ebba2aef82e9",
-      "label": "Appointed as Group Chief Executive Officer"
-    },
-    {
-      "id": "6bda361957ec",
-      "from": "dce44e278bb0",
-      "to": "b27f282d6347",
-      "label": "Appointed as Governor, Osun State"
-    },
-    {
-      "id": "8a496170c37a",
-      "from": "d3d0eb08923b",
-      "to": "898242581825",
-      "label": "Appointed as "
-    },
-    {
-      "id": "9fcb4d8ef956",
-      "from": "a1194acd699c",
-      "to": "66bf6728a28a",
-      "label": "Appointed as MD/CEO, PAC Asset Management Limited"
-    },
-    {
-      "id": "f1a25d867035",
-      "from": "704d57f507a6",
-      "to": "d1167d655949",
-      "label": "Appointed as Commissioner for Finance, Bayelsa State"
-    },
-    {
-      "id": "4cff47cb782d",
-      "from": "5ea1f81421aa",
-      "to": "b1a7b5617d68",
-      "label": "Appointed as Managing Director"
-    },
-    {
-      "id": "f4eb92a3481d",
-      "from": "7843dca70c6f",
-      "to": "f7466886c157",
-      "label": "Appointed as Director"
     },
     {
       "id": "83471df4d02f",
@@ -1011,6 +1011,12 @@
       "label": "PSC: 43%"
     },
     {
+      "id": "486fbcb4d6c8",
+      "from": "62a60d6a1a0b",
+      "to": "ebba2aef82e9",
+      "label": "Contract Awardee"
+    },
+    {
       "id": "79e7ec7b3787",
       "from": "b32d6491ce03",
       "to": "f38bd75574f6",
@@ -1092,12 +1098,6 @@
       "id": "df014c224990",
       "from": "0c25b2dab487",
       "to": "a5443515f025",
-      "label": "Contract Awardee"
-    },
-    {
-      "id": "41566a83c72b",
-      "from": "3e32a23488ab",
-      "to": "ab4dcffbf2e5",
       "label": "Contract Awardee"
     }
   ]

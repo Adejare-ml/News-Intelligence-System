@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 151,
+      "total_mentions": 152,
       "points": [
         {
           "week": "2026-09-14",
@@ -85,7 +85,7 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 17,
+          "mentions": 18,
           "avg_risk": 35.5,
           "max_risk": 68
         }
@@ -2808,6 +2808,43 @@
       ]
     },
     {
+      "key": "civil aviation authority",
+      "label": "Nigerian Civil Aviation Authority",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 22.5,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "electricity regulatory commission",
       "label": "Nigerian Electricity Regulatory Commission",
       "total_mentions": 7,
@@ -3374,43 +3411,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "civil aviation authority",
-      "label": "Nigerian Civil Aviation Authority",
-      "total_mentions": 6,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
         }
       ]
     },
@@ -7153,6 +7153,25 @@
       ]
     },
     {
+      "key": "bi courtney aviation services",
+      "label": "Bi-Courtney Aviation Services Limited",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "bill melinda gates foundation",
       "label": "Bill & Melinda Gates Foundation",
       "total_mentions": 2,
@@ -7850,6 +7869,19 @@
       ]
     },
     {
+      "key": "indorama",
+      "label": "Indorama",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "indorama eleme petrochemicals",
       "label": "Indorama Eleme Petrochemicals Limited",
       "total_mentions": 2,
@@ -7893,33 +7925,7 @@
           "max_risk": 15
         }
       ]
-    },
-    {
-      "key": "joint admissions and matriculation board",
-      "label": "Joint Admissions and Matriculation Board",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 50.0,
-          "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "julius rone",
-      "label": "Julius Rone",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2026-12-24 14:55:25"
+  "generated": "2026-12-24 19:35:19"
 }
