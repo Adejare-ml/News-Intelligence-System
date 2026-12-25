@@ -1,47 +1,123 @@
 {
-  "edition": "20261224-13876-preview",
+  "edition": "20261225-13909-preview",
   "preview": true,
-  "built_at": "2026-12-24 19:35:19",
-  "date": "Thursday 24 December 2026",
-  "subject": "AURA · Thu 24 Dec · GSMA Names John Williams As Chief Marketing Officer",
-  "preheader": "3 stories, 0 risk alerts",
+  "built_at": "2026-12-25 03:04:56",
+  "date": "Friday 25 December 2026",
+  "subject": "AURA · Fri 25 Dec · NNPC, Indorama sign $1.65bn deal for methanol plant",
+  "preheader": "6 stories, 0 risk alerts",
   "since": "Thu 24 Dec, 15:55 Lagos",
-  "through_id": 13876,
+  "through_id": 13909,
   "stats": {
-    "reports": 4,
-    "stories": 3,
-    "outlets": 3,
+    "reports": 7,
+    "stories": 6,
+    "outlets": 5,
     "risk_alerts": 0,
-    "public_money": 0,
+    "public_money": 1,
     "appointments": 2,
     "ownership": 0
   },
   "nothing_in": [
     "risk alerts",
-    "public-money decisions",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "Hybrid Motors Nigeria Limited has appointed a four-member Board of Directors drawn from Nigeria's legal and banking sectors, chaired by Mrs. Folashade Alli, SAN.",
+      "text": "The Nigerian National Petroleum Company (NNPC) and Indorama have signed a $1.65 billion deal for a methanol plant.",
       "card": 1,
-      "outlet": "ThisDay"
+      "outlet": "Vanguard"
     },
     {
-      "text": "The Nigerian Civil Aviation Authority (NCAA) and Bi-Courtney Aviation Services disagree over the cause of a cooling systems breakdown and a passenger collapse at Murtala Muhammed International Airport 2 (MMA2) in Lagos.",
+      "text": "Premium Times reports: Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
       "card": 2,
-      "outlet": "The Guardian"
+      "outlet": "Premium Times"
     },
     {
-      "text": "The GSMA, the global mobile industry association, has appointed John Williams as Chief Marketing Officer, effective December 15, 2026.",
+      "text": "Hybrid Motors Nigeria Limited has appointed a four-member Board of Directors drawn from Nigeria's legal and banking sectors, chaired by Mrs. Folashade Alli, SAN.",
       "card": 3,
-      "outlet": "cyberera_ng"
+      "outlet": "ThisDay"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [
+        "Developing"
+      ],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "NNPC, Indorama sign $1.65bn deal for methanol plant",
+      "byline": "Vanguard · Thu 24 Dec, 17:40 Lagos · latest of 5 reports from 5 outlets",
+      "outlet": "Vanguard",
+      "what_happened": "The Nigerian National Petroleum Company (NNPC) and Indorama have signed a $1.65 billion deal for a methanol plant.",
+      "key_facts": [
+        "The agreements were signed on December 18, 2026, at NNPC Towers in Abuja. (naijaonpoint_ng)",
+        "The plant will be built at Indorama's Industrial Complex in Eleme, Rivers State. (Premium Times)",
+        "The project is yet to reach Final Investment Decision (FID). (Premium Times)",
+        "The plant will be located at Indorama's Industrial Complex in Eleme, Rivers State, and use about 170 million standard cubic feet of gas daily. (Nairametrics)"
+      ],
+      "timeline": [
+        "Thu 24 Dec, 11:47 · Nairametrics: “NNPC, Indorama sign $1.65 billion deal for 1.75 million tonnes methanol plant”",
+        "Thu 24 Dec, 14:34 · Premium Times: “NNPC, Indorama sign $1.65bn deal for Methanol plant”",
+        "Thu 24 Dec, 16:00 · naijaonpoint_ng: “NNPC, Indorama Sign $1.65bn Deal for 1.75MTPA Methanol Plant”",
+        "Thu 24 Dec, 17:40 · Vanguard: “NNPC, Indorama sign $1.65bn deal for methanol plant” (lead report)"
+      ],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: A large state-linked petrochemical agreement involves public money and a private partner, so its terms and counterparties warrant transparency scrutiny."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigerian National Petroleum Company",
+        "Indorama"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3VTVElhVHFHcFhGT1dvQzlNZTd5V3RYa3pDcUppQlpvaWVMdmlfLVRMR3M1OFZJS1c3SkRLUkpabmtUbUxlOW9LWjZjRnBLOXZSRXlKa0pLWV9iTnptWTdrRzI4V2w0Smp2SHI5OHp2YkxYcnNMOGVnYk5MUjgwV21wQlJYMldweXNtblZjVdIBlAFBVV95cUxPaDBLbHRiRUdKZEN3a2REWHJockNNeUNuMWZYS1FJNHZHSXVNcWtTTk11MGpUOEtlcFc0S1I2eFM3LTFlWHQzQWtFUEQxOXRzRkhCMkZYekFFWmh4d3lLWWFZVHZNX0FoVlNjUWRDeWJ2amk4WDRFZk5WYjB2SFJHMFd0amdhRTdtR1dLR3dQNkNLWDV3?oc=5"
+      },
+      "also_reported": [
+        {
+          "outlet": "naijaonpoint_ng",
+          "url": "https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/"
+        },
+        {
+          "outlet": "Premium Times",
+          "url": "https://www.premiumtimesng.com/business/business-news/934566-nnpc-indorama-sign-1-65bn-deal-for-methanol-plant.html"
+        }
+      ],
+      "also_more": 2
+    },
+    {
+      "n": 2,
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
+      "byline": "Premium Times · Thu 24 Dec, 21:09 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "A Nigerian court has sentenced seven Chinese nationals and fined two companies over illegal lithium mining. The case points to enforcement against unauthorised extraction of a strategic mineral.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The case shows enforcement against unlicensed mineral extraction by foreign nationals and companies, which bears on regulatory oversight of who controls mining operations in Nigeria.",
+        "Court outcome as reported by Premium Times; AURA has not checked court records."
+      ],
+      "ownership_caveat": "",
+      "named": [],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeC1KeFNhM0FTV2JlRkhoa29iTkY4RlYtXy14V3IxOFJMeFIzSFpFY0pGWWo2ZE82RXhZMWs3YTZJdHBCemlNYVJSaTFua0dPWndJa0hZMllsUWpzU2Q3OERtSVlGNkRBZFFpVEtNdGRWeUtqdUhxWHNsT1p6VUtpVzNQX1hkSUxqYnlvV3ROY2JTNU9BYk9ac2IydmwwNlFsVHhabV9QbjNDMWpLZjRLMzVLWmtRS1NlakJDT0t6NFhUanp4ZEVsOWRVNlpuTDJQMGl4TFJTcw?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "People",
       "event_type": "Appointment",
       "flags": [],
@@ -73,7 +149,7 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 4,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -102,48 +178,63 @@
       "also_more": 0
     },
     {
-      "n": 3,
-      "theme": "People",
-      "event_type": "Appointment",
+      "n": 5,
+      "theme": "Other",
+      "event_type": "Other",
       "flags": [],
       "alert": false,
       "risk": "",
-      "headline": "GSMA Names John Williams As Chief Marketing Officer",
-      "byline": "cyberera_ng · Thu 24 Dec, 08:30 Lagos",
-      "outlet": "cyberera_ng",
-      "what_happened": "The GSMA, the global mobile industry association, has appointed John Williams as Chief Marketing Officer, effective December 15, 2026. Williams will report to Director-General Vivek Badrinath and join the GSMA Leadership Team. He previously served as Interim CMO after joining the organisation in June 2026.",
+      "headline": "CVFF applications hit 138 as NIMASA targets 2027 disbursement",
+      "byline": "The Guardian · Thu 24 Dec, 04:00 Lagos",
+      "outlet": "The Guardian",
+      "what_happened": "The Nigerian Maritime Administration and Safety Agency (NIMASA) reports that 138 applications have been received under the Cabotage Vessel Financing Fund (CVFF). NIMASA is targeting disbursement in 2027.",
       "key_facts": [
-        "John Williams appointed Chief Marketing Officer at the GSMA, effective December 15, 2026.",
-        "Williams reports to GSMA Director-General Vivek Badrinath and joins the GSMA Leadership Team.",
-        "Williams joined the GSMA in June 2026 as Head of Marketing Strategy and was appointed Interim CMO in October.",
-        "Williams previously spent more than 20 years in senior global roles at Verizon Business."
+        "NIMASA is targeting 2027 for disbursement."
       ],
       "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "Why it matters: The appointment is an executive change at a global industry body that runs MWC, shaping its marketing strategy and commercial growth across its portfolio."
+        "Why it matters: The CVFF is a public financing scheme for Nigerian maritime operators, so its application volume and disbursement timeline bear on local shipowners and public funds."
       ],
       "ownership_caveat": "",
       "named": [
-        "GSMA",
-        "Verizon Business",
-        "John Williams",
-        "Vivek Badrinath"
+        "Nigerian Maritime Administration and Safety Agency (NIMASA)"
       ],
       "source": {
-        "outlet": "cyberera_ng",
-        "url": "https://www.cyberera.com.ng/gsma-names-john-williams-as-chief-marketing-officer/"
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZNM1hSZXdLa3BUN05MWkw2UnQ3Q0YzWS1EOHhtcEczT2lnNm9JVjY1NkNSeWh4ZFFtbXd2UWhzYzNndzY5dllYWXdGaE9VQkNJUngta3VUN21IZTQ0QjU3RlI4LWFQRmpCMWNNX1Q4M1gyZkpQd0R2U0c1Skd6aVpsSllkM3owcldvZnBWZGpLZk9yMXVvdVFna0tEVlpzbkE?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     }
   ],
-  "also": [],
+  "also": [
+    {
+      "n": 6,
+      "theme": "People",
+      "text": "The GSMA, the global mobile industry association, has appointed John Williams as Chief Marketing Officer, effective December 15, 2026.",
+      "outlet": "cyberera_ng",
+      "url": "https://www.cyberera.com.ng/gsma-names-john-williams-as-chief-marketing-officer/"
+    }
+  ],
   "also_more": 0,
   "psc": [],
   "psc_more": 0,
   "psc_keys": [],
-  "terms": [],
+  "terms": [
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "NIMASA",
+      "meaning": "Nigerian Maritime Administration and Safety Agency"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
   "engines": {
     "extraction": [
       "claude"

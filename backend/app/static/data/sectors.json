@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 125,
-      "mentions": 464,
+      "mentions": 466,
       "risk": {
         "Medium": 35,
         "Low": 56,
@@ -316,6 +316,16 @@
       "inferred": 0
     },
     {
+      "industry": "Petrochemicals",
+      "companies": 3,
+      "mentions": 8,
+      "risk": {
+        "Medium": 1,
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Real Estate",
       "companies": 8,
       "mentions": 8,
@@ -372,16 +382,6 @@
       "mentions": 6,
       "risk": {
         "Medium": 2
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Petrochemicals",
-      "companies": 3,
-      "mentions": 6,
-      "risk": {
-        "Medium": 1,
-        "Low": 2
       },
       "inferred": 0
     },
@@ -1455,5 +1455,5 @@
     "not_entity": 357,
     "unresolved": 88
   },
-  "generated": "2026-12-24 19:35:19"
+  "generated": "2026-12-25 03:04:56"
 }

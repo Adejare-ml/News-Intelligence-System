@@ -121,6 +121,12 @@
       "risk": "High"
     },
     {
+      "id": "57db44c01f8e",
+      "label": "Nigerian Maritime Administration and Safety Agency (NIMASA)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "c25544734c7e",
       "label": "Nigerian Content Development and Monitoring Board",
       "type": "agency",
@@ -235,15 +241,21 @@
       "risk": "Low"
     },
     {
-      "id": "02bcb5f5a7b4",
-      "label": "Jigawa State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "0c6e44f7bf19",
       "label": "Bayo Ojulari",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "9f61cc002c75",
+      "label": "Manish Mundra",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b2f90c62a68f",
+      "label": "Indorama Eleme Petrochemicals Limited",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -322,18 +334,6 @@
       "id": "a6e71f7b3924",
       "label": "Abdullahi Gambo",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "9f61cc002c75",
-      "label": "Manish Mundra",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b2f90c62a68f",
-      "label": "Indorama Eleme Petrochemicals Limited",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -750,7 +750,13 @@
       "id": "f17d6ec81b5e",
       "from": "0c6e44f7bf19",
       "to": "f38bd75574f6",
-      "label": "Appointed as NNPC Group Chief Executive Officer"
+      "label": "Appointed as Chief Executive, NNPC"
+    },
+    {
+      "id": "5570a43b7f4b",
+      "from": "9f61cc002c75",
+      "to": "b2f90c62a68f",
+      "label": "Appointed as Managing Director"
     },
     {
       "id": "37fb849cdfca",
@@ -811,12 +817,6 @@
       "from": "a6e71f7b3924",
       "to": "50598d105317",
       "label": "Appointed as Head IT Clearance"
-    },
-    {
-      "id": "5570a43b7f4b",
-      "from": "9f61cc002c75",
-      "to": "b2f90c62a68f",
-      "label": "Appointed as Managing Director"
     },
     {
       "id": "816098e2639e",
