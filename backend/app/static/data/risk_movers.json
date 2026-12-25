@@ -21,10 +21,19 @@
     {
       "key": "dangote refinery",
       "label": "Dangote Refinery",
-      "recent_avg": 55.0,
+      "recent_avg": 51.2,
       "previous_avg": 15.0,
-      "delta": 40.0,
-      "recent_mentions": 3,
+      "delta": 36.2,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 37.7,
+      "previous_avg": 70.0,
+      "delta": -32.3,
+      "recent_mentions": 15,
       "previous_mentions": 1
     },
     {
@@ -37,13 +46,22 @@
       "previous_mentions": 1
     },
     {
-      "key": "dangote",
-      "label": "Dangote Group",
-      "recent_avg": 35.0,
-      "previous_avg": 10.0,
-      "delta": 25.0,
-      "recent_mentions": 5,
+      "key": "customs service",
+      "label": "Nigeria Customs Service",
+      "recent_avg": 28.8,
+      "previous_avg": 5.0,
+      "delta": 23.8,
+      "recent_mentions": 4,
       "previous_mentions": 1
+    },
+    {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 49.8,
+      "previous_avg": 71.3,
+      "delta": -21.5,
+      "recent_mentions": 5,
+      "previous_mentions": 3
     },
     {
       "key": "national petroleum company nnpc",
@@ -53,15 +71,6 @@
       "delta": -19.0,
       "recent_mentions": 2,
       "previous_mentions": 3
-    },
-    {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 53.2,
-      "previous_avg": 72.0,
-      "delta": -18.8,
-      "recent_mentions": 6,
-      "previous_mentions": 2
     },
     {
       "key": "national petroleum company",
@@ -82,6 +91,24 @@
       "previous_mentions": 2
     },
     {
+      "key": "national insurance commission",
+      "label": "National Insurance Commission",
+      "recent_avg": 23.5,
+      "previous_avg": 35.0,
+      "delta": -11.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "bua",
+      "label": "BUA Group",
+      "recent_avg": 35.0,
+      "previous_avg": 45.0,
+      "delta": -10.0,
+      "recent_mentions": 5,
+      "previous_mentions": 1
+    },
+    {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
       "recent_avg": 17.5,
@@ -89,15 +116,6 @@
       "delta": -7.5,
       "recent_mentions": 2,
       "previous_mentions": 1
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 23.3,
-      "previous_avg": 30.3,
-      "delta": -7.0,
-      "recent_mentions": 3,
-      "previous_mentions": 7
     },
     {
       "key": "daewoo",
@@ -127,6 +145,24 @@
       "previous_mentions": 4
     },
     {
+      "key": "godwin emefiele",
+      "label": "Godwin Emefiele",
+      "recent_avg": 75.0,
+      "previous_avg": 70.0,
+      "delta": 5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
+      "key": "dangote",
+      "label": "Dangote Group",
+      "recent_avg": 32.5,
+      "previous_avg": 27.5,
+      "delta": 5.0,
+      "recent_mentions": 4,
+      "previous_mentions": 2
+    },
+    {
       "key": "financial reporting council of",
       "label": "Financial Reporting Council of Nigeria",
       "recent_avg": 11.7,
@@ -143,44 +179,8 @@
       "delta": -3.0,
       "recent_mentions": 3,
       "previous_mentions": 2
-    },
-    {
-      "key": "warri refining and petrochemical company",
-      "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 64.0,
-      "previous_avg": 67.0,
-      "delta": -3.0,
-      "recent_mentions": 3,
-      "previous_mentions": 2
-    },
-    {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "recent_avg": 23.6,
-      "previous_avg": 23.8,
-      "delta": -0.2,
-      "recent_mentions": 9,
-      "previous_mentions": 4
-    },
-    {
-      "key": "godwin emefiele",
-      "label": "Godwin Emefiele",
-      "recent_avg": 73.3,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 3,
-      "previous_mentions": 0
-    },
-    {
-      "key": "upstream petroleum regulatory authority",
-      "label": "Nigerian Upstream Petroleum Regulatory Authority",
-      "recent_avg": 65.0,
-      "previous_avg": null,
-      "delta": null,
-      "recent_mentions": 2,
-      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-25 14:51:25"
+  "generated": "2026-12-25 19:21:40"
 }
