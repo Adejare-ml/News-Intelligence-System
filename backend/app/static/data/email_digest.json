@@ -1,19 +1,19 @@
 {
-  "edition": "20261225-13909-preview",
-  "preview": true,
-  "built_at": "2026-12-25 03:04:56",
+  "edition": "20261225-13951",
+  "preview": false,
+  "built_at": "2026-12-25 14:51:25",
   "date": "Friday 25 December 2026",
-  "subject": "AURA · Fri 25 Dec · NNPC, Indorama sign $1.65bn deal for methanol plant",
-  "preheader": "6 stories, 0 risk alerts",
+  "subject": "AURA · Fri 25 Dec · NNPC, Indorama Sign $1.65bn Deal for 1.75m Tonnes Methanol Plant",
+  "preheader": "Also: Nigeria investeert 2,3 miljard euro in drijvende lng-installatie · 14 stories, 0 risk alerts",
   "since": "Thu 24 Dec, 15:55 Lagos",
-  "through_id": 13909,
+  "through_id": 13951,
   "stats": {
-    "reports": 7,
-    "stories": 6,
-    "outlets": 5,
+    "reports": 16,
+    "stories": 14,
+    "outlets": 8,
     "risk_alerts": 0,
-    "public_money": 1,
-    "appointments": 2,
+    "public_money": 2,
+    "appointments": 3,
     "ownership": 0
   },
   "nothing_in": [
@@ -22,75 +22,206 @@
   ],
   "overview": [
     {
-      "text": "The Nigerian National Petroleum Company (NNPC) and Indorama have signed a $1.65 billion deal for a methanol plant.",
+      "text": "NNPC and Indorama Universal PTE Limited signed Heads of Terms and a Framework Agreement for a $1.65 billion, 1.75 million tonne methanol plant in Eleme, Rivers State.",
       "card": 1,
-      "outlet": "Vanguard"
-    },
-    {
-      "text": "Premium Times reports: Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
-      "card": 2,
-      "outlet": "Premium Times"
-    },
-    {
-      "text": "Hybrid Motors Nigeria Limited has appointed a four-member Board of Directors drawn from Nigeria's legal and banking sectors, chaired by Mrs. Folashade Alli, SAN.",
-      "card": 3,
       "outlet": "ThisDay"
+    },
+    {
+      "text": "Nigeria has approved a €2.3 billion floating LNG project with UTM FLNG, NNPC and the Delta State Government; operations are expected to start in the second quarter of 2031.",
+      "card": 2,
+      "outlet": "Businessam.be"
+    },
+    {
+      "text": "Hybrid Motors Nigeria Limited appointed a four-member Board of Directors from the legal and banking sectors, chaired by Mrs. Folashade Alli, SAN, as EV plant plans advance.",
+      "card": 6,
+      "outlet": "ThisDay"
+    },
+    {
+      "text": "A Nigerian customs command warned factories against false declarations and reported that its revenue has reached N40bn.",
+      "card": 7,
+      "outlet": "The Guardian"
+    },
+    {
+      "text": "Jigawa State signed a ₦1 billion compressed natural gas deal and inaugurated an electricity commission.",
+      "card": 8,
+      "outlet": "Premium Times"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "label": "Reports differ",
+      "text": "NCAA and Bi-Courtney Aviation Services disagree over the cause of the cooling systems breakdown and passenger collapse at MMA2; the reports do not settle who is responsible.",
+      "cards": [
+        11
+      ],
+      "outlets": [
+        "The Guardian"
+      ]
+    },
+    {
+      "label": "What to watch",
+      "text": "Will the Heads of Terms and Framework Agreement between NNPC and Indorama be followed by further agreements, and what schedule will the floating LNG project keep after slipping from 2026?",
+      "cards": [
+        1,
+        2
+      ],
+      "outlets": [
+        "ThisDay",
+        "Businessam.be"
+      ]
+    }
+  ],
   "cards": [
     {
       "n": 1,
-      "theme": "Public money",
-      "event_type": "Procurement",
+      "theme": "Other",
+      "event_type": "Other",
       "flags": [
         "Developing"
       ],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "NNPC, Indorama sign $1.65bn deal for methanol plant",
-      "byline": "Vanguard · Thu 24 Dec, 17:40 Lagos · latest of 5 reports from 5 outlets",
-      "outlet": "Vanguard",
-      "what_happened": "The Nigerian National Petroleum Company (NNPC) and Indorama have signed a $1.65 billion deal for a methanol plant.",
+      "risk": "",
+      "headline": "NNPC, Indorama Sign $1.65bn Deal for 1.75m Tonnes Methanol Plant",
+      "byline": "ThisDay · Fri 25 Dec, 04:19 Lagos · latest of 6 reports from 6 outlets",
+      "outlet": "ThisDay",
+      "what_happened": "NNPC and Indorama Universal PTE Limited signed Heads of Terms and a Framework Agreement for a $1.65 billion methanol plant in Eleme, Rivers State, with annual capacity of 1.75 million metric tonnes. The proposed Meliora Methanol Project will consume about 170 million standard cubic feet of natural gas daily over 20 years.",
       "key_facts": [
-        "The agreements were signed on December 18, 2026, at NNPC Towers in Abuja. (naijaonpoint_ng)",
-        "The plant will be built at Indorama's Industrial Complex in Eleme, Rivers State. (Premium Times)",
-        "The project is yet to reach Final Investment Decision (FID). (Premium Times)",
-        "The plant will be located at Indorama's Industrial Complex in Eleme, Rivers State, and use about 170 million standard cubic feet of gas daily. (Nairametrics)"
+        "NNPC and Indorama Universal PTE Limited signed agreements for a $1.65 billion methanol plant in Eleme, Rivers State.",
+        "The plant has an annual production capacity of 1.75 million metric tonnes.",
+        "The facility is expected to consume approximately 170 million standard cubic feet of natural gas daily over 20 years.",
+        "The agreements were signed at NNPC Towers, Abuja, and comprise a Heads of Terms and a Framework Agreement."
       ],
       "timeline": [
-        "Thu 24 Dec, 11:47 · Nairametrics: “NNPC, Indorama sign $1.65 billion deal for 1.75 million tonnes methanol plant”",
         "Thu 24 Dec, 14:34 · Premium Times: “NNPC, Indorama sign $1.65bn deal for Methanol plant”",
         "Thu 24 Dec, 16:00 · naijaonpoint_ng: “NNPC, Indorama Sign $1.65bn Deal for 1.75MTPA Methanol Plant”",
-        "Thu 24 Dec, 17:40 · Vanguard: “NNPC, Indorama sign $1.65bn deal for methanol plant” (lead report)"
+        "Thu 24 Dec, 17:40 · Vanguard: “NNPC, Indorama sign $1.65bn deal for methanol plant”",
+        "Fri 25 Dec, 04:19 · ThisDay: “NNPC, Indorama Sign $1.65bn Deal for 1.75m Tonnes Methanol Plant” (lead report)"
       ],
-      "headline_only": true,
+      "headline_only": false,
       "analysis": [
-        "Why it matters: A large state-linked petrochemical agreement involves public money and a private partner, so its terms and counterparties warrant transparency scrutiny."
+        "Why it matters: The deal commits NNPC to coordinating gas supply for a large petrochemical investment, bearing on domestic gas utilisation and public gas resources. The project remains conditional on definitive agreements, approvals and FID, so its outcome is not yet settled."
       ],
       "ownership_caveat": "",
       "named": [
-        "Nigerian National Petroleum Company",
-        "Indorama"
+        "Nigerian National Petroleum Company Limited",
+        "Indorama Universal PTE Limited",
+        "Indorama Eleme Petrochemicals Limited",
+        "Gas Aggregation Company Nigeria Limited",
+        "Bayo Ojulari"
       ],
       "source": {
-        "outlet": "Vanguard",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3VTVElhVHFHcFhGT1dvQzlNZTd5V3RYa3pDcUppQlpvaWVMdmlfLVRMR3M1OFZJS1c3SkRLUkpabmtUbUxlOW9LWjZjRnBLOXZSRXlKa0pLWV9iTnptWTdrRzI4V2w0Smp2SHI5OHp2YkxYcnNMOGVnYk5MUjgwV21wQlJYMldweXNtblZjVdIBlAFBVV95cUxPaDBLbHRiRUdKZEN3a2REWHJockNNeUNuMWZYS1FJNHZHSXVNcWtTTk11MGpUOEtlcFc0S1I2eFM3LTFlWHQzQWtFUEQxOXRzRkhCMkZYekFFWmh4d3lLWWFZVHZNX0FoVlNjUWRDeWJ2amk4WDRFZk5WYjB2SFJHMFd0amdhRTdtR1dLR3dQNkNLWDV3?oc=5"
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/25/nnpc-indorama-sign-1-65bn-deal-for-1-75m-tonnes-methanol-plant/"
       },
       "also_reported": [
         {
-          "outlet": "naijaonpoint_ng",
-          "url": "https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/"
+          "outlet": "Vanguard",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3VTVElhVHFHcFhGT1dvQzlNZTd5V3RYa3pDcUppQlpvaWVMdmlfLVRMR3M1OFZJS1c3SkRLUkpabmtUbUxlOW9LWjZjRnBLOXZSRXlKa0pLWV9iTnptWTdrRzI4V2w0Smp2SHI5OHp2YkxYcnNMOGVnYk5MUjgwV21wQlJYMldweXNtblZjVdIBlAFBVV95cUxPaDBLbHRiRUdKZEN3a2REWHJockNNeUNuMWZYS1FJNHZHSXVNcWtTTk11MGpUOEtlcFc0S1I2eFM3LTFlWHQzQWtFUEQxOXRzRkhCMkZYekFFWmh4d3lLWWFZVHZNX0FoVlNjUWRDeWJ2amk4WDRFZk5WYjB2SFJHMFd0amdhRTdtR1dLR3dQNkNLWDV3?oc=5"
         },
         {
-          "outlet": "Premium Times",
-          "url": "https://www.premiumtimesng.com/business/business-news/934566-nnpc-indorama-sign-1-65bn-deal-for-methanol-plant.html"
+          "outlet": "naijaonpoint_ng",
+          "url": "https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/"
         }
       ],
-      "also_more": 2
+      "also_more": 3
     },
     {
       "n": 2,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 30/100",
+      "headline": "Nigeria investeert 2,3 miljard euro in drijvende lng-installatie",
+      "byline": "Businessam.be · Thu 24 Dec, 09:01 Lagos",
+      "outlet": "Businessam.be",
+      "what_happened": "Nigeria has approved a €2.3 billion floating LNG project to monetise gas that is currently flared, with UTM FLNG, NNPC and the Delta State Government as partners. PetroChina International is set to take 80% of annual output for 15 years, and operations are expected to start in the second quarter of 2031 after the schedule slipped from 2026.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "UTM FLNG",
+        "UTM Offshore",
+        "Nigerian National Petroleum Company",
+        "Delta State Government",
+        "PetroChina International"
+      ],
+      "source": {
+        "outlet": "Businessam.be",
+        "url": "https://businessam.be/nigeria-investeert-23-miljard-euro-in-drijvende-lng-installatie/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "ICPC uncovers weak anti-corruption systems in 388 federal agencies",
+      "byline": "The Guardian · Fri 25 Dec, 04:00 Lagos",
+      "outlet": "The Guardian",
+      "what_happened": "The Independent Corrupt Practices and Other Related Offences Commission (ICPC) has found weak anti-corruption systems across 388 federal agencies. The findings point to gaps in institutional safeguards against corruption within federal government bodies.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "As reported by The Guardian; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Independent Corrupt Practices and Other Related Offences Commission"
+      ],
+      "source": {
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEhGXzUwd2psVlVCbFc5SktLSkRsczI3MFJtREl6UnR3c0JoSWlpczQ3VDlJNndBMGRQcm1DUVdGU28tU19ad1BZeU82WlNLQ1EzaUNoR0M4WV9OdnpwUWhvaW42b2w2ejRPRmR0bk84WDdHbG9aOEo0b19aQjVrdDVfemhsSEZUY1lqUHFBUFFUWmpmU2FV?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 45/100",
+      "headline": "NGX flags 10 companies over free-float deficiencies, UPDC and Multi-Trex lowest",
+      "byline": "Nairametrics · Fri 25 Dec, 11:06 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "Ten companies listed on the NGX Main Board have not met minimum free-float requirements, with UPDC Plc and Multi-Trex Integrated Foods Plc recording the lowest ratios. The affected companies have been granted extended compliance timelines and must report progress quarterly. NGX RegCo has also placed some firms, including Multi-Trex and Union Dicon Salt, on a Delisting Watchlist.",
+      "key_facts": [
+        "UPDC has the lowest free float at 4.89%, valued at N3.17 billion.",
+        "Multi-Trex has a free float of 5.24%, worth N257.75 million.",
+        "Main Board companies must have a free float of at least 20% of issued shares, or free-float shares valued at N20 billion or more.",
+        "UPDC's compliance deadline is February 5, 2028."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Court outcome as reported by Nairametrics; AURA has not checked court records."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "UPDC Plc",
+        "Multi-Trex Integrated Foods Plc",
+        "Golden Guinea Breweries",
+        "Infinity Trust Mortgage Bank",
+        "Ekocorp"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/25/ngx-flags-10-companies-over-free-float-deficiencies-updc-and-multi-trex-lowest/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
       "theme": "Regulation & enforcement",
       "event_type": "Corruption",
       "flags": [],
@@ -115,102 +246,67 @@
       },
       "also_reported": [],
       "also_more": 0
-    },
-    {
-      "n": 3,
-      "theme": "People",
-      "event_type": "Appointment",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Legal, Banking Heavyweights Join Hybrid Motors Board as Lagos, Abuja EV Plans Advance",
-      "byline": "ThisDay · Wed 23 Dec, 03:33 Lagos",
-      "outlet": "ThisDay",
-      "what_happened": "Hybrid Motors Nigeria Limited has appointed a four-member Board of Directors drawn from Nigeria's legal and banking sectors, chaired by Mrs. Folashade Alli, SAN. The board was announced in Lagos as the company advances plans for EV manufacturing plants in Lagos and Abuja. The company says the board will provide independent oversight as it scales.",
-      "key_facts": [],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The appointments strengthen the governance structure of an EV company planning large manufacturing and charging investments in Lagos and Abuja. The article does not disclose any shareholding or beneficial-ownership changes."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Hybrid Motors Nigeria Limited",
-        "Hybrid Technologies Group",
-        "Hybrid Finance Nigeria",
-        "DriveMe Mobility",
-        "Launch Design"
-      ],
-      "source": {
-        "outlet": "ThisDay",
-        "url": "https://www.thisdaylive.com/2026/12/23/legal-banking-heavyweights-join-hybrid-motors-board-as-lagos-abuja-ev-plans-advance/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 4,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "NCAA, Bi-Courtney disagree over cooling systems breakdown, passenger collapse at MMA2",
-      "byline": "The Guardian · Thu 24 Dec, 16:16 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "The Nigerian Civil Aviation Authority (NCAA) and Bi-Courtney Aviation Services disagree over the cause of a cooling systems breakdown and a passenger collapse at Murtala Muhammed International Airport 2 (MMA2) in Lagos. The dispute centres on responsibility for the incident at the terminal.",
-      "key_facts": [],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The dispute between a regulator and a terminal operator over facility failures affects passenger safety and accountability at a major Nigerian airport. The article reports no ownership, control or procurement change."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Nigerian Civil Aviation Authority",
-        "Bi-Courtney Aviation Services"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGZ6WXduc0lUWlpUNWFzOEVkRURyU0VWSUxSekhsTU5nMDdVaURzX0I4dnh1b2l6MWpsNHJWNU1wUFRZVFpGMFJySjJSeTh2d08tX3dsWkc0NXVFWnNneFctbHNuZkxTc0phSzF6d3ZDd1dUNjVDUW45RjJQSG4xbUpiWF92SnVBZWlKN0JmOEVuekN0d0JidU9TY29JYnJCZEhMR0RxcEtrUm0xb01ENUhHcVdoV1VDR25CWGc0VEFSVTlYY1FRR0hmZE13bGVQUnpIOVFIMA?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "CVFF applications hit 138 as NIMASA targets 2027 disbursement",
-      "byline": "The Guardian · Thu 24 Dec, 04:00 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "The Nigerian Maritime Administration and Safety Agency (NIMASA) reports that 138 applications have been received under the Cabotage Vessel Financing Fund (CVFF). NIMASA is targeting disbursement in 2027.",
-      "key_facts": [
-        "NIMASA is targeting 2027 for disbursement."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The CVFF is a public financing scheme for Nigerian maritime operators, so its application volume and disbursement timeline bear on local shipowners and public funds."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Nigerian Maritime Administration and Safety Agency (NIMASA)"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZNM1hSZXdLa3BUN05MWkw2UnQ3Q0YzWS1EOHhtcEczT2lnNm9JVjY1NkNSeWh4ZFFtbXd2UWhzYzNndzY5dllYWXdGaE9VQkNJUngta3VUN21IZTQ0QjU3RlI4LWFQRmpCMWNNX1Q4M1gyZkpQd0R2U0c1Skd6aVpsSllkM3owcldvZnBWZGpLZk9yMXVvdVFna0tEVlpzbkE?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
+      "theme": "People",
+      "text": "Hybrid Motors Nigeria Limited has appointed a four-member Board of Directors drawn from Nigeria's legal and banking sectors, chaired by Mrs. Folashade Alli, SAN.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/23/legal-banking-heavyweights-join-hybrid-motors-board-as-lagos-abuja-ev-plans-advance/"
+    },
+    {
+      "n": 7,
+      "theme": "Regulation & enforcement",
+      "text": "A Nigerian customs command has warned factories against submitting false declarations.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONEc1Nmt3UmkyQTNIMmRnbHk3TlVwc1A2UnBPclNqZElhOFlqQlNXcEZOc242ckVlWnRyVUViMWw3TW53anRZX29YMEJBTVNQMzJ5X0U5OFFtUWpjWkZKOHVYYzl1eFNMX0tpM3pLMVVVWDFVTGNweGJHSFh4ZkU1X3dONEd2anlKQW5YMzB2V3NscnpXT0duNXRmTXpkUmVyYXo2a1F1OUcxakFUUGM1QlFmenc2aEE?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Public money",
+      "text": "Jigawa State has signed a ₦1 billion compressed natural gas (CNG) deal.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObWNrWkc5ai1MaXdyQktBMWx3NVltVDRSYkNEV0w4UXhEMjdUMFpSbHNnNXo4bE9uMGc4ZG9lSHFoblRaTWNQZXAweHdsREVCbkpTUzljUHlEUHhpNUJ5SHZuOVEzWTQ1R2NHSUUzWnNVMFFNWkp0Z0t0SmZJdDRULThRTzdfM0dHM2h0ZF9JZzFrb1VQVFo5N2stcWpHVWFWMTA0VmprekdXaEVTTDVQbTdPQ1dPZWFzVkJ0dk5oZ0s5aGQ2NVlJUWthcnBkcHNSMEI3dmlCYVVIUQ?oc=5"
+    },
+    {
+      "n": 9,
+      "theme": "Other",
+      "text": "Nigeria's Nigerian Electricity Regulatory Commission (NERC) reported that electricity distribution companies (DisCos) recorded a N54.76 billion revenue shortfall in October.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkFOby1XM2RXdC10RlY2SVQtb3NfS0dWLURYeVhKbE1BSWJsUnBlYzdMbDJIelZUbnZjMl9OQVUzT1hvalhlWUNNMDJtRU41NEU5QTliVHZTQmhIY3g4RlRtM200TWpkbjRNM1h4ckZaQUhrbURLSERMd05kZ1QtVC00VnlUUUVtVTBod3RWcw?oc=5"
+    },
+    {
+      "n": 10,
+      "theme": "People",
+      "text": "President Bola Tinubu has appointed five new Permanent Secretaries, according to Voice of Nigeria.",
+      "outlet": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2w1bURlT1BuMDlLSDhBXzlvalVkWDBsTjZxVG1ScnVrY3BuSkt1QnJaWS1OdGtxeW5OSXM3dDcwZzE5TTZfTUNmLTVBOUpCSE1uMDU2dVRGOVJoR1EySEhtTkxWU2NRbjBPOTIzek1jU3ZVR3d2aUJUMkZQenZjMFBB?oc=5"
+    },
+    {
+      "n": 11,
+      "theme": "Other",
+      "text": "The Nigerian Civil Aviation Authority (NCAA) and Bi-Courtney Aviation Services disagree over the cause of a cooling systems breakdown and a passenger collapse at Murtala Muhammed International Airport 2 (MMA2) in Lagos.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGZ6WXduc0lUWlpUNWFzOEVkRURyU0VWSUxSekhsTU5nMDdVaURzX0I4dnh1b2l6MWpsNHJWNU1wUFRZVFpGMFJySjJSeTh2d08tX3dsWkc0NXVFWnNneFctbHNuZkxTc0phSzF6d3ZDd1dUNjVDUW45RjJQSG4xbUpiWF92SnVBZWlKN0JmOEVuekN0d0JidU9TY29JYnJCZEhMR0RxcEtrUm0xb01ENUhHcVdoV1VDR25CWGc0VEFSVTlYY1FRR0hmZE13bGVQUnpIOVFIMA?oc=5"
+    },
+    {
+      "n": 12,
+      "theme": "Other",
+      "text": "The Nigerian Maritime Administration and Safety Agency (NIMASA) reports that 138 applications have been received under the Cabotage Vessel Financing Fund (CVFF).",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZNM1hSZXdLa3BUN05MWkw2UnQ3Q0YzWS1EOHhtcEczT2lnNm9JVjY1NkNSeWh4ZFFtbXd2UWhzYzNndzY5dllYWXdGaE9VQkNJUngta3VUN21IZTQ0QjU3RlI4LWFQRmpCMWNNX1Q4M1gyZkpQd0R2U0c1Skd6aVpsSllkM3owcldvZnBWZGpLZk9yMXVvdVFna0tEVlpzbkE?oc=5"
+    },
+    {
+      "n": 13,
+      "theme": "Other",
+      "text": "UnionPay International and Afrigopay, a subsidiary of NIBSS, have launched the AfriGO International Card to enable seamless global payments.",
+      "outlet": "naijaonpoint_ng",
+      "url": "https://naijaonpoint.com.ng/unionpay-international-and-nibss-subsidiary-afrigopay-launch-afrigo-international-card-for-seamless-global-payments/"
+    },
+    {
+      "n": 14,
       "theme": "People",
       "text": "The GSMA, the global mobile industry association, has appointed John Williams as Chief Marketing Officer, effective December 15, 2026.",
       "outlet": "cyberera_ng",
@@ -222,6 +318,14 @@
   "psc_more": 0,
   "psc_keys": [],
   "terms": [
+    {
+      "term": "ICPC",
+      "meaning": "Independent Corrupt Practices and Other Related Offences Commission"
+    },
+    {
+      "term": "NGX",
+      "meaning": "Nigerian Exchange, the Lagos stock market"
+    },
     {
       "term": "NNPC",
       "meaning": "Nigerian National Petroleum Company"
@@ -239,11 +343,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 0
+    "insights_dropped": 1
   },
   "site": "https://auranews.pages.dev"
 }

@@ -2,39 +2,39 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3640,
-      "published": 1694,
-      "filtered": 1946,
+      "total": 3645,
+      "published": 1697,
+      "filtered": 1948,
       "accept_rate": 47,
       "avg_risk": 27.9,
       "engines": {
         "unknown": 963,
         "ollama": 581,
         "nvidia": 15,
-        "claude": 135
+        "claude": 138
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3318,
-      "published": 1127,
-      "filtered": 2191,
+      "total": 3341,
+      "published": 1128,
+      "filtered": 2213,
       "accept_rate": 34,
       "avg_risk": 30.3,
       "engines": {
         "unknown": 440,
         "ollama": 555,
         "nvidia": 9,
-        "claude": 123
+        "claude": 124
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Punch Newspapers",
-      "total": 1417,
+      "total": 1421,
       "published": 491,
-      "filtered": 926,
+      "filtered": 930,
       "accept_rate": 35,
       "avg_risk": 27.3,
       "engines": {
@@ -47,9 +47,9 @@
     },
     {
       "source": "The Punch",
-      "total": 898,
+      "total": 900,
       "published": 435,
-      "filtered": 463,
+      "filtered": 465,
       "accept_rate": 48,
       "avg_risk": 32.9,
       "engines": {
@@ -58,7 +58,7 @@
         "ollama": 279,
         "claude": 44
       },
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "theeagleonline.com.ng",
@@ -91,16 +91,16 @@
     },
     {
       "source": "The Eagle Online",
-      "total": 281,
+      "total": 284,
       "published": 46,
-      "filtered": 235,
+      "filtered": 238,
       "accept_rate": 16,
       "avg_risk": 30.4,
       "engines": {
         "ollama": 29,
         "claude": 17
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Vanguard",
@@ -133,17 +133,17 @@
     },
     {
       "source": "leadership",
-      "total": 235,
+      "total": 240,
       "published": 51,
-      "filtered": 184,
-      "accept_rate": 22,
+      "filtered": 189,
+      "accept_rate": 21,
       "avg_risk": 23.3,
       "engines": {
         "unknown": 35,
         "ollama": 15,
         "claude": 1
       },
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "dailypost",
@@ -161,17 +161,17 @@
     },
     {
       "source": "naijaonpoint_ng",
-      "total": 230,
-      "published": 59,
-      "filtered": 171,
+      "total": 232,
+      "published": 60,
+      "filtered": 172,
       "accept_rate": 26,
-      "avg_risk": 24.3,
+      "avg_risk": 24.1,
       "engines": {
         "unknown": 43,
         "ollama": 14,
-        "claude": 2
+        "claude": 3
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "vanguardngr",
@@ -231,30 +231,30 @@
     },
     {
       "source": "Nairametrics",
-      "total": 125,
-      "published": 55,
-      "filtered": 70,
+      "total": 128,
+      "published": 56,
+      "filtered": 72,
       "accept_rate": 44,
-      "avg_risk": 29.8,
+      "avg_risk": 30.1,
       "engines": {
-        "claude": 50,
+        "claude": 51,
         "nvidia": 5
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Voice of Nigeria",
-      "total": 122,
-      "published": 23,
+      "total": 123,
+      "published": 24,
       "filtered": 99,
-      "accept_rate": 19,
-      "avg_risk": 18.5,
+      "accept_rate": 20,
+      "avg_risk": 18.3,
       "engines": {
         "nvidia": 1,
         "ollama": 11,
-        "claude": 11
+        "claude": 12
       },
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "businessday",
@@ -378,17 +378,17 @@
     },
     {
       "source": "Premium Times",
-      "total": 35,
+      "total": 36,
       "published": 14,
-      "filtered": 21,
-      "accept_rate": 40,
+      "filtered": 22,
+      "accept_rate": 39,
       "avg_risk": 45.9,
       "engines": {
         "ollama": 3,
         "claude": 9,
         "nvidia": 2
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "The Guardian",
@@ -481,15 +481,15 @@
     },
     {
       "source": "ThisDay",
-      "total": 18,
-      "published": 10,
-      "filtered": 8,
-      "accept_rate": 56,
-      "avg_risk": 25.5,
+      "total": 21,
+      "published": 11,
+      "filtered": 10,
+      "accept_rate": 52,
+      "avg_risk": 24.8,
       "engines": {
-        "claude": 10
+        "claude": 11
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "naijanews",
@@ -1660,6 +1660,18 @@
       "last_seen": "2026-11-04"
     },
     {
+      "source": "Businessam.be",
+      "total": 1,
+      "published": 1,
+      "filtered": 0,
+      "accept_rate": 100,
+      "avg_risk": 30.0,
+      "engines": {
+        "claude": 1
+      },
+      "last_seen": "2026-12-24"
+    },
+    {
       "source": "Businessday NG",
       "total": 1,
       "published": 1,
@@ -1852,6 +1864,16 @@
       "avg_risk": null,
       "engines": {},
       "last_seen": "2026-08-24"
+    },
+    {
+      "source": "Global Advisory Experts",
+      "total": 1,
+      "published": 0,
+      "filtered": 1,
+      "accept_rate": 0,
+      "avg_risk": null,
+      "engines": {},
+      "last_seen": "2026-12-25"
     },
     {
       "source": "GlobeNewswire",
@@ -2258,6 +2280,16 @@
         "ollama": 1
       },
       "last_seen": "2026-09-16"
+    },
+    {
+      "source": "Roundtable.io",
+      "total": 1,
+      "published": 0,
+      "filtered": 1,
+      "accept_rate": 0,
+      "avg_risk": null,
+      "engines": {},
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Secrets Reporters",
@@ -2780,5 +2812,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2026-12-25 03:04:56"
+  "generated": "2026-12-25 14:51:25"
 }
