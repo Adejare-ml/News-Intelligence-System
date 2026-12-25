@@ -1204,6 +1204,11 @@
     },
     {
       "a": "dangote refinery",
+      "b": "exchange",
+      "weight": 3
+    },
+    {
+      "a": "dangote refinery",
       "b": "national petroleum company",
       "weight": 3
     },
@@ -1820,11 +1825,6 @@
     {
       "a": "dangote petroleum refinery petrochemicals fze",
       "b": "securities and exchange commission",
-      "weight": 2
-    },
-    {
-      "a": "dangote refinery",
-      "b": "exchange",
       "weight": 2
     },
     {
@@ -2483,5 +2483,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-25 14:51:25"
+  "generated": "2026-12-25 19:21:40"
 }

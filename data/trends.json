@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 162,
-  "previous_articles": 60,
+  "recent_articles": 157,
+  "previous_articles": 66,
   "rising": [
     {
       "term": "nmdpra",
@@ -28,15 +28,15 @@
       "change": 11
     },
     {
-      "term": "dangote",
-      "recent": 12,
-      "previous": 1,
-      "change": 11
-    },
-    {
       "term": "deal",
       "recent": 13,
       "previous": 3,
+      "change": 10
+    },
+    {
+      "term": "dangote",
+      "recent": 12,
+      "previous": 2,
       "change": 10
     },
     {
@@ -129,18 +129,18 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 82,
-      "previous": 37
+      "recent": 78,
+      "previous": 41
     },
     {
       "category": "Company",
-      "recent": 57,
+      "recent": 58,
       "previous": 18
     },
     {
       "category": "Legal",
-      "recent": 21,
-      "previous": 5
+      "recent": 19,
+      "previous": 7
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-25 14:51:25"
+  "generated": "2026-12-25 19:21:40"
 }

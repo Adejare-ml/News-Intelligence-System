@@ -6,13 +6,12 @@ Mentioned in 35 reports tracked by AURA.
 
 - Mentions tracked: 35
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 21 Dec 2026
 
 ## In the news
 
 - [NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records](https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html) · Premium Times · 23 Dec 2026
-- [NNPCL, partners take $2.5 billion FID on 1.8m-tonne gas project](https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVRmVUlhZlMyVHFnMktnRmc1c3dhUDVkZ1AxaHJ6V3MwWVdRQ3V6ekFRcFE4OWZEamNWM2ctdkUxelJ4YUtMZUp6bUpJeEdHbC1xTENPLWp4WHhFa1J4WXBZWFFCQXR6OWN0d2ttdGpHdXp1OGpVUkI3ek9JOXNKUTRjaUNZNTBnZVM4WmRoRWo?oc=5) · The Guardian Nigeria · 23 Dec 2026
 
 ## Appointments and departures
 
