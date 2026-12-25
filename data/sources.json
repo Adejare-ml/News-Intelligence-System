@@ -2,9 +2,9 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3646,
+      "total": 3648,
       "published": 1698,
-      "filtered": 1948,
+      "filtered": 1950,
       "accept_rate": 47,
       "avg_risk": 27.9,
       "engines": {
@@ -17,9 +17,9 @@
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3345,
+      "total": 3347,
       "published": 1128,
-      "filtered": 2217,
+      "filtered": 2219,
       "accept_rate": 34,
       "avg_risk": 30.3,
       "engines": {
@@ -76,9 +76,9 @@
     },
     {
       "source": "Vanguard News",
-      "total": 430,
+      "total": 431,
       "published": 188,
-      "filtered": 242,
+      "filtered": 243,
       "accept_rate": 44,
       "avg_risk": 27.1,
       "engines": {
@@ -104,9 +104,9 @@
     },
     {
       "source": "Vanguard",
-      "total": 280,
+      "total": 281,
       "published": 165,
-      "filtered": 115,
+      "filtered": 116,
       "accept_rate": 59,
       "avg_risk": 36.1,
       "engines": {
@@ -115,13 +115,13 @@
         "nvidia": 4,
         "claude": 10
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "sunnewsonline",
-      "total": 248,
+      "total": 249,
       "published": 67,
-      "filtered": 181,
+      "filtered": 182,
       "accept_rate": 27,
       "avg_risk": 23.7,
       "engines": {
@@ -129,13 +129,13 @@
         "ollama": 15,
         "nvidia": 2
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "leadership",
-      "total": 240,
+      "total": 241,
       "published": 51,
-      "filtered": 189,
+      "filtered": 190,
       "accept_rate": 21,
       "avg_risk": 23.3,
       "engines": {
@@ -175,9 +175,9 @@
     },
     {
       "source": "vanguardngr",
-      "total": 227,
+      "total": 229,
       "published": 30,
-      "filtered": 197,
+      "filtered": 199,
       "accept_rate": 13,
       "avg_risk": 25.0,
       "engines": {
@@ -202,9 +202,9 @@
     },
     {
       "source": "legit",
-      "total": 165,
+      "total": 166,
       "published": 25,
-      "filtered": 140,
+      "filtered": 141,
       "accept_rate": 15,
       "avg_risk": 24.8,
       "engines": {
@@ -213,7 +213,7 @@
         "nvidia": 1,
         "claude": 1
       },
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "independentng",
@@ -258,9 +258,9 @@
     },
     {
       "source": "businessday",
-      "total": 114,
+      "total": 115,
       "published": 31,
-      "filtered": 83,
+      "filtered": 84,
       "accept_rate": 27,
       "avg_risk": 28.8,
       "engines": {
@@ -268,7 +268,7 @@
         "ollama": 17,
         "claude": 1
       },
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "latestnigeriannews",
@@ -2822,5 +2822,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2026-12-25 19:21:40"
+  "generated": "2026-12-25 22:00:41"
 }
