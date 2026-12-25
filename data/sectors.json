@@ -2,11 +2,11 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 125,
-      "mentions": 466,
+      "companies": 127,
+      "mentions": 473,
       "risk": {
-        "Medium": 35,
-        "Low": 56,
+        "Medium": 38,
+        "Low": 55,
         "Critical": 2,
         "High": 32
       },
@@ -14,24 +14,24 @@
     },
     {
       "industry": "Banking",
-      "companies": 63,
-      "mentions": 140,
+      "companies": 65,
+      "mentions": 142,
       "risk": {
         "Critical": 1,
         "Low": 52,
-        "Medium": 10
+        "Medium": 12
       },
       "inferred": 22
     },
     {
       "industry": "General",
-      "companies": 92,
-      "mentions": 109,
+      "companies": 95,
+      "mentions": 112,
       "risk": {
         "Low": 75,
         "Critical": 3,
         "High": 6,
-        "Medium": 8
+        "Medium": 11
       },
       "inferred": 0
     },
@@ -58,6 +58,17 @@
       "inferred": 5
     },
     {
+      "industry": "Insurance",
+      "companies": 25,
+      "mentions": 44,
+      "risk": {
+        "Low": 7,
+        "Medium": 3,
+        "High": 15
+      },
+      "inferred": 1
+    },
+    {
       "industry": "Conglomerate",
       "companies": 10,
       "mentions": 43,
@@ -67,16 +78,6 @@
         "High": 2
       },
       "inferred": 5
-    },
-    {
-      "industry": "Insurance",
-      "companies": 24,
-      "mentions": 40,
-      "risk": {
-        "Low": 8,
-        "High": 16
-      },
-      "inferred": 1
     },
     {
       "industry": "Technology",
@@ -122,6 +123,17 @@
       "inferred": 0
     },
     {
+      "industry": "Manufacturing",
+      "companies": 15,
+      "mentions": 25,
+      "risk": {
+        "Low": 8,
+        "High": 3,
+        "Medium": 4
+      },
+      "inferred": 9
+    },
+    {
       "industry": "Energy",
       "companies": 15,
       "mentions": 24,
@@ -131,17 +143,6 @@
         "Low": 5
       },
       "inferred": 0
-    },
-    {
-      "industry": "Manufacturing",
-      "companies": 13,
-      "mentions": 23,
-      "risk": {
-        "Low": 8,
-        "High": 3,
-        "Medium": 2
-      },
-      "inferred": 9
     },
     {
       "industry": "Power",
@@ -175,6 +176,17 @@
       "inferred": 5
     },
     {
+      "industry": "Financial Services",
+      "companies": 9,
+      "mentions": 16,
+      "risk": {
+        "Medium": 3,
+        "Low": 3,
+        "High": 3
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Financial Markets",
       "companies": 8,
       "mentions": 15,
@@ -184,17 +196,6 @@
         "High": 1
       },
       "inferred": 6
-    },
-    {
-      "industry": "Financial Services",
-      "companies": 8,
-      "mentions": 15,
-      "risk": {
-        "Medium": 2,
-        "Low": 3,
-        "High": 3
-      },
-      "inferred": 0
     },
     {
       "industry": "Healthcare",
@@ -248,12 +249,42 @@
       "inferred": 0
     },
     {
+      "industry": "Payments",
+      "companies": 9,
+      "mentions": 12,
+      "risk": {
+        "High": 3,
+        "Low": 6
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Politics",
       "companies": 5,
       "mentions": 11,
       "risk": {
         "Low": 2,
         "Medium": 3
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Beverages",
+      "companies": 8,
+      "mentions": 10,
+      "risk": {
+        "Low": 5,
+        "Medium": 3
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Petrochemicals",
+      "companies": 3,
+      "mentions": 10,
+      "risk": {
+        "Medium": 1,
+        "Low": 2
       },
       "inferred": 0
     },
@@ -267,16 +298,6 @@
       "inferred": 0
     },
     {
-      "industry": "Beverages",
-      "companies": 7,
-      "mentions": 9,
-      "risk": {
-        "Low": 5,
-        "Medium": 2
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Cement",
       "companies": 3,
       "mentions": 9,
@@ -284,16 +305,6 @@
         "High": 1,
         "Medium": 1,
         "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Payments",
-      "companies": 7,
-      "mentions": 9,
-      "risk": {
-        "High": 3,
-        "Low": 4
       },
       "inferred": 0
     },
@@ -312,16 +323,6 @@
       "mentions": 8,
       "risk": {
         "Critical": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Petrochemicals",
-      "companies": 3,
-      "mentions": 8,
-      "risk": {
-        "Medium": 1,
-        "Low": 2
       },
       "inferred": 0
     },
@@ -499,6 +500,15 @@
       "inferred": 0
     },
     {
+      "industry": "Power Distribution",
+      "companies": 2,
+      "mentions": 4,
+      "risk": {
+        "Low": 2
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Power/Energy",
       "companies": 2,
       "mentions": 4,
@@ -573,15 +583,6 @@
     },
     {
       "industry": "Legal",
-      "companies": 1,
-      "mentions": 3,
-      "risk": {
-        "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Power Distribution",
       "companies": 1,
       "mentions": 3,
       "risk": {
@@ -1006,6 +1007,15 @@
       "inferred": 0
     },
     {
+      "industry": "Food",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Food & Nutrition",
       "companies": 1,
       "mentions": 1,
@@ -1357,6 +1367,15 @@
       "inferred": 0
     },
     {
+      "industry": "Salt Production",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Security/Surveillance",
       "companies": 1,
       "mentions": 1,
@@ -1449,11 +1468,11 @@
   ],
   "classified": {
     "inferred": 174,
-    "company_no_sector": 4,
+    "company_no_sector": 6,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
-    "unresolved": 88
+    "unresolved": 89
   },
-  "generated": "2026-12-25 03:04:56"
+  "generated": "2026-12-25 14:51:25"
 }

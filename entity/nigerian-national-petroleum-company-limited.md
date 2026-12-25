@@ -2,23 +2,23 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 123 reports tracked by AURA.
+Mentioned in 124 reports tracked by AURA.
 
-- Mentions tracked: 123
+- Mentions tracked: 124
 - Holdings: 0
 - Recent stories: 4
 - Last seen: 25 Dec 2026
 
 ## In the news
 
-- [NNPC, UTM seal $2.5bn floating LNG deal, target 2031 production](https://news.google.com/rss/articles/CBMingFBVV95cUxORzVNak4wUnVlRnNGbHBzcHM5ZzVCTG9JS1VJTnZ6MTRnWEpSUjdreHI1RG44MndTcXpmRUpqeEFidDc3Wk1kdUpFdGZ1WWZTdXJPSjVRdTVMWkxWdm9ZNGRpZ3UtWnJ2WUlNRHNNSmNfeEl6bkJScURvQ2Y4SG5TREZ5TG1ZMGRzWHlBNU5Kd3luSWtnTnlvN0tNR01xQdIBowFBVV95cUxNem9mV0VwakZkbF9yUV9vLW1NUlQyaTRWQkpINTFhR0s5ZnBRUl8wZzV5YlJBVVNUWDU2ZmdCLWM3bkEtenRnby0xY0NpWF9HeDlrazhmZ1djY2tUS3d5bHpraVZCbXBDc0ozbFpvNmtUc0kwUEFvUXp3dkxUWkVRMkFpdVRmQThNSEJDdmdBY0dyR1N3bHNkTXNjSDV0azF6Y2Vn?oc=5) · Vanguard · 23 Dec 2026
+- [NNPC, UTM commit $2.5bn to offshore gas project](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/) · The Punch · 23 Dec 2026
 - [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/) · The Punch · 22 Dec 2026
 - [NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records](https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html) · Premium Times · 23 Dec 2026
 - [Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out](https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/) · Rigzone · 22 Dec 2026
 
 ## Appointments and departures
 
-- 25 Dec 2026: **Bayo Ojulari**, Chief Executive, NNPC
+- 25 Dec 2026: **Bayo Ojulari**, Group Chief Executive Officer, NNPC
 - 24 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
 - 24 Dec 2026: **Bashir Ojulari**, Group Chief Executive Officer, NNPC
 - 11 Nov 2026: **Mele Kyari**, Group Chief Executive Officer
