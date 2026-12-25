@@ -1,60 +1,60 @@
 {
-  "generated": "2026-12-25 19:21:35",
+  "generated": "2026-12-25 22:00:22",
   "models": [
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1905,
+      "likes": 1914,
       "downloads": 64525
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2759,
+      "likes": 2769,
       "downloads": 47052
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 1084,
+      "likes": 1088,
       "downloads": 18818
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5090,
+      "likes": 5096,
       "downloads": 210061
     },
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 841,
+      "likes": 852,
       "downloads": 9103
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11706,
+      "likes": 11715,
       "downloads": 536454
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "task": "image-text-to-text",
-      "likes": 948,
+      "likes": 956,
       "downloads": 3129709
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "task": "image-text-to-text",
-      "likes": 1094,
+      "likes": 1097,
       "downloads": 3696798
     }
   ],
@@ -72,7 +72,7 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "url": "https://huggingface.co/papers/2612.41450",
-      "upvotes": 26
+      "upvotes": 100
     },
     {
       "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
