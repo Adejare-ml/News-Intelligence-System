@@ -2,21 +2,22 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 6 reports tracked by AURA.
+Mentioned in 7 reports tracked by AURA.
 
-- Mentions tracked: 6
+- Mentions tracked: 7
 - Holdings: 0
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 24 Dec 2026
 
 ## In the news
 
+- [NNPC, UTM commit $2.5bn to offshore gas project](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/) · The Punch · 23 Dec 2026
 - [UTM FLNG, NNPC Take FID on $2.5 Billion First Floating LNG Project](https://www.thisdaylive.com/2026/12/23/utm-flng-nnpc-take-fid-on-2-5-billion-first-floating-lng-project/) · ThisDay · 23 Dec 2026
 
 ## Often named with
 
-- Delta State Government: 3 stories
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 3 stories
+- Delta State Government: 4 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
 - Andy Odeh: 2 stories
 - Bayo Ojulari: 2 stories
 - Julius Rone: 2 stories

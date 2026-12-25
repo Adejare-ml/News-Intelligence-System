@@ -4,10 +4,9 @@ Company or body · Insurance
 
 1 reported holder with significant control.
 
-- Mentions tracked: 3
+- Mentions tracked: 4
 - Holdings: 1
-- Recent stories: 1
-- Last seen: 23 Dec 2026
+- Last seen: 25 Dec 2026
 
 ## Who is reported to control it
 
@@ -16,9 +15,12 @@ Company or body · Insurance
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
-## In the news
+## Often named with
 
-- [The powerful people controlling Nigeria’s listed insurance companies](https://nairametrics.com/2026/12/23/the-powerful-people-controlling-nigerias-listed-insurance-companies/) · Nairametrics · 23 Dec 2026
+- Fortis Global Insurance Plc: 2 stories
+- NGX RegCo: 2 stories
+
+Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 

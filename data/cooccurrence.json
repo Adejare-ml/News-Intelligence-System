@@ -258,6 +258,10 @@
       "label": "FirstBank"
     },
     {
+      "key": "fortis global insurance",
+      "label": "Fortis Global Insurance Plc"
+    },
+    {
       "key": "gas aggregation company",
       "label": "Gas Aggregation Company Nigeria Limited"
     },
@@ -386,6 +390,10 @@
       "label": "Lagos State Government"
     },
     {
+      "key": "lasaco assurance",
+      "label": "Lasaco Assurance Plc"
+    },
+    {
       "key": "livestock feeds",
       "label": "Livestock Feeds Plc"
     },
@@ -508,6 +516,10 @@
     {
       "key": "ngx",
       "label": "NGX Group Plc"
+    },
+    {
+      "key": "ngx regco",
+      "label": "NGX RegCo"
     },
     {
       "key": "nicon insurance",
@@ -758,6 +770,10 @@
       "label": "UTM FLNG Limited"
     },
     {
+      "key": "utm offshore",
+      "label": "UTM Offshore Limited"
+    },
+    {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
     },
@@ -802,6 +818,11 @@
       "weight": 6
     },
     {
+      "a": "bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 6
+    },
+    {
       "a": "central bank of",
       "b": "godwin emefiele",
       "weight": 6
@@ -824,11 +845,6 @@
     {
       "a": "all progressives congress",
       "b": "independent national electoral commission",
-      "weight": 5
-    },
-    {
-      "a": "bayo ojulari",
-      "b": "national petroleum company",
       "weight": 5
     },
     {
@@ -927,6 +943,16 @@
       "weight": 4
     },
     {
+      "a": "delta state government",
+      "b": "national petroleum company",
+      "weight": 4
+    },
+    {
+      "a": "delta state government",
+      "b": "utm flng",
+      "weight": 4
+    },
+    {
       "a": "economic and financial crimes commission",
       "b": "nasir el rufai",
       "weight": 4
@@ -942,6 +968,36 @@
       "weight": 4
     },
     {
+      "a": "gas aggregation company",
+      "b": "indorama eleme petrochemicals",
+      "weight": 4
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "indorama universal pte",
+      "weight": 4
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "manish mundra",
+      "weight": 4
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "indorama universal pte",
+      "weight": 4
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "manish mundra",
+      "weight": 4
+    },
+    {
+      "a": "indorama universal pte",
+      "b": "manish mundra",
+      "weight": 4
+    },
+    {
       "a": "mele kyari",
       "b": "national petroleum company",
       "weight": 4
@@ -949,6 +1005,11 @@
     {
       "a": "national petroleum company",
       "b": "ogun state government",
+      "weight": 4
+    },
+    {
+      "a": "national petroleum company",
+      "b": "utm flng",
       "weight": 4
     },
     {
@@ -1162,16 +1223,6 @@
       "weight": 3
     },
     {
-      "a": "delta state government",
-      "b": "national petroleum company",
-      "weight": 3
-    },
-    {
-      "a": "delta state government",
-      "b": "utm flng",
-      "weight": 3
-    },
-    {
       "a": "department of state services",
       "b": "economic and financial crimes commission",
       "weight": 3
@@ -1223,17 +1274,7 @@
     },
     {
       "a": "gas aggregation company",
-      "b": "indorama eleme petrochemicals",
-      "weight": 3
-    },
-    {
-      "a": "gas aggregation company",
-      "b": "indorama universal pte",
-      "weight": 3
-    },
-    {
-      "a": "gas aggregation company",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 3
     },
     {
@@ -1248,17 +1289,12 @@
     },
     {
       "a": "indorama eleme petrochemicals",
-      "b": "indorama universal pte",
-      "weight": 3
-    },
-    {
-      "a": "indorama eleme petrochemicals",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 3
     },
     {
       "a": "indorama universal pte",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 3
     },
     {
@@ -1292,6 +1328,11 @@
       "weight": 3
     },
     {
+      "a": "manish mundra",
+      "b": "national petroleum company",
+      "weight": 3
+    },
+    {
       "a": "mele kyari",
       "b": "nnpc",
       "weight": 3
@@ -1319,11 +1360,6 @@
     {
       "a": "national petroleum company",
       "b": "upstream petroleum regulatory commission",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
-      "b": "utm flng",
       "weight": 3
     },
     {
@@ -1558,7 +1594,27 @@
     },
     {
       "a": "bayo ojulari",
+      "b": "gas aggregation company",
+      "weight": 2
+    },
+    {
+      "a": "bayo ojulari",
+      "b": "indorama eleme petrochemicals",
+      "weight": 2
+    },
+    {
+      "a": "bayo ojulari",
+      "b": "indorama universal pte",
+      "weight": 2
+    },
+    {
+      "a": "bayo ojulari",
       "b": "julius rone",
+      "weight": 2
+    },
+    {
+      "a": "bayo ojulari",
+      "b": "manish mundra",
       "weight": 2
     },
     {
@@ -1817,6 +1873,11 @@
       "weight": 2
     },
     {
+      "a": "delta state government",
+      "b": "utm offshore",
+      "weight": 2
+    },
+    {
       "a": "department of state services",
       "b": "pension reform task team",
       "weight": 2
@@ -1972,8 +2033,8 @@
       "weight": 2
     },
     {
-      "a": "gas aggregation company",
-      "b": "national petroleum company",
+      "a": "fortis global insurance",
+      "b": "lasaco assurance",
       "weight": 2
     },
     {
@@ -2097,16 +2158,6 @@
       "weight": 2
     },
     {
-      "a": "indorama eleme petrochemicals",
-      "b": "national petroleum company",
-      "weight": 2
-    },
-    {
-      "a": "indorama universal pte",
-      "b": "national petroleum company",
-      "weight": 2
-    },
-    {
       "a": "inyang ekwo",
       "b": "ogunmuyiwa balogun",
       "weight": 2
@@ -2162,6 +2213,11 @@
       "weight": 2
     },
     {
+      "a": "lasaco assurance",
+      "b": "ngx regco",
+      "weight": 2
+    },
+    {
       "a": "livestock feeds",
       "b": "peeyush karnani",
       "weight": 2
@@ -2184,11 +2240,6 @@
     {
       "a": "lwazi bam",
       "b": "mtn communications",
-      "weight": 2
-    },
-    {
-      "a": "manish mundra",
-      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2317,6 +2368,11 @@
       "weight": 2
     },
     {
+      "a": "national petroleum company",
+      "b": "utm offshore",
+      "weight": 2
+    },
+    {
       "a": "national youth service corps",
       "b": "nnaji",
       "weight": 2
@@ -2427,5 +2483,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-25 03:04:56"
+  "generated": "2026-12-25 14:51:25"
 }

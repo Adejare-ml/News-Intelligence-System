@@ -121,6 +121,42 @@
       "risk": "High"
     },
     {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "02bcb5f5a7b4",
+      "label": "Jigawa State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "cd72c19626f6",
+      "label": "Independent Corrupt Practices and Other Related Offences Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "bfc1f02f682e",
+      "label": "Delta State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6e50f6eccfd9",
+      "label": "NGX RegCo",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "57db44c01f8e",
       "label": "Nigerian Maritime Administration and Safety Agency (NIMASA)",
       "type": "agency",
@@ -163,12 +199,6 @@
       "risk": "Low"
     },
     {
-      "id": "ebba2aef82e9",
-      "label": "Nigerian National Petroleum Company",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "a61e97dc06d8",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
       "type": "agency",
@@ -205,39 +235,15 @@
       "risk": "Low"
     },
     {
-      "id": "bfc1f02f682e",
-      "label": "Delta State Government",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "b558d605a3b9",
-      "label": "Nigerian Upstream Petroleum Regulatory Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "024e2ebecc2b",
-      "label": "Maritime Workers Union of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "3fda84b58265",
-      "label": "Nigeria Security and Civil Defence Corps (NSCDC)",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
-      "type": "agency",
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -301,6 +307,12 @@
       "risk": "Low"
     },
     {
+      "id": "024e2ebecc2b",
+      "label": "Maritime Workers Union of Nigeria",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "bb66affc5c54",
       "label": "Olusegun Alebiosun",
       "type": "person",
@@ -316,6 +328,12 @@
       "id": "48653b7bc83f",
       "label": "Shola Adeoye",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "3fda84b58265",
+      "label": "Nigeria Security and Civil Defence Corps (NSCDC)",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -418,12 +436,6 @@
       "id": "f790aefa93ea",
       "label": "Vivek Badrinath",
       "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c3a3ff3f675f",
-      "label": "First Bank of Nigeria Limited",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -601,6 +613,12 @@
       "risk": "Medium"
     },
     {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "62a60d6a1a0b",
       "label": "Indorama",
       "type": "company",
@@ -646,12 +664,6 @@
       "id": "6a3ceb56b18a",
       "label": "Daewoo and Tecnimont (proposed remobilisation)",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "agency",
       "risk": "Low"
     },
     {
@@ -733,12 +745,6 @@
       "risk": "Low"
     },
     {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "0c25b2dab487",
       "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
@@ -747,16 +753,22 @@
   ],
   "edges": [
     {
+      "id": "599ed5bc3174",
+      "from": "1a17418ea885",
+      "to": "0c2be969618b",
+      "label": "Appointed as President of Nigeria"
+    },
+    {
       "id": "f17d6ec81b5e",
       "from": "0c6e44f7bf19",
       "to": "f38bd75574f6",
-      "label": "Appointed as Chief Executive, NNPC"
+      "label": "Appointed as Group Chief Executive Officer, NNPC"
     },
     {
       "id": "5570a43b7f4b",
       "from": "9f61cc002c75",
       "to": "b2f90c62a68f",
-      "label": "Appointed as Managing Director"
+      "label": "Appointed as Managing Director, Indorama Eleme Petrochemicals Limited"
     },
     {
       "id": "37fb849cdfca",
@@ -889,12 +901,6 @@
       "from": "f790aefa93ea",
       "to": "13595a3494b4",
       "label": "Appointed as Director-General"
-    },
-    {
-      "id": "81825ebb40f4",
-      "from": "74b50235d11d",
-      "to": "c3a3ff3f675f",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
     },
     {
       "id": "83471df4d02f",
