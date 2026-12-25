@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 152,
+      "total_mentions": 153,
       "points": [
         {
           "week": "2026-09-14",
@@ -85,8 +85,8 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 18,
-          "avg_risk": 35.5,
+          "mentions": 19,
+          "avg_risk": 34.7,
           "max_risk": 68
         }
       ]
@@ -3695,6 +3695,31 @@
       ]
     },
     {
+      "key": "bayo ojulari",
+      "label": "Bayo Ojulari",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "coronation insurance",
       "label": "Coronation Insurance Plc",
       "total_mentions": 5,
@@ -4498,31 +4523,6 @@
           "mentions": 3,
           "avg_risk": 45.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "bayo ojulari",
-      "label": "Bayo Ojulari",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
         }
       ]
     },
@@ -5897,6 +5897,19 @@
       ]
     },
     {
+      "key": "gas aggregation company",
+      "label": "Gas Aggregation Company Nigeria Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
       "key": "geregu power",
       "label": "Geregu Power Plc",
       "total_mentions": 3,
@@ -5975,6 +5988,32 @@
           "mentions": 2,
           "avg_risk": 15.0,
           "max_risk": 15
+        }
+      ]
+    },
+    {
+      "key": "indorama eleme petrochemicals",
+      "label": "Indorama Eleme Petrochemicals Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
+        }
+      ]
+    },
+    {
+      "key": "indorama universal pte",
+      "label": "Indorama Universal PTE Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
         }
       ]
     },
@@ -6197,6 +6236,19 @@
           "mentions": 3,
           "avg_risk": 68.3,
           "max_risk": 75
+        }
+      ]
+    },
+    {
+      "key": "manish mundra",
+      "label": "Manish Mundra",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 25
         }
       ]
     },
@@ -7658,19 +7710,6 @@
       ]
     },
     {
-      "key": "gas aggregation company",
-      "label": "Gas Aggregation Company Nigeria Limited",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        }
-      ]
-    },
-    {
       "key": "glo",
       "label": "Glo",
       "total_mentions": 2,
@@ -7880,52 +7919,7 @@
           "max_risk": 35
         }
       ]
-    },
-    {
-      "key": "indorama eleme petrochemicals",
-      "label": "Indorama Eleme Petrochemicals Limited",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "indorama universal pte",
-      "label": "Indorama Universal PTE Limited",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "johnvents",
-      "label": "Johnvents",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
     }
   ],
-  "generated": "2026-12-24 19:35:19"
+  "generated": "2026-12-25 03:04:56"
 }

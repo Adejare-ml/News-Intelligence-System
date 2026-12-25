@@ -2,12 +2,12 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 122 reports tracked by AURA.
+Mentioned in 123 reports tracked by AURA.
 
-- Mentions tracked: 122
+- Mentions tracked: 123
 - Holdings: 0
 - Recent stories: 4
-- Last seen: 24 Dec 2026
+- Last seen: 25 Dec 2026
 
 ## In the news
 
@@ -21,15 +21,15 @@ Mentioned in 122 reports tracked by AURA.
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 14 stories
 - Andy Odeh: 7 stories
 - Nigeria Extractive Industries Transparency Initiative: 7 stories
+- Bayo Ojulari: 5 stories
 - Bola Tinubu: 5 stories
 - House of Representatives: 5 stories
-- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 5 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 
-- 24 Dec 2026: **Bayo Ojulari**, NNPC Group Chief Executive Officer
+- 25 Dec 2026: **Bayo Ojulari**, Chief Executive, NNPC
 - 24 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
 - 24 Dec 2026: **Bashir Ojulari**, Group Chief Executive Officer, NNPC
 - 11 Nov 2026: **Mele Kyari**, Group Chief Executive Officer

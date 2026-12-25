@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 166,
-  "previous_articles": 44,
+  "recent_articles": 165,
+  "previous_articles": 48,
   "rising": [
     {
       "term": "nmdpra",
@@ -22,12 +22,6 @@
       "change": 13
     },
     {
-      "term": "nnpc",
-      "recent": 29,
-      "previous": 18,
-      "change": 11
-    },
-    {
       "term": "project",
       "recent": 13,
       "previous": 2,
@@ -40,13 +34,19 @@
       "change": 11
     },
     {
-      "term": "gas",
-      "recent": 17,
-      "previous": 8,
-      "change": 9
+      "term": "nnpc",
+      "recent": 29,
+      "previous": 19,
+      "change": 10
     },
     {
       "term": "nnpc nmdpra",
+      "recent": 9,
+      "previous": 0,
+      "change": 9
+    },
+    {
+      "term": "sign",
       "recent": 9,
       "previous": 0,
       "change": 9
@@ -58,24 +58,24 @@
       "change": 9
     },
     {
-      "term": "nigeria\u2019s",
-      "recent": 9,
-      "previous": 1,
+      "term": "deal",
+      "recent": 11,
+      "previous": 3,
       "change": 8
     }
   ],
   "falling": [
     {
-      "term": "chinese",
-      "recent": 2,
-      "previous": 8,
-      "change": -6
-    },
-    {
       "term": "warri",
       "recent": 1,
       "previous": 7,
       "change": -6
+    },
+    {
+      "term": "chinese",
+      "recent": 3,
+      "previous": 8,
+      "change": -5
     },
     {
       "term": "first gas",
@@ -108,6 +108,12 @@
       "change": -4
     },
     {
+      "term": "oil",
+      "recent": 3,
+      "previous": 7,
+      "change": -4
+    },
+    {
       "term": "akk",
       "recent": 2,
       "previous": 6,
@@ -118,29 +124,23 @@
       "recent": 1,
       "previous": 5,
       "change": -4
-    },
-    {
-      "term": "harcourt refineries",
-      "recent": 1,
-      "previous": 5,
-      "change": -4
     }
   ],
   "categories": [
     {
       "category": "Government",
       "recent": 85,
-      "previous": 28
+      "previous": 29
     },
     {
       "category": "Company",
       "recent": 56,
-      "previous": 14
+      "previous": 15
     },
     {
       "category": "Legal",
-      "recent": 23,
-      "previous": 2
+      "recent": 22,
+      "previous": 4
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-24 19:35:19"
+  "generated": "2026-12-25 03:04:56"
 }

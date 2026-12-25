@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-24 19:35:13",
+  "generated": "2026-12-25 03:04:52",
   "models": [
-    {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "task": "image-text-to-text",
-      "likes": 2640,
-      "downloads": 38728
-    },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1758,
+      "likes": 1808,
       "downloads": 54301
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "task": "image-text-to-text",
+      "likes": 2701,
+      "downloads": 38728
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 4954,
+      "likes": 5026,
       "downloads": 195267
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "task": "image-text-to-text",
-      "likes": 11579,
-      "downloads": 516189
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 997,
+      "likes": 1037,
       "downloads": 16410
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "task": "image-text-to-text",
+      "likes": 11628,
+      "downloads": 516189
     },
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 745,
+      "likes": 796,
       "downloads": 4275
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "task": "image-text-to-text",
-      "likes": 870,
+      "likes": 918,
       "downloads": 2784389
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "task": "image-to-3d",
-      "likes": 973,
+      "likes": 1001,
       "downloads": 83371
     }
   ],
   "papers": [
     {
-      "title": "Polyphase Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.39608",
-      "upvotes": 4
-    },
-    {
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "url": "https://huggingface.co/papers/2612.37874",
-      "upvotes": 1
-    },
-    {
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "url": "https://huggingface.co/papers/2612.35372",
-      "upvotes": 1
-    },
-    {
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "url": "https://huggingface.co/papers/2612.28568",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://huggingface.co/papers/2612.38897",
       "upvotes": 2
     },
     {
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "url": "https://huggingface.co/papers/2612.38888",
-      "upvotes": 15
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "upvotes": 7
     },
     {
-      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
-      "url": "https://huggingface.co/papers/2612.36801",
-      "upvotes": 0
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://huggingface.co/papers/2612.39741",
+      "upvotes": 1
+    },
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "upvotes": 2
+    },
+    {
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "url": "https://huggingface.co/papers/2612.39594",
+      "upvotes": 1
+    },
+    {
+      "title": "Polyphase Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.39608",
+      "upvotes": 12
     }
   ]
 }
