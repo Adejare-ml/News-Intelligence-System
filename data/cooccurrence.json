@@ -827,6 +827,11 @@
       "weight": 5
     },
     {
+      "a": "bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 5
+    },
+    {
       "a": "bola tinubu",
       "b": "national petroleum company",
       "weight": 5
@@ -890,11 +895,6 @@
       "a": "port harcourt refining company",
       "b": "warri refining and petrochemical company",
       "weight": 5
-    },
-    {
-      "a": "bayo ojulari",
-      "b": "national petroleum company",
-      "weight": 4
     },
     {
       "a": "bola tinubu",
@@ -1222,6 +1222,21 @@
       "weight": 3
     },
     {
+      "a": "gas aggregation company",
+      "b": "indorama eleme petrochemicals",
+      "weight": 3
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "indorama universal pte",
+      "weight": 3
+    },
+    {
+      "a": "gas aggregation company",
+      "b": "manish mundra",
+      "weight": 3
+    },
+    {
       "a": "government of",
       "b": "government of the united kingdom",
       "weight": 3
@@ -1229,6 +1244,21 @@
     {
       "a": "house of representatives",
       "b": "mtn",
+      "weight": 3
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "indorama universal pte",
+      "weight": 3
+    },
+    {
+      "a": "indorama eleme petrochemicals",
+      "b": "manish mundra",
+      "weight": 3
+    },
+    {
+      "a": "indorama universal pte",
+      "b": "manish mundra",
       "weight": 3
     },
     {
@@ -1943,17 +1973,7 @@
     },
     {
       "a": "gas aggregation company",
-      "b": "indorama eleme petrochemicals",
-      "weight": 2
-    },
-    {
-      "a": "gas aggregation company",
-      "b": "indorama universal pte",
-      "weight": 2
-    },
-    {
-      "a": "gas aggregation company",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2078,17 +2098,12 @@
     },
     {
       "a": "indorama eleme petrochemicals",
-      "b": "indorama universal pte",
-      "weight": 2
-    },
-    {
-      "a": "indorama eleme petrochemicals",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
       "a": "indorama universal pte",
-      "b": "manish mundra",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2169,6 +2184,11 @@
     {
       "a": "lwazi bam",
       "b": "mtn communications",
+      "weight": 2
+    },
+    {
+      "a": "manish mundra",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2407,5 +2427,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-24 19:35:19"
+  "generated": "2026-12-25 03:04:56"
 }

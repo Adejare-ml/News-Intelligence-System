@@ -2,12 +2,12 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 122 reports tracked by AURA.
+Mentioned in 123 reports tracked by AURA.
 
-- Mentions tracked: 122
+- Mentions tracked: 123
 - Holdings: 0
 - Recent stories: 4
-- Last seen: 24 Dec 2026
+- Last seen: 25 Dec 2026
 
 ## In the news
 
@@ -18,7 +18,7 @@ Mentioned in 122 reports tracked by AURA.
 
 ## Appointments and departures
 
-- 24 Dec 2026: **Bayo Ojulari**, NNPC Group Chief Executive Officer
+- 25 Dec 2026: **Bayo Ojulari**, Chief Executive, NNPC
 - 24 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer, NNPC
 - 24 Dec 2026: **Bashir Ojulari**, Group Chief Executive Officer, NNPC
 - 11 Nov 2026: **Mele Kyari**, Group Chief Executive Officer

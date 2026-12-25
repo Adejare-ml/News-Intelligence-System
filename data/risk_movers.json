@@ -57,11 +57,11 @@
     {
       "key": "economic and financial crimes commission",
       "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 55.9,
+      "recent_avg": 53.2,
       "previous_avg": 72.0,
-      "delta": -16.1,
-      "recent_mentions": 7,
-      "previous_mentions": 1
+      "delta": -18.8,
+      "recent_mentions": 6,
+      "previous_mentions": 2
     },
     {
       "key": "extractive industries transparency initiative",
@@ -84,10 +84,10 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 32.8,
+      "recent_avg": 32.3,
       "previous_avg": 41.1,
-      "delta": -8.3,
-      "recent_mentions": 25,
+      "delta": -8.8,
+      "recent_mentions": 26,
       "previous_mentions": 15
     },
     {
@@ -127,24 +127,6 @@
       "previous_mentions": 3
     },
     {
-      "key": "vision gas and power",
-      "label": "Vision Gas and Power Limited",
-      "recent_avg": 15.0,
-      "previous_avg": 20.0,
-      "delta": -5.0,
-      "recent_mentions": 2,
-      "previous_mentions": 1
-    },
-    {
-      "key": "nnpc gas marketing",
-      "label": "NNPC Gas Marketing Limited",
-      "recent_avg": 15.0,
-      "previous_avg": 20.0,
-      "delta": -5.0,
-      "recent_mentions": 2,
-      "previous_mentions": 1
-    },
-    {
       "key": "financial reporting council of",
       "label": "Financial Reporting Council of Nigeria",
       "recent_avg": 11.7,
@@ -179,8 +161,26 @@
       "delta": -0.2,
       "recent_mentions": 9,
       "previous_mentions": 4
+    },
+    {
+      "key": "sanjiang new future consortium",
+      "label": "Sanjiang\u2013New Future Consortium",
+      "recent_avg": 65.3,
+      "previous_avg": 65.3,
+      "delta": 0.0,
+      "recent_mentions": 3,
+      "previous_mentions": 3
+    },
+    {
+      "key": "godwin emefiele",
+      "label": "Godwin Emefiele",
+      "recent_avg": 73.3,
+      "previous_avg": null,
+      "delta": null,
+      "recent_mentions": 3,
+      "previous_mentions": 0
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-24 19:35:19"
+  "generated": "2026-12-25 03:04:56"
 }
