@@ -1,16 +1,16 @@
 {
-  "edition": "20261226-14049",
-  "preview": false,
-  "built_at": "2026-12-26 14:12:17",
+  "edition": "20261226-14079-preview",
+  "preview": true,
+  "built_at": "2026-12-26 18:05:11",
   "date": "Saturday 26 December 2026",
   "subject": "AURA alert · Sat 26 Dec · Solid minerals sector plagued by 19 critical gaps – NEITI",
-  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 6 stories, 2 risk alerts",
+  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 7 stories, 2 risk alerts",
   "since": "Fri 25 Dec, 15:51 Lagos",
-  "through_id": 14049,
+  "through_id": 14079,
   "stats": {
-    "reports": 6,
-    "stories": 6,
-    "outlets": 6,
+    "reports": 7,
+    "stories": 7,
+    "outlets": 7,
     "risk_alerts": 2,
     "public_money": 2,
     "appointments": 0,
@@ -21,33 +21,22 @@
   ],
   "overview": [
     {
-      "text": "NEITI's 2024 solid minerals audit report identified 19 major gaps, including 99 of 223 material companies (44.4 per cent) not participating in the audit.",
+      "text": "Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures.",
+      "card": 1,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified 19 major gaps in Nigeria's solid minerals sector in its 2024 Report on NEITI Solid Minerals Industry Audit.",
       "card": 2,
       "outlet": "Punch"
     },
     {
-      "text": "Zamfara State Governor Dauda Lawal delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments.",
-      "card": 5,
-      "outlet": "Premium Times"
-    },
-    {
-      "text": "A new Kugbo Terminal is set to open on December 27, and roadside parks face closure.",
-      "card": 6,
-      "outlet": "Voice of Nigeria"
+      "text": "Dangote Refinery is reviewing its shareholding as the Nigerian Exchange Group (NGX) tightens its free-float rule.",
+      "card": 3,
+      "outlet": "The Guardian"
     }
   ],
-  "insights": [
-    {
-      "label": "What to watch",
-      "text": "Which roadside parks will close once Kugbo Terminal opens on December 27?",
-      "cards": [
-        6
-      ],
-      "outlets": [
-        "Voice of Nigeria"
-      ]
-    }
-  ],
+  "insights": [],
   "cards": [
     {
       "n": 1,
@@ -159,6 +148,41 @@
       "flags": [],
       "alert": false,
       "risk": "",
+      "headline": "Oil licensing: Eyesan advances reforms to attract investment",
+      "byline": "BusinessDay · Sat 26 Dec, 17:27 Lagos",
+      "outlet": "BusinessDay",
+      "what_happened": "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) held the pre-bid conference for its 2026 Licensing Round in Lagos on Wednesday 16 December, outlining terms for 40 blocks on offer. The Commission reported faster approvals, digitalised processes and 19 gazetted sector-specific regulations under Oritsemeyiwa Eyesan's leadership.",
+      "key_facts": [
+        "The 2026 Licensing Round Pre-Bid Conference was held on Wednesday 16 December in Lagos, covering 40 blocks on offer.",
+        "The Commission gazetted 19 sector-specific regulations, with another 10 under development.",
+        "The 2025 Licensing Round concluded in July 2026, with 37 of 50 blocks awarded to 31 companies."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: Faster regulatory approvals and published licensing terms bear on how upstream oil acreage is allocated and developed, and on the transparency of awards to companies that will hold those blocks."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigerian Upstream Petroleum Regulatory Commission",
+        "Oritsemeyiwa Eyesan",
+        "Heineken Lokpobiri",
+        "Tajudeen Shobayo"
+      ],
+      "source": {
+        "outlet": "BusinessDay",
+        "url": "https://businessday.ng/life/article/oil-licensing-eyesan-advances-reforms-to-attract-investment/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
       "headline": "FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
       "byline": "legit · Fri 25 Dec, 15:54 Lagos",
       "outlet": "legit",
@@ -186,42 +210,18 @@
       },
       "also_reported": [],
       "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Public money",
-      "event_type": "Procurement",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Gov Lawal delivers projects worth N31bn in Bukkuyum LGA, pledges more",
-      "byline": "Premium Times · Sat 26 Dec, 10:30 Lagos",
-      "outlet": "Premium Times",
-      "what_happened": "Zamfara State Governor Dauda Lawal has delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments.",
-      "key_facts": [
-        "Governor Lawal delivered projects worth N31bn in Bukkuyum LGA."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The headline reports a N31bn value of state-delivered projects, but the article text provided names no contractors or procurement details, so the transparency of these awards cannot be assessed from it."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Bukkuyum Local Government Area",
-        "Dauda Lawal"
-      ],
-      "source": {
-        "outlet": "Premium Times",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
+      "theme": "Public money",
+      "text": "Zamfara State Governor Dauda Lawal has delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5"
+    },
+    {
+      "n": 7,
       "theme": "Other",
       "text": "A new Kugbo Terminal is set to open on December 27, and roadside parks are facing closure as a result.",
       "outlet": "Voice of Nigeria",
@@ -268,6 +268,10 @@
       "meaning": "Nigerian Exchange, the Lagos stock market"
     },
     {
+      "term": "NUPRC",
+      "meaning": "Nigerian Upstream Petroleum Regulatory Commission"
+    },
+    {
       "term": "AURA risk rating",
       "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
     }
@@ -276,11 +280,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": "claude"
+    "digest": ""
   },
   "health": {
-    "overview_dropped": 1,
-    "insights_dropped": 1
+    "overview_dropped": 0,
+    "insights_dropped": 0
   },
   "site": "https://auranews.pages.dev"
 }
