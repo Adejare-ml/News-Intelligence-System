@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "date": "2026-12-26",
+      "title": "Solid minerals sector plagued by 19 critical gaps \u2013 NEITI",
+      "url": "https://punchng.com/solid-minerals-sector-plagued-by-19-critical-gaps-neiti/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Nigeria Extractive Industries Transparency Initiative",
+        "Federal Ministry of Solid Minerals Development",
+        "Mining Cadastre Office",
+        "Mining Inspectorate Department",
+        "Nigeria Revenue Service",
+        "Corporate Affairs Commission",
+        "Nigeria Customs Service",
+        "Artisanal and Small-Scale Mining Department",
+        "Nigerian Geological Survey Agency",
+        "Office of the Accountant-General of the Federation",
+        "Revenue Mobilisation Allocation and Fiscal Commission",
+        "Mines Environmental Compliance Department"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "NNPC, NMDPRA disagree over refinery crude",
       "url": "https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/",
@@ -1506,20 +1528,8 @@
         "Central Bank of Nigeria",
         "Socio-Economic Rights and Accountability Project"
       ]
-    },
-    {
-      "date": "2026-09-26",
-      "title": "75% of govt pilgrimage funds allegedly stolen, Olukoyede alleges - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2pMeS1RUzgxY2w2SlNsUThmSDM5SHlKWVVXY2tzcFYxOHI5MGZXN2Z3Q0xEQUY3OWNXa0VUaTQwT3hYMUlCVXIycHNHZjN0UXJIRVExdlRZR19KS0dQYVhwcFlxMlBKNk1Qc3gxckdvR1RUYUNsVEhGWENibDFjWjlvWWVrYUtoeVp5WF9YM1lqUQ?oc=5",
-      "source": "The Guardian Nigeria News",
-      "risk_score": 85,
-      "risk_level": "High",
-      "entities": [
-        "Federal Government of Nigeria",
-        "Olukoyede"
-      ]
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-25 22:00:41"
+  "generated": "2026-12-26 02:59:42"
 }

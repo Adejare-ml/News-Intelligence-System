@@ -1,64 +1,69 @@
 {
-  "generated": "2026-12-25 22:00:22",
+  "generated": "2026-12-26 02:59:35",
   "models": [
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 1914,
+      "likes": 1932,
       "downloads": 64525
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2769,
+      "likes": 2782,
       "downloads": 47052
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "task": "text-generation",
+      "likes": 861,
+      "downloads": 9103
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "task": "text-generation",
-      "likes": 1088,
+      "likes": 1094,
       "downloads": 18818
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5096,
+      "likes": 5107,
       "downloads": 210061
-    },
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "task": "text-generation",
-      "likes": 852,
-      "downloads": 9103
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11715,
+      "likes": 11732,
       "downloads": 536454
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "task": "image-text-to-text",
-      "likes": 956,
+      "likes": 962,
       "downloads": 3129709
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "task": "image-text-to-text",
-      "likes": 1097,
+      "likes": 1106,
       "downloads": 3696798
     }
   ],
   "papers": [
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "upvotes": 0
+    },
     {
       "title": "Knowledge Distillation as Conditional Generation",
       "url": "https://huggingface.co/papers/2507.14503",
@@ -72,21 +77,16 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "url": "https://huggingface.co/papers/2612.41450",
-      "upvotes": 100
+      "upvotes": 101
     },
     {
       "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
       "url": "https://huggingface.co/papers/2612.34295",
-      "upvotes": 1
+      "upvotes": 2
     },
     {
       "title": "Language Models as Observers of Their Own Bias",
       "url": "https://huggingface.co/papers/2612.34280",
-      "upvotes": 2
-    },
-    {
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-      "url": "https://huggingface.co/papers/2612.41229",
       "upvotes": 3
     }
   ]

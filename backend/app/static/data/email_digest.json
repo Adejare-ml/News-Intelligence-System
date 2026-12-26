@@ -1,38 +1,82 @@
 {
-  "edition": "20261225-13996-preview",
+  "edition": "20261226-14026-preview",
   "preview": true,
-  "built_at": "2026-12-25 22:00:41",
-  "date": "Friday 25 December 2026",
-  "subject": "AURA · Fri 25 Dec · Dangote Refinery reviews shareholding as NGX tightens free-float rule",
-  "preheader": "1 story, 0 risk alerts",
+  "built_at": "2026-12-26 02:59:42",
+  "date": "Saturday 26 December 2026",
+  "subject": "AURA alert · Sat 26 Dec · Solid minerals sector plagued by 19 critical gaps – NEITI",
+  "preheader": "Also: Dangote Refinery reviews shareholding as NGX tightens free-float rule · 4 stories, 1 risk alert",
   "since": "Fri 25 Dec, 15:51 Lagos",
-  "through_id": 13996,
+  "through_id": 14026,
   "stats": {
-    "reports": 1,
-    "stories": 1,
-    "outlets": 1,
-    "risk_alerts": 0,
-    "public_money": 0,
+    "reports": 4,
+    "stories": 4,
+    "outlets": 4,
+    "risk_alerts": 1,
+    "public_money": 1,
     "appointments": 0,
     "ownership": 0
   },
   "nothing_in": [
-    "risk alerts",
-    "public-money decisions",
     "appointments",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "Dangote Refinery is reviewing its shareholding as the Nigerian Exchange Group (NGX) tightens its free-float rule.",
+      "text": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified 19 major gaps in Nigeria's solid minerals sector in its 2024 Report on NEITI Solid Minerals Industry Audit.",
       "card": 1,
+      "outlet": "Punch"
+    },
+    {
+      "text": "Dangote Refinery is reviewing its shareholding as the Nigerian Exchange Group (NGX) tightens its free-float rule.",
+      "card": 2,
       "outlet": "The Guardian"
+    },
+    {
+      "text": "legit reports: FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
+      "card": 3,
+      "outlet": "legit"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "Solid minerals sector plagued by 19 critical gaps – NEITI",
+      "byline": "Punch · Sat 26 Dec, 01:33 Lagos",
+      "outlet": "Punch",
+      "what_happened": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified 19 major gaps in Nigeria's solid minerals sector in its 2024 Report on NEITI Solid Minerals Industry Audit. Findings include 99 of 223 material companies failing to participate, limited beneficial ownership disclosure, and 797 mineral titles revoked by the Mining Cadastre Office in 2024 without sufficient stated grounds.",
+      "key_facts": [
+        "99 of 223 material companies (44.4 per cent) did not participate in the audit."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: Gaps in beneficial ownership records and non-participation by most assessed companies limit the public's ability to identify who controls mining companies and their titles. Weak revocation records and export data discrepancies of 705,970.719 tonnes also weaken accountability over public mineral resources."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigeria Extractive Industries Transparency Initiative",
+        "Federal Ministry of Solid Minerals Development",
+        "Mining Cadastre Office",
+        "Mining Inspectorate Department",
+        "Nigeria Revenue Service"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/solid-minerals-sector-plagued-by-19-critical-gaps-neiti/?utm_source=rss.punchng.com&utm_medium=web"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
       "theme": "Ownership & capital",
       "event_type": "Ownership Change",
       "flags": [
@@ -78,6 +122,70 @@
           "url": "https://nairametrics.com/2026/12/23/dangote-refinery-to-raise-free-float-to-meet-new-ngx-rules/"
         }
       ],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
+      "byline": "legit · Fri 25 Dec, 15:54 Lagos",
+      "outlet": "legit",
+      "what_happened": "The Nigeria Customs Service Board has approved a 90-day amnesty for owners of illegally imported vehicles to regularise their documentation and pay outstanding duties and taxes. The programme is a one-off that will not be extended, according to the Customs Service.",
+      "key_facts": [
+        "The decision was reached at the Board's 66th Regular Meeting, held on Tuesday.",
+        "The amnesty is a one-time initiative and will not be renewed after the approved period.",
+        "Beneficiaries must pay applicable import duties and taxes to bring vehicles into compliance."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The amnesty allows owners of irregularly imported vehicles to settle Customs obligations and aims to increase government revenue collection and improve import compliance."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigeria Customs Service",
+        "Nigeria Customs Service Board",
+        "Taiwo Oyedele",
+        "Abdullahi Maiwada"
+      ],
+      "source": {
+        "outlet": "legit",
+        "url": "https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Kugbo Terminal Opens December 27, Roadside Parks Face Closure",
+      "byline": "Voice of Nigeria · Thu 24 Dec, 15:29 Lagos",
+      "outlet": "Voice of Nigeria",
+      "what_happened": "A new Kugbo Terminal is set to open on December 27, and roadside parks are facing closure as a result.",
+      "key_facts": [
+        "Kugbo Terminal opens December 27.",
+        "Roadside parks face closure."
+      ],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The relocation of transport operations to an official terminal affects transport operators and the public management of motor parks, though the article gives no details on the agency or contractor involved."
+      ],
+      "ownership_caveat": "",
+      "named": [],
+      "source": {
+        "outlet": "Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFNLRWwtRFNqZWljRUp0QXFKVnJESUVRdWdoSE95alV4UXlBM1FISDdPY3NyVU56Ql95d0RyN2dQZ21nMzdSUlIyRDJ6RlJPNk9QRUpIRFI2SFdmZzJjNjVtXzFkTHZOVWFxUE51ekp5OTF0MXFUU3U4dGVIaGdQdG9LMnIycFU?oc=5"
+      },
+      "also_reported": [],
       "also_more": 0
     }
   ],
