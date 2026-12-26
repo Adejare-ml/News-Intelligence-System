@@ -3,25 +3,26 @@
     {
       "industry": "Oil & Gas",
       "companies": 127,
-      "mentions": 474,
+      "mentions": 476,
       "risk": {
-        "Medium": 38,
+        "Medium": 37,
         "Low": 55,
         "Critical": 2,
-        "High": 32
+        "High": 33
       },
       "inferred": 17
     },
     {
       "industry": "Banking",
-      "companies": 65,
-      "mentions": 142,
+      "companies": 64,
+      "mentions": 139,
       "risk": {
         "Critical": 1,
-        "Low": 52,
+        "Low": 49,
+        "High": 2,
         "Medium": 12
       },
-      "inferred": 22
+      "inferred": 21
     },
     {
       "industry": "General",
@@ -58,6 +59,17 @@
       "inferred": 5
     },
     {
+      "industry": "Conglomerate",
+      "companies": 11,
+      "mentions": 44,
+      "risk": {
+        "Medium": 5,
+        "Low": 3,
+        "High": 3
+      },
+      "inferred": 5
+    },
+    {
       "industry": "Insurance",
       "companies": 25,
       "mentions": 44,
@@ -67,17 +79,6 @@
         "High": 15
       },
       "inferred": 1
-    },
-    {
-      "industry": "Conglomerate",
-      "companies": 10,
-      "mentions": 43,
-      "risk": {
-        "Medium": 5,
-        "Low": 3,
-        "High": 2
-      },
-      "inferred": 5
     },
     {
       "industry": "Technology",
@@ -93,7 +94,7 @@
     {
       "industry": "Investment",
       "companies": 27,
-      "mentions": 34,
+      "mentions": 35,
       "risk": {
         "Low": 18,
         "Medium": 6,
@@ -147,12 +148,23 @@
     {
       "industry": "Power",
       "companies": 16,
-      "mentions": 23,
+      "mentions": 24,
       "risk": {
-        "Low": 14,
-        "High": 2
+        "Low": 13,
+        "High": 3
       },
       "inferred": 14
+    },
+    {
+      "industry": "Financial Services",
+      "companies": 10,
+      "mentions": 22,
+      "risk": {
+        "Medium": 3,
+        "High": 4,
+        "Low": 3
+      },
+      "inferred": 0
     },
     {
       "industry": "Media",
@@ -174,17 +186,6 @@
         "Medium": 1
       },
       "inferred": 5
-    },
-    {
-      "industry": "Financial Services",
-      "companies": 9,
-      "mentions": 16,
-      "risk": {
-        "Medium": 3,
-        "Low": 3,
-        "High": 3
-      },
-      "inferred": 0
     },
     {
       "industry": "Financial Markets",
@@ -279,6 +280,17 @@
       "inferred": 0
     },
     {
+      "industry": "Cement",
+      "companies": 3,
+      "mentions": 10,
+      "risk": {
+        "High": 1,
+        "Medium": 1,
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Petrochemicals",
       "companies": 3,
       "mentions": 10,
@@ -294,17 +306,6 @@
       "mentions": 10,
       "risk": {
         "Low": 2
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Cement",
-      "companies": 3,
-      "mentions": 9,
-      "risk": {
-        "High": 1,
-        "Medium": 1,
-        "Low": 1
       },
       "inferred": 0
     },
@@ -378,6 +379,17 @@
       "inferred": 0
     },
     {
+      "industry": "Hospitality",
+      "companies": 5,
+      "mentions": 6,
+      "risk": {
+        "Low": 3,
+        "High": 1,
+        "Medium": 1
+      },
+      "inferred": 2
+    },
+    {
       "industry": "Non-Profit",
       "companies": 2,
       "mentions": 6,
@@ -404,16 +416,6 @@
         "Medium": 1
       },
       "inferred": 0
-    },
-    {
-      "industry": "Hospitality",
-      "companies": 5,
-      "mentions": 5,
-      "risk": {
-        "Low": 4,
-        "Medium": 1
-      },
-      "inferred": 3
     },
     {
       "industry": "Labor Union",
@@ -1016,6 +1018,15 @@
       "inferred": 0
     },
     {
+      "industry": "Food & Beverages",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Food & Nutrition",
       "companies": 1,
       "mentions": 1,
@@ -1467,12 +1478,12 @@
     }
   ],
   "classified": {
-    "inferred": 174,
+    "inferred": 172,
     "company_no_sector": 6,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 89
   },
-  "generated": "2026-12-26 02:59:42"
+  "generated": "2026-12-26 14:12:17"
 }
