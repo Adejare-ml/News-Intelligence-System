@@ -4,9 +4,9 @@ Company or body · Power
 
 1 reported holder with significant control.
 
-- Mentions tracked: 4
+- Mentions tracked: 5
 - Holdings: 1
-- Last seen: 21 Dec 2026
+- Last seen: 26 Dec 2026
 
 ## Who is reported to control it
 

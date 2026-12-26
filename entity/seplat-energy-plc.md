@@ -2,22 +2,17 @@
 
 Company or body · Oil & Gas
 
-1 reported holder with significant control.
+Mentioned in 16 reports tracked by AURA.
 
-- Mentions tracked: 15
-- Holdings: 1
-- Last seen: 24 Dec 2026
-
-## Who is reported to control it
-
-- [Tony Elumelu](https://auranews.pages.dev/entity/tony-elumelu-at-seplat-energy-plc/) owns 22.05% of Seplat Energy Plc · Full article · 5–25%
-  Reported by [Nairametrics](https://nairametrics.com/2026/11/17/billionaire-tony-elumelu-adds-n98-billion-stake-in-seplat/), not verified with the CAC register.
-
-Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
+- Mentions tracked: 16
+- Holdings: 0
+- Last seen: 26 Dec 2026
 
 ## Appointments and departures
 
 - 17 Nov 2026: **Udoma Udo Udoma**, Chairman (resignation)
+
+AURA has no recent reporting on Seplat Energy Plc yet.
 
 ---
 
