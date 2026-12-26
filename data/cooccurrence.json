@@ -634,6 +634,10 @@
       "label": "Revenue Mobilisation Allocation and Fiscal Commission"
     },
     {
+      "key": "revenue service",
+      "label": "Nigeria Revenue Service"
+    },
+    {
       "key": "rmb",
       "label": "RMB Nigeria"
     },
@@ -696,6 +700,10 @@
     {
       "key": "sunbeth treenuts and sesame",
       "label": "Sunbeth Treenuts and Sesame Limited"
+    },
+    {
+      "key": "taiwo oyedele",
+      "label": "Taiwo Oyedele"
     },
     {
       "key": "taraba state government",
@@ -1788,6 +1796,16 @@
       "weight": 2
     },
     {
+      "a": "customs service",
+      "b": "revenue service",
+      "weight": 2
+    },
+    {
+      "a": "customs service",
+      "b": "taiwo oyedele",
+      "weight": 2
+    },
+    {
       "a": "daewoo",
       "b": "port harcourt refining company",
       "weight": 2
@@ -1980,6 +1998,11 @@
     {
       "a": "exchange ngx",
       "b": "temi popoola",
+      "weight": 2
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "revenue service",
       "weight": 2
     },
     {
@@ -2483,5 +2506,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-25 22:00:41"
+  "generated": "2026-12-26 02:59:42"
 }

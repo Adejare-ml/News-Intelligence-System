@@ -706,82 +706,9 @@
       ]
     },
     {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "total_mentions": 31,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 8,
-          "avg_risk": 18.8,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 13.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 9,
-          "avg_risk": 29.7,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "customs service",
       "label": "Nigerian Customs Service",
-      "total_mentions": 30,
+      "total_mentions": 32,
       "points": [
         {
           "week": "2026-09-14",
@@ -851,9 +778,82 @@
         },
         {
           "week": "2026-12-21",
-          "mentions": 4,
-          "avg_risk": 28.8,
+          "mentions": 6,
+          "avg_risk": 32.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "total_mentions": 31,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 8,
+          "avg_risk": 18.8,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
           "max_risk": 35
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 13.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 9,
+          "avg_risk": 29.7,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -1967,6 +1967,37 @@
       ]
     },
     {
+      "key": "corporate affairs commission",
+      "label": "Corporate Affairs Commission",
+      "total_mentions": 10,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 7,
+          "avg_risk": 22.9,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 85.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "delta state government",
       "label": "Delta State Government",
       "total_mentions": 10,
@@ -2245,31 +2276,6 @@
       ]
     },
     {
-      "key": "corporate affairs commission",
-      "label": "Corporate Affairs Commission",
-      "total_mentions": 9,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 7,
-          "avg_risk": 22.9,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 85.0,
-          "max_risk": 85
-        }
-      ]
-    },
-    {
       "key": "manufacturers association of",
       "label": "Manufacturers Association of Nigeria",
       "total_mentions": 9,
@@ -2457,6 +2463,31 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
+        }
+      ]
+    },
+    {
+      "key": "extractive industries transparency initiative",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "total_mentions": 8,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 65.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 72.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 4,
+          "avg_risk": 60.2,
+          "max_risk": 62
         }
       ]
     },
@@ -2832,26 +2863,44 @@
       ]
     },
     {
-      "key": "extractive industries transparency initiative",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "key": "revenue service",
+      "label": "Nigeria Revenue Service",
       "total_mentions": 7,
       "points": [
         {
-          "week": "2026-10-19",
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
           "mentions": 2,
-          "avg_risk": 65.0,
-          "max_risk": 65
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
         },
         {
           "week": "2026-12-14",
-          "mentions": 2,
+          "mentions": 1,
           "avg_risk": 72.0,
           "max_risk": 72
         },
         {
           "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 59.7,
+          "mentions": 1,
+          "avg_risk": 62.0,
           "max_risk": 62
         }
       ]
@@ -3380,43 +3429,6 @@
           "mentions": 3,
           "avg_risk": 41.7,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "revenue service",
-      "label": "Nigeria Revenue Service",
-      "total_mentions": 6,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 55.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 12.0,
-          "max_risk": 12
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 72.0,
-          "max_risk": 72
         }
       ]
     },
@@ -5185,6 +5197,37 @@
       ]
     },
     {
+      "key": "office of the accountant general of the federation",
+      "label": "Office of the Accountant General of the Federation",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 75.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "office of the national security adviser",
       "label": "Office of the National Security Adviser",
       "total_mentions": 4,
@@ -5317,6 +5360,31 @@
       ]
     },
     {
+      "key": "revenue mobilisation allocation and fiscal commission",
+      "label": "Revenue Mobilisation Allocation and Fiscal Commission",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 2,
+          "avg_risk": 58.5,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "serap",
       "label": "SERAP",
       "total_mentions": 4,
@@ -5382,6 +5450,37 @@
           "mentions": 3,
           "avg_risk": 26.7,
           "max_risk": 40
+        }
+      ]
+    },
+    {
+      "key": "taiwo oyedele",
+      "label": "Taiwo Oyedele",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-10-05",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 12.0,
+          "max_risk": 12
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -6523,31 +6622,6 @@
       ]
     },
     {
-      "key": "office of the accountant general of the federation",
-      "label": "Office of the Accountant General of the Federation",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 75.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
       "key": "office of the attorney general of the federation",
       "label": "Office of the Attorney General of the Federation",
       "total_mentions": 3,
@@ -6675,25 +6749,6 @@
       ]
     },
     {
-      "key": "revenue mobilisation allocation and fiscal commission",
-      "label": "Revenue Mobilisation Allocation and Fiscal Commission",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 58.5,
-          "max_risk": 62
-        }
-      ]
-    },
-    {
       "key": "sunu assurances",
       "label": "SUNU Assurances",
       "total_mentions": 3,
@@ -6792,31 +6847,6 @@
           "mentions": 3,
           "avg_risk": 58.3,
           "max_risk": 85
-        }
-      ]
-    },
-    {
-      "key": "taiwo oyedele",
-      "label": "Taiwo Oyedele",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 12.0,
-          "max_risk": 12
         }
       ]
     },
@@ -7939,5 +7969,5 @@
       ]
     }
   ],
-  "generated": "2026-12-25 22:00:41"
+  "generated": "2026-12-26 02:59:42"
 }
