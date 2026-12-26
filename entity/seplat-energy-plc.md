@@ -2,18 +2,11 @@
 
 Company or body · Oil & Gas
 
-1 reported holder with significant control.
+Mentioned in 16 reports tracked by AURA.
 
-- Mentions tracked: 15
-- Holdings: 1
-- Last seen: 24 Dec 2026
-
-## Who is reported to control it
-
-- [Tony Elumelu](https://adejare-ml.github.io/News-Intelligence-System/entity/tony-elumelu-at-seplat-energy-plc/) owns 22.05% of Seplat Energy Plc · Full article · 5–25%
-  Reported by [Nairametrics](https://nairametrics.com/2026/11/17/billionaire-tony-elumelu-adds-n98-billion-stake-in-seplat/), not verified with the CAC register.
-
-Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
+- Mentions tracked: 16
+- Holdings: 0
+- Last seen: 26 Dec 2026
 
 ## Often named with
 
@@ -22,7 +15,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 - Bayo Ojulari: 3 stories
 - Andy Odeh: 2 stories
 - Delta State Government: 2 stories
-- Julius Rone: 2 stories
+- Heirs Energies Limited: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

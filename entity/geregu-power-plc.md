@@ -4,9 +4,9 @@ Company or body · Power
 
 1 reported holder with significant control.
 
-- Mentions tracked: 4
+- Mentions tracked: 5
 - Holdings: 1
-- Last seen: 21 Dec 2026
+- Last seen: 26 Dec 2026
 
 ## Who is reported to control it
 
@@ -17,9 +17,9 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## Often named with
 
+- Femi Otedola: 3 stories
 - Amperion Power Distribution Company Limited: 2 stories
 - Federal Competition and Consumer Protection Commission: 2 stories
-- Femi Otedola: 2 stories
 - MA'AM Energy Limited: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.

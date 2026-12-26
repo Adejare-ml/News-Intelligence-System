@@ -76,7 +76,7 @@
       "id": "fed919ff18b8",
       "label": "Seplat Energy Plc",
       "type": "company",
-      "risk": "Medium"
+      "risk": "High"
     },
     {
       "id": "452af0ea3b15",
@@ -199,6 +199,12 @@
       "risk": "Low"
     },
     {
+      "id": "eb7ab6505248",
+      "label": "Bukkuyum Local Government Area",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "02bcb5f5a7b4",
       "label": "Jigawa State Government",
       "type": "agency",
@@ -229,12 +235,6 @@
       "risk": "Low"
     },
     {
-      "id": "93f066c3224c",
-      "label": "Nigerian Exchange Group",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "df87bf11b5a1",
       "label": "Taiwo Oyedele",
       "type": "person",
@@ -244,6 +244,162 @@
       "id": "7b77e420ae5b",
       "label": "Abdullahi Maiwada",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6b0d74b9f649",
+      "label": "Christopher Okeke",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "686b21d53042",
+      "label": "Seplat Energy",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "dfb94bfb98c4",
+      "label": "Uzoamaka Oshogwe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "2202f6d5bf6c",
+      "label": "Transcorp Hotels",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d7469bfc0a91",
+      "label": "Chuks Emma Okoh",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "7c17db60ccc9",
+      "label": "Zenith Bank",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "ac2460ceec55",
+      "label": "Yemisi Ayeni",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "82e3db16dd97",
+      "label": "Dangote Sugar Refinery",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "2ac37483c11b",
+      "label": "Chikezie Dickson Ajaero",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "da7e27950c5c",
+      "label": "BUA Cement",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "d1195ad5d3a6",
+      "label": "Neka Uzoamaka Adogu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "8aa180ca7dab",
+      "label": "Geregu Power",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "5d5fc3bf5aab",
+      "label": "Bennedikter Molokwu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "2939e4a33f5d",
+      "label": "Adebowale Oyedeji",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "c23cf0c11158",
+      "label": "FirstHoldCo",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "b93ea939922f",
+      "label": "Kennedy Onuwa Okwudili",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6c75e27f4407",
+      "label": "Sufiyanu Ibrahim Garba",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b13d4665c53f",
+      "label": "Fidelity Bank",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "50e0a4a021e1",
+      "label": "Ken Opara",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "0504b1577fd5",
+      "label": "Nneka Onyeali-Ikpe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d853f4063a2d",
+      "label": "Jonathan Oniovosa Ososuakpor",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6617740c0c1a",
+      "label": "Femi Otedola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "eb5a8434f1bd",
+      "label": "Tony Elumelu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b071157fefb8",
+      "label": "Dauda Lawal",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "de44b55175fc",
+      "label": "Zamfara State Government",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -298,144 +454,6 @@
       "id": "32fde4b6003d",
       "label": "UTM FLNG Limited",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "74b50235d11d",
-      "label": "Olusegun Alebiosu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "9dfa5a321cc4",
-      "label": "FirstBank",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "339bcc2f9ab1",
-      "label": "Oniha Erazua",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "024e2ebecc2b",
-      "label": "Maritime Workers Union of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "bb66affc5c54",
-      "label": "Olusegun Alebiosun",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c30b86e8caa9",
-      "label": "First Bank of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "48653b7bc83f",
-      "label": "Shola Adeoye",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3fda84b58265",
-      "label": "Nigeria Security and Civil Defence Corps (NSCDC)",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "26e235b48d7a",
-      "label": "Kachifu Inuwa Abdullahi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "50598d105317",
-      "label": "National Information Technology Development Agency (NITDA)",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "585a5cba91b7",
-      "label": "Safara Lawal",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "a6e71f7b3924",
-      "label": "Abdullahi Gambo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c0bb480c6bd1",
-      "label": "Bashir Bayo Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7fc4da62e458",
-      "label": "Prof. Fatima Waziri-Azi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "6857eaa23116",
-      "label": "Veritas Kapital Assurance Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "8e42f2ca4502",
-      "label": "Mrs. Kenechi Ezezika",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f5a7bbcaaa97",
-      "label": "Ms. Karen Omodolapo Falade",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "01b788c049c1",
-      "label": "Folashade Alli",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "20c5c0e14d15",
-      "label": "Hybrid Motors Nigeria Limited",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d883a38349e5",
-      "label": "Adeleke Adegoriola Alex-Adedipe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "22e3fa76e5a0",
-      "label": "Paul Abiagam",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "872da45f62f5",
-      "label": "Chinwe Iloghalu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "ada727cddda4",
-      "label": "Jubril Arogundade",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -535,22 +553,10 @@
       "risk": "Medium"
     },
     {
-      "id": "6617740c0c1a",
-      "label": "Femi Otedola",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
       "id": "7442ddb46b4f",
       "label": "Amperion Power Distribution Company Ltd",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
-      "type": "psc",
-      "risk": "High"
     },
     {
       "id": "79b900d59195",
@@ -579,36 +585,6 @@
     {
       "id": "0f3f6a370929",
       "label": "Coca-Cola HBC",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "ad062d79f1e1",
-      "label": "Duke Oil Company Incorporated",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "1a29b473f3a6",
-      "label": "Sunbeth Agro HoldCo",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "30a7ef8d2b51",
-      "label": "Livestock Feeds Plc",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "be88442e5133",
-      "label": "22 Plus Invest Limited",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "b3d794e72a63",
-      "label": "DP World Logistics Limited",
       "type": "company",
       "risk": "Medium"
     },
@@ -765,6 +741,108 @@
       "label": "Appointed as National Public Relations Officer"
     },
     {
+      "id": "7128550db371",
+      "from": "6b0d74b9f649",
+      "to": "686b21d53042",
+      "label": "Appointed as Non-Executive Director"
+    },
+    {
+      "id": "d256a1100e94",
+      "from": "dfb94bfb98c4",
+      "to": "2202f6d5bf6c",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
+    },
+    {
+      "id": "7fe8c9d68efa",
+      "from": "d7469bfc0a91",
+      "to": "7c17db60ccc9",
+      "label": "Appointed as Non-Executive Director"
+    },
+    {
+      "id": "6ee5400fbf47",
+      "from": "ac2460ceec55",
+      "to": "82e3db16dd97",
+      "label": "Appointed as Independent Non-Executive Director"
+    },
+    {
+      "id": "5786c4c07519",
+      "from": "2ac37483c11b",
+      "to": "da7e27950c5c",
+      "label": "Appointed as Chief Finance Officer"
+    },
+    {
+      "id": "15aa5dc72e1b",
+      "from": "d1195ad5d3a6",
+      "to": "8aa180ca7dab",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "f222e516f079",
+      "from": "5d5fc3bf5aab",
+      "to": "82e3db16dd97",
+      "label": "Appointed as Non-Executive Director"
+    },
+    {
+      "id": "0e0d71981742",
+      "from": "2939e4a33f5d",
+      "to": "c23cf0c11158",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "e412187f5b93",
+      "from": "b93ea939922f",
+      "to": "7c17db60ccc9",
+      "label": "Appointed as Executive Director"
+    },
+    {
+      "id": "241230fd770d",
+      "from": "6c75e27f4407",
+      "to": "b13d4665c53f",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "d279a9af3470",
+      "from": "50e0a4a021e1",
+      "to": "b13d4665c53f",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "401341da8e95",
+      "from": "0504b1577fd5",
+      "to": "b13d4665c53f",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
+    },
+    {
+      "id": "cc2722237ce8",
+      "from": "77c793dd24f7",
+      "to": "82e3db16dd97",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "091ba1be2e7d",
+      "from": "d853f4063a2d",
+      "to": "b13d4665c53f",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "13cf80fca396",
+      "from": "6617740c0c1a",
+      "to": "c23cf0c11158",
+      "label": "Appointed as Group Chairman"
+    },
+    {
+      "id": "e36d956c8fea",
+      "from": "eb5a8434f1bd",
+      "to": "686b21d53042",
+      "label": "Appointed as Non-Executive Director"
+    },
+    {
+      "id": "03e4d124f214",
+      "from": "b071157fefb8",
+      "to": "de44b55175fc",
+      "label": "Appointed as Governor"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
@@ -801,106 +879,22 @@
       "label": "Appointed as Group Managing Director and Chief Executive Officer"
     },
     {
-      "id": "b1c7a919632b",
-      "from": "74b50235d11d",
-      "to": "9dfa5a321cc4",
-      "label": "Appointed as Managing Director/Chief Executive Officer"
+      "id": "ee173444ce0d",
+      "from": "6617740c0c1a",
+      "to": "c23cf0c11158",
+      "label": "PSC: 26.71%"
     },
     {
-      "id": "97883355bd01",
-      "from": "339bcc2f9ab1",
-      "to": "024e2ebecc2b",
-      "label": "Appointed as Secretary-General, Maritime Workers Union of Nigeria"
+      "id": "4bfb70592687",
+      "from": "eb5a8434f1bd",
+      "to": "686b21d53042",
+      "label": "PSC: 22.05%"
     },
     {
-      "id": "30b5bdf47148",
-      "from": "bb66affc5c54",
-      "to": "c30b86e8caa9",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "7a17bfab94fb",
-      "from": "48653b7bc83f",
-      "to": "3fda84b58265",
-      "label": "Appointed as Lagos State NSCDC Commandant (as implied by headline)"
-    },
-    {
-      "id": "cd5ea6a84a5a",
-      "from": "26e235b48d7a",
-      "to": "50598d105317",
-      "label": "Appointed as Director General"
-    },
-    {
-      "id": "3b2d3da6f5ab",
-      "from": "585a5cba91b7",
-      "to": "50598d105317",
-      "label": "Appointed as Director Human Resource Management"
-    },
-    {
-      "id": "31453f4fe288",
-      "from": "a6e71f7b3924",
-      "to": "50598d105317",
-      "label": "Appointed as Head IT Clearance"
-    },
-    {
-      "id": "816098e2639e",
-      "from": "c0bb480c6bd1",
-      "to": "d911eb1cbbc7",
-      "label": "Appointed as Group Chief Executive Officer"
-    },
-    {
-      "id": "3d965d3a1523",
-      "from": "e48ed3d21b8d",
-      "to": "d911eb1cbbc7",
-      "label": "Appointed as Chief Corporate Communications Officer"
-    },
-    {
-      "id": "552e7ca33ada",
-      "from": "7fc4da62e458",
-      "to": "6857eaa23116",
-      "label": "Appointed as Independent Non-Executive Director"
-    },
-    {
-      "id": "f83d2424a7de",
-      "from": "8e42f2ca4502",
-      "to": "6857eaa23116",
-      "label": "Appointed as Independent Non-Executive Director"
-    },
-    {
-      "id": "4dc5347dd128",
-      "from": "f5a7bbcaaa97",
-      "to": "6857eaa23116",
-      "label": "Appointed as Non-Executive Director"
-    },
-    {
-      "id": "5b2b72f703fb",
-      "from": "01b788c049c1",
-      "to": "20c5c0e14d15",
-      "label": "Appointed as Chairman, Board of Directors"
-    },
-    {
-      "id": "997c5175f559",
-      "from": "d883a38349e5",
-      "to": "20c5c0e14d15",
-      "label": "Appointed as Director, Legal and Governance"
-    },
-    {
-      "id": "0dd9faf38a3a",
-      "from": "22e3fa76e5a0",
-      "to": "20c5c0e14d15",
-      "label": "Appointed as Director, Finance"
-    },
-    {
-      "id": "0f140c0007ac",
-      "from": "872da45f62f5",
-      "to": "20c5c0e14d15",
-      "label": "Appointed as Director, Strategy and Growth"
-    },
-    {
-      "id": "71a6d5eba34f",
-      "from": "ada727cddda4",
-      "to": "20c5c0e14d15",
-      "label": "Appointed as Chief Executive Officer"
+      "id": "9e33100c1f2b",
+      "from": "77c793dd24f7",
+      "to": "82e3db16dd97",
+      "label": "Ownership of shares 5-25% (Nigerian statutory band)"
     },
     {
       "id": "83471df4d02f",
@@ -997,24 +991,6 @@
       "from": "5cf39a3d5076",
       "to": "0f3f6a370929",
       "label": "PSC: 5.45%"
-    },
-    {
-      "id": "c7fd25ada3ac",
-      "from": "f38bd75574f6",
-      "to": "ad062d79f1e1",
-      "label": "PSC: 100%"
-    },
-    {
-      "id": "817c3d0323ca",
-      "from": "1a29b473f3a6",
-      "to": "30a7ef8d2b51",
-      "label": "PSC: 73.29%"
-    },
-    {
-      "id": "8a05bbe6698b",
-      "from": "be88442e5133",
-      "to": "b3d794e72a63",
-      "label": "PSC: 43%"
     },
     {
       "id": "486fbcb4d6c8",

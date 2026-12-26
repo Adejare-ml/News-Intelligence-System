@@ -10,7 +10,7 @@ Mentioned in 11 reports tracked by AURA.
 
 ## Often named with
 
-- Central Bank of Nigeria: 6 stories
+- Central Bank of Nigeria: 4 stories
 - Independent National Electoral Commission: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.

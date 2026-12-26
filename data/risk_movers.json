@@ -19,6 +19,15 @@
       "previous_mentions": 4
     },
     {
+      "key": "aliko dangote",
+      "label": "Aliko Dangote",
+      "recent_avg": 48.5,
+      "previous_avg": 10.0,
+      "delta": 38.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
       "key": "dangote refinery",
       "label": "Dangote Refinery",
       "recent_avg": 51.2,
@@ -73,15 +82,6 @@
       "previous_mentions": 3
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 30.3,
-      "previous_avg": 43.1,
-      "delta": -12.8,
-      "recent_mentions": 27,
-      "previous_mentions": 16
-    },
-    {
       "key": "extractive industries transparency initiative",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "recent_avg": 60.2,
@@ -89,6 +89,15 @@
       "delta": -11.8,
       "recent_mentions": 4,
       "previous_mentions": 2
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 30.5,
+      "previous_avg": 42.0,
+      "delta": -11.5,
+      "recent_mentions": 26,
+      "previous_mentions": 17
     },
     {
       "key": "national insurance commission",
@@ -170,17 +179,8 @@
       "delta": -3.3,
       "recent_mentions": 3,
       "previous_mentions": 1
-    },
-    {
-      "key": "port harcourt refining company",
-      "label": "Port Harcourt Refining Company",
-      "recent_avg": 64.0,
-      "previous_avg": 67.0,
-      "delta": -3.0,
-      "recent_mentions": 3,
-      "previous_mentions": 2
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-26 02:59:42"
+  "generated": "2026-12-26 14:12:17"
 }

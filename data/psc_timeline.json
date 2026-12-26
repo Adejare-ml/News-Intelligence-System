@@ -1,6 +1,27 @@
 {
   "holdings": [
     {
+      "person": "Tony Elumelu",
+      "company": "Seplat Energy Plc",
+      "points": [
+        {
+          "date": "2026-11-17",
+          "pct": 22.05
+        },
+        {
+          "date": "2026-12-26",
+          "pct": 22.05
+        }
+      ],
+      "change": 0.0,
+      "intermediates": [
+        "Heirs Energies",
+        "Heirs Holdings",
+        "Heirs Energies Limited",
+        "Heirs Holdings Limited"
+      ]
+    },
+    {
       "person": "22 Plus Invest Limited",
       "company": "DP World Logistics Limited",
       "points": [
@@ -57,6 +78,18 @@
         {
           "date": "2026-12-01",
           "pct": 95.0
+        }
+      ],
+      "change": 0.0,
+      "intermediates": []
+    },
+    {
+      "person": "Femi Otedola",
+      "company": "FirstHoldCo",
+      "points": [
+        {
+          "date": "2026-12-26",
+          "pct": 26.71
         }
       ],
       "change": 0.0,
@@ -237,21 +270,6 @@
       "intermediates": []
     },
     {
-      "person": "Tony Elumelu",
-      "company": "Seplat Energy Plc",
-      "points": [
-        {
-          "date": "2026-11-17",
-          "pct": 22.05
-        }
-      ],
-      "change": 0.0,
-      "intermediates": [
-        "Heirs Energies",
-        "Heirs Holdings"
-      ]
-    },
-    {
       "person": "Trademarks Global Concepts Limited",
       "company": "eTranzact International Plc",
       "points": [
@@ -292,5 +310,5 @@
       ]
     }
   ],
-  "generated": "2026-12-26 02:59:42"
+  "generated": "2026-12-26 14:12:17"
 }

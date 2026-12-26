@@ -298,6 +298,14 @@
       "label": "Gul Khan"
     },
     {
+      "key": "heirs",
+      "label": "Heirs Holdings Limited"
+    },
+    {
+      "key": "heirs energies",
+      "label": "Heirs Energies Limited"
+    },
+    {
       "key": "house of representatives",
       "label": "House of Representatives"
     },
@@ -841,11 +849,6 @@
       "weight": 6
     },
     {
-      "a": "central bank of",
-      "b": "socio economic rights and accountability project",
-      "weight": 6
-    },
-    {
       "a": "airtel",
       "b": "mtn",
       "weight": 5
@@ -933,6 +936,11 @@
     {
       "a": "central bank of",
       "b": "keystone bank",
+      "weight": 4
+    },
+    {
+      "a": "central bank of",
+      "b": "socio economic rights and accountability project",
       "weight": 4
     },
     {
@@ -1281,6 +1289,11 @@
       "weight": 3
     },
     {
+      "a": "femi otedola",
+      "b": "geregu power",
+      "weight": 3
+    },
+    {
       "a": "firstbank",
       "b": "olusegun alebiosu",
       "weight": 3
@@ -1288,11 +1301,6 @@
     {
       "a": "gas aggregation company",
       "b": "national petroleum company",
-      "weight": 3
-    },
-    {
-      "a": "government of",
-      "b": "government of the united kingdom",
       "weight": 3
     },
     {
@@ -1358,11 +1366,6 @@
     {
       "a": "national insurance commission naicom",
       "b": "reinsurance",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
-      "b": "ojulari",
       "weight": 3
     },
     {
@@ -1478,6 +1481,11 @@
     {
       "a": "airtel",
       "b": "globacom",
+      "weight": 2
+    },
+    {
+      "a": "aliko dangote",
+      "b": "bua cement",
       "weight": 2
     },
     {
@@ -2047,11 +2055,6 @@
     },
     {
       "a": "femi otedola",
-      "b": "geregu power",
-      "weight": 2
-    },
-    {
-      "a": "femi otedola",
       "b": "ma am energy",
       "weight": 2
     },
@@ -2091,8 +2094,28 @@
       "weight": 2
     },
     {
+      "a": "government of",
+      "b": "government of the united kingdom",
+      "weight": 2
+    },
+    {
       "a": "gul khan",
       "b": "the alternative bank",
+      "weight": 2
+    },
+    {
+      "a": "heirs",
+      "b": "heirs energies",
+      "weight": 2
+    },
+    {
+      "a": "heirs",
+      "b": "seplat energy",
+      "weight": 2
+    },
+    {
+      "a": "heirs energies",
+      "b": "seplat energy",
       "weight": 2
     },
     {
@@ -2362,6 +2385,11 @@
     },
     {
       "a": "national petroleum company",
+      "b": "ojulari",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
       "b": "port harcourt refinery",
       "weight": 2
     },
@@ -2506,5 +2534,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-26 02:59:42"
+  "generated": "2026-12-26 14:12:17"
 }

@@ -12,7 +12,7 @@ Mentioned in 9 reports tracked by AURA.
 
 - Central Bank of Nigeria: 6 stories
 - Ardova Plc: 3 stories
-- BUA Cement Plc: 3 stories
+- [BUA Cement Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/bua-cement-plc/): 3 stories
 - BUA Foods Plc: 3 stories
 - [Dangote Group](https://adejare-ml.github.io/News-Intelligence-System/entity/dangote-group/): 3 stories
 - Deloitte: 3 stories

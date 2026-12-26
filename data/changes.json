@@ -1,19 +1,50 @@
 {
-  "new_companies": [],
-  "new_people": [
-    "Abdullahi Maiwada"
+  "new_companies": [
+    "Dangote Industries Limited",
+    "Dangote Sugar Refinery",
+    "Heirs Energies Limited",
+    "Heirs Holdings Limited"
   ],
-  "psc_added": [],
+  "new_people": [
+    "Adebowale Oyedeji",
+    "Bennedikter Molokwu",
+    "Chikezie Dickson Ajaero",
+    "Christopher Okeke",
+    "Chuks Emma Okoh",
+    "Dauda Lawal",
+    "Jonathan Oniovosa Ososuakpor",
+    "Ken Opara",
+    "Kennedy Onuwa Okwudili",
+    "Neka Uzoamaka Adogu",
+    "Nneka Onyeali-Ikpe",
+    "Sufiyanu Ibrahim Garba",
+    "Uzoamaka Oshogwe",
+    "Yemisi Ayeni"
+  ],
+  "psc_added": [
+    {
+      "person": "Aliko Dangote",
+      "company": "Dangote Sugar Refinery"
+    },
+    {
+      "person": "Femi Otedola",
+      "company": "FirstHoldCo"
+    },
+    {
+      "person": "Tony Elumelu",
+      "company": "Seplat Energy"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 0,
-    "new_people": 1,
-    "psc_added": 0,
+    "new_companies": 4,
+    "new_people": 14,
+    "psc_added": 3,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2026-12-26 02:59:34"
+  "generated": "2026-12-26 14:12:02"
 }
