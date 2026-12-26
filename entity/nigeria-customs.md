@@ -6,9 +6,12 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 31 Jul 2026
 
-AURA has no recent reporting on Nigeria Customs yet.
+## In the news
+
+- [FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles](https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/) · legit · 25 Dec 2026
 
 ---
 

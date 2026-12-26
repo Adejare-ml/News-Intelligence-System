@@ -121,8 +121,80 @@
       "risk": "High"
     },
     {
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0bf682efac4e",
+      "label": "Revenue Mobilisation Allocation and Fiscal Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3a855b071fef",
+      "label": "Nigeria Revenue Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3933ac79ce03",
+      "label": "Corporate Affairs Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4134e2d62095",
+      "label": "Office of the Accountant-General of the Federation",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "05ab251d1187",
+      "label": "Federal Ministry of Solid Minerals Development",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4b03d142257f",
+      "label": "Mining Cadastre Office",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "94e1067827d8",
+      "label": "Mining Inspectorate Department",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7131102d8a67",
+      "label": "Artisanal and Small-Scale Mining Department",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b399cff9b9dc",
+      "label": "Nigerian Geological Survey Agency",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ee5c995c5318",
+      "label": "Mines Environmental Compliance Department",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "17f2fd4a31b6",
+      "label": "Nigeria Customs Service Board",
       "type": "agency",
       "risk": "Low"
     },
@@ -163,75 +235,15 @@
       "risk": "Low"
     },
     {
-      "id": "57db44c01f8e",
-      "label": "Nigerian Maritime Administration and Safety Agency (NIMASA)",
-      "type": "agency",
+      "id": "df87bf11b5a1",
+      "label": "Taiwo Oyedele",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "c25544734c7e",
-      "label": "Nigerian Content Development and Monitoring Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7301d85363bc",
-      "label": "Financial Reporting Council of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "c06f2d9a3df8",
-      "label": "National Insurance Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "85a88efc62db",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a61e97dc06d8",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "fa6306528d39",
-      "label": "Nigerian Ports Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "e5c0e655148a",
-      "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "6843b615b76a",
-      "label": "Federal Airports Authority of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "387e8dea8fb6",
-      "label": "Nigerian Maritime Administration and Safety Agency",
-      "type": "agency",
+      "id": "7b77e420ae5b",
+      "label": "Abdullahi Maiwada",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -423,24 +435,6 @@
     {
       "id": "ada727cddda4",
       "label": "Jubril Arogundade",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0b32e2f9ca46",
-      "label": "John Williams",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "13595a3494b4",
-      "label": "GSMA",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "f790aefa93ea",
-      "label": "Vivek Badrinath",
       "type": "person",
       "risk": "Low"
     },
@@ -759,6 +753,18 @@
   ],
   "edges": [
     {
+      "id": "ed4276ef276d",
+      "from": "df87bf11b5a1",
+      "to": "17f2fd4a31b6",
+      "label": "Appointed as Minister of Finance and Coordinating Minister of the Economy"
+    },
+    {
+      "id": "614fdaf03a07",
+      "from": "7b77e420ae5b",
+      "to": "9ff00c51bfd3",
+      "label": "Appointed as National Public Relations Officer"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
@@ -895,18 +901,6 @@
       "from": "ada727cddda4",
       "to": "20c5c0e14d15",
       "label": "Appointed as Chief Executive Officer"
-    },
-    {
-      "id": "9fc90a92aa51",
-      "from": "0b32e2f9ca46",
-      "to": "13595a3494b4",
-      "label": "Appointed as Chief Marketing Officer"
-    },
-    {
-      "id": "b7822dc33193",
-      "from": "f790aefa93ea",
-      "to": "13595a3494b4",
-      "label": "Appointed as Director-General"
     },
     {
       "id": "83471df4d02f",
