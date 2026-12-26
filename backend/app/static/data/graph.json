@@ -121,6 +121,12 @@
       "risk": "High"
     },
     {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "85a88efc62db",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "type": "agency",
@@ -229,9 +235,15 @@
       "risk": "Low"
     },
     {
-      "id": "6e50f6eccfd9",
-      "label": "NGX RegCo",
-      "type": "agency",
+      "id": "3e45c1f8a33f",
+      "label": "Heineken Lokpobiri",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fcc3d69557a3",
+      "label": "Federal Ministry of Petroleum Resources",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -403,6 +415,24 @@
       "risk": "Low"
     },
     {
+      "id": "2f4bbaee58a8",
+      "label": "Oritsemeyiwa Eyesan",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "638d626a9753",
+      "label": "Tajudeen Shobayo",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "46b0464094c8",
+      "label": "Office of the Special Adviser to the President on Oil and Gas",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
       "type": "person",
@@ -429,30 +459,6 @@
     {
       "id": "b2f90c62a68f",
       "label": "Indorama Eleme Petrochemicals Limited",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "e48ed3d21b8d",
-      "label": "Andy Odeh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8910d28e94f3",
-      "label": "Bashir Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "57d26c2c4fb3",
-      "label": "Julius Rone",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "32fde4b6003d",
-      "label": "UTM FLNG Limited",
       "type": "company",
       "risk": "Low"
     },
@@ -729,6 +735,12 @@
   ],
   "edges": [
     {
+      "id": "adc38c9f0fd4",
+      "from": "3e45c1f8a33f",
+      "to": "fcc3d69557a3",
+      "label": "Appointed as Minister of State for Petroleum Resources (Oil)"
+    },
+    {
       "id": "ed4276ef276d",
       "from": "df87bf11b5a1",
       "to": "17f2fd4a31b6",
@@ -843,6 +855,18 @@
       "label": "Appointed as Governor"
     },
     {
+      "id": "6c70499b38f9",
+      "from": "2f4bbaee58a8",
+      "to": "01391c4b85e7",
+      "label": "Appointed as Chief Executive, Nigerian Upstream Petroleum Regulatory Commission"
+    },
+    {
+      "id": "3b5a16d91cb5",
+      "from": "638d626a9753",
+      "to": "46b0464094c8",
+      "label": "Appointed as Head of Projects, Office of the Special Adviser to the President on Oil and Gas"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
@@ -859,24 +883,6 @@
       "from": "9f61cc002c75",
       "to": "b2f90c62a68f",
       "label": "Appointed as Managing Director, Indorama Eleme Petrochemicals Limited"
-    },
-    {
-      "id": "37fb849cdfca",
-      "from": "e48ed3d21b8d",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Chief Corporate Communications Officer, NNPC"
-    },
-    {
-      "id": "98aeb9f7f3af",
-      "from": "8910d28e94f3",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Group Chief Executive Officer, NNPC"
-    },
-    {
-      "id": "4656c82559a5",
-      "from": "57d26c2c4fb3",
-      "to": "32fde4b6003d",
-      "label": "Appointed as Group Managing Director and Chief Executive Officer"
     },
     {
       "id": "ee173444ce0d",
