@@ -1,13 +1,13 @@
 {
   "window_days": 7,
   "recent_articles": 156,
-  "previous_articles": 72,
+  "previous_articles": 73,
   "rising": [
     {
       "term": "nmdpra",
-      "recent": 16,
-      "previous": 0,
-      "change": 16
+      "recent": 15,
+      "previous": 1,
+      "change": 14
     },
     {
       "term": "cbn",
@@ -28,27 +28,9 @@
       "change": 11
     },
     {
-      "term": "sign",
-      "recent": 10,
-      "previous": 0,
-      "change": 10
-    },
-    {
-      "term": "nnpc",
-      "recent": 29,
-      "previous": 20,
-      "change": 9
-    },
-    {
       "term": "project",
       "recent": 12,
       "previous": 3,
-      "change": 9
-    },
-    {
-      "term": "nnpc nmdpra",
-      "recent": 9,
-      "previous": 0,
       "change": 9
     },
     {
@@ -62,20 +44,38 @@
       "recent": 12,
       "previous": 4,
       "change": 8
+    },
+    {
+      "term": "sign",
+      "recent": 9,
+      "previous": 1,
+      "change": 8
+    },
+    {
+      "term": "nnpc",
+      "recent": 28,
+      "previous": 21,
+      "change": 7
+    },
+    {
+      "term": "nnpc nmdpra",
+      "recent": 8,
+      "previous": 1,
+      "change": 7
     }
   ],
   "falling": [
-    {
-      "term": "oil",
-      "recent": 1,
-      "previous": 9,
-      "change": -8
-    },
     {
       "term": "akk",
       "recent": 0,
       "previous": 8,
       "change": -8
+    },
+    {
+      "term": "oil",
+      "recent": 2,
+      "previous": 9,
+      "change": -7
     },
     {
       "term": "abuja",
@@ -130,7 +130,7 @@
     {
       "category": "Government",
       "recent": 77,
-      "previous": 46
+      "previous": 47
     },
     {
       "category": "Company",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-26 14:12:17"
+  "generated": "2026-12-26 18:05:11"
 }

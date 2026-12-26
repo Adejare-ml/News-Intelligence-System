@@ -1,9 +1,9 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-26 14:11:39 (UTC)
-**Run Window:** 2026-12-26, all runs to 14:11 (run 2 of the day)
+**Generated on:** 2026-12-26 18:04:27 (UTC)
+**Run Window:** 2026-12-26, all runs to 18:04 (run 3 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 5
+- **Total Articles Processed:** 6
 - **High Risk Signals:** 2
 - **Appointments Logged:** 0
 - **Procurement Awards:** 1
@@ -11,7 +11,7 @@
 ---
 
 # Executive Intelligence Summary: Nigerian Corporate Transparency and MDAs
-**Report date:** 26 December 2026 | **Coverage:** All articles published on 26 December 2026 up to 14:11 (run 2 of the day)
+**Report date:** 26 December 2026 | **Coverage:** All articles published on 26 December 2026 up to 18:04 (run 3 of the day)
 
 ### Key Developments
 Nothing to report here today.
@@ -21,11 +21,12 @@ Nothing to report here today.
 - **Otedola, Dangote, Elumelu lead wave of insider share buys in 2026**. Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures. ([Nairametrics](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/))  
 
 ### Beneficial Ownership & PSC Disclosures
-- **Otedola, Dangote, Elumelu lead wave of insider share buys in 2026**. Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures. ([Nairametrics](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/))  
+Nothing to report here today.
 
 ### Procurement & Board Changes
-- **Gov Lawal delivers projects worth N31bn in Bukkuyum LGA, pledges more**. Zamfara State Governor Dauda Lawal has delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5))  
-- **Otedola, Dangote, Elumelu lead wave of insider share buys in 2026**. Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures. ([Nairametrics](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/))  
+- **Zamfara (Bukkuyum LGA):** The N31bn in delivered projects has no named contractors or procurement details, so the transparency of the awards cannot be assessed. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5))  
+- **Licensing awards:** The 2025 round's 31 awardees were not named in the coverage provided. ([BusinessDay](https://businessday.ng/life/article/oil-licensing-eyesan-advances-reforms-to-attract-investment/))  
+- **Insider trades:** Kennedy Onuwa Okwudili bought 1,171,067 Zenith Bank shares for about N145.42 million, and Aliko Dangote's direct Dangote Sugar Refinery holding rose to 1,088,491,690 shares. Neither is a board appointment or exit. ([Nairametrics](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*
