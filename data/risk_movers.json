@@ -82,15 +82,6 @@
       "previous_mentions": 3
     },
     {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "recent_avg": 27.0,
-      "previous_avg": 15.0,
-      "delta": 12.0,
-      "recent_mentions": 17,
-      "previous_mentions": 1
-    },
-    {
       "key": "extractive industries transparency initiative",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "recent_avg": 60.2,
@@ -100,6 +91,15 @@
       "previous_mentions": 2
     },
     {
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "recent_avg": 28.3,
+      "previous_avg": 16.7,
+      "delta": 11.6,
+      "recent_mentions": 15,
+      "previous_mentions": 3
+    },
+    {
       "key": "national insurance commission",
       "label": "National Insurance Commission",
       "recent_avg": 23.5,
@@ -107,15 +107,6 @@
       "delta": -11.5,
       "recent_mentions": 2,
       "previous_mentions": 1
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 30.5,
-      "previous_avg": 40.5,
-      "delta": -10.0,
-      "recent_mentions": 26,
-      "previous_mentions": 18
     },
     {
       "key": "bua",
@@ -136,31 +127,13 @@
       "previous_mentions": 1
     },
     {
-      "key": "daewoo",
-      "label": "Daewoo",
-      "recent_avg": 62.0,
-      "previous_avg": 68.7,
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 31.5,
+      "previous_avg": 38.2,
       "delta": -6.7,
-      "recent_mentions": 2,
-      "previous_mentions": 3
-    },
-    {
-      "key": "tecnimont",
-      "label": "Tecnimont",
-      "recent_avg": 62.0,
-      "previous_avg": 68.7,
-      "delta": -6.7,
-      "recent_mentions": 2,
-      "previous_mentions": 3
-    },
-    {
-      "key": "sanjiang new future consortium",
-      "label": "Sanjiang\u2013New Future Consortium",
-      "recent_avg": 62.0,
-      "previous_avg": 67.0,
-      "delta": -5.0,
-      "recent_mentions": 2,
-      "previous_mentions": 4
+      "recent_mentions": 24,
+      "previous_mentions": 20
     },
     {
       "key": "godwin emefiele",
@@ -179,8 +152,35 @@
       "delta": 5.0,
       "recent_mentions": 4,
       "previous_mentions": 2
+    },
+    {
+      "key": "port harcourt refining company",
+      "label": "Port Harcourt Refining Company",
+      "recent_avg": 64.0,
+      "previous_avg": 67.0,
+      "delta": -3.0,
+      "recent_mentions": 3,
+      "previous_mentions": 2
+    },
+    {
+      "key": "warri refining and petrochemical company",
+      "label": "Warri Refining and Petrochemical Company",
+      "recent_avg": 64.0,
+      "previous_avg": 67.0,
+      "delta": -3.0,
+      "recent_mentions": 3,
+      "previous_mentions": 2
+    },
+    {
+      "key": "financial reporting council of",
+      "label": "Financial Reporting Council of Nigeria",
+      "recent_avg": 12.5,
+      "previous_avg": 15.0,
+      "delta": -2.5,
+      "recent_mentions": 4,
+      "previous_mentions": 1
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-27 02:32:35"
+  "generated": "2026-12-27 14:33:13"
 }

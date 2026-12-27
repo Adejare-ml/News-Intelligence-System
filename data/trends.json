@@ -1,14 +1,8 @@
 {
   "window_days": 7,
-  "recent_articles": 159,
-  "previous_articles": 73,
+  "recent_articles": 155,
+  "previous_articles": 77,
   "rising": [
-    {
-      "term": "nmdpra",
-      "recent": 15,
-      "previous": 1,
-      "change": 14
-    },
     {
       "term": "cbn",
       "recent": 14,
@@ -28,6 +22,12 @@
       "change": 11
     },
     {
+      "term": "nmdpra",
+      "recent": 13,
+      "previous": 3,
+      "change": 10
+    },
+    {
       "term": "project",
       "recent": 12,
       "previous": 3,
@@ -40,36 +40,54 @@
       "change": 9
     },
     {
-      "term": "deal",
-      "recent": 12,
-      "previous": 4,
-      "change": 8
-    },
-    {
-      "term": "sign",
-      "recent": 9,
-      "previous": 1,
-      "change": 8
-    },
-    {
-      "term": "nnpc",
-      "recent": 28,
-      "previous": 21,
+      "term": "companies",
+      "recent": 7,
+      "previous": 0,
       "change": 7
     },
     {
-      "term": "nigeria\u2019s",
-      "recent": 9,
-      "previous": 2,
+      "term": "floating",
+      "recent": 7,
+      "previous": 0,
+      "change": 7
+    },
+    {
+      "term": "floating lng",
+      "recent": 7,
+      "previous": 0,
+      "change": 7
+    },
+    {
+      "term": "nnpc utm",
+      "recent": 7,
+      "previous": 0,
       "change": 7
     }
   ],
   "falling": [
     {
+      "term": "refineries",
+      "recent": 2,
+      "previous": 10,
+      "change": -8
+    },
+    {
       "term": "akk",
       "recent": 0,
       "previous": 8,
       "change": -8
+    },
+    {
+      "term": "warri",
+      "recent": 0,
+      "previous": 8,
+      "change": -8
+    },
+    {
+      "term": "chinese",
+      "recent": 2,
+      "previous": 9,
+      "change": -7
     },
     {
       "term": "abuja",
@@ -84,58 +102,40 @@
       "change": -7
     },
     {
+      "term": "harcourt",
+      "recent": 0,
+      "previous": 7,
+      "change": -7
+    },
+    {
       "term": "pipeline",
       "recent": 0,
       "previous": 7,
       "change": -7
     },
     {
-      "term": "oil",
-      "recent": 3,
-      "previous": 9,
-      "change": -6
-    },
-    {
-      "term": "refineries",
-      "recent": 3,
-      "previous": 9,
-      "change": -6
-    },
-    {
-      "term": "tinubu",
-      "recent": 2,
-      "previous": 8,
-      "change": -6
-    },
-    {
-      "term": "warri",
-      "recent": 1,
-      "previous": 7,
-      "change": -6
-    },
-    {
-      "term": "akk pipeline",
+      "term": "port",
       "recent": 0,
-      "previous": 6,
-      "change": -6
+      "previous": 7,
+      "change": -7
     },
     {
-      "term": "chinese",
-      "recent": 3,
-      "previous": 8,
-      "change": -5
+      "term": "port harcourt",
+      "recent": 0,
+      "previous": 7,
+      "change": -7
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 80,
-      "previous": 47
+      "recent": 77,
+      "previous": 49
     },
     {
       "category": "Company",
-      "recent": 59,
-      "previous": 18
+      "recent": 58,
+      "previous": 20
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-27 02:32:34"
+  "generated": "2026-12-27 14:33:13"
 }
