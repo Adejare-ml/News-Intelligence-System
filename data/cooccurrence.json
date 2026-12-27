@@ -842,11 +842,6 @@
       "weight": 5
     },
     {
-      "a": "all progressives congress",
-      "b": "independent national electoral commission",
-      "weight": 5
-    },
-    {
       "a": "bola tinubu",
       "b": "national petroleum company",
       "weight": 5
@@ -910,6 +905,11 @@
       "a": "port harcourt refining company",
       "b": "warri refining and petrochemical company",
       "weight": 5
+    },
+    {
+      "a": "all progressives congress",
+      "b": "independent national electoral commission",
+      "weight": 4
     },
     {
       "a": "bola tinubu",
@@ -2512,5 +2512,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-27 18:30:40"
+  "generated": "2026-12-27 21:30:29"
 }
