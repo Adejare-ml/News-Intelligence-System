@@ -241,6 +241,18 @@
       "risk": "Low"
     },
     {
+      "id": "f18e034baef5",
+      "label": "Nsor",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "3e2714ff423d",
+      "label": "Reputation Poll International",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "3e45c1f8a33f",
       "label": "Heineken Lokpobiri",
       "type": "person",
@@ -439,18 +451,6 @@
       "risk": "Low"
     },
     {
-      "id": "1a17418ea885",
-      "label": "Bola Tinubu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "5ea1f81421aa",
       "label": "Wole Oshin",
       "type": "psc",
@@ -637,6 +637,12 @@
       "risk": "Low"
     },
     {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "c0882943ddd3",
       "label": "China Harbour Engineering Company",
       "type": "company",
@@ -739,6 +745,12 @@
       "from": "9e4ed276bed6",
       "to": "283e1d4aa831",
       "label": "Appointed as APC gubernatorial aspirant, Bauchi State"
+    },
+    {
+      "id": "4133719c67c4",
+      "from": "f18e034baef5",
+      "to": "3e2714ff423d",
+      "label": "Appointed as Trade and investment columnist"
     },
     {
       "id": "adc38c9f0fd4",
@@ -871,12 +883,6 @@
       "from": "638d626a9753",
       "to": "46b0464094c8",
       "label": "Appointed as Head of Projects, Office of the Special Adviser to the President on Oil and Gas"
-    },
-    {
-      "id": "599ed5bc3174",
-      "from": "1a17418ea885",
-      "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
     },
     {
       "id": "ee173444ce0d",
