@@ -274,6 +274,15 @@ const { edition, dateLabel, summary, funnel, routes, routesFromData } = Astro.pr
   .globe:global(.is-dragging) {
     cursor: grabbing;
   }
+  .globe-stage:global(.is-fallback) .globe {
+    border-radius: 50%;
+    border: 1px dashed var(--line-strong);
+    background: radial-gradient(circle, var(--royal-wash), transparent 68%);
+    cursor: default;
+  }
+  .globe-stage:global(.is-fallback) .drag-hint {
+    display: none;
+  }
   .drag-hint {
     position: absolute;
     right: 8%;

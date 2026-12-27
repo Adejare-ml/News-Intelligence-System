@@ -299,6 +299,11 @@ button {
 .btn:active {
   transform: scale(0.97);
 }
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
 .btn-primary {
   --btn-bg: var(--royal);
   --btn-fg: #fff;

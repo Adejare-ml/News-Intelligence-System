@@ -10,6 +10,7 @@ const input = dialog?.querySelector<HTMLInputElement>("[data-palette-input]");
 const results = dialog?.querySelector<HTMLElement>("[data-palette-results]");
 let index: Entry[] | null = null;
 let loading: Promise<void> | null = null;
+let loadState: "idle" | "loading" | "ready" | "error" = "idle";
 let active = 0;
 
 function esc(text: string): string {
@@ -25,13 +26,20 @@ function highlight(label: string, q: string): string {
 function load(): Promise<void> {
   if (index) return Promise.resolve();
   if (!loading) {
+    loadState = "loading";
     loading = fetch(dialog!.dataset.index!)
-      .then((r) => (r.ok ? r.json() : []))
-      .then((list: Entry[]) => {
-        index = list;
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json() as Promise<Entry[]>;
+      })
+      .then((list) => {
+        index = Array.isArray(list) ? list : [];
+        loadState = "ready";
       })
       .catch(() => {
-        index = [];
+        index = null;
+        loadState = "error";
+        loading = null;
       });
   }
   return loading;
@@ -43,7 +51,10 @@ function links(): HTMLAnchorElement[] {
 
 function select(i: number) {
   const all = links();
-  if (!all.length) return;
+  if (!all.length) {
+    input?.removeAttribute("aria-activedescendant");
+    return;
+  }
   active = (i + all.length) % all.length;
   all.forEach((a, n) => a.setAttribute("aria-selected", String(n === active)));
   all[active].scrollIntoView({ block: "nearest" });
@@ -53,16 +64,28 @@ function select(i: number) {
 function render() {
   if (!results || !input) return;
   const q = input.value.trim();
+  if (loadState === "error") {
+    input.removeAttribute("aria-activedescendant");
+    results.innerHTML = '<p class="hint">Couldn’t load the search index. <button type="button" class="link" data-palette-retry>Try again</button></p>';
+    results.querySelector<HTMLButtonElement>("[data-palette-retry]")?.addEventListener("click", () => {
+      void load().then(render);
+      render();
+    });
+    return;
+  }
   if (!q) {
+    input.removeAttribute("aria-activedescendant");
     results.innerHTML = '<p class="hint">Try a name like “Dangote”, a company like “Zenith”, or a word like “EFCC”.</p>';
     return;
   }
   if (!index) {
-    results.innerHTML = '<p class="hint">Loading…</p>';
+    input.removeAttribute("aria-activedescendant");
+    results.innerHTML = '<p class="hint">Loading search index…</p>';
     return;
   }
   const groups = group(search(index, q));
   if (!groups.length) {
+    input.removeAttribute("aria-activedescendant");
     results.innerHTML = `<p class="hint">Nothing found for “${esc(q)}”.</p>`;
     return;
   }

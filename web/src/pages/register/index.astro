@@ -111,6 +111,11 @@ const filters = [
         back until their article is matched; new reports appear here with their source.
       </p>
     )}
+    {holdings.length === 0 && earlier.length > 0 && (
+      <p class="note none">
+        No holdings were reported in the last {REGISTER_RECENT_DAYS} days. See earlier reports below.
+      </p>
+    )}
     <p class="empty" hidden data-empty>
       Nothing matches. <button type="button" class="link" data-clear>Clear the filters</button>
     </p>

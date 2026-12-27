@@ -30,7 +30,7 @@ import { correctionUrl } from "../../lib/corrections.ts";
 
     <label for="d-message">What is wrong, and what is correct?</label>
     <textarea id="d-message" name="message" rows="7" maxlength="4000" required></textarea>
-    <p class="hint meta">Up to 4,000 characters. A link to a source (a CAC filing, a company statement) helps.</p>
+    <p class="hint meta"><span data-dispute-count>0 / 4,000 characters.</span> A link to a source (a CAC filing, a company statement) helps.</p>
 
     <!-- Honeypot: invisible to people, tempting to bots. -->
     <input class="hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" />

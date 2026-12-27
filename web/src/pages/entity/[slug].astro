@@ -79,7 +79,7 @@ const structuredData = !isCompany ? undefined : organizationLd({
     {isCompany && (
       <div class="follow" data-follow-wrap hidden>
         <button type="button" class="btn btn-ghost" data-follow data-slug={e.slug} data-name={e.name} aria-pressed="false">Follow</button>
-        <span class="meta">Saved in this browser only</span>
+        <span class="meta" data-follow-hint aria-live="polite">Saved in this browser only</span>
       </div>
     )}
   </section>
@@ -161,7 +161,7 @@ const structuredData = !isCompany ? undefined : organizationLd({
     </section>
   )}
 
-  {e.holdings.length === 0 && stories.length === 0 && namedAlongside.length === 0 && (
+  {e.holdings.length === 0 && stories.length === 0 && namedAlongside.length === 0 && e.moves.length === 0 && e.contracts.length === 0 && (
     <section class="wrap block"><p class="lede">AURA has no recent reporting on {e.name} yet.</p></section>
   )}
 

@@ -19,10 +19,17 @@ document.querySelectorAll<HTMLElement>("[data-share]").forEach((box) => {
   }
 
   if (copy && navigator.clipboard) {
+    const idle = copy.textContent || "Copy link";
+    let timer = 0;
     copy.hidden = false;
     copy.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(url);
+        window.clearTimeout(timer);
+        copy.textContent = "Copied";
+        timer = window.setTimeout(() => {
+          copy.textContent = idle;
+        }, 2000);
         if (status) status.textContent = "Link copied.";
       } catch {
         if (status) status.textContent = "Could not copy; the link is in the address bar.";

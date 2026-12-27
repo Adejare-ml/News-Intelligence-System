@@ -91,8 +91,11 @@ function syncCounts() {
   document.querySelectorAll<HTMLElement>("[data-open-inbox][aria-label]").forEach((el) => {
     el.setAttribute("aria-label", n ? `Alerts, ${n} unread` : "Alerts");
   });
-  if (summary) summary.textContent = n ? `${n} unread of ${alerts.length}` : `All ${alerts.length} read`;
-  if (markAll) markAll.disabled = n === 0;
+  if (summary) summary.textContent = alerts.length === 0 ? "No recent alerts" : n ? `${n} unread of ${alerts.length}` : `All ${alerts.length} read`;
+  if (markAll) {
+    markAll.hidden = alerts.length === 0;
+    markAll.disabled = n === 0;
+  }
 }
 
 /* ---------- Drawer physics ---------- */
