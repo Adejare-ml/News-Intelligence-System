@@ -1770,17 +1770,17 @@
     },
     {
       "date": "2026-12-27",
-      "runs": 1,
-      "articles": 2,
+      "runs": 2,
+      "articles": 3,
       "high_risk": 0,
-      "appointments": 1,
+      "appointments": 2,
       "procurement": 0,
       "cascade_failures": 0,
-      "candidates": 1024,
-      "rejected": 8,
+      "candidates": 2058,
+      "rejected": 41,
       "undated": 0,
-      "run_seconds": 65
+      "run_seconds": 184
     }
   ],
-  "generated": "2026-12-27 02:32:35"
+  "generated": "2026-12-27 14:33:13"
 }

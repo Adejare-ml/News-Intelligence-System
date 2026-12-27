@@ -1,37 +1,37 @@
 {
-  "edition": "20261227-14119-preview",
-  "preview": true,
-  "built_at": "2026-12-27 02:32:35",
+  "edition": "20261227-14125",
+  "preview": false,
+  "built_at": "2026-12-27 14:33:13",
   "date": "Sunday 27 December 2026",
   "subject": "AURA alert · Sun 27 Dec · Solid minerals sector plagued by 19 critical gaps – NEITI",
-  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 10 stories, 2 risk alerts",
+  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 9 stories, 2 risk alerts",
   "since": "Fri 25 Dec, 15:51 Lagos",
-  "through_id": 14119,
+  "through_id": 14125,
   "stats": {
-    "reports": 10,
-    "stories": 10,
-    "outlets": 9,
+    "reports": 9,
+    "stories": 9,
+    "outlets": 8,
     "risk_alerts": 2,
     "public_money": 2,
-    "appointments": 1,
+    "appointments": 2,
     "ownership": 3
   },
   "nothing_in": [],
   "overview": [
     {
-      "text": "Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures.",
-      "card": 1,
-      "outlet": "Nairametrics"
-    },
-    {
-      "text": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified 19 major gaps in Nigeria's solid minerals sector in its 2024 Report on NEITI Solid Minerals Industry Audit.",
+      "text": "NEITI's 2024 solid minerals audit report identified 19 major gaps, including 99 of 223 material companies (44.4 per cent) not participating in the audit.",
       "card": 2,
       "outlet": "Punch"
     },
     {
-      "text": "Dangote Refinery is reviewing its shareholding as the Nigerian Exchange Group (NGX) tightens its free-float rule.",
+      "text": "NUPRC held the pre-bid conference for its 2026 Licensing Round in Lagos on Wednesday 16 December, covering 40 blocks on offer.",
       "card": 3,
-      "outlet": "The Guardian"
+      "outlet": "BusinessDay"
+    },
+    {
+      "text": "Zamfara Governor Dauda Lawal delivered projects worth N31 billion in Bukkuyum LGA, per Premium Times.",
+      "card": 6,
+      "outlet": "Premium Times"
     }
   ],
   "insights": [],
@@ -110,37 +110,6 @@
     },
     {
       "n": 3,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 40/100",
-      "headline": "Dangote Refinery reviews shareholding as NGX tightens free-float rule",
-      "byline": "The Guardian · Thu 24 Dec, 04:00 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "Dangote Refinery is reviewing its shareholding as the Nigerian Exchange Group (NGX) tightens its free-float rule. The development points to possible changes in how the refinery's shares are held and traded on the exchange.",
-      "key_facts": [
-        "Dangote Refinery is reviewing its shareholding."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Court outcome as reported by The Guardian; AURA has not checked court records."
-      ],
-      "ownership_caveat": "Ownership details as reported by The Guardian; not verified with CAC records.",
-      "named": [
-        "Dangote Refinery",
-        "Nigerian Exchange Group"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUG0xOXF4RVdOUmUzdVFIcVJJOXp5U0N2TmNRS3ZuMWVoZnY3RGVUX0k0UFp6VW1rRkNIRGdEUzFHRWNUOVd6blBRXzJ6RGFsTDFQUzFrRHE5VW9Tc2cwemNhZVV2Z3lDQTh1cTdtM3FTNkFuRTBLU2pzWV81X0tNc3A0dHAzRUhpaUc1ZEhWUzgzWlRsSnhVb1NzN2xLeFRlUld0NEgwVWNXcEVp?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 4,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [],
@@ -175,7 +144,7 @@
       "also_more": 0
     },
     {
-      "n": 5,
+      "n": 4,
       "theme": "People",
       "event_type": "Appointment",
       "flags": [],
@@ -207,43 +176,71 @@
       },
       "also_reported": [],
       "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
+      "byline": "legit · Fri 25 Dec, 15:54 Lagos",
+      "outlet": "legit",
+      "what_happened": "The Nigeria Customs Service Board has approved a 90-day amnesty for owners of illegally imported vehicles to regularise their documentation and pay outstanding duties and taxes. The programme is a one-off that will not be extended, according to the Customs Service.",
+      "key_facts": [
+        "The decision was reached at the Board's 66th Regular Meeting, held on Tuesday.",
+        "The amnesty is a one-time initiative and will not be renewed after the approved period.",
+        "Beneficiaries must pay applicable import duties and taxes to bring vehicles into compliance."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The amnesty allows owners of irregularly imported vehicles to settle Customs obligations and aims to increase government revenue collection and improve import compliance."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nigeria Customs Service",
+        "Nigeria Customs Service Board",
+        "Taiwo Oyedele",
+        "Abdullahi Maiwada"
+      ],
+      "source": {
+        "outlet": "legit",
+        "url": "https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/"
+      },
+      "also_reported": [],
+      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
-      "theme": "Regulation & enforcement",
-      "text": "legit reports: FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
-      "outlet": "legit",
-      "url": "https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/"
-    },
-    {
-      "n": 7,
       "theme": "Public money",
       "text": "Zamfara State Governor Dauda Lawal has delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5"
     },
     {
-      "n": 8,
+      "n": 7,
       "theme": "Regulation & enforcement",
       "text": "Nigeria has begun publishing the cocoa price and printing it on farmers' receipts, according to a Vanguard News report.",
       "outlet": "Vanguard",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDBGWEZRb1lTZG9RRVFaQU9KcTJFM0lsOGNDbUFQWHRSSEtaemVfTlpJRUxOUUxfOTdpTDFwMHZ1aFFVZHZZOVBWTFZiSmQweEpnaV9MNUc3ajl0cHJsWE0xNzA0dTVtZkxyeU1EMnJ4TFRyZGZhZzNmLU4weE9nRDdGZG83M1VhOFBLXzNfeUJCS1k3QUpLaG5sRlR6TXllR2840gGoAUFVX3lxTE9xQmxCQ2hsaXpVRkpOcHFTQjdJMFdYUkdfRTZjUk9BTG55MF9PSXdQQWNVeTVIY3V5U2hXNFFpNnZhOXlndGpudlNoLS05T1YyYlJXSzNlSVk3c2lYR3YyNTJGWTFTMUN5eF93UzJfRzZab091SERTNFlkRnZFanc1RFhFTFIyQXktdWV2N3p2UmRjaUFsZnZydmh4bjd2ZHJ3SVBuT0F6aA?oc=5"
     },
     {
-      "n": 9,
+      "n": 8,
       "theme": "Other",
       "text": "The Financial Reporting Council (FRC) of Nigeria plans to expand its capacity to strengthen fiscal oversight, according to a Guardian Nigeria report.",
       "outlet": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDZMN1NDMWhuZ29TTjg3SHAzeDZiU3JTTnJHTktmbmM5M1o2ZGtoUlpudlVaQndKT2VHQXNnbmpweXRQVV95UmgzTWZoX1NZZjdPOXZkSHFpbTFFMmZYQTZoZkdJZWFkRVFURjdobXFRcWdvRXRJbU9WYTVMSTNMQzdtT3VnS1ZjT0NLdURTcVlCeHdVU2MxNWtxTUdFTTQ?oc=5"
     },
     {
-      "n": 10,
-      "theme": "Other",
-      "text": "A new Kugbo Terminal is set to open on December 27, and roadside parks are facing closure as a result.",
-      "outlet": "Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFNLRWwtRFNqZWljRUp0QXFKVnJESUVRdWdoSE95alV4UXlBM1FISDdPY3NyVU56Ql95d0RyN2dQZ21nMzdSUlIyRDJ6RlJPNk9QRUpIRFI2SFdmZzJjNjVtXzFkTHZOVWFxUE51ekp5OTF0MXFUU3U4dGVIaGdQdG9LMnIycFU?oc=5"
+      "n": 9,
+      "theme": "People",
+      "text": "Reputation Poll International has appointed a trade and investment columnist named Nsor.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT29LVlJtdTNsREJOYmRJakluN1RqM253TUpod3U5WklYNktfYXBMVk1aZVNQN2VGTU0yekFfSWR5YXhDZ3B4YnFBRGFOY0lQUDBtaHNMN2MtWXNUU015RGV2TjBaZmZxVHoyQ1gyaHZlb1lyWkcwS1luMkQ0ZV92ZTFZWUhMLVgyMWVjeWxBY0EtdTU0azdubGUzVk84ck9jUEVzU2R5Zw?oc=5"
     }
   ],
   "also_more": 0,
@@ -302,11 +299,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
-    "overview_dropped": 0,
-    "insights_dropped": 0
+    "overview_dropped": 2,
+    "insights_dropped": 2
   },
   "site": "https://auranews.pages.dev"
 }
