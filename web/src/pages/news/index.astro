@@ -146,7 +146,11 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
     </div>
     <p class="meta result" aria-live="polite" data-news-result>{unique.length} stories</p>
 
-    {[...days.entries()].map(([key, list]) => (
+    {unique.length === 0 ? (
+      <p class="empty">No stories have been published yet. They appear after the next pipeline run.</p>
+    ) : (
+      <>
+        {[...days.entries()].map(([key, list]) => (
       <section class="day" data-day>
         <h2 class="day-label">{dayLabel(key)}</h2>
         <ol class="items">
@@ -216,8 +220,12 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
           ))}
         </ol>
       </section>
-    ))}
-    <p class="empty" hidden data-news-empty>No stories match these filters.</p>
+        ))}
+        <p class="empty" hidden data-news-empty>
+          No stories match these filters. <button type="button" class="link" data-news-clear>Clear filters</button>
+        </p>
+      </>
+    )}
   </section>
 </Base>
 
@@ -508,6 +516,13 @@ const count = (pred: (s: Story) => boolean) => unique.filter(pred).length;
   .empty {
     padding: 40px 0;
     color: var(--muted);
+  }
+  .empty .link {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
   }
   @media (max-width: 640px) {
     .item {

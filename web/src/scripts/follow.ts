@@ -45,21 +45,33 @@ function readAlerts(): Set<string> {
 }
 
 const requests = new Map<string, Promise<unknown>>();
-// One request per file per page, shared by the panel and the bell dot; a failed fetch shows nothing.
-async function getJson<T>(url: string | undefined, fallback: T): Promise<T> {
-  if (!url) return fallback;
+// One request per file per page, shared by the panel and the bell dot; returns null on failure.
+async function getJson<T>(url: string | undefined, retry = false): Promise<T | null> {
+  if (!url) return null;
+  if (retry) requests.delete(url);
   if (!requests.has(url)) requests.set(url, fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null));
-  return ((await requests.get(url)) ?? fallback) as T;
+  const data = (await requests.get(url)) as T | null;
+  if (data === null) requests.delete(url);
+  return data;
 }
 
 /* ---------- Follow button (entity pages) ---------- */
 const button = document.querySelector<HTMLButtonElement>("button[data-follow]");
 const wrap = document.querySelector<HTMLElement>("[data-follow-wrap]");
+const followHint = wrap?.querySelector<HTMLElement>("[data-follow-hint]");
 if (button && wrap && save(load())) {
   const item: Follow = { slug: button.dataset.slug!, name: button.dataset.name! };
   // A toggle button keeps one label; aria-pressed (styled in the page) carries the state,
   // so screen readers do not announce it twice ("Following, pressed").
-  const sync = () => button.setAttribute("aria-pressed", String(load().some((f) => f.slug === item.slug)));
+  const sync = () => {
+    const active = load().some((f) => f.slug === item.slug);
+    button.setAttribute("aria-pressed", String(active));
+    if (followHint) {
+      followHint.textContent = active
+        ? "Following in this browser — updates appear on the Today page"
+        : "Saved in this browser only";
+    }
+  };
   button.addEventListener("click", () => {
     save(toggleFollow(load(), item));
     sync();
@@ -74,10 +86,10 @@ const panel = document.querySelector<HTMLElement>("[data-following]");
 const follows = load();
 if (panel && follows.length) {
   const list = panel.querySelector<HTMLElement>("[data-following-list]")!;
-  void Promise.all([
-    getJson<Partial<FollowingFeed>>(panel.dataset.latest, {}),
-    getJson<{ alerts?: FollowAlert[] }>(panel.dataset.alerts, {}),
-  ]).then(([{ articles }, alerts]) => {
+  const renderFollowing = (
+    payload: Partial<FollowingFeed> | null,
+    loading = false,
+  ) => {
     list.replaceChildren(
       ...follows.map((f) => {
         const li = document.createElement("li");
@@ -87,23 +99,43 @@ if (panel && follows.length) {
         name.textContent = f.name;
         const latest = document.createElement("p");
         latest.className = "meta f-latest";
-        const m = latestMention(f.name, Array.isArray(articles) ? articles : [], alerts.alerts ?? []);
-        if (m && m.url) {
-          const link = document.createElement("a");
-          link.href = m.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.textContent = m.title;
-          latest.append("Latest: ", link, ` · ${[m.source, m.date].filter(Boolean).join(" · ")}`);
+        if (loading) {
+          latest.textContent = "Checking latest updates…";
+        } else if (payload === null) {
+          latest.append("Couldn’t check latest updates right now. ");
+          const retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "f-retry";
+          retryBtn.textContent = "Try again";
+          retryBtn.addEventListener("click", () => void loadFollowing(true));
+          latest.append(retryBtn);
         } else {
-          latest.textContent = "No mention in the latest edition or alerts.";
+          const articles = Array.isArray(payload.articles) ? payload.articles : [];
+          const alerts = Array.isArray(payload.alerts) ? payload.alerts : [];
+          const m = latestMention(f.name, articles, alerts);
+          if (m && m.url) {
+            const link = document.createElement("a");
+            link.href = m.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = m.title;
+            latest.append("Latest: ", link, ` · ${[m.source, m.date].filter(Boolean).join(" · ")}`);
+          } else {
+            latest.textContent = "No mention in the latest edition or alerts.";
+          }
         }
         li.append(name, latest);
         return li;
       }),
     );
     panel.hidden = false;
-  });
+  };
+  const loadFollowing = async (retry = false) => {
+    renderFollowing(null, true);
+    const data = await getJson<Partial<FollowingFeed> & { alerts?: FollowAlert[] }>(panel.dataset.latest, retry);
+    renderFollowing(data, false);
+  };
+  void loadFollowing();
 }
 
 /* ---------- Dot on the alerts bell (every page) ---------- */
@@ -122,7 +154,7 @@ async function updateDot() {
     showDot(false);
     return;
   }
-  const alerts = await getJson<{ alerts?: FollowAlert[] }>(dot.dataset.alerts, {});
+  const alerts = (await getJson<{ alerts?: FollowAlert[] }>(dot.dataset.alerts)) ?? {};
   showDot(hasNewFollowedAlert(alerts.alerts ?? [], current, readAlerts()));
 }
 void updateDot();
@@ -135,6 +167,8 @@ document.addEventListener("click", (e) => {
 document.querySelectorAll<HTMLFormElement>("form[data-follow]").forEach((form) => {
   const status = form.querySelector<HTMLElement>("[data-follow-status]");
   const input = form.querySelector<HTMLInputElement>('input[type="email"]');
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+  const buttonLabel = button?.textContent || "Follow";
   const field = (name: string) => (form.elements.namedItem(name) as HTMLInputElement | null)?.value || "";
   const say = (msg: string, kind: "ok" | "error" | "" = "") => {
     if (!status) return;
@@ -143,8 +177,13 @@ document.querySelectorAll<HTMLFormElement>("form[data-follow]").forEach((form) =
     status.classList.toggle("error", kind === "error");
   };
 
+  input?.addEventListener("input", () => {
+    if (status?.classList.contains("error")) say("");
+  });
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (form.classList.contains("is-busy")) return;
     const email = input?.value.trim() || "";
     if (!input || !input.checkValidity() || !email) {
       say("That email address doesn’t look right.", "error");
@@ -152,6 +191,10 @@ document.querySelectorAll<HTMLFormElement>("form[data-follow]").forEach((form) =
       return;
     }
     form.classList.add("is-busy");
+    if (button) {
+      button.disabled = true;
+      button.textContent = "Sending…";
+    }
     say("Sending…");
     try {
       const res = await fetch(form.action, {
@@ -161,7 +204,7 @@ document.querySelectorAll<HTMLFormElement>("form[data-follow]").forEach((form) =
       });
       const body = (await res.json().catch(() => ({}))) as { message?: string; error?: string };
       // The GitHub Pages mirror has no Functions: say so plainly instead of failing.
-      if (res.status === 404 || res.status === 405) say("Updates by email open very soon.");
+      if (res.status === 404 || res.status === 405) say("Email updates work on the live site (auranews.pages.dev). You can still follow in this browser above.");
       else if (res.ok) {
         say(body.message || "Check your inbox.", "ok");
         input.value = "";
@@ -170,6 +213,10 @@ document.querySelectorAll<HTMLFormElement>("form[data-follow]").forEach((form) =
       say("You seem to be offline. Please try again.", "error");
     } finally {
       form.classList.remove("is-busy");
+      if (button) {
+        button.disabled = false;
+        button.textContent = buttonLabel;
+      }
     }
   });
 });

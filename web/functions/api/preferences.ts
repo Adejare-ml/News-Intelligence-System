@@ -57,7 +57,7 @@ export function followSection(token: string, follows: string[], followable: Map<
     ? `<p class="hint">You follow ${MAX_FOLLOWS} companies, the most one brief can carry. Unfollow one to add another.</p>`
     : `<form method="post" action="${action}"><input type="hidden" name="follow_action" value="add">
 <label for="follow-company" style="display:block;padding:8px 0 0">Add a company</label>
-<input id="follow-company" name="company" list="followable-companies" autocomplete="off" placeholder="Start typing a company name" style="${TEXT_INPUT}">
+<input id="follow-company" name="company" list="followable-companies" autocomplete="off" required placeholder="Start typing a company name" style="${TEXT_INPUT}">
 <datalist id="followable-companies">${options}</datalist>
 <button type="submit">Follow</button></form>`;
   return `<fieldset id="following"><legend>Companies you follow</legend>

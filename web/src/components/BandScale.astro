@@ -12,7 +12,6 @@ interface Props {
 const { holdings } = Astro.props;
 const counts = BANDS.map((b) => ({ band: b, n: holdings.filter((h) => h.band?.id === b.id).length }));
 const undisclosed = holdings.filter((h) => h.band === null).length;
-const total = holdings.length || 1;
 ---
 <figure class="scale" data-reveal>
   <figcaption>
@@ -22,21 +21,27 @@ const total = holdings.length || 1;
       5–25% band are the ones international tools miss.
     </p>
   </figcaption>
-  <div class="bar" role="img" aria-label={counts.map((c) => `${c.band.label}: ${c.n}`).join(", ") + `, stake not disclosed: ${undisclosed}`}>
-    {counts.map((c, i) => c.n > 0 && (
-      <span class:list={["seg", `tone-${c.band.tone}`]} style={`flex-grow:${c.n}; --i:${i}`}>
-        <span class="seg-n num">{c.n}</span>
-        <span class="seg-l">{c.band.label}</span>
-      </span>
-    ))}
-    {undisclosed > 0 && (
-      <span class="seg tone-none" style={`flex-grow:${undisclosed}; --i:6`}>
-        <span class="seg-n num">{undisclosed}</span>
-        <span class="seg-l">Not disclosed</span>
-      </span>
-    )}
-  </div>
-  <p class="meta foot">{holdings.length - undisclosed} of {holdings.length} holdings have a reported stake.</p>
+  {holdings.length === 0 ? (
+    <p class="meta foot">No ownership claims to chart yet.</p>
+  ) : (
+    <>
+      <div class="bar" role="img" aria-label={counts.map((c) => `${c.band.label}: ${c.n}`).join(", ") + `, stake not disclosed: ${undisclosed}`}>
+        {counts.map((c, i) => c.n > 0 && (
+          <span class:list={["seg", `tone-${c.band.tone}`]} style={`flex-grow:${c.n}; --i:${i}`}>
+            <span class="seg-n num">{c.n}</span>
+            <span class="seg-l">{c.band.label}</span>
+          </span>
+        ))}
+        {undisclosed > 0 && (
+          <span class="seg tone-none" style={`flex-grow:${undisclosed}; --i:6`}>
+            <span class="seg-n num">{undisclosed}</span>
+            <span class="seg-l">Not disclosed</span>
+          </span>
+        )}
+      </div>
+      <p class="meta foot">{holdings.length - undisclosed} of {holdings.length} holdings have a reported stake.</p>
+    </>
+  )}
 </figure>
 
 <style>

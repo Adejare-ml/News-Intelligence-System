@@ -14,7 +14,6 @@ const showDate = coverage(contracts, (c) => c.date) >= 0.3;
 // Awards that identify something (a value or a named contractor) lead;
 // bare mentions ("an agency announced a contract") wait behind a button.
 const identified = contracts.filter((c) => c.amount !== null || c.contractor);
-const first = identified;
 const rest = contracts.filter((c) => !(c.amount !== null || c.contractor));
 ---
 <section class="ledger" id="procurement" aria-labelledby="proc-title">
@@ -26,47 +25,53 @@ const rest = contracts.filter((c) => !(c.amount !== null || c.contractor));
     <p class="meta">{identified.length} awards with a value or a named contractor · {withValue} with a disclosed value · from news reports, not <Term term="BPP" /> records</p>
   </div>
 
-  <div class="table-wrap" data-reveal>
-    <table>
-      <thead>
-        <tr>
-          <th scope="col">Awarding body</th>
-          {showContractor && <th scope="col">Contractor</th>}
-          <th scope="col">Project</th>
-          <th scope="col" class="num-col">Value</th>
-          {showDate && <th scope="col">Date</th>}
-        </tr>
-      </thead>
-      <tbody>
-        {first.map((c) => (
-          <tr>
-            <td class="agency">{c.agency}</td>
-            {showContractor && <td class:list={{ unknown: !c.contractor }}>{c.contractor || "Not reported"}</td>}
-            <td class="project">{c.project}<span class="src">{c.source}</span></td>
-            <td class:list={["num-col", "num", { unknown: !c.amountLabel }]}>{c.amountLabel || "—"}</td>
-            {showDate && <td class="date">{c.date || "—"}</td>}
-          </tr>
-        ))}
-      </tbody>
-      {rest.length > 0 && (
-        <tbody class="more" hidden data-more>
-          {rest.map((c) => (
+  {contracts.length === 0 ? (
+    <p class="meta">No public contracts have been recorded yet.</p>
+  ) : (
+    <>
+      <div class="table-wrap" data-reveal>
+        <table>
+          <thead>
             <tr>
-              <td class="agency">{c.agency}</td>
-              {showContractor && <td class:list={{ unknown: !c.contractor }}>{c.contractor || "Not reported"}</td>}
-              <td class="project">{c.project}<span class="src">{c.source}</span></td>
-              <td class:list={["num-col", "num", { unknown: !c.amountLabel }]}>{c.amountLabel || "—"}</td>
-              {showDate && <td class="date">{c.date || "—"}</td>}
+              <th scope="col">Awarding body</th>
+              {showContractor && <th scope="col">Contractor</th>}
+              <th scope="col">Project</th>
+              <th scope="col" class="num-col">Value</th>
+              {showDate && <th scope="col">Date</th>}
             </tr>
-          ))}
-        </tbody>
+          </thead>
+          <tbody>
+            {(identified.length > 0 ? identified : rest).map((c) => (
+              <tr>
+                <td class="agency">{c.agency}</td>
+                {showContractor && <td class:list={{ unknown: !c.contractor }}>{c.contractor || "Not reported"}</td>}
+                <td class="project">{c.project}<span class="src">{c.source}</span></td>
+                <td class:list={["num-col", "num", { unknown: !c.amountLabel }]}>{c.amountLabel || "—"}</td>
+                {showDate && <td class="date">{c.date || "—"}</td>}
+              </tr>
+            ))}
+          </tbody>
+          {identified.length > 0 && rest.length > 0 && (
+            <tbody class="more" hidden data-more>
+              {rest.map((c) => (
+                <tr>
+                  <td class="agency">{c.agency}</td>
+                  {showContractor && <td class:list={{ unknown: !c.contractor }}>{c.contractor || "Not reported"}</td>}
+                  <td class="project">{c.project}<span class="src">{c.source}</span></td>
+                  <td class:list={["num-col", "num", { unknown: !c.amountLabel }]}>{c.amountLabel || "—"}</td>
+                  {showDate && <td class="date">{c.date || "—"}</td>}
+                </tr>
+              ))}
+            </tbody>
+          )}
+        </table>
+      </div>
+      {identified.length > 0 && rest.length > 0 && (
+        <button class="btn btn-ghost show-more" type="button" data-show-more aria-expanded="false">
+          Show {rest.length} more mentions with no value or contractor
+        </button>
       )}
-    </table>
-  </div>
-  {rest.length > 0 && (
-    <button class="btn btn-ghost show-more" type="button" data-show-more aria-expanded="false">
-      Show {rest.length} more mentions with no value or contractor
-    </button>
+    </>
   )}
   <p class="meta caveat">
     Values are as reported in the press and are not summed: the same award is often reported more than once.

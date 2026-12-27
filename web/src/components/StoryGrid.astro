@@ -24,6 +24,9 @@ const compact = rest.slice(2, 8);
       {hasSection("news/") && <a class="link" href={href("news/")}>All news <Icon name="arrowRight" size={16} /></a>}
     </div>
 
+    {!lead && (
+      <p class="meta">No stories have been published in this edition yet. Check back after the next run.</p>
+    )}
     {lead && (
       <div class="top">
         <StoryCard story={lead} now={now} size="lead" />

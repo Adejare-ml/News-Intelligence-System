@@ -51,32 +51,40 @@ const showTitle = () => {
 };
 
 if (canvas) {
-  const globe = mountGlobe(canvas, {
-    routes,
-    illustrative: canvas.dataset.illustrative === "1",
-    intro: playIntro,
-    onIntroProgress: (p) => {
-      // The headline rises as the planet finishes forming.
-      if (p > 0.32) showTitle();
-    },
-    onIntroDone: () => {
-      showTitle();
-      markIntroSeen();
-    },
-  });
-  if (!playIntro) showTitle();
+  let globe = null;
+  try {
+    globe = mountGlobe(canvas, {
+      routes,
+      illustrative: canvas.dataset.illustrative === "1",
+      intro: playIntro,
+      onIntroProgress: (p) => {
+        // The headline rises as the planet finishes forming.
+        if (p > 0.32) showTitle();
+      },
+      onIntroDone: () => {
+        showTitle();
+        markIntroSeen();
+      },
+    });
+  } catch {
+    globe = null;
+  }
+  if (!playIntro || !globe) showTitle();
 
   if (globe) {
     // Any key or click skips ahead; the intro never blocks anything.
-    const skip = () => globe.skipIntro();
+    const skip = () => globe!.skipIntro();
     window.addEventListener("keydown", skip, { once: true });
 
-    document.querySelectorAll<HTMLElement>("[data-replay-intro]").forEach((btn) =>
-      btn.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
-        if (!reduceMotion) globe.replayIntro();
-      }),
-    );
+    if (!reduceMotion) {
+      document.querySelectorAll<HTMLElement>("[data-replay-intro]").forEach((btn) => {
+        btn.hidden = false;
+        btn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          globe!.replayIntro();
+        });
+      });
+    }
 
     // Scroll-linked: the globe slows and tilts as the hero leaves.
     if (hero) {
@@ -84,7 +92,7 @@ if (canvas) {
       const update = () => {
         ticking = false;
         const h = hero.offsetHeight || 1;
-        globe.setScroll(window.scrollY / h);
+        globe!.setScroll(window.scrollY / h);
       };
       window.addEventListener(
         "scroll",
@@ -97,6 +105,8 @@ if (canvas) {
         { passive: true },
       );
     }
+  } else {
+    canvas.closest(".globe-stage")?.classList.add("is-fallback");
   }
 } else {
   showTitle();

@@ -48,8 +48,21 @@ search?.addEventListener("input", () => {
   t = window.setTimeout(apply, 80);
 });
 
+document.querySelector("[data-news-clear]")?.addEventListener("click", () => {
+  cat = "all";
+  chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.cat === "all")));
+  if (risk) risk.value = "all";
+  if (source) source.value = "all";
+  if (search) search.value = "";
+  apply();
+});
+
 document.querySelectorAll<HTMLImageElement>("img[data-story-img]").forEach((img) => {
-  const fail = () => img.remove();
+  const fail = () => {
+    const item = img.closest<HTMLElement>(".item");
+    img.closest(".thumb")?.remove();
+    item?.classList.add("no-thumb");
+  };
   if (img.complete && img.naturalWidth === 0) fail();
   else img.addEventListener("error", fail, { once: true });
 });

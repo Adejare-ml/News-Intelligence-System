@@ -22,7 +22,7 @@ const alerts = cleanAlerts(data.alerts().alerts ?? []);
     <button class="icon-btn" type="button" data-inbox-close aria-label="Close alerts"><Icon name="x" /></button>
   </header>
   <div class="tools">
-    <span class="meta" data-inbox-summary></span>
+    <span class="meta" data-inbox-summary aria-live="polite"></span>
     <button type="button" class="mark" data-inbox-markall>Mark all read</button>
   </div>
   <ol class="list" data-inbox-list></ol>

@@ -21,6 +21,9 @@ function preselect(form: HTMLFormElement): void {
 document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form) => {
   const status = form.querySelector<HTMLElement>("[data-subscribe-status]");
   const input = form.querySelector<HTMLInputElement>('input[type="email"]');
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+  const label = button?.querySelector<HTMLElement>(".label");
+  const idleLabel = label?.textContent || "Subscribe";
   const say = (msg: string, kind: "ok" | "error" | "" = "") => {
     if (!status) return;
     status.textContent = msg;
@@ -30,12 +33,22 @@ document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form
 
   preselect(form);
   syncRegion(form);
+  form.addEventListener("input", () => {
+    form.classList.remove("is-done");
+    if (status?.classList.contains("error")) say("");
+  });
   form.addEventListener("change", (event) => {
-    if ((event.target as HTMLInputElement).name === "categories") syncRegion(form);
+    form.classList.remove("is-done");
+    if ((event.target as HTMLInputElement).name === "categories") {
+      syncRegion(form);
+      if (status?.classList.contains("error")) say("");
+    }
   });
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (form.classList.contains("is-busy")) return;
+    form.classList.remove("is-done");
     const email = input?.value.trim() || "";
     if (!input || !input.checkValidity() || !email) {
       say("That email address doesn’t look right.", "error");
@@ -49,6 +62,8 @@ document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form
       return;
     }
     form.classList.add("is-busy");
+    if (button) button.disabled = true;
+    if (label) label.textContent = "Subscribing…";
     say("Adding you to the list…");
     try {
       const res = await fetch(form.action, {
@@ -64,7 +79,7 @@ document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form
         }),
       });
       if (res.status === 404 || res.status === 405) {
-        say("Sign-ups open very soon. The brief is already live at the top of this page.", "");
+        say("Email sign-ups work on the live site (auranews.pages.dev). You can still read every brief here.", "");
       } else if (res.ok) {
         const body = (await res.json().catch(() => ({}))) as { message?: string };
         form.classList.add("is-done");
@@ -78,6 +93,8 @@ document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form
       say("You seem to be offline. Please try again.", "error");
     } finally {
       form.classList.remove("is-busy");
+      if (button) button.disabled = false;
+      if (label) label.textContent = idleLabel;
     }
   });
 });
