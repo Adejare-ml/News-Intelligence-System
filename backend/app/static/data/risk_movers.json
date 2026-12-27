@@ -55,15 +55,6 @@
       "previous_mentions": 1
     },
     {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 44.0,
-      "previous_avg": 71.3,
-      "delta": -27.3,
-      "recent_mentions": 6,
-      "previous_mentions": 3
-    },
-    {
       "key": "customs service",
       "label": "Nigeria Customs Service",
       "recent_avg": 32.0,
@@ -80,6 +71,24 @@
       "delta": -19.0,
       "recent_mentions": 2,
       "previous_mentions": 3
+    },
+    {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 45.8,
+      "previous_avg": 62.2,
+      "delta": -16.4,
+      "recent_mentions": 5,
+      "previous_mentions": 4
+    },
+    {
+      "key": "seplat energy",
+      "label": "Seplat Energy",
+      "recent_avg": 30.5,
+      "previous_avg": 15.0,
+      "delta": 15.5,
+      "recent_mentions": 4,
+      "previous_mentions": 1
     },
     {
       "key": "extractive industries transparency initiative",
@@ -109,6 +118,15 @@
       "previous_mentions": 1
     },
     {
+      "key": "reinsurance",
+      "label": "Nigeria Reinsurance",
+      "recent_avg": 45.0,
+      "previous_avg": 35.0,
+      "delta": 10.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
+    },
+    {
       "key": "bua",
       "label": "BUA Group",
       "recent_avg": 35.0,
@@ -125,15 +143,6 @@
       "delta": -7.5,
       "recent_mentions": 2,
       "previous_mentions": 1
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 31.5,
-      "previous_avg": 38.2,
-      "delta": -6.7,
-      "recent_mentions": 24,
-      "previous_mentions": 20
     },
     {
       "key": "godwin emefiele",
@@ -154,33 +163,24 @@
       "previous_mentions": 2
     },
     {
-      "key": "port harcourt refining company",
-      "label": "Port Harcourt Refining Company",
-      "recent_avg": 64.0,
-      "previous_avg": 67.0,
-      "delta": -3.0,
-      "recent_mentions": 3,
-      "previous_mentions": 2
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 32.3,
+      "previous_avg": 37.1,
+      "delta": -4.8,
+      "recent_mentions": 23,
+      "previous_mentions": 21
     },
     {
-      "key": "warri refining and petrochemical company",
-      "label": "Warri Refining and Petrochemical Company",
-      "recent_avg": 64.0,
-      "previous_avg": 67.0,
-      "delta": -3.0,
+      "key": "national insurance commission naicom",
+      "label": "National Insurance Commission (NAICOM)",
+      "recent_avg": 33.3,
+      "previous_avg": 30.0,
+      "delta": 3.3,
       "recent_mentions": 3,
       "previous_mentions": 2
-    },
-    {
-      "key": "financial reporting council of",
-      "label": "Financial Reporting Council of Nigeria",
-      "recent_avg": 12.5,
-      "previous_avg": 15.0,
-      "delta": -2.5,
-      "recent_mentions": 4,
-      "previous_mentions": 1
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-27 14:33:13"
+  "generated": "2026-12-27 18:30:40"
 }

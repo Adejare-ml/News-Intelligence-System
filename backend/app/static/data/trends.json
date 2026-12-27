@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 155,
-  "previous_articles": 77,
+  "recent_articles": 149,
+  "previous_articles": 83,
   "rising": [
     {
       "term": "cbn",
@@ -10,15 +10,15 @@
       "change": 14
     },
     {
-      "term": "lagos",
-      "recent": 13,
-      "previous": 0,
-      "change": 13
-    },
-    {
       "term": "dangote",
       "recent": 13,
       "previous": 2,
+      "change": 11
+    },
+    {
+      "term": "lagos",
+      "recent": 12,
+      "previous": 1,
       "change": 11
     },
     {
@@ -129,18 +129,18 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 77,
-      "previous": 49
+      "recent": 73,
+      "previous": 53
     },
     {
       "category": "Company",
-      "recent": 58,
-      "previous": 20
+      "recent": 57,
+      "previous": 21
     },
     {
       "category": "Legal",
-      "recent": 19,
-      "previous": 7
+      "recent": 18,
+      "previous": 8
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-27 14:33:13"
+  "generated": "2026-12-27 18:30:40"
 }
