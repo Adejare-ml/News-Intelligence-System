@@ -1,8 +1,125 @@
+(function (global) {
+    "use strict";
+
+    const VALID_TONES = new Set(["info", "success", "warn", "error"]);
+    const MAX_TOASTS = 5;
+
+    function getHost() {
+        let host = document.getElementById("aura-toast-host");
+        if (!host && document.body) {
+            host = document.createElement("div");
+            host.id = "aura-toast-host";
+            host.className = "aura-toast-host";
+            host.setAttribute("aria-live", "polite");
+            host.setAttribute("aria-atomic", "true");
+            document.body.appendChild(host);
+        }
+        return host;
+    }
+
+    function safeActionHref(url) {
+        const u = String(url == null ? "" : url).trim();
+        return /^https?:\/\//i.test(u) ? u : null;
+    }
+
+    function show(message, tone = "info", opts = {}) {
+        const host = getHost();
+        if (!host) return { dismiss() {} };
+
+        const safeTone = VALID_TONES.has(tone) ? tone : "info";
+        const options = opts && typeof opts === "object" ? opts : {};
+
+        while (host.children.length >= MAX_TOASTS) {
+            host.removeChild(host.firstElementChild);
+        }
+
+        const toast = document.createElement("div");
+        toast.className = `aura-toast aura-toast--${safeTone}`;
+        toast.setAttribute("role", safeTone === "error" || safeTone === "warn" ? "alert" : "status");
+
+        const body = document.createElement("div");
+        body.className = "aura-toast-body";
+
+        const msgEl = document.createElement("span");
+        msgEl.className = "aura-toast-msg";
+        msgEl.textContent = String(message == null ? "" : message);
+        body.appendChild(msgEl);
+
+        let timer = null;
+        let dismissed = false;
+
+        function dismiss() {
+            if (dismissed) return;
+            dismissed = true;
+            if (timer) clearTimeout(timer);
+            toast.classList.add("is-leaving");
+            const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            setTimeout(() => {
+                if (toast.parentNode) toast.parentNode.removeChild(toast);
+            }, reduced ? 0 : 180);
+        }
+
+        const action = options.action && typeof options.action === "object" ? options.action : null;
+        if (action && action.label) {
+            const href = safeActionHref(action.href);
+            if (href) {
+                const link = document.createElement("a");
+                link.className = "aura-toast-action";
+                link.href = href;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = String(action.label);
+                body.appendChild(link);
+            } else if (typeof action.onClick === "function") {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "aura-toast-action";
+                btn.textContent = String(action.label);
+                btn.addEventListener("click", () => {
+                    action.onClick();
+                    dismiss();
+                });
+                body.appendChild(btn);
+            }
+        }
+
+        toast.appendChild(body);
+
+        const closeBtn = document.createElement("button");
+        closeBtn.type = "button";
+        closeBtn.className = "aura-toast-close";
+        closeBtn.setAttribute("aria-label", "Dismiss notification");
+        closeBtn.textContent = "×";
+        closeBtn.addEventListener("click", dismiss);
+        toast.appendChild(closeBtn);
+
+        host.appendChild(toast);
+
+        const isSticky = Boolean(options.sticky) || (Boolean(action) && options.duration === undefined);
+        if (!isSticky) {
+            const duration = typeof options.duration === "number" && options.duration > 0
+                ? options.duration
+                : (safeTone === "error" ? 6500 : 4200);
+            timer = setTimeout(dismiss, duration);
+        }
+
+        return { dismiss };
+    }
+
+    global.AuraToast = { show };
+})(window);
+
 document.addEventListener("DOMContentLoaded", () => {
     // Determine dynamic serverless database configuration
     // ?static=1 forces serverless/static data mode for local previews without the FastAPI backend
     const isGitHubPages = window.location.hostname.includes("github.io") || window.location.protocol === "file:" || window.location.search.includes("static=1");
     const API_BASE = isGitHubPages ? "data" : "/api/v1";
+    const GITHUB_ACTIONS_URL = "https://github.com/Adejare-ml/News-Intelligence-System/actions";
+
+    const ingestionStatusText = document.getElementById("ingestion-status-text");
+    if (ingestionStatusText) {
+        ingestionStatusText.textContent = isGitHubPages ? "Schedule: 4x daily" : "API: Active";
+    }
 
     // State Variables
     let currentCategory = "";
@@ -60,6 +177,68 @@ document.addEventListener("DOMContentLoaded", () => {
     // Initialize Lucide Icons
     if (window.lucide) {
         window.lucide.createIcons();
+    }
+
+    function createInlineErrorBox({ title, detail, onRetry, warn = false, id = "" }) {
+        const box = document.createElement("div");
+        if (id) box.id = id;
+        box.className = warn ? "inline-error-box is-warn" : "inline-error-box";
+        box.setAttribute("role", warn ? "status" : "alert");
+
+        const textWrap = document.createElement("div");
+        textWrap.className = "inline-error-text";
+
+        const strong = document.createElement("strong");
+        strong.textContent = title;
+        textWrap.appendChild(strong);
+
+        if (detail) {
+            const detailEl = document.createElement("span");
+            detailEl.className = "inline-error-detail";
+            detailEl.textContent = detail;
+            textWrap.appendChild(detailEl);
+        }
+
+        box.appendChild(textWrap);
+
+        if (typeof onRetry === "function") {
+            const retryBtn = document.createElement("button");
+            retryBtn.type = "button";
+            retryBtn.className = "btn btn-secondary btn-sm";
+            retryBtn.textContent = "Retry";
+            retryBtn.addEventListener("click", onRetry);
+            box.appendChild(retryBtn);
+        }
+
+        return box;
+    }
+
+    function flashFeedCount() {
+        const feedCount = document.getElementById("feed-count");
+        if (!feedCount) return;
+        feedCount.classList.remove("is-flashing");
+        void feedCount.offsetWidth;
+        feedCount.classList.add("is-flashing");
+        clearTimeout(flashFeedCount._timer);
+        flashFeedCount._timer = setTimeout(() => {
+            feedCount.classList.remove("is-flashing");
+        }, 1150);
+    }
+
+    function focusFeedPanel() {
+        const feedPanel = document.querySelector(".feed-panel") || document.getElementById("workspace");
+        if (feedPanel && window.AuraMotion && typeof window.AuraMotion.scrollToEl === "function") {
+            window.AuraMotion.scrollToEl(feedPanel, 90);
+        }
+        flashFeedCount();
+    }
+
+    if (modalSourceLink) {
+        modalSourceLink.addEventListener("click", (e) => {
+            if (modalSourceLink.getAttribute("aria-disabled") === "true") {
+                e.preventDefault();
+            }
+        });
     }
 
     // ==========================================
@@ -448,6 +627,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 // Client-side search and category filtering in serverless mode
                 if (allArticles.length === 0) {
                     const res = await fetch(`${API_BASE}/latest.json`);
+                    if (!res.ok) throw new Error(`latest.json: ${res.status} ${res.statusText}`.trim());
                     const raw = await res.json();
                     allArticles = raw.map(normalizeArticle);
                 }
@@ -477,13 +657,20 @@ document.addEventListener("DOMContentLoaded", () => {
             } else {
                 // API mode
                 let url = `${API_BASE}/news?limit=50`;
-                if (category) url += `&category=${category}`;
+                if (category) url += `&category=${encodeURIComponent(category)}`;
                 if (query) {
                     url = `${API_BASE}/search?q=${encodeURIComponent(query)}&limit=30`;
                 }
                 const res = await fetch(url);
+                if (!res.ok) throw new Error(`news feed: ${res.status} ${res.statusText}`.trim());
                 const data = await res.json();
-                articles = query ? data.map(item => normalizeArticle(item.article)) : data.map(normalizeArticle);
+                articles = query ? data.map(item => normalizeArticle(item.article || item)) : data.map(normalizeArticle);
+                if (category) {
+                    articles = articles.filter(a => a && a.category.toLowerCase() === category.toLowerCase());
+                }
+                if (currentRisk) {
+                    articles = articles.filter(a => a && (a.risk_level || "").toLowerCase() === currentRisk.toLowerCase());
+                }
             }
             if (currentSort === "risk") {
                 articles = [...articles].sort((a, b) => (b.risk_score || 0) - (a.risk_score || 0));
@@ -492,8 +679,35 @@ document.addEventListener("DOMContentLoaded", () => {
             renderTrace(query);
         } catch (err) {
             console.error("Error loading news feed:", err);
-            articlesList.innerHTML = `<p class="error-message">Failed to load news streams.</p>`;
+            const feedCount = document.getElementById("feed-count");
+            if (feedCount) feedCount.textContent = "Unable to load feed";
+            articlesList.innerHTML = "";
+            articlesList.appendChild(createInlineErrorBox({
+                title: "Could not load intelligence feed",
+                detail: (err && err.message) || "Network or server error.",
+                onRetry: () => loadNewsFeed(searchInput.value.trim(), currentCategory)
+            }));
         }
+    }
+
+    function removeGraphFallbackBanner() {
+        const existing = document.getElementById("graph-fallback-banner");
+        if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+    }
+
+    function showGraphFallbackBanner() {
+        removeGraphFallbackBanner();
+        const graphPanel = document.querySelector(".graph-panel");
+        if (!graphPanel || !graphPanel.parentNode) return;
+        const banner = createInlineErrorBox({
+            id: "graph-fallback-banner",
+            warn: true,
+            title: "Live relationship graph unavailable — showing sample structure",
+            detail: "Displayed nodes are illustrative placeholder entities rather than live extracted relationships.",
+            onRetry: () => loadAnalyticsAndGraph()
+        });
+        banner.classList.add("graph-fallback-banner");
+        graphPanel.parentNode.insertBefore(banner, graphPanel);
     }
 
     async function loadAnalyticsAndGraph() {
@@ -520,13 +734,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (data && (data.nodes || (data.graph && data.graph.nodes))) {
                 const graph = data.graph || data;
+                removeGraphFallbackBanner();
                 knownEntities = graph.nodes || [];
                 buildKnowledgeGraph(graph);
             } else {
+                knownEntities = [];
+                showGraphFallbackBanner();
                 buildKnowledgeGraph(getFallbackGraphData());
             }
         } catch (err) {
             console.error("Error loading graph analytics:", err);
+            knownEntities = [];
+            showGraphFallbackBanner();
             buildKnowledgeGraph(getFallbackGraphData());
         }
     }
@@ -1124,7 +1343,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const clickedNode = nodes.find(n => n.id === nodeId);
                 if (clickedNode && clickedNode.label) {
                     searchInput.value = clickedNode.label;
-                    loadNewsFeed(clickedNode.label);
+                    loadNewsFeed(clickedNode.label, currentCategory).then(() => focusFeedPanel());
                 }
             } else {
                 resetHighlight();
@@ -1176,7 +1395,20 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         }
 
-        modalSourceLink.href = safeUrl(art.url);
+        const verifiedUrl = safeUrl(art.url);
+        if (modalSourceLink) {
+            modalSourceLink.href = verifiedUrl;
+            if (verifiedUrl === "#") {
+                modalSourceLink.setAttribute("aria-disabled", "true");
+                modalSourceLink.removeAttribute("target");
+                modalSourceLink.textContent = "Original link unavailable";
+            } else {
+                modalSourceLink.removeAttribute("aria-disabled");
+                modalSourceLink.setAttribute("target", "_blank");
+                modalSourceLink.setAttribute("rel", "noopener noreferrer");
+                modalSourceLink.innerHTML = `<i data-lucide="external-link"></i> View Original Article`;
+            }
+        }
 
         // Render Tabs
         tabExec.innerText = art.summary_executive || "No summary available.";
@@ -1236,7 +1468,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag.addEventListener("click", () => {
                 closeModal();
                 searchInput.value = m.name;
-                loadNewsFeed(m.name, currentCategory);
+                loadNewsFeed(m.name, currentCategory).then(() => focusFeedPanel());
             });
             modalEntities.appendChild(tag);
         });
@@ -1410,11 +1642,8 @@ document.addEventListener("DOMContentLoaded", () => {
         btn.addEventListener("click", () => {
             filterBtns.forEach(b => b.classList.remove("active"));
             btn.classList.add("active");
-            currentCategory = btn.getAttribute("data-category");
-            
-            // Clear search when filtering categories
-            searchInput.value = "";
-            loadNewsFeed("", currentCategory);
+            currentCategory = btn.getAttribute("data-category") || "";
+            loadNewsFeed(searchInput.value.trim(), currentCategory);
         });
     });
 
@@ -1468,7 +1697,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function exportIntelligenceCSV() {
         if (!allArticles || allArticles.length === 0) {
-            alert("No articles loaded yet to export.");
+            window.AuraToast.show("No articles loaded yet to export.", "warn");
             return;
         }
 
@@ -1507,6 +1736,7 @@ document.addEventListener("DOMContentLoaded", () => {
         link.click();
         document.body.removeChild(link);
         URL.revokeObjectURL(url);
+        window.AuraToast.show(`Exported ${allArticles.length} intelligence record(s) to CSV.`, "success");
     }
 
     // PSC Disclosure Modal & Beneficial Ownership (UBO) Intelligence Handlers
@@ -2118,20 +2348,43 @@ document.addEventListener("DOMContentLoaded", () => {
     // Accepts either a record index (from the table, exact — a person can be a
     // PSC of several companies) or a person name (from the network map, which
     // aggregates by person).
-    window.openPSCDossier = function(ref) {
+    window.openPSCDossier = async function(ref) {
         if (!pscDossierModal || !pscDossierBody) return;
+
+        if (!allPscRecords.length) {
+            const reportRecords = window.AuraReport && window.AuraReport.state && window.AuraReport.state.records;
+            if (Array.isArray(reportRecords) && reportRecords.length > 0) {
+                allPscRecords = reportRecords.slice();
+                pscFlagContext = null;
+                pscLoadState = "ready";
+                usingDemoPsc = allPscRecords.some(r => String(r && r.Source).toLowerCase() === "seed");
+            } else {
+                await loadPSCRecords();
+            }
+        }
 
         let record = null;
         let records = [];
         if (typeof ref === "number" && !isNaN(ref)) {
             record = allPscRecords[ref] || null;
             const name = record ? (record["Person Name"] || "") : "";
-            records = allPscRecords.filter(r => (r["Person Name"] || "").toLowerCase() === name.toLowerCase());
+            records = allPscRecords.filter(r => (r["Person Name"] || "").trim().toLowerCase() === name.trim().toLowerCase());
         } else {
-            records = allPscRecords.filter(r => (r["Person Name"] || "").toLowerCase() === String(ref || "").toLowerCase());
+            const target = String(ref || "").trim().toLowerCase();
+            records = allPscRecords.filter(r => (r["Person Name"] || "").trim().toLowerCase() === target);
             record = records[0] || null;
         }
-        if (!record) return;
+        if (!record) {
+            if (pscLoadState === "error") {
+                window.AuraToast.show(
+                    `Could not load PSC ownership records${pscLoadError ? `: ${pscLoadError}` : "."}`,
+                    "error"
+                );
+            } else {
+                window.AuraToast.show("Could not find detailed ownership record.", "warn");
+            }
+            return;
+        }
 
         const flags = getRecordRedFlags(record);
         const isPep = (record["PEP Status"] || "").toLowerCase().startsWith("yes");
@@ -2269,14 +2522,22 @@ document.addEventListener("DOMContentLoaded", () => {
         const copyBtn = document.getElementById("dossier-copy-json");
         if (copyBtn) {
             copyBtn.addEventListener("click", () => {
+                if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+                    window.AuraToast.show("Clipboard access is unavailable in this browser context.", "error");
+                    return;
+                }
                 navigator.clipboard.writeText(JSON.stringify(record, null, 2)).then(() => {
                     const original = copyBtn.innerHTML;
                     copyBtn.innerHTML = `<i data-lucide="check" style="width:14px; height:14px;"></i> Copied`;
                     if (window.lucide) window.lucide.createIcons();
+                    window.AuraToast.show("Copied ownership record JSON to clipboard.", "success");
                     setTimeout(() => {
                         copyBtn.innerHTML = original;
                         if (window.lucide) window.lucide.createIcons();
                     }, 2000);
+                }).catch((err) => {
+                    console.error("Failed to copy dossier JSON:", err);
+                    window.AuraToast.show("Could not copy JSON to clipboard — check clipboard permissions.", "error");
                 });
             });
         }
@@ -2302,13 +2563,17 @@ document.addEventListener("DOMContentLoaded", () => {
      */
     function pscExportGuard(what) {
         if (pscLoadState === "error") {
-            alert(`Cannot build the ${what}: the PSC register did not load`
-                + (pscLoadError ? ` (${pscLoadError})` : "")
-                + ".\n\nAn export made now would understate the register rather than reflect it. Retry the load first.");
+            window.AuraToast.show(
+                `Cannot build the ${what}: the PSC register did not load${pscLoadError ? ` (${pscLoadError})` : ""}. Retry the load first.`,
+                "error"
+            );
             return false;
         }
         if (!allPscRecords || allPscRecords.length === 0) {
-            alert(`Nothing to put in the ${what}: the PSC register loaded and holds no disclosures yet.`);
+            window.AuraToast.show(
+                `Nothing to put in the ${what}: the PSC register loaded and holds no disclosures yet.`,
+                "warn"
+            );
             return false;
         }
         return true;
@@ -2345,6 +2610,7 @@ document.addEventListener("DOMContentLoaded", () => {
         link.click();
         document.body.removeChild(link);
         URL.revokeObjectURL(url);
+        window.AuraToast.show(`Exported ${allPscRecords.length} PSC record(s) to CSV.`, "success");
     }
 
     // Export PSC Compliance Report
@@ -2412,54 +2678,62 @@ document.addEventListener("DOMContentLoaded", () => {
             a.click();
             URL.revokeObjectURL(url);
         }
+        window.AuraToast.show("Compiled CAMA 2020 PSC compliance audit brief.", "success");
     }
 
     // Ingest trigger
-    triggerIngestBtn.addEventListener("click", async () => {
-        triggerIngestBtn.disabled = true;
-        const icon = triggerIngestBtn.querySelector("i");
-        if (icon) icon.classList.add("spin");
-        
-        // Add a pulsing effect to the button itself
-        triggerIngestBtn.style.animation = "activePulse 1.5s infinite";
+    if (triggerIngestBtn) {
+        triggerIngestBtn.addEventListener("click", async () => {
+            if (isGitHubPages) {
+                window.AuraToast.show(
+                    "Static deployment detected. Scrapers run automatically 4x daily via GitHub Actions — run the workflow manually there if needed.",
+                    "info",
+                    {
+                        sticky: true,
+                        action: {
+                            label: "Open GitHub Actions",
+                            href: GITHUB_ACTIONS_URL
+                        }
+                    }
+                );
+                return;
+            }
 
-        if (isGitHubPages) {
-            // Simulated delay for loading effect
-            await new Promise(r => setTimeout(r, 800));
-            
-            triggerIngestBtn.style.animation = "";
-            triggerIngestBtn.disabled = false;
-            if (icon) icon.classList.remove("spin");
-            
-            // Show custom informational modal for GitHub Pages
-            alert("Cloud Deployment Detected!\n\nBecause this dashboard is hosted serverlessly on GitHub Pages, the intelligence scrapers run securely on a fixed cloud schedule (8 AM, 2 PM, 7 PM).\n\nTo trigger an immediate data ingestion manually, please visit your GitHub Repository -> Actions Tab -> Run Workflow.");
-            window.open("https://github.com/Adejare-ml/News-Intelligence-System/actions", "_blank");
-        } else {
+            triggerIngestBtn.disabled = true;
+            const icon = triggerIngestBtn.querySelector("i, svg");
+            if (icon) icon.classList.add("spin");
+            triggerIngestBtn.style.animation = "activePulse 1.5s infinite";
+
             try {
                 const res = await fetch(`${API_BASE}/news/trigger-ingest`, { method: "POST" });
-                const data = await res.json();
-                
-                alert("Local background news collection enqueued successfully. Wait a few moments then refresh!");
-                
-                // Reload stats and feed after 3 seconds
-                setTimeout(() => {
-                    loadDashboardStats();
-                    loadNewsFeed("", currentCategory);
-                    loadAnalyticsAndGraph();
-                    
-                    triggerIngestBtn.style.animation = "";
-                    triggerIngestBtn.disabled = false;
-                    if (icon) icon.classList.remove("spin");
-                }, 3000);
+                if (!res.ok) {
+                    let detail = `${res.status} ${res.statusText}`.trim();
+                    try {
+                        const errBody = await res.json();
+                        if (errBody && errBody.detail) detail = errBody.detail;
+                    } catch (e) {}
+                    throw new Error(detail);
+                }
+                await res.json();
+                window.AuraToast.show("Ingestion pipeline finished — refreshing intelligence views.", "success");
+                await Promise.all([
+                    loadDashboardStats(),
+                    loadNewsFeed(searchInput.value.trim(), currentCategory),
+                    loadAnalyticsAndGraph()
+                ]);
             } catch (err) {
                 console.error("Failed to trigger ingestion:", err);
-                alert("Failed to connect to local ingestion server.");
+                window.AuraToast.show(
+                    `Failed to trigger ingestion${err && err.message ? `: ${err.message}` : "."}`,
+                    "error"
+                );
+            } finally {
                 triggerIngestBtn.style.animation = "";
                 triggerIngestBtn.disabled = false;
                 if (icon) icon.classList.remove("spin");
             }
-        }
-    });
+        });
+    }
 
     // Search Toggle
     searchTypeToggle.addEventListener("change", (e) => {
@@ -2498,14 +2772,22 @@ document.addEventListener("DOMContentLoaded", () => {
         copyReportBtn.addEventListener("click", () => {
             const contentText = reportMdContent.innerText || reportMdContent.textContent;
             if (!contentText) return;
+            if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+                window.AuraToast.show("Clipboard access is unavailable in this browser context.", "error");
+                return;
+            }
             navigator.clipboard.writeText(contentText).then(() => {
                 const orig = copyReportBtn.innerHTML;
                 copyReportBtn.innerHTML = `<i data-lucide="check"></i> Copied!`;
                 if (window.lucide) window.lucide.createIcons();
+                window.AuraToast.show("Copied report text to clipboard.", "success");
                 setTimeout(() => {
                     copyReportBtn.innerHTML = orig;
                     if (window.lucide) window.lucide.createIcons();
                 }, 2000);
+            }).catch((err) => {
+                console.error("Failed to copy report:", err);
+                window.AuraToast.show("Could not copy report to clipboard — check clipboard permissions.", "error");
             });
         });
     }
@@ -2578,7 +2860,12 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         } catch (err) {
             console.error("Error loading report content:", err);
-            reportMdContent.innerHTML = `<p class="error-message">Failed to load report document content.</p>`;
+            reportMdContent.innerHTML = "";
+            reportMdContent.appendChild(createInlineErrorBox({
+                title: "Failed to load report document",
+                detail: (err && err.message) || "Network or server error.",
+                onRetry: () => loadReportContent(filename)
+            }));
         }
     }
 
@@ -2589,6 +2876,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (isGitHubPages) {
                 if (allReports.length === 0) {
                     const res = await fetch(`${API_BASE}/reports.json`);
+                    if (!res.ok) throw new Error(`reports.json: ${res.status} ${res.statusText}`.trim());
                     allReports = await res.json();
                 }
                 
@@ -2607,6 +2895,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 files.sort((a,b) => b.created_at.localeCompare(a.created_at));
             } else {
                 const res = await fetch(`${API_BASE}/reports`);
+                if (!res.ok) throw new Error(`reports: ${res.status} ${res.statusText}`.trim());
                 files = await res.json();
             }
             
@@ -2631,8 +2920,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 const item = document.createElement("div");
                 item.className = "report-archive-item";
                 item.innerHTML = `
-                    <span class="date">${f.created_at}</span>
-                    <span class="title">${f.display_name || f.filename}</span>
+                    <span class="date">${esc(f.created_at)}</span>
+                    <span class="title">${esc(f.display_name || f.filename)}</span>
                 `;
                 item.addEventListener("click", () => {
                     document.querySelectorAll(".report-archive-item").forEach(item => item.classList.remove("active"));
@@ -2643,7 +2932,12 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         } catch (err) {
             console.error("Error loading reports list:", err);
-            reportsArchiveList.innerHTML = `<p style="font-size:12px; color:var(--text-muted); padding:10px;">Archive loading failed.</p>`;
+            reportsArchiveList.innerHTML = "";
+            reportsArchiveList.appendChild(createInlineErrorBox({
+                title: "Archive loading failed",
+                detail: (err && err.message) || "Network or server error.",
+                onRetry: () => loadReportsList()
+            }));
         }
     }
 
@@ -2667,30 +2961,56 @@ document.addEventListener("DOMContentLoaded", () => {
         if (e.target === reportsModal) closeReportsModal();
     });
 
-    compileReportBtn.addEventListener("click", async () => {
-        if (isGitHubPages) {
-            alert("Report compilation in production runs automatically 3x daily via GitHub Actions. If you need manual compilation, run the pipeline command locally or trigger it from your GitHub Repository Actions tab.");
-            return;
-        }
-        
-        compileReportBtn.disabled = true;
-        const icon = compileReportBtn.querySelector("i");
-        if (icon) icon.classList.add("spin");
-        
-        try {
-            const res = await fetch(`${API_BASE}/reports/trigger`, { method: "POST" });
-            const data = await res.json();
-            alert(`Report compilation success: report_latest.md has been regenerated!`);
-            loadReportsList();
-            loadReportContent("latest");
-        } catch (err) {
-            console.error("Failed to compile report:", err);
-            alert("Report compile failed.");
-        } finally {
-            compileReportBtn.disabled = false;
-            if (icon) icon.classList.remove("spin");
-        }
-    });
+    if (compileReportBtn) {
+        compileReportBtn.addEventListener("click", async () => {
+            if (isGitHubPages) {
+                window.AuraToast.show(
+                    "Static deployment detected. Daily briefs compile automatically on schedule via GitHub Actions.",
+                    "info",
+                    {
+                        sticky: true,
+                        action: {
+                            label: "Open GitHub Actions",
+                            href: GITHUB_ACTIONS_URL
+                        }
+                    }
+                );
+                return;
+            }
+            
+            compileReportBtn.disabled = true;
+            const icon = compileReportBtn.querySelector("i, svg");
+            if (icon) icon.classList.add("spin");
+            
+            try {
+                const res = await fetch(`${API_BASE}/reports/trigger`, { method: "POST" });
+                if (!res.ok) {
+                    let detail = `${res.status} ${res.statusText}`.trim();
+                    try {
+                        const errBody = await res.json();
+                        if (errBody && errBody.detail) detail = errBody.detail;
+                    } catch (e) {}
+                    throw new Error(detail);
+                }
+                await res.json();
+                window.AuraToast.show("Report compiled successfully — latest brief refreshed.", "success");
+                loadReportsList();
+                loadReportContent("latest");
+                if (window.AuraReport && typeof window.AuraReport.reloadBrief === "function") {
+                    window.AuraReport.reloadBrief();
+                }
+            } catch (err) {
+                console.error("Failed to compile report:", err);
+                window.AuraToast.show(
+                    `Report compilation failed${err && err.message ? `: ${err.message}` : "."}`,
+                    "error"
+                );
+            } finally {
+                compileReportBtn.disabled = false;
+                if (icon) icon.classList.remove("spin");
+            }
+        });
+    }
 
     // ==========================================
     // TEST SURFACE

@@ -27,7 +27,8 @@
     // cards that no observer is watching -- without this flag they stayed at
     // opacity 0 forever and filtering blanked the register for every visitor
     // without prefers-reduced-motion.
-    var state = { records: [], summary: null, reports: [], filter: "all", query: "", revealedOnce: false };
+    var state = { records: [], summary: null, reports: [], filter: "all", query: "", revealedOnce: false, registerError: null };
+    var briefRequestId = 0;
 
     function el(id) { return doc.getElementById(id); }
 
@@ -35,6 +36,82 @@
         return String(str == null ? "" : str)
             .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
             .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function createErrorBox(title, detail, onRetry) {
+        var box = doc.createElement("div");
+        box.className = "inline-error-box";
+        box.setAttribute("role", "alert");
+
+        var textWrap = doc.createElement("div");
+        textWrap.className = "inline-error-text";
+
+        var strong = doc.createElement("strong");
+        strong.textContent = title;
+        textWrap.appendChild(strong);
+
+        if (detail) {
+            var sub = doc.createElement("span");
+            sub.className = "inline-error-detail";
+            sub.textContent = detail;
+            textWrap.appendChild(sub);
+        }
+
+        box.appendChild(textWrap);
+
+        if (typeof onRetry === "function") {
+            var retryBtn = doc.createElement("button");
+            retryBtn.type = "button";
+            retryBtn.className = "btn btn-secondary btn-sm";
+            retryBtn.textContent = "Retry";
+            retryBtn.addEventListener("click", onRetry);
+            box.appendChild(retryBtn);
+        }
+
+        return box;
+    }
+
+    function showBriefLoading(message) {
+        var body = el("brief-body");
+        if (body) {
+            body.innerHTML = '<div class="loading-placeholder"><div class="spinner"></div><p>'
+                + esc(message || "Loading brief…") + "</p></div>";
+        }
+        var toc = el("brief-toc-list");
+        if (toc) toc.innerHTML = '<li class="toc-empty">Loading…</li>';
+    }
+
+    function renderBriefError(title, err, onRetry) {
+        var body = el("brief-body");
+        if (body) {
+            body.innerHTML = "";
+            var detail = err && err.message ? err.message : "Network or server error.";
+            body.appendChild(createErrorBox(title, detail, onRetry));
+        }
+        var toc = el("brief-toc-list");
+        if (toc) toc.innerHTML = '<li class="toc-empty">Unavailable</li>';
+    }
+
+    function syncSearchClear() {
+        var search = el("register-search");
+        var clearBtn = el("register-search-clear");
+        if (clearBtn) {
+            clearBtn.hidden = !(search && search.value.length > 0);
+        }
+    }
+
+    function updateRegisterCount(shown, total) {
+        var countEl = el("register-count");
+        if (!countEl) return;
+        if (state.registerError) {
+            countEl.textContent = "Control register unavailable";
+            return;
+        }
+        if (typeof total !== "number") {
+            countEl.textContent = "";
+            return;
+        }
+        countEl.textContent = "Showing " + shown + " of " + total + " control records";
     }
 
     // =====================================================================
@@ -136,7 +213,13 @@
         if (meta) {
             var bits = [];
             if (generated) bits.push('<span><i data-lucide="clock"></i> As of ' + esc(generated[1].trim()) + "</span>");
-            bits.push('<span><i data-lucide="database"></i> ' + (summary ? summary.total : 0) + " tracked control records</span>");
+            if (summary) {
+                bits.push('<span><i data-lucide="database"></i> ' + summary.total + " tracked control records</span>");
+            } else if (state.registerError) {
+                bits.push('<span class="meta-warn"><i data-lucide="alert-circle"></i> Control register unavailable</span>');
+            } else {
+                bits.push('<span><i data-lucide="database"></i> 0 tracked control records</span>');
+            }
             if (summary && summary.isDemo) {
                 bits.push('<span class="meta-warn"><i data-lucide="flask-conical"></i> Illustrative data</span>');
             }
@@ -204,6 +287,8 @@
         if (!markdown || !markdown.trim()) {
             body.innerHTML = '<p class="empty-note">No brief has been published yet. '
                 + "The pipeline writes one on each scheduled run.</p>";
+            var tocList = el("brief-toc-list");
+            if (tocList) tocList.innerHTML = '<li class="toc-empty">No sections</li>';
             return;
         }
 
@@ -380,12 +465,47 @@
 
     function renderRegisterList() {
         var host = el("register-list");
-        if (!host || !state.summary) return;
+        if (!host) return;
+
+        if (state.registerError) {
+            updateRegisterCount(0, null);
+            host.innerHTML = "";
+            host.appendChild(createErrorBox(
+                "Could not load the PSC register.",
+                state.registerError,
+                loadRegister
+            ));
+            return;
+        }
+
+        if (!state.summary) return;
+
+        if (state.summary.total === 0) {
+            updateRegisterCount(0, 0);
+            host.innerHTML = '<p class="empty-note">No PSC disclosures have been recorded yet.</p>';
+            return;
+        }
 
         var items = visibleItems();
+        updateRegisterCount(items.length, state.summary.total);
 
         if (!items.length) {
-            host.innerHTML = '<p class="empty-note">No control records match this filter.</p>';
+            host.innerHTML = '<div class="empty-note empty-state">'
+                + "<p>No control records match this filter.</p>"
+                + '<button type="button" class="btn btn-secondary btn-sm" id="register-clear-filters-btn">Clear filters</button>'
+                + "</div>";
+            var clearBtn = el("register-clear-filters-btn");
+            if (clearBtn) {
+                clearBtn.addEventListener("click", function () {
+                    state.filter = "all";
+                    state.query = "";
+                    var search = el("register-search");
+                    if (search) search.value = "";
+                    syncSearchClear();
+                    renderFilters();
+                    renderRegisterList();
+                });
+            }
             return;
         }
 
@@ -403,8 +523,6 @@
             btn.addEventListener("click", function () {
                 var name = btn.getAttribute("data-dossier");
                 if (global.openPSCDossier) {
-                    var pscModal = el("psc-modal");
-                    if (pscModal) pscModal.classList.add("active");
                     global.openPSCDossier(name);
                 }
             });
@@ -468,12 +586,22 @@
     // =====================================================================
 
     function loadRegister() {
+        var host = el("register-list");
+        state.registerError = null;
+        if (host && (!state.summary || host.querySelector(".inline-error-box"))) {
+            host.innerHTML = '<div class="loading-placeholder"><div class="spinner"></div><p>Loading the PSC register…</p></div>';
+        }
+
         return fetch(DATA + "/significant_control.json")
-            .then(function (res) { return res.ok ? res.json() : []; })
-            .catch(function () { return []; })
+            .then(function (res) {
+                if (!res.ok) throw new Error("HTTP " + res.status + (res.statusText ? " " + res.statusText : ""));
+                return res.json();
+            })
             .then(function (records) {
-                state.records = Array.isArray(records) ? records : [];
+                if (!Array.isArray(records)) throw new Error("Unexpected register payload");
+                state.records = records;
                 state.summary = PSC.summarise(state.records);
+                state.registerError = null;
 
                 var banner = el("register-demo-banner");
                 if (banner) banner.hidden = !state.summary.isDemo;
@@ -482,26 +610,94 @@
                 renderBandScale();
                 renderFilters();
                 renderRegisterList();
+            })
+            .catch(function (err) {
+                state.records = [];
+                state.summary = null;
+                state.registerError = (err && err.message) || "Network or server error.";
+
+                var banner = el("register-demo-banner");
+                if (banner) banner.hidden = true;
+                var kpis = el("register-kpis");
+                if (kpis) kpis.innerHTML = "";
+                var scale = el("band-scale");
+                if (scale) scale.innerHTML = "";
+                renderFilters();
+                renderRegisterList();
             });
     }
 
     function loadBrief() {
+        var reqId = ++briefRequestId;
+        showBriefLoading("Loading the latest brief…");
+
         return fetch(DATA + "/report_latest.md")
-            .then(function (res) { return res.ok ? res.text() : ""; })
-            .catch(function () { return ""; })
+            .then(function (res) {
+                if (!res.ok) throw new Error("HTTP " + res.status + (res.statusText ? " " + res.statusText : ""));
+                return res.text();
+            })
             .then(function (markdown) {
+                if (reqId !== briefRequestId) return markdown;
                 renderBrief(markdown);
                 renderHero(markdown);
                 return markdown;
+            })
+            .catch(function (err) {
+                if (reqId !== briefRequestId) return "";
+                renderBriefError("Could not load the latest executive brief.", err, loadBrief);
+                renderHero(null);
+                return "";
+            });
+    }
+
+    function loadArchiveFile(file) {
+        var reqId = ++briefRequestId;
+        showBriefLoading("Loading brief edition…");
+
+        return fetch(DATA + "/archives/" + encodeURIComponent(file))
+            .then(function (res) {
+                if (!res.ok) throw new Error("HTTP " + res.status + (res.statusText ? " " + res.statusText : ""));
+                return res.text();
+            })
+            .then(function (markdown) {
+                if (reqId !== briefRequestId) return;
+                renderBrief(markdown);
+            })
+            .catch(function (err) {
+                if (reqId !== briefRequestId) return;
+                renderBriefError("Could not load this brief edition.", err, function () {
+                    loadArchiveFile(file);
+                });
             });
     }
 
     function loadArchive() {
         var select = el("brief-archive-select");
         if (!select) return Promise.resolve();
+
+        select.addEventListener("change", function () {
+            if (select.value === "latest") { loadBrief(); return; }
+            if (select.value.indexOf("file:") === 0) {
+                loadArchiveFile(select.value.slice(5));
+                return;
+            }
+            ++briefRequestId;
+            var wanted = select.value.slice(4); // "gen:" prefix
+            var match = state.reports.filter(function (r) {
+                return String(r.Generated || r.Date || "Edition") === wanted;
+            })[0];
+            if (!match) {
+                renderBriefError("Could not locate the selected brief edition.", null, loadBrief);
+                return;
+            }
+            renderBrief(match.Content);
+        });
+
         return fetch(DATA + "/reports.json")
-            .then(function (res) { return res.ok ? res.json() : []; })
-            .catch(function () { return []; })
+            .then(function (res) {
+                if (!res.ok) throw new Error("HTTP " + res.status + (res.statusText ? " " + res.statusText : ""));
+                return res.json();
+            })
             .then(function (rows) {
                 state.reports = Array.isArray(rows) ? rows : [];
                 var options = ['<option value="latest">Latest</option>'];
@@ -529,23 +725,16 @@
                         options.push('<option value="' + esc(value) + '">' + esc(label) + "</option>");
                     });
                 select.innerHTML = options.join("");
-
-                select.addEventListener("change", function () {
-                    if (select.value === "latest") { loadBrief(); return; }
-                    if (select.value.indexOf("file:") === 0) {
-                        var file = select.value.slice(5);
-                        fetch(DATA + "/archives/" + encodeURIComponent(file))
-                            .then(function (res) { return res.ok ? res.text() : ""; })
-                            .catch(function () { return ""; })
-                            .then(renderBrief);
-                        return;
-                    }
-                    var wanted = select.value.slice(4); // "gen:" prefix
-                    var match = state.reports.filter(function (r) {
-                        return String(r.Generated || r.Date || "Edition") === wanted;
-                    })[0];
-                    renderBrief(match ? match.Content : "");
-                });
+            })
+            .catch(function (err) {
+                state.reports = [];
+                select.innerHTML = '<option value="latest">Latest (archive unavailable)</option>';
+                if (global.AuraToast) {
+                    global.AuraToast.show(
+                        "Could not load brief archive editions" + (err && err.message ? " (" + err.message + ")" : "") + ".",
+                        "warn"
+                    );
+                }
             });
     }
 
@@ -587,14 +776,46 @@
         if (print) print.addEventListener("click", function () { global.print(); });
 
         var search = el("register-search");
+        var searchBtn = el("register-search-btn");
+        var clearBtn = el("register-search-clear");
+        var debounce = null;
+
+        function applyRegisterSearch() {
+            clearTimeout(debounce);
+            state.query = search ? search.value.trim().toLowerCase() : "";
+            syncSearchClear();
+            renderRegisterList();
+        }
+
         if (search) {
-            var debounce = null;
             search.addEventListener("input", function () {
+                syncSearchClear();
                 clearTimeout(debounce);
                 debounce = setTimeout(function () {
                     state.query = search.value.trim().toLowerCase();
                     renderRegisterList();
                 }, 180);
+            });
+            search.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                    e.preventDefault();
+                    applyRegisterSearch();
+                }
+            });
+            syncSearchClear();
+        }
+
+        if (searchBtn) {
+            searchBtn.addEventListener("click", applyRegisterSearch);
+        }
+
+        if (clearBtn) {
+            clearBtn.addEventListener("click", function () {
+                if (search) {
+                    search.value = "";
+                    search.focus();
+                }
+                applyRegisterSearch();
             });
         }
 
@@ -610,12 +831,19 @@
      * with =, +, - or @ are prefixed so a spreadsheet does not execute them.
      */
     function exportRegisterCsv() {
+        if (state.registerError) {
+            if (global.AuraToast) global.AuraToast.show("Cannot export: the PSC register could not be loaded.", "error");
+            return;
+        }
         // What you see is what you export: the same filtered, searched,
         // worst-first set the list is showing. Exporting the full register
         // while a "Red flags" filter is active silently handed the reader
         // rows the screen never showed.
         var items = visibleItems();
-        if (!items.length) return;
+        if (!items.length) {
+            if (global.AuraToast) global.AuraToast.show("No matching PSC records to export.", "warn");
+            return;
+        }
 
         var headers = ["Person Name", "Company", "Nature of Control", "Percentage", "Share Band",
             "Direct %", "Indirect %", "Voting Rights %", "Intermediate Entities", "Board Role",
@@ -654,6 +882,9 @@
         link.click();
         doc.body.removeChild(link);
         URL.revokeObjectURL(url);
+        if (global.AuraToast) {
+            global.AuraToast.show("Exported " + items.length + " PSC record(s) to CSV.", "success");
+        }
     }
 
     function init() {
@@ -682,5 +913,5 @@
         init();
     }
 
-    global.AuraReport = { state: state, reload: loadRegister };
+    global.AuraReport = { state: state, reload: loadRegister, reloadBrief: loadBrief };
 })(window);

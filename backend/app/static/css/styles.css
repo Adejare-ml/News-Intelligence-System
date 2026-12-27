@@ -391,6 +391,8 @@ body {
     padding: 8px 12px;
     font-size: 13px;
     width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
 }
 
 .search-box button {
@@ -409,6 +411,29 @@ body {
 
 .search-box button:hover {
     color: var(--primary);
+}
+
+.search-box .search-clear-btn {
+    min-width: 32px;
+    min-height: 32px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin-right: 2px;
+    border-radius: 6px;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.search-box .search-clear-btn[hidden] {
+    display: none;
+}
+
+.search-box .search-clear-btn:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.08);
 }
 
 .search-options {
@@ -540,6 +565,26 @@ input:checked + .slider:before {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.feed-count.is-flashing {
+    color: var(--secondary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .feed-count.is-flashing {
+        animation: auraFeedFlash 1.1s var(--ease-out);
+    }
+
+    @keyframes auraFeedFlash {
+        0%   { color: #fff; box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.25); background-color: rgba(6, 182, 212, 0.2); border-radius: 4px; }
+        100% { box-shadow: 0 0 0 0 transparent; background-color: transparent; }
+    }
+}
+
+.register-controls #register-count {
+    flex: 1 0 100%;
 }
 
 .sort-control {
@@ -1747,4 +1792,194 @@ div.vis-tooltip {
 .aura-pager-status {
     color: var(--text-muted);
     font-size: 13px;
+}
+
+/* ==========================================================
+   Inline Retry Banners, Disabled Links & Toast Notifications
+   ========================================================== */
+
+.modal-actions a[aria-disabled="true"],
+.btn[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.inline-error-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: rgba(244, 63, 94, 0.08);
+    border: 1px solid rgba(244, 63, 94, 0.3);
+    border-left: 3px solid var(--danger);
+    color: var(--text-primary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.inline-error-box.is-warn {
+    background: rgba(249, 115, 22, 0.08);
+    border-color: rgba(249, 115, 22, 0.3);
+    border-left-color: var(--warning);
+}
+
+.inline-error-text {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.inline-error-text strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fda4af;
+    margin-bottom: 2px;
+}
+
+.inline-error-box.is-warn .inline-error-text strong {
+    color: #fdba74;
+}
+
+.inline-error-detail {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.aura-toast-host {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: min(400px, calc(100vw - 32px));
+    pointer-events: none;
+}
+
+.aura-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(17, 20, 32, 0.92);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    border: 1px solid var(--hairline-strong);
+    border-left: 3px solid var(--secondary);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    color: var(--text-primary);
+    font-size: 13px;
+    line-height: 1.45;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.aura-toast.is-leaving {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.aura-toast--info { border-left-color: var(--secondary); }
+.aura-toast--success { border-left-color: var(--success); }
+.aura-toast--warn { border-left-color: var(--warning); }
+.aura-toast--error { border-left-color: var(--danger); }
+
+.aura-toast-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.aura-toast-msg {
+    overflow-wrap: anywhere;
+}
+
+.aura-toast-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--secondary);
+    background: rgba(6, 182, 212, 0.12);
+    border: 1px solid rgba(6, 182, 212, 0.35);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.aura-toast-action:hover,
+.aura-toast-action:focus-visible {
+    background: rgba(6, 182, 212, 0.22);
+    border-color: var(--secondary);
+    color: #fff;
+}
+
+.aura-toast-close {
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 17px;
+    line-height: 1;
+    transition: color 0.15s ease, background 0.15s ease;
+}
+
+.aura-toast-close:hover,
+.aura-toast-close:focus-visible {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .aura-toast {
+        animation: auraToastIn 0.22s var(--ease-out);
+    }
+
+    @keyframes auraToastIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aura-toast {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.motion-paused .aura-toast {
+    animation: none !important;
+    transition: none !important;
+}
+
+@media (max-width: 640px) {
+    .aura-toast-host {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        max-width: none;
+    }
 }
