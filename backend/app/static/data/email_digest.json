@@ -1,24 +1,22 @@
 {
-  "edition": "20261226-14100-preview",
+  "edition": "20261227-14119-preview",
   "preview": true,
-  "built_at": "2026-12-26 20:54:49",
-  "date": "Saturday 26 December 2026",
-  "subject": "AURA alert · Sat 26 Dec · Solid minerals sector plagued by 19 critical gaps – NEITI",
-  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 8 stories, 2 risk alerts",
+  "built_at": "2026-12-27 02:32:35",
+  "date": "Sunday 27 December 2026",
+  "subject": "AURA alert · Sun 27 Dec · Solid minerals sector plagued by 19 critical gaps – NEITI",
+  "preheader": "Also: Otedola, Dangote, Elumelu lead wave of insider share buys in 2026 · 10 stories, 2 risk alerts",
   "since": "Fri 25 Dec, 15:51 Lagos",
-  "through_id": 14100,
+  "through_id": 14119,
   "stats": {
-    "reports": 8,
-    "stories": 8,
-    "outlets": 7,
+    "reports": 10,
+    "stories": 10,
+    "outlets": 9,
     "risk_alerts": 2,
     "public_money": 2,
-    "appointments": 0,
+    "appointments": 1,
     "ownership": 3
   },
-  "nothing_in": [
-    "appointments"
-  ],
+  "nothing_in": [],
   "overview": [
     {
       "text": "Directors of several NGX 30 companies increased their shareholdings during 2026, according to a Nairametrics review of insider disclosures.",
@@ -178,35 +176,34 @@
     },
     {
       "n": 5,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "theme": "People",
+      "event_type": "Appointment",
       "flags": [],
       "alert": false,
       "risk": "",
-      "headline": "FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
-      "byline": "legit · Fri 25 Dec, 15:54 Lagos",
-      "outlet": "legit",
-      "what_happened": "The Nigeria Customs Service Board has approved a 90-day amnesty for owners of illegally imported vehicles to regularise their documentation and pay outstanding duties and taxes. The programme is a one-off that will not be extended, according to the Customs Service.",
+      "headline": "Bala Wunti: A Three-decade Journey Through Nigeria’s Oil and Gas Industry, Politics",
+      "byline": "ThisDay · Sun 27 Dec, 02:15 Lagos",
+      "outlet": "ThisDay",
+      "what_happened": "Dr Bala Wunti, a former NNPC executive who retired in mid-2025 after leading PPMC and NAPIMS, declared for the 2027 Bauchi governorship on the APC platform in April 2026. He lost the APC primary in May 2026, polling 13,648 votes, and was later named the first Chief Executive Officer of the World Energy Council's Nigeria committee in August.",
       "key_facts": [
-        "The decision was reached at the Board's 66th Regular Meeting, held on Tuesday.",
-        "The amnesty is a one-time initiative and will not be renewed after the approved period.",
-        "Beneficiaries must pay applicable import duties and taxes to bring vehicles into compliance."
+        "Dr Bala Wunti left the Nigerian National Petroleum Company (NNPC) in 2025 after three decades.",
+        "Wunti declared for the 2027 Bauchi governorship on the APC platform in April 2026.",
+        "In August he became the first Chief Executive Officer of the World Energy Council's Nigeria committee."
       ],
       "timeline": [],
       "headline_only": false,
-      "analysis": [
-        "Why it matters: The amnesty allows owners of irregularly imported vehicles to settle Customs obligations and aims to increase government revenue collection and improve import compliance."
-      ],
+      "analysis": [],
       "ownership_caveat": "",
       "named": [
-        "Nigeria Customs Service",
-        "Nigeria Customs Service Board",
-        "Taiwo Oyedele",
-        "Abdullahi Maiwada"
+        "Nigerian National Petroleum Company",
+        "Petroleum Products Marketing Company",
+        "National Petroleum Investment Management Services",
+        "World Energy Council Nigeria Committee",
+        "Economic and Financial Crimes Commission"
       ],
       "source": {
-        "outlet": "legit",
-        "url": "https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/"
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/27/bala-wunti-a-three-decade-journey-through-nigerias-oil-and-gas-industry-politics/"
       },
       "also_reported": [],
       "also_more": 0
@@ -215,20 +212,34 @@
   "also": [
     {
       "n": 6,
+      "theme": "Regulation & enforcement",
+      "text": "legit reports: FG gives owners of illegally imported cars 90 days to pay duties, regularise vehicles",
+      "outlet": "legit",
+      "url": "https://www.legit.ng/business-economy/industry/1748681-nigeria-customs-announces-90-day-amnesty-owners-illegally-imported-vehicles/"
+    },
+    {
+      "n": 7,
       "theme": "Public money",
       "text": "Zamfara State Governor Dauda Lawal has delivered projects worth N31 billion in Bukkuyum Local Government Area and pledged further developments.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxfZUVGYXdta2p6enlnSjNBU2hLc0wxN3dCVHVLTHVxb1FlVlo2YUloYTVWQXY2aUVGd3lxYVVLSDg2M3pqOTFINTFaTTZPYzI3OTFSeXhVdGFYWkNwSEhKX3dINEdvMEtycFg3ZnQ1c1BVQTdhV2N0ZE9VRURuMEpZUC1Dc05kZ0J4Qy1fLUE5SzY4bWhlZnRENmhHX1ZuOGQ3X3JLRkpTOXdVbUNvNkpwMEpaVTJ0bkZRVw?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "Nigeria has begun publishing the cocoa price and printing it on farmers' receipts, according to a Vanguard News report.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDBGWEZRb1lTZG9RRVFaQU9KcTJFM0lsOGNDbUFQWHRSSEtaemVfTlpJRUxOUUxfOTdpTDFwMHZ1aFFVZHZZOVBWTFZiSmQweEpnaV9MNUc3ajl0cHJsWE0xNzA0dTVtZkxyeU1EMnJ4TFRyZGZhZzNmLU4weE9nRDdGZG83M1VhOFBLXzNfeUJCS1k3QUpLaG5sRlR6TXllR2840gGoAUFVX3lxTE9xQmxCQ2hsaXpVRkpOcHFTQjdJMFdYUkdfRTZjUk9BTG55MF9PSXdQQWNVeTVIY3V5U2hXNFFpNnZhOXlndGpudlNoLS05T1YyYlJXSzNlSVk3c2lYR3YyNTJGWTFTMUN5eF93UzJfRzZab091SERTNFlkRnZFanc1RFhFTFIyQXktdWV2N3p2UmRjaUFsZnZydmh4bjd2ZHJ3SVBuT0F6aA?oc=5"
+    },
+    {
+      "n": 9,
       "theme": "Other",
       "text": "The Financial Reporting Council (FRC) of Nigeria plans to expand its capacity to strengthen fiscal oversight, according to a Guardian Nigeria report.",
       "outlet": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDZMN1NDMWhuZ29TTjg3SHAzeDZiU3JTTnJHTktmbmM5M1o2ZGtoUlpudlVaQndKT2VHQXNnbmpweXRQVV95UmgzTWZoX1NZZjdPOXZkSHFpbTFFMmZYQTZoZkdJZWFkRVFURjdobXFRcWdvRXRJbU9WYTVMSTNMQzdtT3VnS1ZjT0NLdURTcVlCeHdVU2MxNWtxTUdFTTQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 10,
       "theme": "Other",
       "text": "A new Kugbo Terminal is set to open on December 27, and roadside parks are facing closure as a result.",
       "outlet": "Voice of Nigeria",
@@ -277,6 +288,10 @@
     {
       "term": "NUPRC",
       "meaning": "Nigerian Upstream Petroleum Regulatory Commission"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
     },
     {
       "term": "AURA risk rating",
