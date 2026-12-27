@@ -2,11 +2,11 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 124 reports tracked by AURA.
+Mentioned in 125 reports tracked by AURA.
 
-- Mentions tracked: 124
+- Mentions tracked: 125
 - Holdings: 0
-- Recent stories: 4
+- Recent stories: 3
 - Last seen: 25 Dec 2026
 
 ## In the news
@@ -14,7 +14,6 @@ Mentioned in 124 reports tracked by AURA.
 - [NNPC, UTM commit $2.5bn to offshore gas project](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/) · The Punch · 23 Dec 2026
 - [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/) · The Punch · 22 Dec 2026
 - [NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records](https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html) · Premium Times · 23 Dec 2026
-- [Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out](https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/) · Rigzone · 22 Dec 2026
 
 ## Often named with
 

@@ -121,6 +121,24 @@
       "risk": "High"
     },
     {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9a1739aaff3e",
+      "label": "National Petroleum Investment Management Services",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "853be176be4f",
+      "label": "World Energy Council Nigeria Committee",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "01391c4b85e7",
       "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "type": "agency",
@@ -217,21 +235,9 @@
       "risk": "Low"
     },
     {
-      "id": "02bcb5f5a7b4",
-      "label": "Jigawa State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "cd72c19626f6",
-      "label": "Independent Corrupt Practices and Other Related Offences Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
+      "id": "9e4ed276bed6",
+      "label": "Bala Wunti",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -441,24 +447,6 @@
     {
       "id": "0c2be969618b",
       "label": "Federal Government of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "0c6e44f7bf19",
-      "label": "Bayo Ojulari",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "9f61cc002c75",
-      "label": "Manish Mundra",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b2f90c62a68f",
-      "label": "Indorama Eleme Petrochemicals Limited",
       "type": "company",
       "risk": "Low"
     },
@@ -727,6 +715,12 @@
       "risk": "Low"
     },
     {
+      "id": "a5443515f025",
+      "label": "Nigerian Electricity Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "0c25b2dab487",
       "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
@@ -734,6 +728,18 @@
     }
   ],
   "edges": [
+    {
+      "id": "1f9b439d1315",
+      "from": "9e4ed276bed6",
+      "to": "853be176be4f",
+      "label": "Appointed as Former Managing Director, PPMC; former head, NAPIMS; First CEO, World Energy Council Nigeria committee"
+    },
+    {
+      "id": "6f6d36996ff5",
+      "from": "9e4ed276bed6",
+      "to": "283e1d4aa831",
+      "label": "Appointed as APC gubernatorial aspirant, Bauchi State"
+    },
     {
       "id": "adc38c9f0fd4",
       "from": "3e45c1f8a33f",
@@ -871,18 +877,6 @@
       "from": "1a17418ea885",
       "to": "0c2be969618b",
       "label": "Appointed as President of Nigeria"
-    },
-    {
-      "id": "f17d6ec81b5e",
-      "from": "0c6e44f7bf19",
-      "to": "f38bd75574f6",
-      "label": "Appointed as Group Chief Executive Officer, NNPC"
-    },
-    {
-      "id": "5570a43b7f4b",
-      "from": "9f61cc002c75",
-      "to": "b2f90c62a68f",
-      "label": "Appointed as Managing Director, Indorama Eleme Petrochemicals Limited"
     },
     {
       "id": "ee173444ce0d",

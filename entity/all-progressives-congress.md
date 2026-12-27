@@ -17,6 +17,7 @@ Stories in the last 90 days that named both. Being named together is not a repor
 
 ## Appointments and departures
 
+- 27 Dec 2026: **Bala Wunti**, APC gubernatorial aspirant, Bauchi State
 - 29 Oct 2026: **Uzodimma**, Senatorial Candidate (resignation)
 - 29 Oct 2026: **Okorocha**, Senatorial Candidate (appointment)
 - 26 Oct 2026: **Festus Keyamo**, Head of Air Mobilisation (appointment)
