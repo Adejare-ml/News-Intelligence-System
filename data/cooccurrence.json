@@ -2,10 +2,6 @@
   "window_days": 90,
   "nodes": [
     {
-      "key": "abubakar malami",
-      "label": "Abubakar Malami"
-    },
-    {
       "key": "adeniyi adeyemi",
       "label": "Adeniyi Adeyemi"
     },
@@ -416,10 +412,6 @@
     {
       "key": "ma am energy",
       "label": "MA'AM Energy Limited"
-    },
-    {
-      "key": "mambilla hydropower project",
-      "label": "Mambilla Hydropower Project"
     },
     {
       "key": "manish mundra",
@@ -939,11 +931,6 @@
       "weight": 4
     },
     {
-      "a": "central bank of",
-      "b": "socio economic rights and accountability project",
-      "weight": 4
-    },
-    {
       "a": "coronation insurance",
       "b": "coronation registrars",
       "weight": 4
@@ -1179,6 +1166,11 @@
       "weight": 3
     },
     {
+      "a": "central bank of",
+      "b": "socio economic rights and accountability project",
+      "weight": 3
+    },
+    {
       "a": "coronation insurance",
       "b": "exchange",
       "weight": 3
@@ -1251,6 +1243,11 @@
     {
       "a": "economic and financial crimes commission",
       "b": "godwin emefiele",
+      "weight": 3
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "national petroleum company",
       "weight": 3
     },
     {
@@ -1422,11 +1419,6 @@
       "a": "sunbeth treenuts and sesame",
       "b": "uac of",
       "weight": 3
-    },
-    {
-      "a": "abubakar malami",
-      "b": "mambilla hydropower project",
-      "weight": 2
     },
     {
       "a": "adeniyi adeyemi",
@@ -1906,11 +1898,6 @@
     {
       "a": "diezani alison madueke",
       "b": "economic and financial crimes commission",
-      "weight": 2
-    },
-    {
-      "a": "economic and financial crimes commission",
-      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2534,5 +2521,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-26 20:54:49"
+  "generated": "2026-12-27 02:32:35"
 }
