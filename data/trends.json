@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 149,
-  "previous_articles": 83,
+  "recent_articles": 148,
+  "previous_articles": 84,
   "rising": [
     {
       "term": "cbn",
@@ -16,12 +16,6 @@
       "change": 11
     },
     {
-      "term": "lagos",
-      "recent": 12,
-      "previous": 1,
-      "change": 11
-    },
-    {
       "term": "nmdpra",
       "recent": 13,
       "previous": 3,
@@ -31,6 +25,12 @@
       "term": "project",
       "recent": 12,
       "previous": 3,
+      "change": 9
+    },
+    {
+      "term": "lagos",
+      "recent": 11,
+      "previous": 2,
       "change": 9
     },
     {
@@ -129,8 +129,8 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 73,
-      "previous": 53
+      "recent": 72,
+      "previous": 54
     },
     {
       "category": "Company",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-27 18:30:40"
+  "generated": "2026-12-27 21:30:29"
 }
