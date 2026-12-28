@@ -350,6 +350,10 @@
       "label": "Indorama Universal PTE Limited"
     },
     {
+      "key": "inter bank settlement system",
+      "label": "Nigeria Inter-Bank Settlement System"
+    },
+    {
       "key": "international monetary fund",
       "label": "International Monetary Fund"
     },
@@ -480,6 +484,10 @@
     {
       "key": "national information technology development agency",
       "label": "National Information Technology Development Agency"
+    },
+    {
+      "key": "national insurance commission",
+      "label": "National Insurance Commission"
     },
     {
       "key": "national insurance commission naicom",
@@ -626,6 +634,10 @@
       "label": "Nigeria Reinsurance"
     },
     {
+      "key": "reinsurance corporation",
+      "label": "Nigeria Reinsurance Corporation"
+    },
+    {
       "key": "renaissance africa energy company",
       "label": "Renaissance Africa Energy Company"
     },
@@ -747,7 +759,7 @@
     },
     {
       "key": "united bank for africa",
-      "label": "United Bank for Africa"
+      "label": "United Bank for Africa Plc"
     },
     {
       "key": "university of nsukka",
@@ -907,11 +919,6 @@
       "weight": 5
     },
     {
-      "a": "all progressives congress",
-      "b": "independent national electoral commission",
-      "weight": 4
-    },
-    {
       "a": "bola tinubu",
       "b": "federal government of",
       "weight": 4
@@ -1034,6 +1041,11 @@
     {
       "a": "airtel",
       "b": "house of representatives",
+      "weight": 3
+    },
+    {
+      "a": "all progressives congress",
+      "b": "independent national electoral commission",
       "weight": 3
     },
     {
@@ -1698,12 +1710,22 @@
     },
     {
       "a": "central bank of",
+      "b": "inter bank settlement system",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
       "b": "international monetary fund",
       "weight": 2
     },
     {
       "a": "central bank of",
       "b": "murtala mohammed",
+      "weight": 2
+    },
+    {
+      "a": "central bank of",
+      "b": "national information technology development agency",
       "weight": 2
     },
     {
@@ -2182,6 +2204,11 @@
       "weight": 2
     },
     {
+      "a": "inter bank settlement system",
+      "b": "national information technology development agency",
+      "weight": 2
+    },
+    {
       "a": "inyang ekwo",
       "b": "ogunmuyiwa balogun",
       "weight": 2
@@ -2347,6 +2374,16 @@
       "weight": 2
     },
     {
+      "a": "national insurance commission",
+      "b": "nicon insurance",
+      "weight": 2
+    },
+    {
+      "a": "national insurance commission",
+      "b": "reinsurance corporation",
+      "weight": 2
+    },
+    {
       "a": "national insurance commission naicom",
       "b": "olusegun ayo omosehin",
       "weight": 2
@@ -2409,6 +2446,11 @@
     {
       "a": "nicon insurance",
       "b": "olusegun ayo omosehin",
+      "weight": 2
+    },
+    {
+      "a": "nicon insurance",
+      "b": "reinsurance corporation",
       "weight": 2
     },
     {
@@ -2512,5 +2554,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-27 21:30:29"
+  "generated": "2026-12-28 02:51:44"
 }

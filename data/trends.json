@@ -1,25 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 148,
-  "previous_articles": 84,
+  "recent_articles": 142,
+  "previous_articles": 94,
   "rising": [
     {
       "term": "cbn",
-      "recent": 14,
+      "recent": 15,
       "previous": 0,
-      "change": 14
+      "change": 15
     },
     {
       "term": "dangote",
-      "recent": 13,
+      "recent": 14,
       "previous": 2,
-      "change": 11
-    },
-    {
-      "term": "nmdpra",
-      "recent": 13,
-      "previous": 3,
-      "change": 10
+      "change": 12
     },
     {
       "term": "project",
@@ -28,16 +22,16 @@
       "change": 9
     },
     {
-      "term": "lagos",
-      "recent": 11,
-      "previous": 2,
-      "change": 9
-    },
-    {
       "term": "utm",
       "recent": 9,
       "previous": 0,
       "change": 9
+    },
+    {
+      "term": "nmdpra",
+      "recent": 12,
+      "previous": 4,
+      "change": 8
     },
     {
       "term": "companies",
@@ -62,14 +56,26 @@
       "recent": 7,
       "previous": 0,
       "change": 7
+    },
+    {
+      "term": "others",
+      "recent": 7,
+      "previous": 0,
+      "change": 7
     }
   ],
   "falling": [
     {
       "term": "refineries",
-      "recent": 2,
+      "recent": 1,
+      "previous": 11,
+      "change": -10
+    },
+    {
+      "term": "chinese",
+      "recent": 1,
       "previous": 10,
-      "change": -8
+      "change": -9
     },
     {
       "term": "akk",
@@ -82,12 +88,6 @@
       "recent": 0,
       "previous": 8,
       "change": -8
-    },
-    {
-      "term": "chinese",
-      "recent": 2,
-      "previous": 9,
-      "change": -7
     },
     {
       "term": "abuja",
@@ -129,13 +129,13 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 72,
-      "previous": 54
+      "recent": 67,
+      "previous": 61
     },
     {
       "category": "Company",
-      "recent": 57,
-      "previous": 21
+      "recent": 56,
+      "previous": 24
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-27 21:30:29"
+  "generated": "2026-12-28 02:51:44"
 }

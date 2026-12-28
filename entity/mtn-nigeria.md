@@ -2,11 +2,16 @@
 
 Company or body · Telecoms
 
-Mentioned in 22 reports tracked by AURA.
+Mentioned in 23 reports tracked by AURA.
 
-- Mentions tracked: 22
+- Mentions tracked: 23
 - Holdings: 0
-- Last seen: 22 Dec 2026
+- Recent stories: 1
+- Last seen: 28 Dec 2026
+
+## In the news
+
+- [Nigeria Moves to Secure Financial Data as CBN Inspects Local Centres](https://www.thisdaylive.com/2026/12/28/nigeria-moves-to-secure-financial-data-as-cbn-inspects-local-centres/) · ThisDay · 28 Dec 2026
 
 ## Often named with
 

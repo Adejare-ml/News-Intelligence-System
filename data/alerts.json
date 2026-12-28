@@ -1,6 +1,29 @@
 {
   "alerts": [
     {
+      "date": "2026-12-28",
+      "title": "2026: Recapitalisation, litigations drove insurance industry shake-up",
+      "url": "https://punchng.com/2026-recapitalisation-litigations-drove-insurance-industry-shake-up/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Universal Insurance Plc",
+        "FPNG Co-Nvest Limited",
+        "NICON Insurance Limited",
+        "Nigeria Reinsurance Corporation",
+        "National Insurance Commission",
+        "Pinheiro LP",
+        "Cornerstone Insurance Plc",
+        "FIN Insurance Company Limited",
+        "Cornerstone Life Assurance Limited",
+        "Goldlink Insurance Plc",
+        "Staco Insurance",
+        "Royal Exchange Prudential Life Assurance Plc",
+        "Ogbonna Chukwumerije"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "title": "Solid minerals sector plagued by 19 critical gaps \u2013 NEITI",
       "url": "https://punchng.com/solid-minerals-sector-plagued-by-19-critical-gaps-neiti/?utm_source=rss.punchng.com&utm_medium=web",
@@ -1532,29 +1555,8 @@
       "entities": [
         "Atiku Abubakar"
       ]
-    },
-    {
-      "date": "2026-09-28",
-      "title": "SERAP gives CBN seven days to account for allegedly diverted $6.23m election funds, \u20a61.63t other public funds - theeagleonline.com.ng",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV2ZwWTFBcnhENnRKbDFnbzVTanAxYm8zWkhoUEt3RnZKUW9pZkZOZEdKR25yUmZaS0tTa2JkOU5FUEwwRjlFTnFOa0loTVpHRGxLRUtlOF9TTVdJaDlMekRrbGJjdVZRY0F5aTJ4UkllQnRkTlN6Snc5V0xlc1pZdTR1aHdBc0p5aUY4ckY5YjBaT0tQay1yX0VVME5PSFZ5Q2JUcURWSFFCeHB1S2w4SWZZMTMwcjI4emd0b0NWSGhVUDRVNVh6WG9HSlJqTmNwMTVTbF9Ma0VHM2h3cVBz?oc=5",
-      "source": "theeagleonline.com.ng",
-      "risk_score": 75,
-      "risk_level": "High",
-      "entities": [
-        "Central Bank of Nigeria",
-        "Socio-Economic Rights and Accountability Project"
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "title": "Court convicts 21 firms of operating illegal investment schemes, imposes N630m fines - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd01ucFFZMExRSERPbHUzb0IxaFV5T1BMc2RyMmVIb2NBMGQ5RW1mVTFiXzAtZWlIQjhvR2o5eDNTN1dWenZnanhndFlTSmZoUl9nQjQ3dWYyd25mU2RwUjZxODFxSU83enNQQXJSSmVUV3NkT2NmUVhpX2dqNVhnTmItNVJxWVpJelctYUdXOHVqQ0NDVHVCcUNVZ3lqQ2lNNm1sRDkxOXdHUExET0Q0YXk3cmNuWmpKaW0wQzNtRDRwTTFmS3BWbEktUHN2V3lpNTBRejBmYw?oc=5",
-      "source": "Premium Times Nigeria",
-      "risk_score": 65,
-      "risk_level": "High",
-      "entities": []
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-27 21:30:29"
+  "generated": "2026-12-28 02:51:44"
 }

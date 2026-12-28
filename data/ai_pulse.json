@@ -1,64 +1,69 @@
 {
-  "generated": "2026-12-27 21:30:12",
+  "generated": "2026-12-28 02:51:36",
   "models": [
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 1041,
+      "likes": 1080,
       "downloads": 14124
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2146,
+      "likes": 2196,
       "downloads": 83905
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 2938,
+      "likes": 2973,
       "downloads": 52407
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 11946,
+      "likes": 11989,
       "downloads": 567520
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5298,
+      "likes": 5334,
       "downloads": 235891
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "task": "text-generation",
-      "likes": 1205,
-      "downloads": 22136
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 610,
+      "likes": 633,
       "downloads": 12050
     },
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 550,
+      "likes": 658,
       "downloads": 0
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "task": "text-generation",
+      "likes": 1232,
+      "downloads": 22136
     }
   ],
   "papers": [
+    {
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "upvotes": 6
+    },
     {
       "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
       "url": "https://huggingface.co/papers/2612.41052",
@@ -77,16 +82,11 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "url": "https://huggingface.co/papers/2612.41450",
-      "upvotes": 186
+      "upvotes": 187
     },
     {
       "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
       "url": "https://huggingface.co/papers/2612.34295",
-      "upvotes": 3
-    },
-    {
-      "title": "Language Models as Observers of Their Own Bias",
-      "url": "https://huggingface.co/papers/2612.34280",
       "upvotes": 3
     }
   ]
