@@ -6,14 +6,13 @@ Mentioned in 125 reports tracked by AURA.
 
 - Mentions tracked: 125
 - Holdings: 0
-- Recent stories: 3
+- Recent stories: 2
 - Last seen: 25 Dec 2026
 
 ## In the news
 
 - [NNPC, UTM commit $2.5bn to offshore gas project](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/) · The Punch · 23 Dec 2026
 - [NNPC, NMDPRA disagree over refinery crude](https://punchng.com/nnpc-nmdpra-disagree-over-refinery-crude/) · The Punch · 22 Dec 2026
-- [NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records](https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html) · Premium Times · 23 Dec 2026
 
 ## Often named with
 

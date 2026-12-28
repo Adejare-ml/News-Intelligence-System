@@ -1,92 +1,92 @@
 {
-  "generated": "2026-12-28 02:51:36",
+  "generated": "2026-12-28 17:47:22",
   "models": [
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 1080,
-      "downloads": 14124
-    },
-    {
-      "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "task": "image-text-to-text",
-      "likes": 2196,
-      "downloads": 83905
-    },
-    {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "task": "image-text-to-text",
-      "likes": 2973,
-      "downloads": 52407
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "task": "image-text-to-text",
-      "likes": 11989,
-      "downloads": 567520
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "task": "image-text-to-text",
-      "likes": 5334,
-      "downloads": 235891
-    },
-    {
-      "id": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "task": "text-generation",
-      "likes": 633,
-      "downloads": 12050
+      "likes": 1156,
+      "downloads": 16497
     },
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 658,
+      "likes": 981,
       "downloads": 0
     },
     {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "task": "image-text-to-text",
+      "likes": 2250,
+      "downloads": 90848
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "task": "image-text-to-text",
+      "likes": 3023,
+      "downloads": 55069
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "task": "image-text-to-text",
+      "likes": 12082,
+      "downloads": 582664
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 1232,
-      "downloads": 22136
+      "likes": 671,
+      "downloads": 14797
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "task": "image-text-to-text",
+      "likes": 5387,
+      "downloads": 246100
+    },
+    {
+      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "task": "image-text-to-text",
+      "likes": 612,
+      "downloads": 1419588
     }
   ],
   "papers": [
     {
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "url": "https://huggingface.co/papers/2612.40074",
-      "upvotes": 6
-    },
-    {
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "url": "https://huggingface.co/papers/2612.41052",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "url": "https://huggingface.co/papers/2612.38166",
       "upvotes": 0
     },
     {
-      "title": "Knowledge Distillation as Conditional Generation",
-      "url": "https://huggingface.co/papers/2507.14503",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "upvotes": 5
+    },
+    {
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "url": "https://huggingface.co/papers/2612.40950",
+      "upvotes": 0
+    },
+    {
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "upvotes": 3
+    },
+    {
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "url": "https://huggingface.co/papers/2612.40707",
       "upvotes": 2
     },
     {
-      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-      "url": "https://huggingface.co/papers/2612.38130",
-      "upvotes": 10
-    },
-    {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "upvotes": 187
-    },
-    {
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "url": "https://huggingface.co/papers/2612.34295",
+      "title": "Motion World Models for Robot Control",
+      "url": "https://huggingface.co/papers/2612.41448",
       "upvotes": 3
     }
   ]

@@ -418,6 +418,10 @@
       "label": "MA'AM Energy Limited"
     },
     {
+      "key": "mafab communications",
+      "label": "Mafab Communications Limited"
+    },
+    {
       "key": "manish mundra",
       "label": "Manish Mundra"
     },
@@ -560,10 +564,6 @@
     {
       "key": "ogunwuyi",
       "label": "Ogunwuyi"
-    },
-    {
-      "key": "ojulari",
-      "label": "Ojulari"
     },
     {
       "key": "okra",
@@ -1174,6 +1174,11 @@
       "weight": 3
     },
     {
+      "a": "communications commission",
+      "b": "mtn",
+      "weight": 3
+    },
+    {
       "a": "coronation insurance",
       "b": "exchange",
       "weight": 3
@@ -1705,11 +1710,6 @@
     },
     {
       "a": "central bank of",
-      "b": "house of representatives",
-      "weight": 2
-    },
-    {
-      "a": "central bank of",
       "b": "inter bank settlement system",
       "weight": 2
     },
@@ -1745,7 +1745,7 @@
     },
     {
       "a": "communications commission",
-      "b": "mtn",
+      "b": "mafab communications",
       "weight": 2
     },
     {
@@ -2294,6 +2294,11 @@
       "weight": 2
     },
     {
+      "a": "mafab communications",
+      "b": "mtn",
+      "weight": 2
+    },
+    {
       "a": "manufacturers association of",
       "b": "ogunmuyiwa balogun",
       "weight": 2
@@ -2396,11 +2401,6 @@
     {
       "a": "national petroleum company",
       "b": "natural resource governance institute",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
-      "b": "ojulari",
       "weight": 2
     },
     {
@@ -2554,5 +2554,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-28 02:51:44"
+  "generated": "2026-12-28 17:47:28"
 }
