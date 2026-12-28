@@ -1,301 +1,82 @@
 {
-  "edition": "20261228-14209",
-  "preview": false,
-  "built_at": "2026-12-28 17:47:28",
-  "date": "Monday 28 December 2026",
-  "subject": "AURA alert · Mon 28 Dec · MTN Nigeria to pay N754 billion for MAFAB spectrum acquisition",
-  "preheader": "Also: 2026: Recapitalisation, litigations drove insurance industry shake-up · 6 stories, 1 risk alert",
-  "since": "Sun 27 Dec, 15:33 Lagos",
-  "through_id": 14209,
+  "edition": "20261229-14251-preview",
+  "preview": true,
+  "built_at": "2026-12-28 23:24:10",
+  "date": "Tuesday 29 December 2026",
+  "subject": "AURA · Tue 29 Dec · 1 story",
+  "preheader": "Underage admission: JAMB challenges Appeal Court ruling at Supreme Court · 1 story, 0 risk alerts",
+  "since": "Mon 28 Dec, 18:47 Lagos",
+  "through_id": 14251,
   "stats": {
-    "reports": 7,
-    "stories": 6,
-    "outlets": 4,
-    "risk_alerts": 1,
+    "reports": 2,
+    "stories": 1,
+    "outlets": 1,
+    "risk_alerts": 0,
     "public_money": 0,
     "appointments": 0,
     "ownership": 0
   },
   "nothing_in": [
+    "risk alerts",
     "public-money decisions",
     "appointments",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "Nigeria's insurance recapitalisation exercise was completed on 31 July 2026 under the Nigerian Insurance Industry Reform Act 2025, with 48 insurers and two reinsurers meeting the requirements.",
+      "text": "The Joint Admissions and Matriculation Board (JAMB) has challenged an Appeal Court ruling on underage admission at the Supreme Court.",
       "card": 1,
-      "outlet": "Punch"
-    },
-    {
-      "text": "MTN Nigeria will pay approximately N754 billion for 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited; 30% was paid in 2026, with instalments due in 2027.",
-      "card": 2,
-      "outlet": "Nairametrics"
-    },
-    {
-      "text": "New listings on the Nigerian Exchange in 2026 reached N84 trillion, with Dangote Petroleum Refinery & Petrochemicals listings contributing 78.41 per cent of the total.",
-      "card": 3,
-      "outlet": "ThisDay"
-    },
-    {
-      "text": "The Central Bank of Nigeria has begun assessing local data centres ahead of the 1 January 2027 deadline for keeping payment data generated in Nigeria within the country.",
-      "card": 5,
-      "outlet": "ThisDay"
-    },
-    {
-      "text": "The Nigerian Communications Commission says it will introduce policy interventions to expand 5G access and ease 4G congestion, focusing on lower 5G device costs and piloting 3.5 GHz spectrum.",
-      "card": 6,
-      "outlet": "ThisDay"
+      "outlet": "The Guardian"
     }
   ],
-  "insights": [
-    {
-      "label": "Across stories",
-      "text": "Capital and listings run through several cards: insurers completed recapitalisation, and banks and insurers listed shares linked to regulator recapitalisation directives, within N84 trillion of new NGX listings in 2026.",
-      "cards": [
-        1,
-        3
-      ],
-      "outlets": [
-        "Punch",
-        "ThisDay"
-      ]
-    },
-    {
-      "label": "What to watch",
-      "text": "Which data centres and cloud providers will the CBN's assessment clear before the 1 January 2027 payment data deadline?",
-      "cards": [
-        5
-      ],
-      "outlets": [
-        "ThisDay"
-      ]
-    }
-  ],
+  "insights": [],
   "cards": [
     {
       "n": 1,
-      "theme": "Ownership & capital",
-      "event_type": "Restructuring",
-      "flags": [
-        "Alert"
-      ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 62/100",
-      "headline": "2026: Recapitalisation, litigations drove insurance industry shake-up",
-      "byline": "Punch · Mon 28 Dec, 02:15 Lagos",
-      "outlet": "Punch",
-      "what_happened": "Nigeria's insurance industry was reshaped in 2026 by a recapitalisation exercise completed on 31 July under the Nigerian Insurance Industry Reform Act 2025, alongside litigation and corporate restructuring. NAICOM revoked the operating licence of Universal Insurance Plc for failing to meet the non-life minimum capital requirement, and the Nigerian Exchange suspended trading in its shares effective 20 August 2026.",
-      "key_facts": [
-        "The insurance industry recapitalisation exercise was completed on 31 July, 2026, under the Nigerian Insurance Industry Reform Act 2025.",
-        "The exercise attracted approximately N1.079tn in industry capital, with 48 insurance companies and two reinsurance companies meeting the requirements.",
-        "The Nigerian Exchange suspended trading in Universal Insurance shares effective 20 August, 2026."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [],
-      "ownership_caveat": "",
-      "named": [
-        "Universal Insurance Plc",
-        "FPNG Co-Nvest Limited",
-        "NICON Insurance Limited",
-        "Nigeria Reinsurance Corporation",
-        "National Insurance Commission"
-      ],
-      "source": {
-        "outlet": "Punch",
-        "url": "https://punchng.com/2026-recapitalisation-litigations-drove-insurance-industry-shake-up/?utm_source=rss.punchng.com&utm_medium=web"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 2,
-      "theme": "Ownership & capital",
-      "event_type": "Acquisition",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 25/100",
-      "headline": "MTN Nigeria to pay N754 billion for MAFAB spectrum acquisition",
-      "byline": "Nairametrics · Mon 28 Dec, 12:20 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "MTN Nigeria will pay approximately N754 billion to acquire 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited, following final approval by the Nigerian Communications Commission (NCC). MTN Group disclosed the transaction to shareholders, stating 30% of the consideration was paid in 2026 with the balance due in instalments in 2027.",
-      "key_facts": [
-        "MTN Nigeria will pay approximately N754 billion for 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited.",
-        "An initial 30% of the total consideration was paid in 2026, with remaining instalments payable in 2027.",
-        "The transfer covers 20MHz of FDD spectrum in the 2.1GHz band and 100MHz of TDD spectrum in the 3.5GHz band."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: A transaction of this size shows how public spectrum resources are reallocated between telecoms operators under NCC oversight. The payment will be funded from existing cash resources and available financing facilities."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "MTN Nigeria",
-        "MAFAB Communications Limited",
-        "Nigerian Communications Commission"
-      ],
-      "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/28/mtn-nigeria-to-pay-n754-billion-for-mafab-spectrum-acquisition/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 3,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
+      "theme": "Other",
+      "event_type": "Other",
       "flags": [],
       "alert": false,
       "risk": "",
-      "headline": "Dangote Refinery, Others Push New Listings on NGX to N84tn",
-      "byline": "ThisDay · Mon 28 Dec, 03:39 Lagos",
-      "outlet": "ThisDay",
-      "what_happened": "New listings on the Nigerian Exchange (NGX) in 2026 reached N84 trillion, driven mainly by the admission of Dangote Petroleum Refinery & Petrochemicals FZE. Banks and insurers also listed shares linked to recapitalisation directives from the Central Bank of Nigeria and the National Insurance Commission.",
+      "headline": "Underage admission: JAMB challenges Appeal Court ruling at Supreme Court",
+      "byline": "The Guardian · Mon 28 Dec, 12:41 Lagos",
+      "outlet": "The Guardian",
+      "what_happened": "The Joint Admissions and Matriculation Board (JAMB) has challenged an Appeal Court ruling on underage admission at the Supreme Court.",
       "key_facts": [
-        "New listings on the NGX in 2026 reached N84 trillion.",
-        "Dangote Petroleum Refinery & Petrochemicals listings of N65.87 trillion contributed 78.41 per cent of the N84 trillion.",
-        "Lagos State on February 9, 2026 listed a N230 billion series 4, 10-year 16.25% fixed rate bond due 2035.",
-        "Presco Plc listed N236.7 billion of shares from a rights issue at N1,420.00 per share."
+        "JAMB has challenged an Appeal Court ruling on underage admission at the Supreme Court."
       ],
       "timeline": [],
-      "headline_only": false,
-      "analysis": [],
-      "ownership_caveat": "Ownership details as reported by ThisDay; not verified with CAC records.",
-      "named": [
-        "Dangote Petroleum Refinery & Petrochemicals FZE",
-        "Lagos State Government",
-        "Fidelity Bank Plc",
-        "United Bank for Africa Plc",
-        "FCMB Group Plc"
-      ],
-      "source": {
-        "outlet": "ThisDay",
-        "url": "https://www.thisdaylive.com/2026/12/28/dangote-refinery-others-push-new-listings-on-ngx-to-n84tn/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 4,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
-      "flags": [
-        "Allegation, not a finding",
-        "Developing"
-      ],
-      "alert": false,
-      "risk": "",
-      "headline": "FG begins 6-month ethanol petrol trial in Lagos, Abuja at ‘car owners’ risk’",
-      "byline": "Vanguard · Mon 28 Dec, 16:37 Lagos · latest of 2 reports from 1 outlet",
-      "outlet": "Vanguard",
-      "what_happened": "The Federal Government has begun a six-month trial of ethanol-blended petrol in Lagos and Abuja. Vanguard News reports that the trial places car owners at risk.",
-      "key_facts": [
-        "Motorists must sign an agreement absolving NNPC Retail Limited and other stakeholders of liability for potential vehicle damage. (Vanguard)"
-      ],
-      "timeline": [
-        "Mon 28 Dec, 16:37 · Vanguard: “FG begins 6-month ethanol fuel trial in Lagos, Abuja at ‘car owners’ risk’”",
-        "Mon 28 Dec, 16:37 · Vanguard: “FG begins 6-month ethanol petrol trial in Lagos, Abuja at ‘car owners’ risk’” (lead report)"
-      ],
       "headline_only": true,
       "analysis": [
-        "As reported by Vanguard; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Court outcome as reported by The Guardian; AURA has not checked court records."
       ],
       "ownership_caveat": "",
       "named": [
-        "Federal Government of Nigeria"
+        "Joint Admissions and Matriculation Board"
       ],
       "source": {
-        "outlet": "Vanguard",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjc5cHdaSmtVWmZGRnNSc09MXzhzQ29RVWw4V2htdk82QjZYUDJRQmlRX1VRX0pzU3dzUzh3SHZMc3hVLUVybkZiSTJVNFlhZUN4ZFFhZ2xubV9TVm8tV09FQ1BaRC1Da052dUh1MWxkLVY2elFremlaY1F2Vk0wY3lXeUlxTTNBMUFNYkJzdnFoVUVpaEJlRW1vZklQeEFldFM5UHhJQ2Jqd1YzZVE?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Nigeria Moves to Secure Financial Data as CBN Inspects Local Centres",
-      "byline": "ThisDay · Mon 28 Dec, 02:04 Lagos",
-      "outlet": "ThisDay",
-      "what_happened": "The Central Bank of Nigeria has begun assessing local data centres and cloud service providers ahead of a January 2027 deadline for financial institutions to keep payment data within the country. The inspection, conducted with NITDA and NIBSS, covered data centres operated by Digital Realty, Equinix, 21st Century and MTN in Lagos.",
-      "key_facts": [
-        "The CBN issued a June 15, 2026 circular directing financial institutions to keep payment data generated in Nigeria within the country.",
-        "The January 1, 2027 deadline remains the existing regulatory position, according to the CBN.",
-        "The assessment was conducted jointly with NITDA and NIBSS and covered data centres in Lagos.",
-        "Dr Rakiya Opemi Yusuf, CBN Director of Payments System Supervision, said the regulator was encouraged by the capacity of the facilities inspected."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The data localisation rule will require financial institutions and their cloud and data centre providers to restructure how payment data is stored and processed in Nigeria. It also signals regulatory emphasis on digital sovereignty and reduced dependence on foreign infrastructure."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Central Bank of Nigeria",
-        "National Information Technology Development Agency",
-        "Nigeria Inter-Bank Settlement System",
-        "Digital Realty",
-        "Equinix"
-      ],
-      "source": {
-        "outlet": "ThisDay",
-        "url": "https://www.thisdaylive.com/2026/12/28/nigeria-moves-to-secure-financial-data-as-cbn-inspects-local-centres/"
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbl9YbExUMDFhN01iU0plR1Zrd3Vja1UyVjlqc0NmaUJ6Q1NmV0t6QVVKSmRWSVlXLXlobWJVSHBqelR4MDRQV1ZicENySUtyZFR3S0ZPSmJuN2M2ZlQyZmxwdE5NcVhndXVGSmdRV3VYQi1FX2FFOTV3dkRYa0k1MjhDcnlTZTJiQWZ3MnRjVXpId0gyNU55bVdaMWhjaGdnT3hfLQ?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     }
   ],
-  "also": [
-    {
-      "n": 6,
-      "theme": "Regulation & enforcement",
-      "text": "The Nigerian Communications Commission (NCC) says it will introduce new policy interventions to expand 5G access and ease 4G congestion across networks.",
-      "outlet": "ThisDay",
-      "url": "https://www.thisdaylive.com/2026/12/28/ncc-set-to-expand-5g-with-new-policy-interventions-to-ease-4g-congestion/"
-    }
-  ],
+  "also": [],
   "also_more": 0,
   "psc": [],
   "psc_more": 0,
   "psc_keys": [],
-  "terms": [
-    {
-      "term": "CBN",
-      "meaning": "Central Bank of Nigeria"
-    },
-    {
-      "term": "NGX",
-      "meaning": "Nigerian Exchange, the Lagos stock market"
-    },
-    {
-      "term": "NNPC",
-      "meaning": "Nigerian National Petroleum Company"
-    },
-    {
-      "term": "NITDA",
-      "meaning": "National Information Technology Development Agency"
-    },
-    {
-      "term": "AURA risk rating",
-      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
-    }
-  ],
+  "terms": [],
   "engines": {
     "extraction": [
       "claude"
     ],
-    "digest": "claude"
+    "digest": ""
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 1
+    "insights_dropped": 0
   },
   "site": "https://auranews.pages.dev"
 }
