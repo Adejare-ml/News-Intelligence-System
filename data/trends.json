@@ -1,19 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 142,
-  "previous_articles": 94,
+  "recent_articles": 124,
+  "previous_articles": 112,
   "rising": [
     {
       "term": "cbn",
-      "recent": 15,
-      "previous": 0,
-      "change": 15
+      "recent": 14,
+      "previous": 1,
+      "change": 13
     },
     {
       "term": "dangote",
-      "recent": 14,
-      "previous": 2,
-      "change": 12
+      "recent": 13,
+      "previous": 3,
+      "change": 10
     },
     {
       "term": "project",
@@ -26,12 +26,6 @@
       "recent": 9,
       "previous": 0,
       "change": 9
-    },
-    {
-      "term": "nmdpra",
-      "recent": 12,
-      "previous": 4,
-      "change": 8
     },
     {
       "term": "companies",
@@ -58,24 +52,42 @@
       "change": 7
     },
     {
-      "term": "others",
-      "recent": 7,
+      "term": "indorama",
+      "recent": 6,
       "previous": 0,
-      "change": 7
+      "change": 6
+    },
+    {
+      "term": "indorama sign",
+      "recent": 6,
+      "previous": 0,
+      "change": 6
     }
   ],
   "falling": [
     {
+      "term": "gas",
+      "recent": 6,
+      "previous": 20,
+      "change": -14
+    },
+    {
       "term": "refineries",
-      "recent": 1,
-      "previous": 11,
-      "change": -10
+      "recent": 0,
+      "previous": 12,
+      "change": -12
     },
     {
       "term": "chinese",
       "recent": 1,
       "previous": 10,
       "change": -9
+    },
+    {
+      "term": "targets",
+      "recent": 2,
+      "previous": 10,
+      "change": -8
     },
     {
       "term": "akk",
@@ -88,12 +100,6 @@
       "recent": 0,
       "previous": 8,
       "change": -8
-    },
-    {
-      "term": "abuja",
-      "recent": 1,
-      "previous": 8,
-      "change": -7
     },
     {
       "term": "first gas",
@@ -118,29 +124,23 @@
       "recent": 0,
       "previous": 7,
       "change": -7
-    },
-    {
-      "term": "port harcourt",
-      "recent": 0,
-      "previous": 7,
-      "change": -7
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 67,
-      "previous": 61
+      "recent": 55,
+      "previous": 73
     },
     {
       "category": "Company",
-      "recent": 56,
-      "previous": 24
+      "recent": 52,
+      "previous": 28
     },
     {
       "category": "Legal",
-      "recent": 18,
-      "previous": 8
+      "recent": 16,
+      "previous": 10
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-28 02:51:44"
+  "generated": "2026-12-28 17:47:28"
 }

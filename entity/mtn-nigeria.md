@@ -2,15 +2,16 @@
 
 Company or body · Telecoms
 
-Mentioned in 23 reports tracked by AURA.
+Mentioned in 25 reports tracked by AURA.
 
-- Mentions tracked: 23
+- Mentions tracked: 25
 - Holdings: 0
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 28 Dec 2026
 
 ## In the news
 
+- [MTN Nigeria to pay N754 billion for MAFAB spectrum acquisition](https://nairametrics.com/2026/12/28/mtn-nigeria-to-pay-n754-billion-for-mafab-spectrum-acquisition/) · Nairametrics · 28 Dec 2026
 - [Nigeria Moves to Secure Financial Data as CBN Inspects Local Centres](https://www.thisdaylive.com/2026/12/28/nigeria-moves-to-secure-financial-data-as-cbn-inspects-local-centres/) · ThisDay · 28 Dec 2026
 
 ## Appointments and departures

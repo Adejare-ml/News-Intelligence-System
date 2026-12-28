@@ -1,5 +1,51 @@
 [
   {
+    "ID": 14207,
+    "Time": "Mon, 28 Dec 2026 15:37:39 +0000",
+    "Title": "FG begins 6-month ethanol fuel trial in Lagos, Abuja at \u2018car owners\u2019 risk\u2019",
+    "Source": "Vanguard",
+    "URL": "https://www.vanguardngr.com/2026/12/fg-begins-6-month-ethanol-petrol-trial-in-lagos-abuja-at-car-owners-risk/",
+    "Category": "Government",
+    "Risk Score": 35,
+    "Summary": "The Federal Government has begun a six-month trial of ethanol-blended fuel in Lagos and Abuja. Motorists taking part must sign an agreement releasing NNPC Retail Limited and other stakeholders from liability for potential vehicle damage.",
+    "Status": "Unread",
+    "Engine": "claude",
+    "Event Type": "Policy",
+    "Risk Level": "Medium",
+    "Importance": 55,
+    "Entities": "NNPC Retail Limited",
+    "Filter Reason": "",
+    "Key Facts": "Motorists must sign an agreement absolving NNPC Retail Limited and other stakeholders of liability for potential vehicle damage.",
+    "Why It Matters": "The trial places the risk of possible vehicle damage on motorists through a liability waiver, which bears on consumer protection and on how public fuel-policy programmes allocate risk to the public.",
+    "Detail": "headline",
+    "Basis": "headline",
+    "Quote": "",
+    "Image": ""
+  },
+  {
+    "ID": 14208,
+    "Time": "Mon, 28 Dec 2026 11:20:54 +0000",
+    "Title": "MTN Nigeria to pay N754 billion for MAFAB spectrum acquisition",
+    "Source": "Nairametrics",
+    "URL": "https://nairametrics.com/2026/12/28/mtn-nigeria-to-pay-n754-billion-for-mafab-spectrum-acquisition/",
+    "Category": "Company",
+    "Risk Score": 25,
+    "Summary": "MTN Nigeria will pay approximately N754 billion to acquire 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited, following final approval by the Nigerian Communications Commission (NCC). MTN Group disclosed the transaction to shareholders, stating 30% of the consideration was paid in 2026 with the balance due in instalments in 2027. The acquisition is intended to expand MTN's 5G capacity and home broadband business.",
+    "Status": "Unread",
+    "Engine": "claude",
+    "Event Type": "Acquisition",
+    "Risk Level": "Medium",
+    "Importance": 78,
+    "Entities": "MTN Nigeria|MAFAB Communications Limited|Nigerian Communications Commission",
+    "Filter Reason": "",
+    "Key Facts": "MTN Nigeria will pay approximately N754 billion for 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited. | An initial 30% of the total consideration was paid in 2026, with remaining instalments payable in 2027. | The transfer covers 20MHz of FDD spectrum in the 2.1GHz band and 100MHz of TDD spectrum in the 3.5GHz band.",
+    "Why It Matters": "A transaction of this size shows how public spectrum resources are reallocated between telecoms operators under NCC oversight. The payment will be funded from existing cash resources and available financing facilities.",
+    "Detail": "full",
+    "Basis": "article",
+    "Quote": "MTN Nigeria will pay approximately N754 billion to acquire 2.1GHz and 3.5GHz spectrum licences from MAFAB Communications Limited, following final approval by the Nigerian Communications Commission\u2026",
+    "Image": "https://cdn.nairametrics.com/wp-content/uploads/2026/11/MTN_Group_logo_1.webp"
+  },
+  {
     "ID": 14193,
     "Time": "Mon, 28 Dec 2026 01:02:16 +0000",
     "Title": "NCC Set to Expand 5G with New Policy Interventions to Ease 4G Congestion",
@@ -709,12 +755,6 @@
     "Detail": "headline",
     "Basis": "headline",
     "Quote": "",
-    "Also Reported": [
-      {
-        "outlet": "The Eagle Online",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczB0UlM4N1pSV2czRVdENHp5Tk1aY2dXTHMyRGFJekExRlpCTVRJaGdBbTJhZ002azZfZ2Y2elhmRW1KdGxacDZVSHROMDh3dEJHNmtES09MLVlvT1VfMjlBZ29fcnVVV3pSdklLdm9EUU5Tc0UyNXlkM3R2SUVfQjVoTGgtVk5Ja2UzUjJieC1UQWozelNmbW1WcmRnakpudmhYOHFsQjU0SlYxMUVDXw?oc=5"
-      }
-    ],
     "Image": ""
   },
   {
@@ -1117,28 +1157,5 @@
     "Basis": "headline",
     "Quote": "",
     "Image": ""
-  },
-  {
-    "ID": 13750,
-    "Time": "Wed, 23 Dec 2026 19:02:21 +0000",
-    "Title": "NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records",
-    "Source": "Premium Times",
-    "URL": "https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html",
-    "Category": "Government",
-    "Risk Score": 62,
-    "Summary": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has flagged conflicting petrol import volume figures reported by the NNPC Limited and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) for 2022 and 2023. A federal government audit under the Federal Ministry of Finance is already examining the discrepancies, which NEITI says raise transparency and accountability concerns. NEITI has recommended independent third-party audits of imported volumes and near real-time consumption tracking.",
-    "Status": "Unread",
-    "Engine": "claude",
-    "Event Type": "Audit",
-    "Risk Level": "High",
-    "Importance": 70,
-    "Entities": "Nigerian National Petroleum Company Limited|Nigerian Midstream and Downstream Petroleum Regulatory Authority|Nigeria Extractive Industries Transparency Initiative|Debt Management Office|Federal Ministry of Finance",
-    "Filter Reason": "",
-    "Key Facts": "NMDPRA records showed 3.29 billion litres of petrol imported for NNPC in 2022, versus 6.30 billion litres in NNPC records. | NMDPRA records showed 6.02 billion litres imported in 2023, compared with 3.9 billion litres reported by NNPC Limited. | NNPC Limited valuation records put petrol imports at N7.39 trillion in 2022 and N6.74 trillion in 2023.",
-    "Why It Matters": "Conflicting import and valuation records between NNPC Limited and the regulator undermine the reliability of data used to verify petroleum costs, price differentials and under-recovery claims. NEITI's recommendations seek to reduce reliance on figures supplied by the institutions involved in importation.",
-    "Detail": "full",
-    "Basis": "article",
-    "Quote": "A PREMIUM TIMES review of the 137-page report, published mid-December, indicated that NMDPRA records showed that 3.29 billion litres of petrol were imported for NNPC in 2022, while the national oil\u2026",
-    "Image": "https://media.premiumtimesng.com/wp-content/files/2026/12/NEITI-House.jpg"
   }
 ]

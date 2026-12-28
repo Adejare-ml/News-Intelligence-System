@@ -6,17 +6,14 @@ Mentioned in 35 reports tracked by AURA.
 
 - Mentions tracked: 35
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 21 Dec 2026
-
-## In the news
-
-- [NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records](https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html) · Premium Times · 23 Dec 2026
 
 ## Appointments and departures
 
 - 24 Dec 2026: **Bashir Bayo Ojulari**, Group Chief Executive Officer
 - 24 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer
+
+AURA has no recent reporting on NNPC Limited yet.
 
 ---
 
