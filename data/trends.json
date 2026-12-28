@@ -1,14 +1,8 @@
 {
   "window_days": 7,
-  "recent_articles": 124,
-  "previous_articles": 112,
+  "recent_articles": 122,
+  "previous_articles": 115,
   "rising": [
-    {
-      "term": "cbn",
-      "recent": 14,
-      "previous": 1,
-      "change": 13
-    },
     {
       "term": "dangote",
       "recent": 13,
@@ -17,6 +11,12 @@
     },
     {
       "term": "project",
+      "recent": 12,
+      "previous": 2,
+      "change": 10
+    },
+    {
+      "term": "cbn",
       "recent": 12,
       "previous": 3,
       "change": 9
@@ -52,13 +52,13 @@
       "change": 7
     },
     {
-      "term": "indorama",
-      "recent": 6,
-      "previous": 0,
+      "term": "lng",
+      "recent": 7,
+      "previous": 1,
       "change": 6
     },
     {
-      "term": "indorama sign",
+      "term": "car",
       "recent": 6,
       "previous": 0,
       "change": 6
@@ -84,12 +84,6 @@
       "change": -9
     },
     {
-      "term": "targets",
-      "recent": 2,
-      "previous": 10,
-      "change": -8
-    },
-    {
       "term": "akk",
       "recent": 0,
       "previous": 8,
@@ -100,6 +94,18 @@
       "recent": 0,
       "previous": 8,
       "change": -8
+    },
+    {
+      "term": "targets",
+      "recent": 2,
+      "previous": 9,
+      "change": -7
+    },
+    {
+      "term": "efcc",
+      "recent": 0,
+      "previous": 7,
+      "change": -7
     },
     {
       "term": "first gas",
@@ -118,29 +124,23 @@
       "recent": 0,
       "previous": 7,
       "change": -7
-    },
-    {
-      "term": "port",
-      "recent": 0,
-      "previous": 7,
-      "change": -7
     }
   ],
   "categories": [
     {
       "category": "Government",
       "recent": 55,
-      "previous": 73
+      "previous": 75
     },
     {
       "category": "Company",
       "recent": 52,
-      "previous": 28
+      "previous": 27
     },
     {
       "category": "Legal",
-      "recent": 16,
-      "previous": 10
+      "recent": 14,
+      "previous": 12
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-28 17:47:28"
+  "generated": "2026-12-28 23:24:10"
 }
