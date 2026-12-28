@@ -94,7 +94,7 @@
     {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
-      "total_mentions": 129,
+      "total_mentions": 130,
       "points": [
         {
           "week": "2026-09-07",
@@ -185,6 +185,12 @@
           "mentions": 1,
           "avg_risk": 55.0,
           "max_risk": 55
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
         }
       ]
     },
@@ -1055,7 +1061,7 @@
     {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
-      "total_mentions": 21,
+      "total_mentions": 22,
       "points": [
         {
           "week": "2026-09-21",
@@ -1107,9 +1113,9 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 25
         }
       ]
     },
@@ -1392,7 +1398,7 @@
     {
       "key": "mtn",
       "label": "MTN Nigeria",
-      "total_mentions": 14,
+      "total_mentions": 15,
       "points": [
         {
           "week": "2026-10-19",
@@ -1432,9 +1438,9 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 25
         }
       ]
     },
@@ -8089,5 +8095,5 @@
       ]
     }
   ],
-  "generated": "2026-12-28 02:51:44"
+  "generated": "2026-12-28 17:47:28"
 }
