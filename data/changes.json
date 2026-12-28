@@ -1,17 +1,41 @@
 {
-  "new_companies": [],
-  "new_people": [],
+  "new_companies": [
+    "21st Century",
+    "Cornerstone Insurance Plc",
+    "Cornerstone Life Assurance Limited",
+    "Digital Realty",
+    "Equinix",
+    "Eterna Plc",
+    "FCMB Group Plc",
+    "FIN Insurance Company Limited",
+    "FPNG Co-Nvest Limited",
+    "Goldlink Insurance Plc",
+    "Guaranty Trust Holding Company Plc",
+    "LFZC Funding SPV Plc",
+    "Morison Industries Plc",
+    "Pinheiro LP",
+    "Presco Plc",
+    "Royal Exchange Prudential Life Assurance Plc",
+    "Staco Insurance",
+    "Universal Insurance Plc"
+  ],
+  "new_people": [
+    "Aminu Maida",
+    "Kashifu Inuwa Abdullahi",
+    "Ogbonna Chukwumerije",
+    "Rakiya Opemi Yusuf"
+  ],
   "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 0,
-    "new_people": 0,
+    "new_companies": 18,
+    "new_people": 4,
     "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2026-12-27 21:30:10"
+  "generated": "2026-12-28 02:51:34"
 }

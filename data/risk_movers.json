@@ -39,10 +39,10 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "recent_avg": 37.7,
+      "recent_avg": 35.9,
       "previous_avg": 70.0,
-      "delta": -32.3,
-      "recent_mentions": 15,
+      "delta": -34.1,
+      "recent_mentions": 16,
       "previous_mentions": 1
     },
     {
@@ -64,6 +64,15 @@
       "previous_mentions": 1
     },
     {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 41.8,
+      "previous_avg": 62.2,
+      "delta": -20.4,
+      "recent_mentions": 4,
+      "previous_mentions": 5
+    },
+    {
       "key": "national petroleum company nnpc",
       "label": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
       "recent_avg": 25.0,
@@ -73,22 +82,40 @@
       "previous_mentions": 3
     },
     {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 45.8,
-      "previous_avg": 62.2,
-      "delta": -16.4,
-      "recent_mentions": 5,
-      "previous_mentions": 4
+      "key": "mtn",
+      "label": "MTN Nigeria",
+      "recent_avg": 17.5,
+      "previous_avg": 35.0,
+      "delta": -17.5,
+      "recent_mentions": 2,
+      "previous_mentions": 1
     },
     {
       "key": "seplat energy",
       "label": "Seplat Energy",
-      "recent_avg": 30.5,
-      "previous_avg": 15.0,
-      "delta": 15.5,
-      "recent_mentions": 4,
-      "previous_mentions": 1
+      "recent_avg": 34.0,
+      "previous_avg": 17.5,
+      "delta": 16.5,
+      "recent_mentions": 3,
+      "previous_mentions": 2
+    },
+    {
+      "key": "national insurance commission naicom",
+      "label": "National Insurance Commission (NAICOM)",
+      "recent_avg": 22.5,
+      "previous_avg": 38.3,
+      "delta": -15.8,
+      "recent_mentions": 2,
+      "previous_mentions": 3
+    },
+    {
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "recent_avg": 29.2,
+      "previous_avg": 16.2,
+      "delta": 13.0,
+      "recent_mentions": 14,
+      "previous_mentions": 4
     },
     {
       "key": "extractive industries transparency initiative",
@@ -98,33 +125,6 @@
       "delta": -11.8,
       "recent_mentions": 4,
       "previous_mentions": 2
-    },
-    {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "recent_avg": 28.3,
-      "previous_avg": 16.7,
-      "delta": 11.6,
-      "recent_mentions": 15,
-      "previous_mentions": 3
-    },
-    {
-      "key": "national insurance commission",
-      "label": "National Insurance Commission",
-      "recent_avg": 23.5,
-      "previous_avg": 35.0,
-      "delta": -11.5,
-      "recent_mentions": 2,
-      "previous_mentions": 1
-    },
-    {
-      "key": "reinsurance",
-      "label": "Nigeria Reinsurance",
-      "recent_avg": 45.0,
-      "previous_avg": 35.0,
-      "delta": 10.0,
-      "recent_mentions": 2,
-      "previous_mentions": 1
     },
     {
       "key": "bua",
@@ -138,11 +138,29 @@
     {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
-      "recent_avg": 17.5,
+      "recent_avg": 15.0,
       "previous_avg": 25.0,
-      "delta": -7.5,
-      "recent_mentions": 2,
+      "delta": -10.0,
+      "recent_mentions": 3,
       "previous_mentions": 1
+    },
+    {
+      "key": "lagos state government",
+      "label": "Lagos State Government",
+      "recent_avg": 18.3,
+      "previous_avg": 10.0,
+      "delta": 8.3,
+      "recent_mentions": 3,
+      "previous_mentions": 5
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 31.4,
+      "previous_avg": 37.4,
+      "delta": -6.0,
+      "recent_mentions": 21,
+      "previous_mentions": 23
     },
     {
       "key": "godwin emefiele",
@@ -161,26 +179,8 @@
       "delta": 5.0,
       "recent_mentions": 4,
       "previous_mentions": 2
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 32.3,
-      "previous_avg": 37.1,
-      "delta": -4.8,
-      "recent_mentions": 23,
-      "previous_mentions": 21
-    },
-    {
-      "key": "lagos state government",
-      "label": "Lagos State Government",
-      "recent_avg": 14.0,
-      "previous_avg": 10.0,
-      "delta": 4.0,
-      "recent_mentions": 5,
-      "previous_mentions": 2
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-27 21:30:29"
+  "generated": "2026-12-28 02:51:44"
 }

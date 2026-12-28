@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 128,
-      "mentions": 478,
+      "mentions": 479,
       "risk": {
         "Medium": 37,
         "Low": 56,
@@ -15,7 +15,7 @@
     {
       "industry": "Banking",
       "companies": 64,
-      "mentions": 139,
+      "mentions": 145,
       "risk": {
         "Critical": 1,
         "Low": 49,
@@ -26,12 +26,12 @@
     },
     {
       "industry": "General",
-      "companies": 96,
-      "mentions": 113,
+      "companies": 99,
+      "mentions": 116,
       "risk": {
-        "Low": 76,
+        "Low": 78,
         "Critical": 3,
-        "High": 6,
+        "High": 7,
         "Medium": 11
       },
       "inferred": 0
@@ -39,13 +39,24 @@
     {
       "industry": "Telecoms",
       "companies": 25,
-      "mentions": 88,
+      "mentions": 89,
       "risk": {
         "Low": 18,
         "Medium": 6,
         "High": 1
       },
       "inferred": 5
+    },
+    {
+      "industry": "Insurance",
+      "companies": 33,
+      "mentions": 55,
+      "risk": {
+        "Low": 7,
+        "Medium": 3,
+        "High": 23
+      },
+      "inferred": 1
     },
     {
       "industry": "Aviation",
@@ -68,17 +79,6 @@
         "High": 3
       },
       "inferred": 5
-    },
-    {
-      "industry": "Insurance",
-      "companies": 25,
-      "mentions": 44,
-      "risk": {
-        "Low": 7,
-        "Medium": 3,
-        "High": 15
-      },
-      "inferred": 1
     },
     {
       "industry": "Technology",
@@ -115,7 +115,7 @@
     {
       "industry": "Agriculture",
       "companies": 17,
-      "mentions": 27,
+      "mentions": 29,
       "risk": {
         "Medium": 5,
         "Low": 10,
@@ -126,7 +126,7 @@
     {
       "industry": "Manufacturing",
       "companies": 15,
-      "mentions": 25,
+      "mentions": 26,
       "risk": {
         "Low": 8,
         "High": 3,
@@ -463,6 +463,16 @@
       "inferred": 0
     },
     {
+      "industry": "Legal",
+      "companies": 2,
+      "mentions": 4,
+      "risk": {
+        "Low": 1,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Maritime",
       "companies": 4,
       "mentions": 4,
@@ -556,6 +566,15 @@
       "inferred": 0
     },
     {
+      "industry": "Data Centres",
+      "companies": 3,
+      "mentions": 3,
+      "risk": {
+        "Low": 3
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Engineering Consulting",
       "companies": 1,
       "mentions": 3,
@@ -580,15 +599,6 @@
       "risk": {
         "Low": 2,
         "High": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Legal",
-      "companies": 1,
-      "mentions": 3,
-      "risk": {
-        "Low": 1
       },
       "inferred": 0
     },
@@ -716,15 +726,6 @@
       "mentions": 2,
       "risk": {
         "Low": 1,
-        "High": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Reinsurance",
-      "companies": 1,
-      "mentions": 2,
-      "risk": {
         "High": 1
       },
       "inferred": 0
@@ -1479,11 +1480,11 @@
   ],
   "classified": {
     "inferred": 172,
-    "company_no_sector": 6,
+    "company_no_sector": 9,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-27 21:30:29"
+  "generated": "2026-12-28 02:51:44"
 }

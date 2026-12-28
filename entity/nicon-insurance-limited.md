@@ -2,13 +2,16 @@
 
 Company or body · Insurance
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 21 Dec 2026
 
-AURA has no recent reporting on NICON Insurance Limited yet.
+## In the news
+
+- [2026: Recapitalisation, litigations drove insurance industry shake-up](https://punchng.com/2026-recapitalisation-litigations-drove-insurance-industry-shake-up/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 28 Dec 2026
 
 ---
 

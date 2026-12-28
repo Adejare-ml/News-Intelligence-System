@@ -6,7 +6,7 @@ Company or body · Oil & Gas
 
 - Mentions tracked: 22
 - Holdings: 2
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 1 Dec 2026
 
 ## Who is reported to control it
@@ -20,6 +20,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
+- [Dangote Refinery, Others Push New Listings on NGX to N84tn](https://www.thisdaylive.com/2026/12/28/dangote-refinery-others-push-new-listings-on-ngx-to-n84tn/) · ThisDay · 28 Dec 2026
 - [Dangote Refinery to review shareholding structure](https://www.vanguardngr.com/2026/12/dangote-refinery-to-review-shareholding-structure/) · Vanguard · 23 Dec 2026
 
 ## Appointments and departures
