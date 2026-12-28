@@ -94,7 +94,7 @@
     {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
-      "total_mentions": 130,
+      "total_mentions": 131,
       "points": [
         {
           "week": "2026-09-07",
@@ -188,8 +188,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 25.0,
+          "mentions": 2,
+          "avg_risk": 20.0,
           "max_risk": 25
         }
       ]
@@ -6420,6 +6420,25 @@
       ]
     },
     {
+      "key": "joint admissions and matriculation board",
+      "label": "Joint Admissions and Matriculation Board",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 50.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "kbc process technology",
       "label": "KBC Process Technology Limited",
       "total_mentions": 3,
@@ -8080,20 +8099,7 @@
           "max_risk": 15
         }
       ]
-    },
-    {
-      "key": "hadi sirika",
-      "label": "Hadi Sirika",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 2,
-          "avg_risk": 85.0,
-          "max_risk": 85
-        }
-      ]
     }
   ],
-  "generated": "2026-12-28 17:47:28"
+  "generated": "2026-12-28 23:24:10"
 }

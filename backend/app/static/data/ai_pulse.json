@@ -1,73 +1,78 @@
 {
-  "generated": "2026-12-28 17:47:22",
+  "generated": "2026-12-28 23:24:02",
   "models": [
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 1156,
+      "likes": 1193,
       "downloads": 16497
     },
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 981,
+      "likes": 1090,
       "downloads": 0
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2250,
+      "likes": 2279,
       "downloads": 90848
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 3023,
+      "likes": 3057,
       "downloads": 55069
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12082,
+      "likes": 12132,
       "downloads": 582664
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 671,
+      "likes": 700,
       "downloads": 14797
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5387,
+      "likes": 5424,
       "downloads": 246100
     },
     {
-      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "id": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "task": "image-text-to-text",
-      "likes": 612,
-      "downloads": 1419588
+      "likes": 520,
+      "downloads": 7959
     }
   ],
   "papers": [
     {
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://huggingface.co/papers/2612.40160",
+      "upvotes": 1
+    },
+    {
       "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
       "url": "https://huggingface.co/papers/2612.38166",
-      "upvotes": 0
+      "upvotes": 1
     },
     {
       "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
       "url": "https://huggingface.co/papers/2612.27322",
-      "upvotes": 5
+      "upvotes": 6
     },
     {
       "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
@@ -82,11 +87,6 @@
     {
       "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
       "url": "https://huggingface.co/papers/2612.40707",
-      "upvotes": 2
-    },
-    {
-      "title": "Motion World Models for Robot Control",
-      "url": "https://huggingface.co/papers/2612.41448",
       "upvotes": 3
     }
   ]
