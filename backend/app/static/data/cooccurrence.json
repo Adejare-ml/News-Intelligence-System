@@ -382,6 +382,10 @@
       "label": "Julius Rone"
     },
     {
+      "key": "karl toriola",
+      "label": "Karl Toriola"
+    },
+    {
       "key": "kbc process technology",
       "label": "KBC Process Technology Limited"
     },
@@ -790,6 +794,10 @@
       "label": "UTM Offshore Limited"
     },
     {
+      "key": "uto ukpanah",
+      "label": "Uto Ukpanah"
+    },
+    {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
     },
@@ -931,6 +939,16 @@
     {
       "a": "central bank of",
       "b": "keystone bank",
+      "weight": 4
+    },
+    {
+      "a": "communications commission",
+      "b": "mafab communications",
+      "weight": 4
+    },
+    {
+      "a": "communications commission",
+      "b": "mtn",
       "weight": 4
     },
     {
@@ -1174,11 +1192,6 @@
       "weight": 3
     },
     {
-      "a": "communications commission",
-      "b": "mtn",
-      "weight": 3
-    },
-    {
       "a": "coronation insurance",
       "b": "exchange",
       "weight": 3
@@ -1346,6 +1359,11 @@
     {
       "a": "livestock feeds",
       "b": "uac of",
+      "weight": 3
+    },
+    {
+      "a": "mafab communications",
+      "b": "mtn",
       "weight": 3
     },
     {
@@ -1745,7 +1763,7 @@
     },
     {
       "a": "communications commission",
-      "b": "mafab communications",
+      "b": "karl toriola",
       "weight": 2
     },
     {
@@ -2239,6 +2257,11 @@
       "weight": 2
     },
     {
+      "a": "karl toriola",
+      "b": "mafab communications",
+      "weight": 2
+    },
+    {
       "a": "kbc process technology",
       "b": "national petroleum company",
       "weight": 2
@@ -2294,11 +2317,6 @@
       "weight": 2
     },
     {
-      "a": "mafab communications",
-      "b": "mtn",
-      "weight": 2
-    },
-    {
       "a": "manufacturers association of",
       "b": "ogunmuyiwa balogun",
       "weight": 2
@@ -2351,6 +2369,11 @@
     {
       "a": "mtn communications",
       "b": "omatek ventures",
+      "weight": 2
+    },
+    {
+      "a": "mtn communications",
+      "b": "uto ukpanah",
       "weight": 2
     },
     {
@@ -2554,5 +2577,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-28 23:24:10"
+  "generated": "2026-12-29 04:41:54"
 }

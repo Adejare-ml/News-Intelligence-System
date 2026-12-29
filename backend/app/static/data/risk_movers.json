@@ -10,24 +10,6 @@
       "previous_mentions": 4
     },
     {
-      "key": "aliko dangote",
-      "label": "Aliko Dangote",
-      "recent_avg": 48.5,
-      "previous_avg": 10.0,
-      "delta": 38.5,
-      "recent_mentions": 2,
-      "previous_mentions": 1
-    },
-    {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 29.2,
-      "previous_avg": 66.2,
-      "delta": -37.0,
-      "recent_mentions": 13,
-      "previous_mentions": 4
-    },
-    {
       "key": "dangote refinery",
       "label": "Dangote Refinery",
       "recent_avg": 56.7,
@@ -35,6 +17,15 @@
       "delta": 31.7,
       "recent_mentions": 3,
       "previous_mentions": 2
+    },
+    {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 28.2,
+      "previous_avg": 55.8,
+      "delta": -27.6,
+      "recent_mentions": 11,
+      "previous_mentions": 6
     },
     {
       "key": "midstream and downstream petroleum regulatory authority",
@@ -64,6 +55,15 @@
       "previous_mentions": 3
     },
     {
+      "key": "bua cement",
+      "label": "BUA Cement Plc",
+      "recent_avg": 58.5,
+      "previous_avg": 40.0,
+      "delta": 18.5,
+      "recent_mentions": 2,
+      "previous_mentions": 2
+    },
+    {
       "key": "seplat energy",
       "label": "Seplat Energy",
       "recent_avg": 34.0,
@@ -71,15 +71,6 @@
       "delta": 16.5,
       "recent_mentions": 3,
       "previous_mentions": 2
-    },
-    {
-      "key": "mtn",
-      "label": "MTN Nigeria",
-      "recent_avg": 20.0,
-      "previous_avg": 35.0,
-      "delta": -15.0,
-      "recent_mentions": 3,
-      "previous_mentions": 1
     },
     {
       "key": "customs service",
@@ -100,13 +91,22 @@
       "previous_mentions": 2
     },
     {
+      "key": "mtn",
+      "label": "MTN Nigeria",
+      "recent_avg": 23.8,
+      "previous_avg": 35.0,
+      "delta": -11.2,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
       "key": "manufacturers association of",
       "label": "Manufacturers Association of Nigeria",
-      "recent_avg": 39.0,
-      "previous_avg": 27.5,
-      "delta": 11.5,
-      "recent_mentions": 5,
-      "previous_mentions": 2
+      "recent_avg": 41.7,
+      "previous_avg": 31.2,
+      "delta": 10.5,
+      "recent_mentions": 3,
+      "previous_mentions": 4
     },
     {
       "key": "bua",
@@ -136,22 +136,31 @@
       "previous_mentions": 6
     },
     {
+      "key": "communications commission",
+      "label": "Nigerian Communications Commission",
+      "recent_avg": 26.0,
+      "previous_avg": 17.5,
+      "delta": 8.5,
+      "recent_mentions": 5,
+      "previous_mentions": 2
+    },
+    {
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 31.7,
+      "previous_avg": 25.0,
+      "delta": 6.7,
+      "recent_mentions": 3,
+      "previous_mentions": 2
+    },
+    {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
       "recent_avg": 31.4,
-      "previous_avg": 37.5,
-      "delta": -6.1,
+      "previous_avg": 37.9,
+      "delta": -6.5,
       "recent_mentions": 21,
-      "previous_mentions": 22
-    },
-    {
-      "key": "bua cement",
-      "label": "BUA Cement Plc",
-      "recent_avg": 50.7,
-      "previous_avg": 45.0,
-      "delta": 5.7,
-      "recent_mentions": 3,
-      "previous_mentions": 1
+      "previous_mentions": 21
     },
     {
       "key": "dangote",
@@ -163,24 +172,15 @@
       "previous_mentions": 2
     },
     {
-      "key": "federal government of",
-      "label": "Federal Government of Nigeria",
-      "recent_avg": 31.7,
-      "previous_avg": 35.0,
-      "delta": -3.3,
-      "recent_mentions": 3,
+      "key": "nicon insurance",
+      "label": "NICON Insurance Limited",
+      "recent_avg": 43.5,
+      "previous_avg": 41.7,
+      "delta": 1.8,
+      "recent_mentions": 2,
       "previous_mentions": 3
-    },
-    {
-      "key": "communications commission",
-      "label": "Nigerian Communications Commission",
-      "recent_avg": 20.0,
-      "previous_avg": 17.5,
-      "delta": 2.5,
-      "recent_mentions": 3,
-      "previous_mentions": 2
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-28 23:24:10"
+  "generated": "2026-12-29 04:41:54"
 }

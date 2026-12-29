@@ -43,14 +43,14 @@
       "risk": "Critical"
     },
     {
-      "id": "d9b2bde3f533",
-      "label": "Uber Nigeria",
+      "id": "dce5a31d3181",
+      "label": "MTN Nigeria",
       "type": "company",
       "risk": "Medium"
     },
     {
-      "id": "dce5a31d3181",
-      "label": "MTN Nigeria",
+      "id": "d9b2bde3f533",
+      "label": "Uber Nigeria",
       "type": "company",
       "risk": "Medium"
     },
@@ -121,6 +121,12 @@
       "risk": "High"
     },
     {
+      "id": "782563a7c2d7",
+      "label": "Nigerian Communications Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "4c7e8211e98f",
       "label": "Central Bank of Nigeria",
       "type": "agency",
@@ -147,12 +153,6 @@
     {
       "id": "9aef00190386",
       "label": "Lagos State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -238,6 +238,24 @@
       "id": "05ab251d1187",
       "label": "Federal Ministry of Solid Minerals Development",
       "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "c3873ece9e31",
+      "label": "Uto Ukpanah",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fd7d1376d4af",
+      "label": "MTN Nigeria Communications Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "afe57bb608e3",
+      "label": "Karl Toriola",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -439,26 +457,20 @@
       "risk": "Low"
     },
     {
-      "id": "77c793dd24f7",
-      "label": "Aliko Dangote",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d853f4063a2d",
-      "label": "Jonathan Oniovosa Ososuakpor",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "6617740c0c1a",
       "label": "Femi Otedola",
-      "type": "person",
-      "risk": "Low"
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "eb5a8434f1bd",
       "label": "Tony Elumelu",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "77c793dd24f7",
+      "label": "Aliko Dangote",
       "type": "psc",
       "risk": "High"
     },
@@ -741,6 +753,24 @@
   ],
   "edges": [
     {
+      "id": "dbfd10e7c919",
+      "from": "c3873ece9e31",
+      "to": "fd7d1376d4af",
+      "label": "Appointed as Company Secretary, MTN Nigeria"
+    },
+    {
+      "id": "0a95bbd80576",
+      "from": "afe57bb608e3",
+      "to": "dce5a31d3181",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
+      "id": "9c34c6ee03d5",
+      "from": "afe57bb608e3",
+      "to": "fd7d1376d4af",
+      "label": "Appointed as Chief Executive Officer, MTN Nigeria"
+    },
+    {
       "id": "3ffb33636746",
       "from": "192f6d006f12",
       "to": "d6934bd6b22a",
@@ -871,24 +901,6 @@
       "from": "0504b1577fd5",
       "to": "b13d4665c53f",
       "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "cc2722237ce8",
-      "from": "77c793dd24f7",
-      "to": "82e3db16dd97",
-      "label": "Appointed as Director"
-    },
-    {
-      "id": "091ba1be2e7d",
-      "from": "d853f4063a2d",
-      "to": "b13d4665c53f",
-      "label": "Appointed as Director"
-    },
-    {
-      "id": "13cf80fca396",
-      "from": "6617740c0c1a",
-      "to": "c23cf0c11158",
-      "label": "Appointed as Group Chairman"
     },
     {
       "id": "ee173444ce0d",
