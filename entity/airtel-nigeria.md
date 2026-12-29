@@ -2,19 +2,20 @@
 
 Company or body · Telecoms
 
-Mentioned in 7 reports tracked by AURA.
+Mentioned in 8 reports tracked by AURA.
 
-- Mentions tracked: 7
+- Mentions tracked: 8
 - Holdings: 0
 - Last seen: 31 Oct 2026
 
 ## Often named with
 
-- [MTN Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/mtn-nigeria/): 5 stories
+- [MTN Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/mtn-nigeria/): 6 stories
 - House of Representatives: 3 stories
+- Nigerian Communications Commission: 3 stories
 - Glo: 2 stories
 - Globacom: 2 stories
-- Nigerian Communications Commission: 2 stories
+- [Mafab Communications Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/mafab-communications-limited/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

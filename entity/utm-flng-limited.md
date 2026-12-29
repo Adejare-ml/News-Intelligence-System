@@ -6,12 +6,7 @@ Mentioned in 7 reports tracked by AURA.
 
 - Mentions tracked: 7
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 24 Dec 2026
-
-## In the news
-
-- [NNPC, UTM commit $2.5bn to offshore gas project](https://punchng.com/nnpc-utm-commit-2-5bn-to-offshore-gas-project/) · The Punch · 23 Dec 2026
 
 ## Often named with
 

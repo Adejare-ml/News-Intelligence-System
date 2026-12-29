@@ -19,16 +19,16 @@
       "risk": "Low"
     },
     {
-      "id": "9ed3f0f5bb2d",
-      "label": "Dangote Refinery",
-      "type": "company",
-      "risk": "High"
-    },
-    {
       "id": "d911eb1cbbc7",
       "label": "NNPC Limited",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "9ed3f0f5bb2d",
+      "label": "Dangote Refinery",
+      "type": "company",
+      "risk": "High"
     },
     {
       "id": "8580350f87e8",
@@ -127,6 +127,18 @@
       "risk": "Low"
     },
     {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "fa6306528d39",
       "label": "Nigerian Ports Authority",
       "type": "agency",
@@ -151,6 +163,12 @@
       "risk": "Low"
     },
     {
+      "id": "6eac15c47af6",
+      "label": "NNPC",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "4c7e8211e98f",
       "label": "Central Bank of Nigeria",
       "type": "agency",
@@ -159,12 +177,6 @@
     {
       "id": "c06f2d9a3df8",
       "label": "National Insurance Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -229,18 +241,6 @@
       "risk": "Low"
     },
     {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0bf682efac4e",
-      "label": "Revenue Mobilisation Allocation and Fiscal Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
       "type": "person",
@@ -259,8 +259,20 @@
       "risk": "Low"
     },
     {
+      "id": "faacb8dfad85",
+      "label": "Agbese",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "afe57bb608e3",
       "label": "Karl Toriola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "505497f11f7f",
+      "label": "Maidoki",
       "type": "person",
       "risk": "Low"
     },
@@ -340,6 +352,12 @@
       "id": "7b77e420ae5b",
       "label": "Abdullahi Maiwada",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -435,24 +453,6 @@
     {
       "id": "b93ea939922f",
       "label": "Kennedy Onuwa Okwudili",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "6c75e27f4407",
-      "label": "Sufiyanu Ibrahim Garba",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "b13d4665c53f",
-      "label": "Fidelity Bank",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "50e0a4a021e1",
-      "label": "Ken Opara",
       "type": "person",
       "risk": "Low"
     },
@@ -643,12 +643,6 @@
       "risk": "Low"
     },
     {
-      "id": "6eac15c47af6",
-      "label": "NNPC",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "71c59636e7a3",
       "label": "Federal Executive Council",
       "type": "agency",
@@ -756,7 +750,7 @@
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President"
+      "label": "Appointed as President of Nigeria"
     },
     {
       "id": "dbfd10e7c919",
@@ -768,7 +762,7 @@
       "id": "0a95bbd80576",
       "from": "afe57bb608e3",
       "to": "dce5a31d3181",
-      "label": "Appointed as Chief Executive Officer"
+      "label": "Appointed as Chief Executive"
     },
     {
       "id": "9c34c6ee03d5",
@@ -891,18 +885,6 @@
       "label": "Appointed as Executive Director"
     },
     {
-      "id": "241230fd770d",
-      "from": "6c75e27f4407",
-      "to": "b13d4665c53f",
-      "label": "Appointed as Director"
-    },
-    {
-      "id": "d279a9af3470",
-      "from": "50e0a4a021e1",
-      "to": "b13d4665c53f",
-      "label": "Appointed as Director"
-    },
-    {
       "id": "ee173444ce0d",
       "from": "6617740c0c1a",
       "to": "c23cf0c11158",
@@ -1015,6 +997,12 @@
       "from": "5cf39a3d5076",
       "to": "0f3f6a370929",
       "label": "PSC: 5.45%"
+    },
+    {
+      "id": "d06fb26437e6",
+      "from": "dce5a31d3181",
+      "to": "782563a7c2d7",
+      "label": "Contract Awardee"
     },
     {
       "id": "486fbcb4d6c8",
