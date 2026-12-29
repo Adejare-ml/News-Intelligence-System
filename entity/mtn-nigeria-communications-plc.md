@@ -2,11 +2,16 @@
 
 Company or body · Telecoms
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
-- Last seen: 21 Dec 2026
+- Recent stories: 1
+- Last seen: 29 Dec 2026
+
+## In the news
+
+- [NCC Grants Final Approval for the Transfer of MAFAB’s 2.1GHz, 3.5GHz Spectrum to MTN](https://www.thisdaylive.com/2026/12/29/ncc-grants-final-approval-for-the-transfer-of-mafabs-2-1ghz-3-5ghz-spectrum-to-mtn/) · ThisDay · 29 Dec 2026
 
 ## Often named with
 
@@ -21,8 +26,9 @@ Stories in the last 90 days that named both. Being named together is not a repor
 
 ## Appointments and departures
 
+- 29 Dec 2026: **Uto Ukpanah**, Company Secretary, MTN Nigeria
+- 29 Dec 2026: **Karl Toriola**, Chief Executive Officer, MTN Nigeria
 - 21 Dec 2026: **Ibe Etea**, Chief Internal Audit and Forensics Services Officer
-- 21 Dec 2026: **Uto Ukpanah**, Company Secretary
 - 10 Nov 2026: **Ibrahim Dikko**, Independent non-executive director (appointment)
 - 10 Nov 2026: **Boye Olusanya**, Independent non-executive director (appointment)
 - 10 Nov 2026: **Imoni Akpofure**, Non-executive director (appointment)

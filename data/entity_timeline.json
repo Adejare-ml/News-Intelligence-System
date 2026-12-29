@@ -878,7 +878,7 @@
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "total_mentions": 29,
+      "total_mentions": 30,
       "points": [
         {
           "week": "2026-09-14",
@@ -933,6 +933,12 @@
           "mentions": 9,
           "avg_risk": 23.6,
           "max_risk": 55
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
         }
       ]
     },
@@ -988,6 +994,67 @@
           "mentions": 1,
           "avg_risk": 40.0,
           "max_risk": 40
+        }
+      ]
+    },
+    {
+      "key": "communications commission",
+      "label": "Nigerian Communications Commission",
+      "total_mentions": 24,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 8,
+          "avg_risk": 13.8,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 4,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 2,
+          "avg_risk": 37.5,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 4,
+          "avg_risk": 26.2,
+          "max_risk": 35
         }
       ]
     },
@@ -1055,67 +1122,6 @@
           "mentions": 2,
           "avg_risk": 27.5,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "communications commission",
-      "label": "Nigerian Communications Commission",
-      "total_mentions": 22,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 8,
-          "avg_risk": 13.8,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 4,
-          "avg_risk": 17.5,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 37.5,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 25
         }
       ]
     },
@@ -1347,6 +1353,55 @@
       ]
     },
     {
+      "key": "mtn",
+      "label": "MTN Nigeria",
+      "total_mentions": 16,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 3,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 3,
+          "avg_risk": 21.7,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "national assembly",
       "label": "National Assembly",
       "total_mentions": 16,
@@ -1392,55 +1447,6 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "mtn",
-      "label": "MTN Nigeria",
-      "total_mentions": 15,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 3,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 3,
-          "avg_risk": 21.7,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 25
         }
       ]
     },
@@ -3357,6 +3363,37 @@
       ]
     },
     {
+      "key": "mtn communications",
+      "label": "MTN Nigeria Communications Plc",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "nicon insurance",
       "label": "NICON Insurance Limited",
       "total_mentions": 6,
@@ -4225,31 +4262,6 @@
           "mentions": 1,
           "avg_risk": 30.0,
           "max_risk": 30
-        }
-      ]
-    },
-    {
-      "key": "mtn communications",
-      "label": "MTN Nigeria Communications Plc",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
         }
       ]
     },
@@ -5153,6 +5165,25 @@
           "mentions": 4,
           "avg_risk": 22.5,
           "max_risk": 30
+        }
+      ]
+    },
+    {
+      "key": "mafab communications",
+      "label": "Mafab Communications Limited",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 31.7,
+          "max_risk": 35
         }
       ]
     },
@@ -8080,26 +8111,7 @@
           "max_risk": 15
         }
       ]
-    },
-    {
-      "key": "gul khan",
-      "label": "Gul Khan",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
     }
   ],
-  "generated": "2026-12-28 23:24:10"
+  "generated": "2026-12-29 04:41:54"
 }

@@ -1,16 +1,16 @@
 {
-  "edition": "20261229-14251-preview",
+  "edition": "20261229-14276-preview",
   "preview": true,
-  "built_at": "2026-12-28 23:24:10",
+  "built_at": "2026-12-29 04:41:54",
   "date": "Tuesday 29 December 2026",
-  "subject": "AURA · Tue 29 Dec · 1 story",
-  "preheader": "Underage admission: JAMB challenges Appeal Court ruling at Supreme Court · 1 story, 0 risk alerts",
+  "subject": "AURA · Tue 29 Dec · MTN acquires Mafab spectrum in N754bn deal",
+  "preheader": "Also: Ethanol Petrol: Uncertainty as FG begins 6-month pilot in Lagos, Abuja · 4 stories, 0 risk alerts",
   "since": "Mon 28 Dec, 18:47 Lagos",
-  "through_id": 14251,
+  "through_id": 14276,
   "stats": {
-    "reports": 2,
-    "stories": 1,
-    "outlets": 1,
+    "reports": 5,
+    "stories": 4,
+    "outlets": 4,
     "risk_alerts": 0,
     "public_money": 0,
     "appointments": 0,
@@ -24,15 +24,131 @@
   ],
   "overview": [
     {
-      "text": "The Joint Admissions and Matriculation Board (JAMB) has challenged an Appeal Court ruling on underage admission at the Supreme Court.",
+      "text": "The Nigerian Communications Commission has granted final approval for the transfer of Mafab Communications Limited's 2.1GHz and 3.5GHz spectrum to MTN Nigeria.",
       "card": 1,
-      "outlet": "The Guardian"
+      "outlet": "ThisDay"
+    },
+    {
+      "text": "The Nigerian Communications Commission has given MTN Nigeria final regulatory clearance to take over spectrum allocated to Mafab Communications in a deal worth about N754bn.",
+      "card": 2,
+      "outlet": "Punch"
+    },
+    {
+      "text": "The Federal Government has begun a six-month pilot of ethanol-blended petrol in Lagos and Abuja, amid uncertainty about its rollout.",
+      "card": 3,
+      "outlet": "Vanguard"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Ownership & capital",
+      "event_type": "Acquisition",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "NCC Grants Final Approval for the Transfer of MAFAB’s 2.1GHz, 3.5GHz Spectrum to MTN",
+      "byline": "ThisDay · Tue 29 Dec, 02:34 Lagos",
+      "outlet": "ThisDay",
+      "what_happened": "The Nigerian Communications Commission has granted final approval for the transfer of Mafab Communications Limited's 2.1GHz and 3.5GHz spectrum to MTN Nigeria. MTN disclosed the approval to the Nigerian Exchange and investing public, with total consideration of approximately N754 billion payable in instalments from 2026 to 2027.",
+      "key_facts": [
+        "NCC granted final approval for transfer of MAFAB's 2.1GHz and 3.5GHz spectrum to MTN Nigeria.",
+        "Approval comprises 20MHz FDD spectrum in the 2.1GHz band and 100MHz TDD spectrum in the 3.5GHz band.",
+        "Total consideration for both spectrum transfers is approximately N754 billion, with initial payment in 2026.",
+        "Approval for the 3.5GHz spectrum includes a five-year extension to August 23, 2037 under IBSIF."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The transfer is a large acquisition of spectrum assets by a listed company, disclosed to the NGX, and involves a multi-year payment of roughly N754 billion. The article does not report any beneficial ownership or shareholding disclosure for Mafab Communications Limited."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "MTN Nigeria Communications Plc",
+        "Mafab Communications Limited",
+        "Nigerian Communications Commission",
+        "Karl Toriola",
+        "Uto Ukpanah"
+      ],
+      "source": {
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/29/ncc-grants-final-approval-for-the-transfer-of-mafabs-2-1ghz-3-5ghz-spectrum-to-mtn/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Acquisition",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "MTN acquires Mafab spectrum in N754bn deal",
+      "byline": "Punch · Tue 29 Dec, 02:27 Lagos",
+      "outlet": "Punch",
+      "what_happened": "The Nigerian Communications Commission has given MTN Nigeria final regulatory clearance to take over spectrum allocated to Mafab Communications in a deal worth about N754bn. MTN disclosed the approval in a regulatory filing to the Nigerian Exchange Limited, covering 20MHz of 2.1GHz spectrum and 100MHz of 3.5GHz spectrum.",
+      "key_facts": [
+        "The NCC gave MTN Nigeria final regulatory clearance to take over spectrum allocated to Mafab Communications in a deal worth about N754bn.",
+        "The N754bn transaction will be settled in instalments, with an initial payment in 2026 and the outstanding amount in 2027."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The deal transfers spectrum licences between two listed or regulated telecoms operators with public regulatory approval, which is relevant to market structure and to how spectrum is reassigned in Nigeria. The transaction does not involve acquiring Mafab Communications as a company, so ownership of that company is not…"
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "MTN Nigeria",
+        "Mafab Communications",
+        "Nigerian Communications Commission",
+        "Karl Toriola"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/mtn-acquires-mafab-spectrum-in-n754bn-deal/?utm_source=rss.punchng.com&utm_medium=web"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [
+        "Developing"
+      ],
+      "alert": false,
+      "risk": "",
+      "headline": "Ethanol Petrol: Uncertainty as FG begins 6-month pilot in Lagos, Abuja",
+      "byline": "Vanguard · Tue 29 Dec, 05:15 Lagos · latest of 3 reports from 1 outlet",
+      "outlet": "Vanguard",
+      "what_happened": "The Federal Government has begun a six-month pilot of ethanol-blended petrol in Lagos and Abuja, amid uncertainty about its rollout. Under the arrangement, motorists will sign an agreement absolving the NNPC and other stakeholders of liability for potential vehicle damage.",
+      "key_facts": [
+        "Motorists will sign an agreement absolving the NNPC and other stakeholders of liability for potential vehicle damage.",
+        "Motorists must sign an agreement absolving NNPC Retail Limited and other stakeholders of liability for potential vehicle damage. (Vanguard)"
+      ],
+      "timeline": [
+        "Mon 28 Dec, 16:37 · Vanguard: “FG begins 6-month ethanol fuel trial in Lagos, Abuja at ‘car owners’ risk’”",
+        "Mon 28 Dec, 16:37 · Vanguard: “FG begins 6-month ethanol petrol trial in Lagos, Abuja at ‘car owners’ risk’”",
+        "Tue 29 Dec, 05:15 · Vanguard: “Ethanol Petrol: Uncertainty as FG begins 6-month pilot in Lagos, Abuja” (lead report)"
+      ],
+      "headline_only": true,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "NNPC"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://www.vanguardngr.com/2026/12/ethanol-petrol-uncertainty-as-fg-begins-6-month-pilot-in-lagos-abuja/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 4,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -67,7 +183,20 @@
   "psc": [],
   "psc_more": 0,
   "psc_keys": [],
-  "terms": [],
+  "terms": [
+    {
+      "term": "NGX",
+      "meaning": "Nigerian Exchange, the Lagos stock market"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "AURA risk rating",
+      "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
+    }
+  ],
   "engines": {
     "extraction": [
       "claude"
