@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-29 04:41:49",
+  "generated": "2026-12-29 15:51:27",
   "models": [
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "task": "text-generation",
-      "likes": 1230,
-      "downloads": 16497
-    },
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 1184,
+      "likes": 1548,
       "downloads": 0
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "task": "text-generation",
+      "likes": 1280,
+      "downloads": 19682
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2300,
-      "downloads": 90848
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "task": "image-text-to-text",
-      "likes": 12171,
-      "downloads": 582664
+      "likes": 2350,
+      "downloads": 99263
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 727,
-      "downloads": 14797
+      "likes": 773,
+      "downloads": 17366
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "task": "image-text-to-text",
+      "likes": 12240,
+      "downloads": 600651
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 3084,
-      "downloads": 55069
+      "likes": 3127,
+      "downloads": 57587
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5453,
-      "downloads": 246100
+      "likes": 5511,
+      "downloads": 256332
     },
     {
-      "id": "tencent/Hy4.1-flash",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "task": "image-text-to-text",
-      "likes": 534,
-      "downloads": 7959
+      "id": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "task": "text-to-speech",
+      "likes": 689,
+      "downloads": 14764
     }
   ],
   "papers": [
     {
-      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-      "url": "https://huggingface.co/papers/2612.27445",
-      "upvotes": 4
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "url": "https://huggingface.co/papers/2612.41896",
+      "upvotes": 3
     },
     {
-      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-      "url": "https://huggingface.co/papers/2612.38874",
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "url": "https://huggingface.co/papers/2612.44518",
       "upvotes": 1
     },
     {
-      "title": "Code2World2Action: Code-Guided World Action Models",
-      "url": "https://huggingface.co/papers/2612.42338",
-      "upvotes": 1
+      "title": "Gamma-Zero (\u03b3_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "url": "https://huggingface.co/papers/2612.44265",
+      "upvotes": 6
     },
     {
-      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-      "url": "https://huggingface.co/papers/2612.41890",
-      "upvotes": 4
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "url": "https://huggingface.co/papers/2612.31986",
+      "upvotes": 10
     },
     {
-      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-      "url": "https://huggingface.co/papers/2612.42213",
-      "upvotes": 11
+      "title": "OMNIVIA Technical Report",
+      "url": "https://huggingface.co/papers/2612.45296",
+      "upvotes": 5
     },
     {
-      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "url": "https://huggingface.co/papers/2612.40160",
-      "upvotes": 1
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "url": "https://huggingface.co/papers/2612.45136",
+      "upvotes": 7
     }
   ]
 }

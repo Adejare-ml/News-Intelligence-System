@@ -1,16 +1,16 @@
 {
-  "edition": "20261229-14276-preview",
-  "preview": true,
-  "built_at": "2026-12-29 04:41:54",
+  "edition": "20261229-14303",
+  "preview": false,
+  "built_at": "2026-12-29 15:51:39",
   "date": "Tuesday 29 December 2026",
-  "subject": "AURA · Tue 29 Dec · MTN acquires Mafab spectrum in N754bn deal",
-  "preheader": "Also: Ethanol Petrol: Uncertainty as FG begins 6-month pilot in Lagos, Abuja · 4 stories, 0 risk alerts",
+  "subject": "AURA · Tue 29 Dec · Tinubu presents ₦69.38trn 2027 budget to National Assembly",
+  "preheader": "Also: MTN acquires Mafab spectrum in N754bn deal · 10 stories, 0 risk alerts",
   "since": "Mon 28 Dec, 18:47 Lagos",
-  "through_id": 14276,
+  "through_id": 14303,
   "stats": {
-    "reports": 5,
-    "stories": 4,
-    "outlets": 4,
+    "reports": 11,
+    "stories": 10,
+    "outlets": 5,
     "risk_alerts": 0,
     "public_money": 0,
     "appointments": 0,
@@ -24,25 +24,77 @@
   ],
   "overview": [
     {
-      "text": "The Nigerian Communications Commission has granted final approval for the transfer of Mafab Communications Limited's 2.1GHz and 3.5GHz spectrum to MTN Nigeria.",
+      "text": "President Bola Tinubu has presented a ₦69.38 trillion 2027 budget to the National Assembly.",
       "card": 1,
+      "outlet": "Premium Times"
+    },
+    {
+      "text": "The NCC granted final approval for transfer of Mafab's 2.1GHz and 3.5GHz spectrum to MTN Nigeria, for about N754 billion payable in instalments from 2026 to 2027.",
+      "card": 2,
       "outlet": "ThisDay"
     },
     {
-      "text": "The Nigerian Communications Commission has given MTN Nigeria final regulatory clearance to take over spectrum allocated to Mafab Communications in a deal worth about N754bn.",
-      "card": 2,
-      "outlet": "Punch"
+      "text": "Tinubu submitted the 2027–2029 Medium-Term Expenditure Framework and fiscal strategy paper to the National Assembly ahead of the budget presentation.",
+      "card": 5,
+      "outlet": "Premium Times"
     },
     {
-      "text": "The Federal Government has begun a six-month pilot of ethanol-blended petrol in Lagos and Abuja, amid uncertainty about its rollout.",
-      "card": 3,
-      "outlet": "Vanguard"
+      "text": "The Nigerian Civil Aviation Authority raised concerns over a liquidity crisis facing airlines operating in Nigeria.",
+      "card": 6,
+      "outlet": "The Guardian"
+    },
+    {
+      "text": "Gombe State integrated 32,000 Almajiri children into the formal education system, according to Premium Times.",
+      "card": 9,
+      "outlet": "Premium Times"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "label": "What to watch",
+      "text": "MTN's spectrum payment is due in instalments, starting in 2026 with the rest in 2027. Will further filings to the Nigerian Exchange detail the payment schedule?",
+      "cards": [
+        2,
+        3
+      ],
+      "outlets": [
+        "ThisDay",
+        "Punch"
+      ]
+    }
+  ],
   "cards": [
     {
       "n": 1,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Tinubu presents ₦69.38trn 2027 budget to National Assembly",
+      "byline": "Premium Times · Tue 29 Dec, 16:41 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "President Bola Tinubu has presented a ₦69.38 trillion 2027 budget to the National Assembly.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The budget sets the scale of federal public spending for 2027, which is central to public money oversight in Nigeria."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "National Assembly",
+        "Bola Tinubu"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXJDdFhTcjJhbkR5TGY5TU1yb2Jmd2JrTF9NcWJSNGMwUjkteTVuLVRsMWhTc1hucTlCbVdpeThXZElDX0U1SDVqeGJnX1Fsektiek13a2NiWldadHJFSjdZZVFpUmdwbWMxcmpsemJVTXJoUTFLSEpITV9WOTF4QndOVXpJcW84bnc5bHFiWHBLa2IxdmZYN0RoMk05NUczYzhNZnN6ZnVuTzY4X3lNejdvV1dvb1hHZjRkRExCdUw?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
       "theme": "Ownership & capital",
       "event_type": "Acquisition",
       "flags": [],
@@ -79,7 +131,7 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 3,
       "theme": "Ownership & capital",
       "event_type": "Acquisition",
       "flags": [],
@@ -113,7 +165,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 4,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
@@ -148,37 +200,70 @@
       "also_more": 0
     },
     {
-      "n": 4,
-      "theme": "Other",
-      "event_type": "Other",
+      "n": 5,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
       "flags": [],
       "alert": false,
       "risk": "",
-      "headline": "Underage admission: JAMB challenges Appeal Court ruling at Supreme Court",
-      "byline": "The Guardian · Mon 28 Dec, 12:41 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "The Joint Admissions and Matriculation Board (JAMB) has challenged an Appeal Court ruling on underage admission at the Supreme Court.",
-      "key_facts": [
-        "JAMB has challenged an Appeal Court ruling on underage admission at the Supreme Court."
-      ],
+      "headline": "Tinubu submits 2027–2029 MTEF, fiscal strategy paper to NASS ahead of budget presentation",
+      "byline": "Premium Times · Tue 29 Dec, 13:46 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "President Bola Tinubu has submitted the 2027–2029 Medium-Term Expenditure Framework (MTEF) and fiscal strategy paper to the National Assembly ahead of the budget presentation. The submission sets out the government's medium-term fiscal planning for the period.",
+      "key_facts": [],
       "timeline": [],
       "headline_only": true,
-      "analysis": [
-        "Court outcome as reported by The Guardian; AURA has not checked court records."
-      ],
+      "analysis": [],
       "ownership_caveat": "",
       "named": [
-        "Joint Admissions and Matriculation Board"
+        "National Assembly",
+        "Bola Tinubu"
       ],
       "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbl9YbExUMDFhN01iU0plR1Zrd3Vja1UyVjlqc0NmaUJ6Q1NmV0t6QVVKSmRWSVlXLXlobWJVSHBqelR4MDRQV1ZicENySUtyZFR3S0ZPSmJuN2M2ZlQyZmxwdE5NcVhndXVGSmdRV3VYQi1FX2FFOTV3dkRYa0k1MjhDcnlTZTJiQWZ3MnRjVXpId0gyNU55bVdaMWhjaGdnT3hfLQ?oc=5"
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNEI1cmdTVk1NLXlLQV9IWlRvUHFIa1NJNmpiNnhRZ082OW9UaXVNalJVcHVja3dzcHZNMzFrQktwbmdiLXJvTFNHQS1GQzVNUnBjQWdLN1d6d05iMlQyNnlEX2VuZE1SblpnRVg1OHo4QkJ0dG1vMHdOQlh1a1NQU1VHZ202NWJDZF95b0JucnI4dzFSSTF3bTFXd1JRVmNNTHRveDRzM08zZnI0TU11MjRnN0g2MldHRms1R3gxbkdOOUtIeU1BZ25zanFKT0tCU0l4aUNRNEo0R1U3MlE?oc=5"
       },
       "also_reported": [],
       "also_more": 0
     }
   ],
-  "also": [],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Other",
+      "text": "The Nigerian Civil Aviation Authority (NCAA) has raised concerns over a liquidity crisis facing airlines operating in Nigeria.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMk02dndCcW9oMmdfZVNlelh5WW9XT0VTUlN5dDh2U2RnOTZSdkFYVkg2RHd3Z05wRkN6QUdCaDRKZVRibDdPdDY3YTdJMGxTMGoyZWU4VDJzdUdTV2h6bUtPS0Q4Y2NydlJVb2dWaUxEOUFmNC1CUkFFOGxrV2I5NjIzMFl3QlpCb1JwbTh2eGM?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Regulation & enforcement",
+      "text": "A Nigerian court has found a bank liable for discriminating against a blind customer over the issuance of an ATM card.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFV5SG1PSVdYMVJ3bFRKVFUxXzVDNDFCQWFFZkg5cmdza05jTjVZSTZrOWFFZ0lfT2JCbDZCM1FheDRESnd4UkVkdmxCUk8zdEJ3dzhkbG50WXRMUFBWdVRyNFlqdlgxenB2U2pfRTRtR1JmNGluNlVhY1FvQ2ZvVS00NHB2VVFwTUNPbTdDQ0hJWVVwdFptUXNpRVRIM1NBT1RzUzhLRktfTFlJVW1FMkVuN1Nhaloyc3pIVmZSTmJrbTBvZXdJVGVpRUpqNndiVDQ3akdKa1Z6akN5OUE?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Other",
+      "text": "The Joint Admissions and Matriculation Board (JAMB) has challenged an Appeal Court ruling on underage admission at the Supreme Court.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbl9YbExUMDFhN01iU0plR1Zrd3Vja1UyVjlqc0NmaUJ6Q1NmV0t6QVVKSmRWSVlXLXlobWJVSHBqelR4MDRQV1ZicENySUtyZFR3S0ZPSmJuN2M2ZlQyZmxwdE5NcVhndXVGSmdRV3VYQi1FX2FFOTV3dkRYa0k1MjhDcnlTZTJiQWZ3MnRjVXpId0gyNU55bVdaMWhjaGdnT3hfLQ?oc=5"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "Gombe State has integrated 32,000 Almajiri children into the formal education system, according to a Premium Times Nigeria report.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2JsR0owcEZJaS1Sb05LOTVUVXY3dnVCQUFaLUt0ajFaOE15MFhNYUxvdFhWNFZvdHd1c1d2OGY0SWE3Rjk0cnlBcW11eW15UlJfQnFsLTRMRjVPcC1qNFJjUVFkSlhNUFdUYWFiSnA3QmQzOWF1d1BQZERzVXRNaFBEYTdFT0NIMk5TWERaaW9ZcmhWUERHaHRuOTFFWEpLZUxxWlJvT2s0MnJNU2pwZlpURDJ2RjNob0kzSXJhSXJHLWdOcHJWbTdJVmkzQQ?oc=5"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "The Nigerian Ports Authority (NPA) reported a 200.81% surge in vehicle traffic and cargo throughput reaching 36.9 million tonnes.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOURsOUxmbEZOYkFiV01JSE1xdEREWTh5ZGVSOWh1TzhMS1ZrOVVSSDlyeWgyZk5mQXcwNTVja0dLLVpCaEYxazgyMFJ0TzJOaXJNZ2UyS0VZMEc1a055b09uUEVIS1RFY2tFZmRTUm41ZUZPN2lBQmtwYi0yTV82RXY0dFF0RVlDemdqUmRGdE9HRGUzdWxTdy1sN2pYZTdmSGRVWXQ4RF9YMkxNZjNYNE4xclRRVWhXbGtBenMyOWtFbGV1?oc=5"
+    }
+  ],
   "also_more": 0,
   "psc": [],
   "psc_more": 0,
@@ -201,11 +286,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 0
+    "insights_dropped": 1
   },
   "site": "https://auranews.pages.dev"
 }

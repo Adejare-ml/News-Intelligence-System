@@ -121,8 +121,32 @@
       "risk": "High"
     },
     {
+      "id": "38b03bbf0068",
+      "label": "National Assembly",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "fa6306528d39",
+      "label": "Nigerian Ports Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "e5c0e655148a",
+      "label": "Nigerian Civil Aviation Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "782563a7c2d7",
       "label": "Nigerian Communications Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "88ddee7fc08f",
+      "label": "Gombe State Government",
       "type": "agency",
       "risk": "Low"
     },
@@ -217,27 +241,9 @@
       "risk": "Low"
     },
     {
-      "id": "3a855b071fef",
-      "label": "Nigeria Revenue Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "3933ac79ce03",
-      "label": "Corporate Affairs Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "4134e2d62095",
-      "label": "Office of the Accountant-General of the Federation",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "05ab251d1187",
-      "label": "Federal Ministry of Solid Minerals Development",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -447,12 +453,6 @@
     {
       "id": "50e0a4a021e1",
       "label": "Ken Opara",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0504b1577fd5",
-      "label": "Nneka Onyeali-Ikpe",
       "type": "person",
       "risk": "Low"
     },
@@ -753,6 +753,12 @@
   ],
   "edges": [
     {
+      "id": "599ed5bc3174",
+      "from": "1a17418ea885",
+      "to": "0c2be969618b",
+      "label": "Appointed as President"
+    },
+    {
       "id": "dbfd10e7c919",
       "from": "c3873ece9e31",
       "to": "fd7d1376d4af",
@@ -895,12 +901,6 @@
       "from": "50e0a4a021e1",
       "to": "b13d4665c53f",
       "label": "Appointed as Director"
-    },
-    {
-      "id": "401341da8e95",
-      "from": "0504b1577fd5",
-      "to": "b13d4665c53f",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
     },
     {
       "id": "ee173444ce0d",
