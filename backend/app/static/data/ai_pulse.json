@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-29 15:51:27",
+  "generated": "2026-12-29 20:50:23",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 1548,
+      "likes": 1794,
       "downloads": 0
     },
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 1280,
+      "likes": 1298,
       "downloads": 19682
-    },
-    {
-      "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "task": "image-text-to-text",
-      "likes": 2350,
-      "downloads": 99263
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 773,
+      "likes": 973,
       "downloads": 17366
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "task": "image-text-to-text",
+      "likes": 2368,
+      "downloads": 99263
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12240,
+      "likes": 12265,
       "downloads": 600651
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 3127,
+      "likes": 3149,
       "downloads": 57587
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "task": "image-text-to-text",
-      "likes": 5511,
+      "likes": 5534,
       "downloads": 256332
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 689,
+      "likes": 718,
       "downloads": 14764
     }
   ],
   "papers": [
     {
-      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-      "url": "https://huggingface.co/papers/2612.41896",
-      "upvotes": 3
-    },
-    {
-      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-      "url": "https://huggingface.co/papers/2612.44518",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "url": "https://huggingface.co/papers/2612.21216",
       "upvotes": 1
     },
     {
-      "title": "Gamma-Zero (\u03b3_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "url": "https://huggingface.co/papers/2612.44265",
-      "upvotes": 6
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "url": "https://huggingface.co/papers/2612.31372",
+      "upvotes": 1
     },
     {
-      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-      "url": "https://huggingface.co/papers/2612.31986",
-      "upvotes": 10
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "url": "https://huggingface.co/papers/2612.42892",
+      "upvotes": 0
     },
     {
-      "title": "OMNIVIA Technical Report",
-      "url": "https://huggingface.co/papers/2612.45296",
-      "upvotes": 5
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.42984",
+      "upvotes": 1
     },
     {
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "url": "https://huggingface.co/papers/2612.45136",
-      "upvotes": 7
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "url": "https://huggingface.co/papers/2612.37636",
+      "upvotes": 1
+    },
+    {
+      "title": "Contextual Person Search with Extended Identity",
+      "url": "https://huggingface.co/papers/2612.44197",
+      "upvotes": 0
     }
   ]
 }

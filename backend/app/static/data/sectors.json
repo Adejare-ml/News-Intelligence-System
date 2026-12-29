@@ -2,11 +2,11 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 128,
-      "mentions": 481,
+      "companies": 130,
+      "mentions": 484,
       "risk": {
         "Medium": 38,
-        "Low": 55,
+        "Low": 57,
         "Critical": 2,
         "High": 33
       },
@@ -38,11 +38,11 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 25,
-      "mentions": 96,
+      "companies": 26,
+      "mentions": 100,
       "risk": {
         "Low": 17,
-        "Medium": 7,
+        "Medium": 8,
         "High": 1
       },
       "inferred": 5
@@ -1486,5 +1486,5 @@
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-29 15:51:39"
+  "generated": "2026-12-29 20:50:32"
 }
