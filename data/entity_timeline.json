@@ -590,6 +590,85 @@
       ]
     },
     {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "total_mentions": 33,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 8,
+          "avg_risk": 18.8,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 13.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 9,
+          "avg_risk": 29.7,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "independent national electoral commission",
       "label": "Independent National Electoral Commission",
       "total_mentions": 33,
@@ -799,79 +878,6 @@
           "mentions": 6,
           "avg_risk": 32.0,
           "max_risk": 62
-        }
-      ]
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "total_mentions": 31,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 8,
-          "avg_risk": 18.8,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 13.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 9,
-          "avg_risk": 29.7,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
         }
       ]
     },
@@ -1181,6 +1187,61 @@
       ]
     },
     {
+      "key": "national assembly",
+      "label": "National Assembly",
+      "total_mentions": 18,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 4,
+          "avg_risk": 18.8,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 5,
+          "avg_risk": 31.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
       "total_mentions": 18,
@@ -1402,51 +1463,63 @@
       ]
     },
     {
-      "key": "national assembly",
-      "label": "National Assembly",
-      "total_mentions": 16,
+      "key": "ports authority",
+      "label": "Nigerian Ports Authority",
+      "total_mentions": 14,
       "points": [
         {
           "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
         },
         {
           "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
         },
         {
           "week": "2026-10-05",
           "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 40
+          "avg_risk": 15.0,
+          "max_risk": 15
         },
         {
           "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 18.3,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
         },
         {
-          "week": "2026-10-19",
-          "mentions": 4,
-          "avg_risk": 18.8,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 5,
-          "avg_risk": 31.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-11-30",
+          "week": "2026-12-21",
           "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
         }
       ]
     },
@@ -1655,61 +1728,6 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
-        }
-      ]
-    },
-    {
-      "key": "ports authority",
-      "label": "Nigerian Ports Authority",
-      "total_mentions": 13,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 18.3,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
         }
       ]
     },
@@ -2614,6 +2632,49 @@
       ]
     },
     {
+      "key": "civil aviation authority",
+      "label": "Nigerian Civil Aviation Authority",
+      "total_mentions": 8,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 22.5,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "electricity regulatory commission",
       "label": "Nigerian Electricity Regulatory Commission",
       "total_mentions": 8,
@@ -2950,43 +3011,6 @@
           "mentions": 1,
           "avg_risk": 62.0,
           "max_risk": 62
-        }
-      ]
-    },
-    {
-      "key": "civil aviation authority",
-      "label": "Nigerian Civil Aviation Authority",
-      "total_mentions": 7,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 22.5,
-          "max_risk": 25
         }
       ]
     },
@@ -8062,6 +8086,25 @@
       ]
     },
     {
+      "key": "gombe state government",
+      "label": "Gombe State Government",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-10-12",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        }
+      ]
+    },
+    {
       "key": "government of russia",
       "label": "Government of Russia",
       "total_mentions": 2,
@@ -8092,26 +8135,7 @@
           "max_risk": 10
         }
       ]
-    },
-    {
-      "key": "guaranty trust company",
-      "label": "Guaranty Trust Holding Company Plc",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
     }
   ],
-  "generated": "2026-12-29 04:41:54"
+  "generated": "2026-12-29 15:51:39"
 }

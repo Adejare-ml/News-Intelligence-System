@@ -1,25 +1,19 @@
 {
   "window_days": 7,
-  "recent_articles": 120,
-  "previous_articles": 117,
+  "recent_articles": 111,
+  "previous_articles": 129,
   "rising": [
     {
       "term": "project",
-      "recent": 12,
-      "previous": 1,
-      "change": 11
+      "recent": 11,
+      "previous": 2,
+      "change": 9
     },
     {
       "term": "utm",
       "recent": 9,
       "previous": 0,
       "change": 9
-    },
-    {
-      "term": "dangote",
-      "recent": 12,
-      "previous": 4,
-      "change": 8
     },
     {
       "term": "floating",
@@ -44,6 +38,12 @@
       "recent": 7,
       "previous": 0,
       "change": 7
+    },
+    {
+      "term": "deal",
+      "recent": 11,
+      "previous": 5,
+      "change": 6
     },
     {
       "term": "car",
@@ -84,19 +84,19 @@
       "change": -9
     },
     {
+      "term": "targets",
+      "recent": 1,
+      "previous": 10,
+      "change": -9
+    },
+    {
       "term": "akk",
       "recent": 0,
       "previous": 8,
       "change": -8
     },
     {
-      "term": "warri",
-      "recent": 0,
-      "previous": 8,
-      "change": -8
-    },
-    {
-      "term": "targets",
+      "term": "oil",
       "recent": 2,
       "previous": 9,
       "change": -7
@@ -130,17 +130,17 @@
     {
       "category": "Government",
       "recent": 55,
-      "previous": 74
+      "previous": 77
     },
     {
       "category": "Company",
-      "recent": 53,
-      "previous": 28
+      "recent": 47,
+      "previous": 33
     },
     {
       "category": "Legal",
-      "recent": 11,
-      "previous": 14
+      "recent": 8,
+      "previous": 18
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-29 04:41:54"
+  "generated": "2026-12-29 15:51:39"
 }

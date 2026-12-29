@@ -490,6 +490,10 @@
       "label": "National Agency for Food and Drug Administration and Control"
     },
     {
+      "key": "national assembly",
+      "label": "National Assembly"
+    },
+    {
       "key": "national information technology development agency",
       "label": "National Information Technology Development Agency"
     },
@@ -1124,6 +1128,11 @@
     {
       "a": "bayo ojulari",
       "b": "seplat energy",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "national assembly",
       "weight": 3
     },
     {
@@ -2577,5 +2586,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-29 04:41:54"
+  "generated": "2026-12-29 15:51:39"
 }
