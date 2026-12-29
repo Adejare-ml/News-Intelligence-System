@@ -7,7 +7,16 @@
       "previous_avg": 67.0,
       "delta": -47.0,
       "recent_mentions": 4,
-      "previous_mentions": 4
+      "previous_mentions": 2
+    },
+    {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 11.7,
+      "previous_avg": 43.6,
+      "delta": -31.9,
+      "recent_mentions": 3,
+      "previous_mentions": 14
     },
     {
       "key": "dangote refinery",
@@ -19,15 +28,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "midstream and downstream petroleum regulatory authority",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "recent_avg": 45.3,
-      "previous_avg": 14.3,
-      "delta": 31.0,
-      "recent_mentions": 7,
-      "previous_mentions": 11
-    },
-    {
       "key": "upstream petroleum regulatory commission",
       "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "recent_avg": 15.0,
@@ -37,31 +37,31 @@
       "previous_mentions": 2
     },
     {
-      "key": "national petroleum company nnpc",
-      "label": "Nigerian National Petroleum Company Limited (NNPC Ltd)",
-      "recent_avg": 25.0,
-      "previous_avg": 44.0,
-      "delta": -19.0,
-      "recent_mentions": 2,
+      "key": "midstream and downstream petroleum regulatory authority",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "recent_avg": 40.9,
+      "previous_avg": 14.3,
+      "delta": 26.6,
+      "recent_mentions": 8,
+      "previous_mentions": 11
+    },
+    {
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 16.7,
+      "previous_avg": 35.0,
+      "delta": -18.3,
+      "recent_mentions": 3,
       "previous_mentions": 3
     },
     {
-      "key": "bua cement",
-      "label": "BUA Cement Plc",
-      "recent_avg": 58.5,
-      "previous_avg": 40.0,
-      "delta": 18.5,
-      "recent_mentions": 2,
-      "previous_mentions": 2
-    },
-    {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 27.9,
-      "previous_avg": 45.0,
-      "delta": -17.1,
-      "recent_mentions": 7,
-      "previous_mentions": 10
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 15.0,
+      "previous_avg": 32.0,
+      "delta": -17.0,
+      "recent_mentions": 4,
+      "previous_mentions": 6
     },
     {
       "key": "seplat energy",
@@ -80,15 +80,6 @@
       "delta": 14.2,
       "recent_mentions": 4,
       "previous_mentions": 3
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 15.0,
-      "previous_avg": 27.8,
-      "delta": -12.8,
-      "recent_mentions": 3,
-      "previous_mentions": 8
     },
     {
       "key": "national insurance commission",
@@ -118,69 +109,78 @@
       "previous_mentions": 2
     },
     {
-      "key": "federal government of",
-      "label": "Federal Government of Nigeria",
-      "recent_avg": 31.7,
-      "previous_avg": 25.0,
-      "delta": 6.7,
-      "recent_mentions": 3,
-      "previous_mentions": 2
+      "key": "civil aviation authority",
+      "label": "Nigerian Civil Aviation Authority",
+      "recent_avg": 30.0,
+      "previous_avg": 20.0,
+      "delta": 10.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
     },
     {
       "key": "mtn",
       "label": "MTN Nigeria",
-      "recent_avg": 23.3,
+      "recent_avg": 23.8,
       "previous_avg": 30.0,
-      "delta": -6.7,
-      "recent_mentions": 3,
+      "delta": -6.2,
+      "recent_mentions": 4,
       "previous_mentions": 2
-    },
-    {
-      "key": "mafab communications",
-      "label": "Mafab Communications Limited",
-      "recent_avg": 31.7,
-      "previous_avg": 25.0,
-      "delta": 6.7,
-      "recent_mentions": 3,
-      "previous_mentions": 1
     },
     {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
-      "recent_avg": 26.2,
+      "recent_avg": 26.0,
       "previous_avg": 20.0,
-      "delta": 6.2,
-      "recent_mentions": 4,
+      "delta": 6.0,
+      "recent_mentions": 5,
       "previous_mentions": 3
     },
     {
-      "key": "bua",
-      "label": "BUA Group",
-      "recent_avg": 35.0,
-      "previous_avg": 38.3,
-      "delta": -3.3,
-      "recent_mentions": 3,
-      "previous_mentions": 3
+      "key": "mafab communications",
+      "label": "Mafab Communications Limited",
+      "recent_avg": 30.0,
+      "previous_avg": 25.0,
+      "delta": 5.0,
+      "recent_mentions": 4,
+      "previous_mentions": 1
+    },
+    {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited",
+      "recent_avg": 23.8,
+      "previous_avg": 20.0,
+      "delta": 3.8,
+      "recent_mentions": 4,
+      "previous_mentions": 2
     },
     {
       "key": "nnpc",
       "label": "NNPC Limited",
-      "recent_avg": 22.0,
+      "recent_avg": 28.3,
       "previous_avg": 24.7,
-      "delta": -2.7,
-      "recent_mentions": 5,
+      "delta": 3.6,
+      "recent_mentions": 6,
       "previous_mentions": 9
+    },
+    {
+      "key": "utm",
+      "label": "UTM",
+      "recent_avg": 27.5,
+      "previous_avg": 25.0,
+      "delta": 2.5,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 32.2,
-      "previous_avg": 34.7,
-      "delta": -2.5,
-      "recent_mentions": 20,
-      "previous_mentions": 20
+      "recent_avg": 33.3,
+      "previous_avg": 31.1,
+      "delta": 2.2,
+      "recent_mentions": 18,
+      "previous_mentions": 19
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-29 15:51:39"
+  "generated": "2026-12-29 20:50:32"
 }
