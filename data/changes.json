@@ -1,35 +1,17 @@
 {
-  "new_companies": [
-    "African Capital Alliance",
-    "Development Partners International",
-    "Food Concepts Plc",
-    "NATCOM Development and Investment Limited",
-    "Yum! Brands"
-  ],
-  "new_people": [
-    "Dinesh Balsingh",
-    "Segun Ajayi-Kadir"
-  ],
-  "psc_added": [
-    {
-      "person": "African Capital Alliance",
-      "company": "Food Concepts Plc"
-    },
-    {
-      "person": "Development Partners International",
-      "company": "Food Concepts Plc"
-    }
-  ],
+  "new_companies": [],
+  "new_people": [],
+  "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 5,
-    "new_people": 2,
-    "psc_added": 2,
+    "new_companies": 0,
+    "new_people": 0,
+    "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2026-12-30 15:08:21"
+  "generated": "2026-12-30 20:16:40"
 }

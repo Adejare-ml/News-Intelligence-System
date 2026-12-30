@@ -2,11 +2,11 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 16 reports tracked by AURA.
+Mentioned in 17 reports tracked by AURA.
 
-- Mentions tracked: 16
+- Mentions tracked: 17
 - Holdings: 0
-- Last seen: 26 Dec 2026
+- Last seen: 30 Dec 2026
 
 ## Appointments and departures
 

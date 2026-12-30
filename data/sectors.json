@@ -3,10 +3,10 @@
     {
       "industry": "Oil & Gas",
       "companies": 130,
-      "mentions": 486,
+      "mentions": 491,
       "risk": {
-        "Medium": 38,
-        "Low": 57,
+        "Medium": 39,
+        "Low": 56,
         "Critical": 2,
         "High": 33
       },
@@ -15,7 +15,7 @@
     {
       "industry": "Banking",
       "companies": 65,
-      "mentions": 146,
+      "mentions": 147,
       "risk": {
         "Critical": 1,
         "Low": 50,
@@ -48,6 +48,17 @@
       "inferred": 4
     },
     {
+      "industry": "Aviation",
+      "companies": 21,
+      "mentions": 55,
+      "risk": {
+        "Medium": 9,
+        "Low": 11,
+        "High": 1
+      },
+      "inferred": 5
+    },
+    {
       "industry": "Insurance",
       "companies": 33,
       "mentions": 55,
@@ -57,17 +68,6 @@
         "High": 23
       },
       "inferred": 1
-    },
-    {
-      "industry": "Aviation",
-      "companies": 21,
-      "mentions": 54,
-      "risk": {
-        "Medium": 9,
-        "Low": 11,
-        "High": 1
-      },
-      "inferred": 5
     },
     {
       "industry": "Conglomerate",
@@ -1495,5 +1495,5 @@
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-30 15:08:31"
+  "generated": "2026-12-30 20:16:49"
 }

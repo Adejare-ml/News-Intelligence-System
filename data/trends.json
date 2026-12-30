@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 84,
-  "previous_articles": 157,
+  "recent_articles": 75,
+  "previous_articles": 167,
   "rising": [
     {
       "term": "indorama",
@@ -40,18 +40,6 @@
       "change": 5
     },
     {
-      "term": "petrol",
-      "recent": 5,
-      "previous": 1,
-      "change": 4
-    },
-    {
-      "term": "tenure",
-      "recent": 5,
-      "previous": 1,
-      "change": 4
-    },
-    {
       "term": "begins",
       "recent": 4,
       "previous": 0,
@@ -62,20 +50,44 @@
       "recent": 4,
       "previous": 0,
       "change": 4
+    },
+    {
+      "term": "month",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "sign deal",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
     }
   ],
   "falling": [
     {
       "term": "nnpc",
-      "recent": 9,
-      "previous": 27,
-      "change": -18
+      "recent": 8,
+      "previous": 28,
+      "change": -20
     },
     {
       "term": "gas",
-      "recent": 3,
-      "previous": 21,
-      "change": -18
+      "recent": 4,
+      "previous": 20,
+      "change": -16
+    },
+    {
+      "term": "nmdpra",
+      "recent": 1,
+      "previous": 16,
+      "change": -15
+    },
+    {
+      "term": "refinery",
+      "recent": 2,
+      "previous": 15,
+      "change": -13
     },
     {
       "term": "cbn",
@@ -84,34 +96,22 @@
       "change": -13
     },
     {
-      "term": "nmdpra",
-      "recent": 3,
-      "previous": 14,
-      "change": -11
-    },
-    {
-      "term": "refinery",
-      "recent": 3,
-      "previous": 14,
-      "change": -11
-    },
-    {
       "term": "project",
-      "recent": 2,
-      "previous": 12,
+      "recent": 3,
+      "previous": 13,
       "change": -10
     },
     {
-      "term": "utm",
-      "recent": 0,
-      "previous": 9,
+      "term": "dangote",
+      "recent": 4,
+      "previous": 13,
       "change": -9
     },
     {
-      "term": "first",
-      "recent": 1,
+      "term": "nnpc nmdpra",
+      "recent": 0,
       "previous": 9,
-      "change": -8
+      "change": -9
     },
     {
       "term": "nigeria\u2019s",
@@ -129,18 +129,18 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 47,
-      "previous": 85
+      "recent": 44,
+      "previous": 88
     },
     {
       "category": "Company",
-      "recent": 33,
-      "previous": 48
+      "recent": 29,
+      "previous": 53
     },
     {
       "category": "Legal",
-      "recent": 4,
-      "previous": 22
+      "recent": 2,
+      "previous": 24
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-30 15:08:29"
+  "generated": "2026-12-30 20:16:48"
 }

@@ -247,6 +247,24 @@
       "risk": "Low"
     },
     {
+      "id": "57d26c2c4fb3",
+      "label": "Julius Rone",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "32fde4b6003d",
+      "label": "UTM FLNG Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "c0bb480c6bd1",
+      "label": "Bashir Bayo Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "4ac7eb9bcd15",
       "label": "Doris Uzoka-Anite",
       "type": "person",
@@ -279,6 +297,12 @@
     {
       "id": "fd75349818f5",
       "label": "Segun Ajayi-Kadir",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "18bc77b97b9c",
+      "label": "Festus Keyamo",
       "type": "person",
       "risk": "Low"
     },
@@ -409,42 +433,6 @@
       "risk": "Low"
     },
     {
-      "id": "dfb94bfb98c4",
-      "label": "Uzoamaka Oshogwe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "2202f6d5bf6c",
-      "label": "Transcorp Hotels",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d7469bfc0a91",
-      "label": "Chuks Emma Okoh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "7c17db60ccc9",
-      "label": "Zenith Bank",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "ac2460ceec55",
-      "label": "Yemisi Ayeni",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "82e3db16dd97",
-      "label": "Dangote Sugar Refinery",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "61c741942f8b",
       "label": "Gilbert Chagoury",
       "type": "psc",
@@ -497,6 +485,12 @@
       "label": "Aliko Dangote",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "82e3db16dd97",
+      "label": "Dangote Sugar Refinery",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "5ea1f81421aa",
@@ -756,7 +750,19 @@
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
+      "label": "Appointed as President"
+    },
+    {
+      "id": "4656c82559a5",
+      "from": "57d26c2c4fb3",
+      "to": "32fde4b6003d",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "816098e2639e",
+      "from": "c0bb480c6bd1",
+      "to": "d911eb1cbbc7",
+      "label": "Appointed as Group Chief Executive Officer"
     },
     {
       "id": "e97ba73b02d6",
@@ -787,6 +793,12 @@
       "from": "fd75349818f5",
       "to": "fe0bc9447e28",
       "label": "Appointed as Director-General"
+    },
+    {
+      "id": "b92c9b78a9a2",
+      "from": "18bc77b97b9c",
+      "to": "0c2be969618b",
+      "label": "Appointed as Minister of Aviation and Aerospace Development"
     },
     {
       "id": "dbfd10e7c919",
@@ -871,24 +883,6 @@
       "from": "6b0d74b9f649",
       "to": "686b21d53042",
       "label": "Appointed as Non-Executive Director"
-    },
-    {
-      "id": "d256a1100e94",
-      "from": "dfb94bfb98c4",
-      "to": "2202f6d5bf6c",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "7fe8c9d68efa",
-      "from": "d7469bfc0a91",
-      "to": "7c17db60ccc9",
-      "label": "Appointed as Non-Executive Director"
-    },
-    {
-      "id": "6ee5400fbf47",
-      "from": "ac2460ceec55",
-      "to": "82e3db16dd97",
-      "label": "Appointed as Independent Non-Executive Director"
     },
     {
       "id": "d87782cfc75d",
