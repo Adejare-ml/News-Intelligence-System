@@ -1,47 +1,81 @@
 {
-  "edition": "20261229-14360-preview",
+  "edition": "20261230-14384-preview",
   "preview": true,
-  "built_at": "2026-12-29 20:50:32",
-  "date": "Tuesday 29 December 2026",
-  "subject": "AURA · Tue 29 Dec · Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
-  "preheader": "Also: NCC clears MTN Nigeria's N754bn Mafab spectrum deal covering all 36 states · 6 stories, 0 risk alerts",
+  "built_at": "2026-12-30 03:33:31",
+  "date": "Wednesday 30 December 2026",
+  "subject": "AURA alert · Wed 30 Dec · 12 stories, 1 risk alert",
+  "preheader": "NCC clears MTN Nigeria's N754bn Mafab spectrum deal covering all 36 states · 12 stories, 1 risk alert",
   "since": "Tue 29 Dec, 16:51 Lagos",
-  "through_id": 14360,
+  "through_id": 14384,
   "stats": {
-    "reports": 6,
-    "stories": 6,
-    "outlets": 4,
-    "risk_alerts": 0,
-    "public_money": 1,
+    "reports": 12,
+    "stories": 12,
+    "outlets": 6,
+    "risk_alerts": 1,
+    "public_money": 3,
     "appointments": 0,
-    "ownership": 0
+    "ownership": 1
   },
   "nothing_in": [
-    "risk alerts",
-    "appointments",
-    "ownership and control reports"
+    "appointments"
   ],
   "overview": [
     {
-      "text": "The Nigerian Communications Commission has given final approval for MTN Nigeria to take over spectrum licences held by Mafab Communications, in a deal valued at about N754 billion.",
+      "text": "The Federal Government denied allegations that $20bn was diverted from Nigeria's foreign reserves to companies linked to businessman Gilbert Chagoury.",
       "card": 1,
+      "outlet": "Punch"
+    },
+    {
+      "text": "The Nigerian Communications Commission has given final approval for MTN Nigeria to take over spectrum licences held by Mafab Communications, in a deal valued at about N754 billion.",
+      "card": 2,
       "outlet": "legit"
     },
     {
       "text": "President Bola Tinubu has proposed raising the tax-free income threshold to N1.2 million and reducing the corporate tax rate to 25%.",
-      "card": 2,
-      "outlet": "Premium Times"
-    },
-    {
-      "text": "Nigeria, Algeria and Niger have agreed on the financing structure and are advancing work toward a final investment decision in 2027 on the proposed $13 billion Trans-Saharan Gas Pipeline.",
       "card": 3,
-      "outlet": "OilPrice.com"
+      "outlet": "Premium Times"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 72/100",
+      "headline": "FG denies diverting $20bn reserves to Chagoury firms",
+      "byline": "Punch · Tue 29 Dec, 02:24 Lagos",
+      "outlet": "Punch",
+      "what_happened": "The Federal Government denied allegations that $20bn was diverted from Nigeria's foreign reserves to companies linked to businessman Gilbert Chagoury. Minister of State for Budget and Economic Planning Doris Uzoka-Anite said the figure represents the aggregate value of infrastructure and real estate projects associated with the Chagoury Group, not government payments.",
+      "key_facts": [
+        "The PUNCH review cited an estimated $11bn coastal highway and a $6bn waterfront property development within the portfolio."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "As reported by Punch; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Chagoury Group",
+        "Hitech Construction Company",
+        "Central Bank of Nigeria",
+        "Federal Government of Nigeria",
+        "Doris Uzoka-Anite"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
       "theme": "Public money",
       "event_type": "Procurement",
       "flags": [
@@ -88,7 +122,7 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 3,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [],
@@ -116,7 +150,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 4,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -150,64 +184,37 @@
       "also_more": 0
     },
     {
-      "n": 4,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 55/100",
-      "headline": "Refineries: Agbese rejects Maidoki’s claim of sale, explains NNPC partnership",
-      "byline": "The Guardian · Tue 29 Dec, 20:23 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "Agbese has rejected a claim by Maidoki that a refinery stake had been sold, and has explained the terms of the partnership with NNPC. The dispute centres on the ownership status of the refinery arrangement.",
-      "key_facts": [
-        "Agbese rejects Maidoki's claim of sale of a refinery."
-      ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: A public dispute over whether a refinery has been sold bears on who controls a company tied to a state oil partner, which is relevant to ownership transparency."
-      ],
-      "ownership_caveat": "Ownership details as reported by The Guardian; not verified with CAC records.",
-      "named": [
-        "NNPC",
-        "Agbese",
-        "Maidoki"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2hHdE9xSnRWdkVaekJxSDMwbGZTNTdsVGJuTkw4dFk4aG1SR25xb0hmd1M5QmlyaDkwOFVMNVpfdTZkbFhqRmZkOHlLeUNJVUwyOEd1SGRUamw5XzQ2RFU5NnpNczFaNlNnVEtHQjdLcVN1dHUyY1BMRlBFdkoxTk1aTFhRU3Q5d2Yxc0F6TDNnb1BzODI4dnl3d2hXellWV3RUUA?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
       "n": 5,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "theme": "Other",
+      "event_type": "Other",
       "flags": [
         "Allegation, not a finding"
       ],
       "alert": false,
-      "risk": "",
-      "headline": "How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA",
-      "byline": "Premium Times · Tue 29 Dec, 17:59 Lagos",
-      "outlet": "Premium Times",
-      "what_happened": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has announced how motorists can register for the federal government's ethanol-blended petrol trial. The registration process is part of the regulator's rollout of the pilot programme.",
-      "key_facts": [],
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Diaspora investors raise alarm over alleged police invasion of estate",
+      "byline": "Punch · Wed 30 Dec, 01:49 Lagos",
+      "outlet": "Punch",
+      "what_happened": "Diaspora investors and subscribers of WINHOMES Estate in Okun-Ajah, Lagos State, petitioned the Inspector-General of Police over an alleged invasion of their property by armed policemen. They allege officers from the Lagos State Police Command's Special Squad 1 aided a disputed takeover of the estate by a private company while court cases were still pending.",
+      "key_facts": [
+        "Investors petitioned the Inspector-General of Police, made available to PUNCH Metro on Tuesday.",
+        "Petition alleges officers of the Lagos State Police Command's Special Squad 1 fired gunshots and brutalised some individuals.",
+        "Investors say several court cases involving the property are pending, with no court order authorising the takeover."
+      ],
       "timeline": [],
-      "headline_only": true,
+      "headline_only": false,
       "analysis": [
-        "Why it matters: The trial is a federal fuel policy initiative regulated by NMDPRA, affecting fuel suppliers and motorists; the article reports no ownership or procurement details.",
-        "As reported by Premium Times; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: The investors allege that police are being used to take possession of disputed property on behalf of a private company, which raises questions about police neutrality in civil commercial disputes and investor confidence among Nigerians abroad.",
+        "As reported by Punch; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
       ],
       "ownership_caveat": "",
       "named": [
-        "Nigerian Midstream and Downstream Petroleum Regulatory Authority"
+        "WINHOMES Estate",
+        "Lagos State Police Command"
       ],
       "source": {
-        "outlet": "Premium Times",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbkNoUkpadklsLVAtMndEQnVjdEoxQXFTM1prMUloMklIbHlIU3BEbmdTQXFadlhQNDdGbndRVXU1eVkxZlpJcDFvWk5sNV9HM1NsRHI2MllrRmtyYlE0ZzQ5MF80NW1ESUREdHhxOVBISTNuR1J1UlNieklBSi13dW0xY240elVCWjJYUkwxSTJKNDV0MnNjdzlYcEdrVzI2V3ZGZUtzZDVEV25ab3pRSk1Yb3dKU29Gd1lHbTVVTERGa01tNlZvLUlUVjhiSjBIUHc?oc=5"
+        "outlet": "Punch",
+        "url": "https://punchng.com/diaspora-investors-raise-alarm-over-alleged-police-invasion-of-estate/?utm_source=rss.punchng.com&utm_medium=web"
       },
       "also_reported": [],
       "also_more": 0
@@ -216,17 +223,73 @@
   "also": [
     {
       "n": 6,
+      "theme": "Ownership & capital",
+      "text": "Agbese has rejected a claim by Maidoki that a refinery stake had been sold, and has explained the terms of the partnership with NNPC.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2hHdE9xSnRWdkVaekJxSDMwbGZTNTdsVGJuTkw4dFk4aG1SR25xb0hmd1M5QmlyaDkwOFVMNVpfdTZkbFhqRmZkOHlLeUNJVUwyOEd1SGRUamw5XzQ2RFU5NnpNczFaNlNnVEtHQjdLcVN1dHUyY1BMRlBFdkoxTk1aTFhRU3Q5d2Yxc0F6TDNnb1BzODI4dnl3d2hXellWV3RUUA?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Public money",
+      "text": "A Lagos State market relocation project valued at N4.2bn at Mile 12 has collapsed, according to a Punch Newspapers report.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUERFRkx2YVVtQjBOci1Da2h1ajMxSE9iZFhQYUE4dEQxSktrMUgwUndKUVpaRDdrQWw5Q2JnNmhOVTBodUQ0OXR0NHpVb0VGeE9qRmtyN01tM2VzYzNLV0JFcS10TDVzX0xtUWppVGhOYjItZ2o0UkdBRWxwSHVIMlRsdzVmbklv?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Other",
+      "text": "Local refineries received 182.5 million barrels of crude oil in 2026, with Dangote Refinery taking 98% of the supply.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/local-refineries-receive-182-5m-barrels-of-crude-in-2026-dangote-takes-98/"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has announced how motorists can register for the federal government's ethanol-blended petrol trial.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbkNoUkpadklsLVAtMndEQnVjdEoxQXFTM1prMUloMklIbHlIU3BEbmdTQXFadlhQNDdGbndRVXU1eVkxZlpJcDFvWk5sNV9HM1NsRHI2MllrRmtyYlE0ZzQ5MF80NW1ESUREdHhxOVBISTNuR1J1UlNieklBSi13dW0xY240elVCWjJYUkwxSTJKNDV0MnNjdzlYcEdrVzI2V3ZGZUtzZDVEV25ab3pRSk1Yb3dKU29Gd1lHbTVVTERGa01tNlZvLUlUVjhiSjBIUHc?oc=5"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "The Nigeria Customs Service has recovered N54 billion in outstanding revenue over a two-month period.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGNxSUNsTkQxazh2aVlCLWFMRlF6VFlJVjJyRVNHa2ZQMjI0U3VPSkdoTHBhelI1VGJxdlFJOXp3Zm5SUWJBdTF6QWNVUFlldENUMk9nakw5TWZGeGFyV2hyZktjMlVCaGdsYVRUSERnLWhMYUw1d1djMnU3NVdfOGtfRFUydS1mX3RxWE1ILXRtNTBpdFM0TVlOM0g1Ujc1U3NGTURn?oc=5"
+    },
+    {
+      "n": 11,
       "theme": "Regulation & enforcement",
       "text": "The Nigerian government has unveiled a directory of specialised medical services aimed at curbing medical tourism.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmxnN3YzcEdnd2NRakxUOU9BZE15aUhZc1BSZ1JndkthamRuN203eE5oNTdPSUtZMUtCM01MZ2tteER5enl3NDh0ZV9VY1p5eU5PS3ZsZHg3dDB0QXdSSWdhSm5oNFhXNWpqckVaMU9yekNLeVlsRkJRS09sUnNpa2N6N0FETmVJeGs2MlViQXV1MjRUYkFsalBFb19zZWVWVUx5eWUtZGFDZ2ZaQ0prWVo5MFdGRFRQRlk2MWNSX0ZNd3BCT0NIQmRWZ3JHTmptVnFaUVdyclJXTVIx?oc=5"
+    },
+    {
+      "n": 12,
+      "theme": "Regulation & enforcement",
+      "text": "Senator Magnus Abe, Chairman of the Board of the Nigerian Upstream Petroleum Regulatory Commission, said oil exploration will resume in Ogoniland, Rivers State, after the 2027 general elections.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/ogoni-oil-exploration-to-resume-after-2027-polls-nuprc-chair/?utm_source=rss.punchng.com&utm_medium=web"
     }
   ],
   "also_more": 0,
-  "psc": [],
+  "psc": [
+    {
+      "text": "Gilbert Chagoury reported to have significant influence over Chagoury Group",
+      "outlet": "Punch",
+      "date": "Wed 30 Dec",
+      "url": "https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/",
+      "confidence": "Full article"
+    }
+  ],
   "psc_more": 0,
-  "psc_keys": [],
+  "psc_keys": [
+    "gilbert chagoury|chagoury|https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/"
+  ],
   "terms": [
+    {
+      "term": "PSC",
+      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
+    },
     {
       "term": "NMDPRA",
       "meaning": "Nigerian Midstream and Downstream Petroleum Regulatory Authority"

@@ -6,16 +6,13 @@ Mentioned in 10 reports tracked by AURA.
 
 - Mentions tracked: 10
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 24 Dec 2026
-
-## In the news
-
-- [CBN asks court to decline jurisdiction over suit by Dangote, BUA, 22 others](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFp4VFJuU0NFLV8xRzAtbTUyeWkycDRoaEhSNmlTdEFsZ1FOZ2NISEVEc1FLUmdjcnJCMW42OGZIQUQySUJFVnY0a1dSaTFodUVPZnV5cEhqQ0pFX1Nwb3d1VlVsdkxUYkhhNk1vVkRKcXBnVDNyN2VaVFIwT0JKQVltZVpLVU5kZGtqOGRzOE5nREYtNUhaRmFIOWxtUmFXNmFONzhMS2pubjREYXJ30gG0AUFVX3lxTFB1NFlZclhXU3JraVlTUzJqQ3RyM09jbzFvWEc3VEVYY1JlelNKSUJheGVKdWtkQVJxbzhnM1FyQlA0OVlZcUlYNEV1Z0xwazZCME9WbFhLUGtaUHpPTU9hNmRVLU5JcHdXRkIyWEJobi16X0VaSjdLbFBURGdfeGFkWDR2dlIzTi01QXFmQjgxNGVhdGQ4dWh0S2pVMXl5RkdkcHlEQmlEdUNNaXNuQVBQN3dWSw?oc=5) · Vanguard · 22 Dec 2026
 
 ## Appointments and departures
 
 - 2 Dec 2026: **Abdul Samad Rabiu**, Chairman, BUA Group
+
+AURA has no recent reporting on BUA Group yet.
 
 ---
 
