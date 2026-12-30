@@ -1,16 +1,16 @@
 {
-  "edition": "20261230-14468-preview",
+  "edition": "20261230-14487-preview",
   "preview": true,
-  "built_at": "2026-12-30 20:16:49",
+  "built_at": "2026-12-30 22:50:18",
   "date": "Wednesday 30 December 2026",
-  "subject": "AURA · Wed 30 Dec · 2 stories",
-  "preheader": "2 stories, 0 risk alerts",
+  "subject": "AURA · Wed 30 Dec · Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
+  "preheader": "4 stories, 0 risk alerts",
   "since": "Wed 30 Dec, 16:08 Lagos",
-  "through_id": 14468,
+  "through_id": 14487,
   "stats": {
-    "reports": 3,
-    "stories": 2,
-    "outlets": 3,
+    "reports": 5,
+    "stories": 4,
+    "outlets": 4,
     "risk_alerts": 0,
     "public_money": 0,
     "appointments": 0,
@@ -29,8 +29,13 @@
       "outlet": "Premium Times"
     },
     {
-      "text": "Aviation Minister Festus Keyamo said an XEJet aircraft departed Abuja after reporting a technical fault before it crashed.",
+      "text": "Femi Otedola has acquired N12.63 billion worth of shares in FirstHoldCo, according to a Premium Times Nigeria report.",
       "card": 2,
+      "outlet": "Premium Times"
+    },
+    {
+      "text": "Aviation Minister Festus Keyamo said an XEJet aircraft departed Abuja after reporting a technical fault before it crashed.",
+      "card": 3,
       "outlet": "The Eagle Online"
     }
   ],
@@ -86,6 +91,34 @@
     },
     {
       "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
+      "byline": "Premium Times · Wed 30 Dec, 23:00 Lagos",
+      "outlet": "Premium Times",
+      "what_happened": "Femi Otedola has acquired N12.63 billion worth of shares in FirstHoldCo, according to a Premium Times Nigeria report.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: A share acquisition of this value in a listed financial holding company is a change in ownership that should be reflected in beneficial-ownership disclosures."
+      ],
+      "ownership_caveat": "Ownership details as reported by Premium Times; not verified with CAC records.",
+      "named": [
+        "FirstHoldCo Plc"
+      ],
+      "source": {
+        "outlet": "Premium Times",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekxMYXc5T2pvdE9mcnVwOVZxY1dqMGFDM2FoQWt0U0lvU2lpcU9GV3ExQU1UQ09PQUZObFQwZ3FXLXB2U2pSVm5PWHJYNGJKVjJXdHd4TnFkaVoyUE9GQUlKcGdxOXVkUTZYSUNrWWNJQU5xamtYMkhTYkdYU1dKeG1MQmpoSXVkNFZoWV9OX2xsSEhfaFUxR3ZQYVgzSkF6WmZ4ejVPcnJLX3NVMnF2R29PQWRRT3VHNmlsUnA0THAxdzA?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -124,6 +157,35 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT1N1Mnl5NkVfbGxPd29vd3c5VzJLUzU1WUFpYXJYM2c4ck40TG9sOWtaTEJsMjl1N3ViMlQxNmt6Mmd6YWpnamRsNEpabDQ3MHdqOXFVWWpFam96VmxuMDZQa3g1QjAwSlJKZFZib0VKTzQ4QS1CMVdONXhWMExvcGpnQWtjTUZvUEtHRm1rNzkyU0ltb0I0WktwTzlJa1Q2Z3h6STFLQjRXaFRwVEVfSDJ5a2tOMl9VQk5QQ0tYa2J2T1hxQ3I4Q213Yks?oc=5"
         }
       ],
+      "also_more": 0
+    },
+    {
+      "n": 4,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Cross River partners Nigeria First Foundation to create 10,000 Agro jobs in five years",
+      "byline": "Vanguard · Wed 30 Dec, 21:22 Lagos",
+      "outlet": "Vanguard",
+      "what_happened": "Cross River State has partnered with the Nigeria First Foundation to create 10,000 agricultural jobs over five years.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The article describes a state government partnership on agricultural employment, with no ownership, control or procurement disclosure reported."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Cross River State Government",
+        "Nigeria First Foundation"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFJzM0tzcWZrRm5GZUdDd3NjVFhibDlyUTlBMHJ3QV9ZV3F1QXdDbEVCT0NPMGJCZTM2YnZoY1c0NWdpbWJsUGw2R2daU1BoeFpmQUcySEV2dk56Sk5ubkFKQWM0SmIyakJUZXlVcnVJTmJBekRWM1JNOWZZRzhhUmZMRlRPVFFvMXBwSFBETjdmclRWcXJ0bm5JaUswajR2U1kzWXNPamZhaHo0QzdhTE1TT1owdFJ2M0pvencxSdIBxAFBVV95cUxQT2ZQeVl5MmdKS1NvRmhtQXZIVVllN0dJUzRMYTJ0WV9kQlh2U1lsODRSNDRSUEQ5Vl91ZnNYbG8tM3laX3Z4THBCbDBVczVmVFhtQzFLZ01kS0g3REJHaEswLTZKOFVFUGxJOTRZaG5NQ1ZiU0Z0LVVBV0E3ZEFoaC1zcGVMNl9xV0Vaa3A1b3BQbExOLW14UUxvU01veklCY044WHpZTlAxbUttOEJMYjhlbHYtSUtYZWdIRS1uc29qMHZP?oc=5"
+      },
+      "also_reported": [],
       "also_more": 0
     }
   ],
