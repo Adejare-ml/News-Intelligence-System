@@ -4497,10 +4497,10 @@
   },
   {
     "Company": "NTEL",
-    "Mention Count": 1,
-    "Last Seen": "2026-07-27 10:43",
-    "Industry": "General",
-    "Risk Level": "Low",
+    "Mention Count": 3,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Telecoms",
+    "Risk Level": "Medium",
     "First Seen": ""
   },
   {
@@ -5249,8 +5249,8 @@
   },
   {
     "Company": "MTN Nigeria",
-    "Mention Count": 27,
-    "Last Seen": "2026-12-29 20:48",
+    "Mention Count": 28,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Telecoms",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -6810,7 +6810,7 @@
   {
     "Company": "Chagoury Group",
     "Mention Count": 2,
-    "Last Seen": "2026-12-30 03:31",
+    "Last Seen": "2026-12-30 3:31",
     "Industry": "General",
     "Risk Level": "High",
     "First Seen": ""
@@ -6833,8 +6833,8 @@
   },
   {
     "Company": "Dangote Group",
-    "Mention Count": 19,
-    "Last Seen": "2026-12-24 14:52",
+    "Mention Count": 20,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Conglomerate",
     "Risk Level": "Medium",
     "First Seen": ""
@@ -7113,11 +7113,11 @@
   },
   {
     "Company": "Airtel Nigeria",
-    "Mention Count": 8,
-    "Last Seen": "2026-10-31 13:18",
+    "Mention Count": 10,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Telecoms",
-    "Risk Level": "Low",
-    "First Seen": ""
+    "Risk Level": "Medium",
+    "First Seen": "2026-10-26 19:03"
   },
   {
     "Company": "Starlink",
@@ -7242,7 +7242,7 @@
   {
     "Company": "Dangote Refinery",
     "Mention Count": 38,
-    "Last Seen": "2026-12-30 03:32",
+    "Last Seen": "2026-12-30 3:32",
     "Industry": "Oil & Gas",
     "Risk Level": "High",
     "First Seen": ""
@@ -8657,8 +8657,8 @@
   },
   {
     "Company": "XEJet",
-    "Mention Count": 1,
-    "Last Seen": "2026-10-02 13:33",
+    "Mention Count": 2,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Aviation",
     "Risk Level": "Medium",
     "First Seen": "2026-10-02 13:33"
@@ -8754,7 +8754,7 @@
   {
     "Company": "Hitech Construction Company",
     "Mention Count": 2,
-    "Last Seen": "2026-12-30 03:31",
+    "Last Seen": "2026-12-30 3:31",
     "Industry": "Construction",
     "Risk Level": "High",
     "First Seen": "2026-10-05 01:47"
@@ -11473,8 +11473,8 @@
   },
   {
     "Company": "Mafab Communications Limited",
-    "Mention Count": 5,
-    "Last Seen": "2026-12-29 4:40",
+    "Mention Count": 6,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Telecoms",
     "Risk Level": "Medium",
     "First Seen": "2026-12-22 15:02"
@@ -11505,8 +11505,8 @@
   },
   {
     "Company": "UTM",
-    "Mention Count": 4,
-    "Last Seen": "2026-12-23 14:55",
+    "Mention Count": 5,
+    "Last Seen": "2026-12-30 15:06",
     "Industry": "Oil & Gas",
     "Risk Level": "Medium",
     "First Seen": "2026-12-22 19:59"
@@ -12150,5 +12150,45 @@
     "Industry": "Real Estate",
     "Risk Level": "Medium",
     "First Seen": "2026-12-30 03:31"
+  },
+  {
+    "Company": "Yum! Brands",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Restaurants",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-30 15:06"
+  },
+  {
+    "Company": "Food Concepts Plc",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Restaurants",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-30 15:06"
+  },
+  {
+    "Company": "Development Partners International",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Private Equity",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-30 15:06"
+  },
+  {
+    "Company": "African Capital Alliance",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Private Equity",
+    "Risk Level": "Medium",
+    "First Seen": "2026-12-30 15:06"
+  },
+  {
+    "Company": "NATCOM Development and Investment Limited",
+    "Mention Count": 1,
+    "Last Seen": "2026-12-30 15:06",
+    "Industry": "Telecoms",
+    "Risk Level": "Low",
+    "First Seen": "2026-12-30 15:06"
   }
 ]

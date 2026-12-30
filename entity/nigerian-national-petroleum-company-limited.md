@@ -6,7 +6,12 @@ Mentioned in 125 reports tracked by AURA.
 
 - Mentions tracked: 125
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 25 Dec 2026
+
+## In the news
+
+- [NNPC, Indorama Sign $1.65bn Deal for 1.75MTPA Methanol Plant](https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/) · naijaonpoint\_ng · 24 Dec 2026
 
 ## Appointments and departures
 
@@ -24,8 +29,6 @@ Mentioned in 125 reports tracked by AURA.
 - Obiafu-Obrikom-Oben (OB3) and Ajaokuta-Kaduna-Kano (AKK) gas pipelines: Nigerian National Petroleum Company Limited · The Punch · Value not reported
 - Technical Equity Partnership for rehabilitation and operation of Warri and Port Harcourt refineries, with 51 per cent equity transfer and planned methanol plant of 2.4 million tonnes per annum by 2030: Nigerian National Petroleum Company Limited → Sanjiang–New Future Consortium · The Punch · Value not reported
 - Floating LNG deal targeting 2031 production: Nigerian National Petroleum Company Limited → UTM · Vanguard · $2.5bn
-
-AURA has no recent reporting on Nigerian National Petroleum Company Limited yet.
 
 ---
 

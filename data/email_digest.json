@@ -1,42 +1,70 @@
 {
-  "edition": "20261230-14384-preview",
-  "preview": true,
-  "built_at": "2026-12-30 03:33:31",
+  "edition": "20261230-14424",
+  "preview": false,
+  "built_at": "2026-12-30 15:08:31",
   "date": "Wednesday 30 December 2026",
-  "subject": "AURA alert · Wed 30 Dec · 12 stories, 1 risk alert",
-  "preheader": "NCC clears MTN Nigeria's N754bn Mafab spectrum deal covering all 36 states · 12 stories, 1 risk alert",
+  "subject": "AURA alert · Wed 30 Dec · 18 stories, 1 risk alert",
+  "preheader": "NCC clears MTN Nigeria's N754bn Mafab spectrum deal covering all 36 states · 18 stories, 1 risk alert",
   "since": "Tue 29 Dec, 16:51 Lagos",
-  "through_id": 14384,
+  "through_id": 14424,
   "stats": {
-    "reports": 12,
-    "stories": 12,
-    "outlets": 6,
+    "reports": 18,
+    "stories": 18,
+    "outlets": 8,
     "risk_alerts": 1,
-    "public_money": 3,
+    "public_money": 4,
     "appointments": 0,
-    "ownership": 1
+    "ownership": 3
   },
   "nothing_in": [
     "appointments"
   ],
   "overview": [
     {
-      "text": "The Federal Government denied allegations that $20bn was diverted from Nigeria's foreign reserves to companies linked to businessman Gilbert Chagoury.",
-      "card": 1,
-      "outlet": "Punch"
-    },
-    {
-      "text": "The Nigerian Communications Commission has given final approval for MTN Nigeria to take over spectrum licences held by Mafab Communications, in a deal valued at about N754 billion.",
+      "text": "The NCC gave MTN Nigeria final clearance to take over Mafab Communications' spectrum in a deal worth about N754bn, with payment split between 2026 and 2027.",
       "card": 2,
       "outlet": "legit"
     },
     {
-      "text": "President Bola Tinubu has proposed raising the tax-free income threshold to N1.2 million and reducing the corporate tax rate to 25%.",
-      "card": 3,
-      "outlet": "Premium Times"
+      "text": "Airtel Nigeria received final NCC approval to acquire 20MHz of spectrum previously assigned to NATCOM, operator of NTEL, plus provisional approval to extend its 3500MHz licence.",
+      "card": 7,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "Nigeria, Algeria and Niger agreed a financing structure for the proposed $13 billion Trans-Saharan Gas Pipeline, with a final investment decision expected in 2027.",
+      "card": 8,
+      "outlet": "OilPrice.com"
+    },
+    {
+      "text": "Local refineries received 182.5 million barrels of crude in 2026, with Dangote Refinery taking 98%, according to Vanguard.",
+      "card": 13,
+      "outlet": "Vanguard"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "label": "Across stories",
+      "text": "The NCC approved two spectrum transactions in the same period: MTN Nigeria taking Mafab's spectrum and Airtel Nigeria acquiring NTEL's 20MHz. Both involve operators consolidating frequency holdings.",
+      "cards": [
+        2,
+        7
+      ],
+      "outlets": [
+        "legit",
+        "Nairametrics"
+      ]
+    },
+    {
+      "label": "What to watch",
+      "text": "With the pipeline's final investment decision expected in 2027 and construction in Niger possibly starting in early 2027, will the financing structure hold through that stage?",
+      "cards": [
+        8
+      ],
+      "outlets": [
+        "OilPrice.com"
+      ]
+    }
+  ],
   "cards": [
     {
       "n": 1,
@@ -123,98 +151,97 @@
     },
     {
       "n": 3,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
       "flags": [],
       "alert": false,
-      "risk": "",
-      "headline": "Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25%",
-      "byline": "Premium Times · Tue 29 Dec, 18:06 Lagos",
-      "outlet": "Premium Times",
-      "what_happened": "President Bola Tinubu has proposed raising the tax-free income threshold to N1.2 million and reducing the corporate tax rate to 25%. The proposal concerns national tax policy affecting individuals and companies.",
-      "key_facts": [],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Court outcome as reported by Premium Times; AURA has not checked court records."
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "KFC owners to take control of Chicken Republic as private equity investors exit",
+      "byline": "Nairametrics · Wed 30 Dec, 12:04 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "US restaurant giant Yum! Brands has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian operator of Chicken Republic. Private equity investors Development Partners International (DPI) and African Capital Alliance (ACA) will fully exit the business once the acquisition is completed.",
+      "key_facts": [
+        "Yum! Brands has agreed to acquire an indirect controlling interest in Food Concepts Plc, operator of Chicken Republic.",
+        "Development Partners International (DPI) and African Capital Alliance (ACA) will fully exit Food Concepts upon completion.",
+        "The financial terms of the transaction were not disclosed.",
+        "In October 2021, ACA acquired a 31% interest in Food Concepts from DPI."
       ],
-      "ownership_caveat": "",
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
       "named": [
-        "Bola Tinubu"
+        "Yum! Brands",
+        "Food Concepts Plc",
+        "Development Partners International",
+        "African Capital Alliance",
+        "International Finance Corporation"
       ],
       "source": {
-        "outlet": "Premium Times",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOazlWZ1AxbnZOTjhSaWtHNGZQVEhyMW5EOFc4azVOY0YweWlqMUZmWTdEejdWNFlmY2ZiZWpzMHROazVOT2JqQ1NTcVlCUUFSMnFwa3JZcnhGaHFsVU5VaGloUkV3VXZrZTRJaF85eWtwUzdrWUhzeVoxSnhobVVnenBvQlBBOG1CX2hUSWpDaUZtcFc1d0ZDbWM2bDUtS3BkZThwcFduWkJYb2s3X09sSmhnYkNQNXZWWWNGcTY0WGEySHZjaWlScmU4bjUybkNwOElyZU92TXhla0hWX09XdUxKVVFoNVNUTzc1NE95c1c?oc=5"
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 4,
-      "theme": "Other",
-      "event_type": "Other",
+      "theme": "Ownership & capital",
+      "event_type": "Acquisition",
       "flags": [],
       "alert": false,
-      "risk": "",
-      "headline": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
-      "byline": "OilPrice.com · Mon 28 Dec, 17:30 Lagos",
-      "outlet": "OilPrice.com",
-      "what_happened": "Nigeria, Algeria and Niger have agreed on the financing structure and are advancing work toward a final investment decision in 2027 on the proposed $13 billion Trans-Saharan Gas Pipeline. The state firms NNPC and Sonatrach will jointly hold 90% of the equity, with Niger's Sonidep holding the remaining 10%. Construction work in Niger could begin in early 2027.",
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "Airtel gets NCC nod to combine NTEL frequencies with 5G expansion",
+      "byline": "BusinessDay · Wed 30 Dec, 14:57 Lagos",
+      "outlet": "BusinessDay",
+      "what_happened": "Airtel Nigeria has received regulatory approvals from the Nigerian Communications Commission (NCC) to acquire 20MHz of spectrum from NTEL. The approval also allows Airtel to combine the NTEL frequencies with its 5G expansion plans.",
       "key_facts": [
-        "The pipeline is planned to transport up to 30 billion cubic meters of natural gas per year from Nigeria through Niger to Algeria.",
-        "Sonatrach and NNPC will jointly hold 90% of the equity, while Niger's Sonidep will own the remaining 10%.",
-        "The final investment decision is expected in 2027."
+        "Airtel Nigeria received major regulatory approvals from the Nigerian Communications Commission (NCC)."
       ],
       "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "Why it matters: The pipeline is a large state-owned energy project whose equity split and financing structure are set between national oil companies, bearing on public money and Nigeria's gas export strategy."
+        "Why it matters: The spectrum transfer changes which operator controls scarce telecom frequencies, which affects competition and the rollout of 5G services in Nigeria."
       ],
       "ownership_caveat": "",
       "named": [
-        "NNPC",
-        "Sonatrach",
-        "Sonidep"
+        "Airtel Nigeria",
+        "NTEL",
+        "Nigerian Communications Commission"
       ],
       "source": {
-        "outlet": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html"
+        "outlet": "BusinessDay",
+        "url": "https://businessday.ng/technology/article/airtel-gets-ncc-nod-to-combine-ntel-frequencies-with-5g-expansion/"
       },
       "also_reported": [],
       "also_more": 0
     },
     {
       "n": 5,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [
-        "Allegation, not a finding"
-      ],
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 55/100",
-      "headline": "Diaspora investors raise alarm over alleged police invasion of estate",
-      "byline": "Punch · Wed 30 Dec, 01:49 Lagos",
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "Tinubu hails $2.5bn NNPC-UTM gas deal, projects 7,000 jobs",
+      "byline": "Punch · Wed 30 Dec, 13:26 Lagos",
       "outlet": "Punch",
-      "what_happened": "Diaspora investors and subscribers of WINHOMES Estate in Okun-Ajah, Lagos State, petitioned the Inspector-General of Police over an alleged invasion of their property by armed policemen. They allege officers from the Lagos State Police Command's Special Squad 1 aided a disputed takeover of the estate by a private company while court cases were still pending.",
-      "key_facts": [
-        "Investors petitioned the Inspector-General of Police, made available to PUNCH Metro on Tuesday.",
-        "Petition alleges officers of the Lagos State Police Command's Special Squad 1 fired gunshots and brutalised some individuals.",
-        "Investors say several court cases involving the property are pending, with no court order authorising the takeover."
-      ],
+      "what_happened": "President Bola Tinubu has welcomed a $2.5 billion gas deal between the Nigerian National Petroleum Company (NNPC) and UTM, which is projected to create 7,000 jobs.",
+      "key_facts": [],
       "timeline": [],
-      "headline_only": false,
+      "headline_only": true,
       "analysis": [
-        "Why it matters: The investors allege that police are being used to take possession of disputed property on behalf of a private company, which raises questions about police neutrality in civil commercial disputes and investor confidence among Nigerians abroad.",
-        "As reported by Punch; AURA has not checked court or agency records. An allegation or charge is not a finding of guilt."
+        "Why it matters: A multi-billion-dollar state-linked gas agreement involves public resources and partner ownership, so the counterparty's shareholding and control should be verified once full terms are published."
       ],
       "ownership_caveat": "",
       "named": [
-        "WINHOMES Estate",
-        "Lagos State Police Command"
+        "Nigerian National Petroleum Company",
+        "UTM",
+        "Bola Tinubu"
       ],
       "source": {
         "outlet": "Punch",
-        "url": "https://punchng.com/diaspora-investors-raise-alarm-over-alleged-police-invasion-of-estate/?utm_source=rss.punchng.com&utm_medium=web"
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5CTFBTblhJcFhxS3h1UXZfdEVCVmhJN1lqUDJBT3NNV1FnZU9oUm1QVDNXNEpvSW9EVm5aVlJMb2NDZEV5d1U0eTFpT01HTS1IM3RaSkJSdE1rSkdGOElqNWVGbXBlMVRZNV92VTZHSVNoM0d4RGR2dnFoc1pHY2VB?oc=5"
       },
       "also_reported": [],
       "also_more": 0
@@ -223,56 +250,91 @@
   "also": [
     {
       "n": 6,
+      "theme": "Regulation & enforcement",
+      "text": "President Bola Tinubu has proposed raising the tax-free income threshold to N1.2 million and reducing the corporate tax rate to 25%.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOazlWZ1AxbnZOTjhSaWtHNGZQVEhyMW5EOFc4azVOY0YweWlqMUZmWTdEejdWNFlmY2ZiZWpzMHROazVOT2JqQ1NTcVlCUUFSMnFwa3JZcnhGaHFsVU5VaGloUkV3VXZrZTRJaF85eWtwUzdrWUhzeVoxSnhobVVnenBvQlBBOG1CX2hUSWpDaUZtcFc1d0ZDbWM2bDUtS3BkZThwcFduWkJYb2s3X09sSmhnYkNQNXZWWWNGcTY0WGEySHZjaWlScmU4bjUybkNwOElyZU92TXhla0hWX09XdUxKVVFoNVNUTzc1NE95c1c?oc=5"
+    },
+    {
+      "n": 7,
+      "theme": "Ownership & capital",
+      "text": "Airtel Nigeria has received final NCC approval to acquire 20MHz of spectrum previously assigned to NATCOM Development and Investment Limited, the operator of NTEL.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/30/airtel-secures-ncc-approval-for-20mhz-ntel-spectrum-acquisition/"
+    },
+    {
+      "n": 8,
+      "theme": "Other",
+      "text": "Nigeria, Algeria and Niger have agreed on the financing structure and are advancing work toward a final investment decision in 2027 on the proposed $13 billion Trans-Saharan Gas Pipeline.",
+      "outlet": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html"
+    },
+    {
+      "n": 9,
+      "theme": "Other",
+      "text": "Diaspora investors and subscribers of WINHOMES Estate in Okun-Ajah, Lagos State, petitioned the Inspector-General of Police over an alleged invasion of their property by armed policemen.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/diaspora-investors-raise-alarm-over-alleged-police-invasion-of-estate/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "n": 10,
       "theme": "Ownership & capital",
       "text": "Agbese has rejected a claim by Maidoki that a refinery stake had been sold, and has explained the terms of the partnership with NNPC.",
       "outlet": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2hHdE9xSnRWdkVaekJxSDMwbGZTNTdsVGJuTkw4dFk4aG1SR25xb0hmd1M5QmlyaDkwOFVMNVpfdTZkbFhqRmZkOHlLeUNJVUwyOEd1SGRUamw5XzQ2RFU5NnpNczFaNlNnVEtHQjdLcVN1dHUyY1BMRlBFdkoxTk1aTFhRU3Q5d2Yxc0F6TDNnb1BzODI4dnl3d2hXellWV3RUUA?oc=5"
     },
     {
-      "n": 7,
+      "n": 11,
+      "theme": "Other",
+      "text": "XEJet has suspended its scheduled flights following a fatal aircraft crash in Owerri.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT1N1Mnl5NkVfbGxPd29vd3c5VzJLUzU1WUFpYXJYM2c4ck40TG9sOWtaTEJsMjl1N3ViMlQxNmt6Mmd6YWpnamRsNEpabDQ3MHdqOXFVWWpFam96VmxuMDZQa3g1QjAwSlJKZFZib0VKTzQ4QS1CMVdONXhWMExvcGpnQWtjTUZvUEtHRm1rNzkyU0ltb0I0WktwTzlJa1Q2Z3h6STFLQjRXaFRwVEVfSDJ5a2tOMl9VQk5QQ0tYa2J2T1hxQ3I4Q213Yks?oc=5"
+    },
+    {
+      "n": 12,
       "theme": "Public money",
       "text": "A Lagos State market relocation project valued at N4.2bn at Mile 12 has collapsed, according to a Punch Newspapers report.",
       "outlet": "Punch",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUERFRkx2YVVtQjBOci1Da2h1ajMxSE9iZFhQYUE4dEQxSktrMUgwUndKUVpaRDdrQWw5Q2JnNmhOVTBodUQ0OXR0NHpVb0VGeE9qRmtyN01tM2VzYzNLV0JFcS10TDVzX0xtUWppVGhOYjItZ2o0UkdBRWxwSHVIMlRsdzVmbklv?oc=5"
     },
     {
-      "n": 8,
+      "n": 13,
       "theme": "Other",
       "text": "Local refineries received 182.5 million barrels of crude oil in 2026, with Dangote Refinery taking 98% of the supply.",
       "outlet": "Vanguard",
       "url": "https://www.vanguardngr.com/2026/12/local-refineries-receive-182-5m-barrels-of-crude-in-2026-dangote-takes-98/"
     },
     {
-      "n": 9,
+      "n": 14,
+      "theme": "Other",
+      "text": "The Manufacturers Association of Nigeria (MAN) has called for greater participation by indigenous manufacturers in the Dangote Group's revised Vision 2030: Version 2.0 strategy.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0?oc=5"
+    },
+    {
+      "n": 15,
       "theme": "Regulation & enforcement",
       "text": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has announced how motorists can register for the federal government's ethanol-blended petrol trial.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbkNoUkpadklsLVAtMndEQnVjdEoxQXFTM1prMUloMklIbHlIU3BEbmdTQXFadlhQNDdGbndRVXU1eVkxZlpJcDFvWk5sNV9HM1NsRHI2MllrRmtyYlE0ZzQ5MF80NW1ESUREdHhxOVBISTNuR1J1UlNieklBSi13dW0xY240elVCWjJYUkwxSTJKNDV0MnNjdzlYcEdrVzI2V3ZGZUtzZDVEV25ab3pRSk1Yb3dKU29Gd1lHbTVVTERGa01tNlZvLUlUVjhiSjBIUHc?oc=5"
-    },
-    {
-      "n": 10,
-      "theme": "Other",
-      "text": "The Nigeria Customs Service has recovered N54 billion in outstanding revenue over a two-month period.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGNxSUNsTkQxazh2aVlCLWFMRlF6VFlJVjJyRVNHa2ZQMjI0U3VPSkdoTHBhelI1VGJxdlFJOXp3Zm5SUWJBdTF6QWNVUFlldENUMk9nakw5TWZGeGFyV2hyZktjMlVCaGdsYVRUSERnLWhMYUw1d1djMnU3NVdfOGtfRFUydS1mX3RxWE1ILXRtNTBpdFM0TVlOM0g1Ujc1U3NGTURn?oc=5"
-    },
-    {
-      "n": 11,
-      "theme": "Regulation & enforcement",
-      "text": "The Nigerian government has unveiled a directory of specialised medical services aimed at curbing medical tourism.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmxnN3YzcEdnd2NRakxUOU9BZE15aUhZc1BSZ1JndkthamRuN203eE5oNTdPSUtZMUtCM01MZ2tteER5enl3NDh0ZV9VY1p5eU5PS3ZsZHg3dDB0QXdSSWdhSm5oNFhXNWpqckVaMU9yekNLeVlsRkJRS09sUnNpa2N6N0FETmVJeGs2MlViQXV1MjRUYkFsalBFb19zZWVWVUx5eWUtZGFDZ2ZaQ0prWVo5MFdGRFRQRlk2MWNSX0ZNd3BCT0NIQmRWZ3JHTmptVnFaUVdyclJXTVIx?oc=5"
-    },
-    {
-      "n": 12,
-      "theme": "Regulation & enforcement",
-      "text": "Senator Magnus Abe, Chairman of the Board of the Nigerian Upstream Petroleum Regulatory Commission, said oil exploration will resume in Ogoniland, Rivers State, after the 2027 general elections.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/ogoni-oil-exploration-to-resume-after-2027-polls-nuprc-chair/?utm_source=rss.punchng.com&utm_medium=web"
     }
   ],
-  "also_more": 0,
+  "also_more": 3,
   "psc": [
+    {
+      "text": "African Capital Alliance reported as having reduced or sold a stake in Food Concepts Plc (figure reported: 31%)",
+      "outlet": "Nairametrics",
+      "date": "Wed 30 Dec",
+      "url": "https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "Development Partners International reported to no longer control Food Concepts Plc",
+      "outlet": "Nairametrics",
+      "date": "Wed 30 Dec",
+      "url": "https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/",
+      "confidence": "Full article"
+    },
     {
       "text": "Gilbert Chagoury reported to have significant influence over Chagoury Group",
       "outlet": "Punch",
@@ -283,7 +345,9 @@
   ],
   "psc_more": 0,
   "psc_keys": [
-    "gilbert chagoury|chagoury|https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/"
+    "gilbert chagoury|chagoury|https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/",
+    "development partners international|food concepts|https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/",
+    "african capital alliance|food concepts|https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/"
   ],
   "terms": [
     {
@@ -307,10 +371,10 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
-    "overview_dropped": 0,
+    "overview_dropped": 1,
     "insights_dropped": 0
   },
   "site": "https://auranews.pages.dev"

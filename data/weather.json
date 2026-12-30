@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-30 03:33:23",
+  "generated": "2026-12-30 15:08:21",
   "source": "open-meteo.com",
   "cities": [
     {
       "name": "Lagos",
-      "temp_c": 27.5,
-      "humidity": 94,
-      "wind_kmh": 5.7,
-      "code": 3,
-      "description": "Overcast"
+      "temp_c": 30.2,
+      "humidity": 76,
+      "wind_kmh": 13.0,
+      "code": 1,
+      "description": "Mainly clear"
     },
     {
       "name": "Abuja",
-      "temp_c": 26.2,
-      "humidity": 21,
-      "wind_kmh": 17.4,
+      "temp_c": 34.3,
+      "humidity": 17,
+      "wind_kmh": 8.8,
       "code": 1,
       "description": "Mainly clear"
     }

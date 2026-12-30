@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 130,
-      "mentions": 485,
+      "mentions": 486,
       "risk": {
         "Medium": 38,
         "Low": 57,
@@ -38,14 +38,14 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 26,
-      "mentions": 100,
+      "companies": 27,
+      "mentions": 107,
       "risk": {
-        "Low": 17,
-        "Medium": 8,
+        "Medium": 10,
+        "Low": 16,
         "High": 1
       },
-      "inferred": 5
+      "inferred": 4
     },
     {
       "industry": "Insurance",
@@ -61,7 +61,7 @@
     {
       "industry": "Aviation",
       "companies": 21,
-      "mentions": 53,
+      "mentions": 54,
       "risk": {
         "Medium": 9,
         "Low": 11,
@@ -72,7 +72,7 @@
     {
       "industry": "Conglomerate",
       "companies": 11,
-      "mentions": 45,
+      "mentions": 46,
       "risk": {
         "Medium": 5,
         "Low": 3,
@@ -603,6 +603,15 @@
       "inferred": 0
     },
     {
+      "industry": "Private Equity",
+      "companies": 3,
+      "mentions": 3,
+      "risk": {
+        "Medium": 3
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Professional Services/Accounting",
       "companies": 1,
       "mentions": 3,
@@ -727,6 +736,15 @@
       "risk": {
         "Low": 1,
         "High": 1
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Restaurants",
+      "companies": 2,
+      "mentions": 2,
+      "risk": {
+        "Medium": 2
       },
       "inferred": 0
     },
@@ -1334,15 +1352,6 @@
       "inferred": 0
     },
     {
-      "industry": "Private Equity",
-      "companies": 1,
-      "mentions": 1,
-      "risk": {
-        "Medium": 1
-      },
-      "inferred": 0
-    },
-    {
       "industry": "Professional Association",
       "companies": 1,
       "mentions": 1,
@@ -1479,12 +1488,12 @@
     }
   ],
   "classified": {
-    "inferred": 172,
+    "inferred": 171,
     "company_no_sector": 9,
     "public": 193,
     "civil": 147,
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-30 03:33:31"
+  "generated": "2026-12-30 15:08:31"
 }

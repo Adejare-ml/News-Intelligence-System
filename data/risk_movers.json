@@ -1,24 +1,6 @@
 {
   "movers": [
     {
-      "key": "andy odeh",
-      "label": "Andy Odeh",
-      "recent_avg": 20.0,
-      "previous_avg": 43.5,
-      "delta": -23.5,
-      "recent_mentions": 2,
-      "previous_mentions": 4
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 15.0,
-      "previous_avg": 35.4,
-      "delta": -20.4,
-      "recent_mentions": 4,
-      "previous_mentions": 5
-    },
-    {
       "key": "midstream and downstream petroleum regulatory authority",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
       "recent_avg": 42.3,
@@ -46,15 +28,6 @@
       "previous_mentions": 7
     },
     {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 26.8,
-      "previous_avg": 43.6,
-      "delta": -16.8,
-      "recent_mentions": 4,
-      "previous_mentions": 14
-    },
-    {
       "key": "national insurance commission",
       "label": "National Insurance Commission",
       "recent_avg": 42.0,
@@ -73,13 +46,13 @@
       "previous_mentions": 4
     },
     {
-      "key": "securities and exchange commission",
-      "label": "Securities and Exchange Commission",
-      "recent_avg": 35.0,
-      "previous_avg": 25.0,
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 31.2,
+      "previous_avg": 21.2,
       "delta": 10.0,
-      "recent_mentions": 3,
-      "previous_mentions": 2
+      "recent_mentions": 4,
+      "previous_mentions": 10
     },
     {
       "key": "civil aviation authority",
@@ -91,40 +64,31 @@
       "previous_mentions": 1
     },
     {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "recent_avg": 31.2,
-      "previous_avg": 24.3,
-      "delta": 6.9,
-      "recent_mentions": 4,
-      "previous_mentions": 11
-    },
-    {
-      "key": "mtn",
-      "label": "MTN Nigeria",
-      "recent_avg": 23.8,
-      "previous_avg": 30.0,
-      "delta": -6.2,
-      "recent_mentions": 4,
-      "previous_mentions": 2
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 19.0,
+      "previous_avg": 26.2,
+      "delta": -7.2,
+      "recent_mentions": 5,
+      "previous_mentions": 4
     },
     {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
-      "recent_avg": 26.0,
+      "recent_avg": 27.1,
       "previous_avg": 20.0,
-      "delta": 6.0,
-      "recent_mentions": 5,
+      "delta": 7.1,
+      "recent_mentions": 7,
       "previous_mentions": 3
     },
     {
-      "key": "mafab communications",
-      "label": "Mafab Communications Limited",
-      "recent_avg": 30.0,
-      "previous_avg": 25.0,
-      "delta": 5.0,
-      "recent_mentions": 4,
-      "previous_mentions": 1
+      "key": "mtn",
+      "label": "MTN Nigeria",
+      "recent_avg": 24.0,
+      "previous_avg": 30.0,
+      "delta": -6.0,
+      "recent_mentions": 5,
+      "previous_mentions": 2
     },
     {
       "key": "federal government of",
@@ -136,6 +100,15 @@
       "previous_mentions": 3
     },
     {
+      "key": "mafab communications",
+      "label": "Mafab Communications Limited",
+      "recent_avg": 29.0,
+      "previous_avg": 25.0,
+      "delta": 4.0,
+      "recent_mentions": 5,
+      "previous_mentions": 1
+    },
+    {
       "key": "upstream petroleum regulatory commission",
       "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "recent_avg": 12.5,
@@ -143,6 +116,15 @@
       "delta": -3.5,
       "recent_mentions": 2,
       "previous_mentions": 2
+    },
+    {
+      "key": "airtel",
+      "label": "Airtel Nigeria",
+      "recent_avg": 28.3,
+      "previous_avg": 25.0,
+      "delta": 3.3,
+      "recent_mentions": 3,
+      "previous_mentions": 1
     },
     {
       "key": "extractive industries transparency initiative",
@@ -154,13 +136,13 @@
       "previous_mentions": 1
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 32.3,
-      "previous_avg": 30.5,
-      "delta": 1.8,
-      "recent_mentions": 11,
-      "previous_mentions": 25
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 41.0,
+      "previous_avg": 39.7,
+      "delta": 1.3,
+      "recent_mentions": 2,
+      "previous_mentions": 16
     },
     {
       "key": "bayo ojulari",
@@ -172,9 +154,27 @@
       "previous_mentions": 3
     },
     {
-      "key": "lasaco assurance",
-      "label": "LASACO Assurance Plc",
-      "recent_avg": 53.5,
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 31.0,
+      "previous_avg": 30.4,
+      "delta": 0.6,
+      "recent_mentions": 10,
+      "previous_mentions": 22
+    },
+    {
+      "key": "andy odeh",
+      "label": "Andy Odeh",
+      "recent_avg": 20.0,
+      "previous_avg": 20.0,
+      "delta": 0.0,
+      "recent_mentions": 2,
+      "previous_mentions": 2
+    },
+    {
+      "key": "fidelity bank",
+      "label": "Fidelity Bank Plc",
+      "recent_avg": 38.5,
       "previous_avg": null,
       "delta": null,
       "recent_mentions": 2,
@@ -182,5 +182,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-30 03:33:31"
+  "generated": "2026-12-30 15:08:31"
 }
