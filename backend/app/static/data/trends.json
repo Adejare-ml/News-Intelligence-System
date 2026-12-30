@@ -1,14 +1,8 @@
 {
   "window_days": 7,
-  "recent_articles": 95,
-  "previous_articles": 149,
+  "recent_articles": 84,
+  "previous_articles": 157,
   "rising": [
-    {
-      "term": "car",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
     {
       "term": "indorama",
       "recent": 6,
@@ -40,48 +34,54 @@
       "change": 6
     },
     {
-      "term": "deal",
-      "recent": 11,
-      "previous": 6,
-      "change": 5
-    },
-    {
-      "term": "dangote refinery",
-      "recent": 6,
-      "previous": 1,
-      "change": 5
-    },
-    {
       "term": "plant",
       "recent": 6,
       "previous": 1,
       "change": 5
     },
     {
-      "term": "ngx",
+      "term": "petrol",
       "recent": 5,
+      "previous": 1,
+      "change": 4
+    },
+    {
+      "term": "tenure",
+      "recent": 5,
+      "previous": 1,
+      "change": 4
+    },
+    {
+      "term": "begins",
+      "recent": 4,
       "previous": 0,
-      "change": 5
+      "change": 4
+    },
+    {
+      "term": "begins month",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
     }
   ],
   "falling": [
     {
-      "term": "gas",
-      "recent": 2,
-      "previous": 25,
-      "change": -23
-    },
-    {
       "term": "nnpc",
-      "recent": 11,
-      "previous": 31,
-      "change": -20
+      "recent": 9,
+      "previous": 27,
+      "change": -18
     },
     {
-      "term": "first",
+      "term": "gas",
+      "recent": 3,
+      "previous": 21,
+      "change": -18
+    },
+    {
+      "term": "cbn",
       "recent": 1,
-      "previous": 13,
-      "change": -12
+      "previous": 14,
+      "change": -13
     },
     {
       "term": "nmdpra",
@@ -90,9 +90,9 @@
       "change": -11
     },
     {
-      "term": "cbn",
-      "recent": 2,
-      "previous": 13,
+      "term": "refinery",
+      "recent": 3,
+      "previous": 14,
       "change": -11
     },
     {
@@ -102,40 +102,40 @@
       "change": -10
     },
     {
-      "term": "targets",
-      "recent": 1,
-      "previous": 10,
+      "term": "utm",
+      "recent": 0,
+      "previous": 9,
       "change": -9
     },
     {
-      "term": "akk",
-      "recent": 0,
-      "previous": 8,
-      "change": -8
-    },
-    {
-      "term": "bua",
-      "recent": 0,
-      "previous": 8,
-      "change": -8
-    },
-    {
-      "term": "utm",
+      "term": "first",
       "recent": 1,
-      "previous": 8,
-      "change": -7
+      "previous": 9,
+      "change": -8
+    },
+    {
+      "term": "nigeria\u2019s",
+      "recent": 1,
+      "previous": 9,
+      "change": -8
+    },
+    {
+      "term": "targets",
+      "recent": 1,
+      "previous": 9,
+      "change": -8
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 53,
+      "recent": 47,
       "previous": 85
     },
     {
       "category": "Company",
-      "recent": 38,
-      "previous": 40
+      "recent": 33,
+      "previous": 48
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-30 03:33:31"
+  "generated": "2026-12-30 15:08:29"
 }

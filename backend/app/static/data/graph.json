@@ -61,16 +61,16 @@
       "risk": "Medium"
     },
     {
-      "id": "84ea71c20387",
-      "label": "First HoldCo Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "866686ab0fd6",
       "label": "Dangote Group",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "84ea71c20387",
+      "label": "First HoldCo Plc",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "fed919ff18b8",
@@ -145,8 +145,32 @@
       "risk": "Low"
     },
     {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "782563a7c2d7",
+      "label": "Nigerian Communications Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "539d727618e7",
+      "label": "International Finance Corporation",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "fe0bc9447e28",
+      "label": "Manufacturers Association of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -177,12 +201,6 @@
     {
       "id": "e5c0e655148a",
       "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,21 +241,9 @@
       "risk": "Low"
     },
     {
-      "id": "0bcaaf453cd3",
-      "label": "Economic and Financial Crimes Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9a1739aaff3e",
-      "label": "National Petroleum Investment Management Services",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "853be176be4f",
-      "label": "World Energy Council Nigeria Committee",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -259,8 +265,20 @@
       "risk": "Low"
     },
     {
-      "id": "1a17418ea885",
-      "label": "Bola Tinubu",
+      "id": "a4cf80685d2b",
+      "label": "Dinesh Balsingh",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "00cfabcba6be",
+      "label": "Airtel Nigeria",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "fd75349818f5",
+      "label": "Segun Ajayi-Kadir",
       "type": "person",
       "risk": "Low"
     },
@@ -328,6 +346,12 @@
       "id": "9e4ed276bed6",
       "label": "Bala Wunti",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "853be176be4f",
+      "label": "World Energy Council Nigeria Committee",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -421,30 +445,6 @@
       "risk": "Low"
     },
     {
-      "id": "2ac37483c11b",
-      "label": "Chikezie Dickson Ajaero",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "da7e27950c5c",
-      "label": "BUA Cement",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "d1195ad5d3a6",
-      "label": "Neka Uzoamaka Adogu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8aa180ca7dab",
-      "label": "Geregu Power",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "61c741942f8b",
       "label": "Gilbert Chagoury",
       "type": "psc",
@@ -455,6 +455,24 @@
       "label": "Chagoury Group",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "5a734b966b98",
+      "label": "Development Partners International",
+      "type": "psc",
+      "risk": "High"
+    },
+    {
+      "id": "e14e8af661cb",
+      "label": "Food Concepts Plc",
+      "type": "company",
+      "risk": "Medium"
+    },
+    {
+      "id": "f354ab2b8271",
+      "label": "African Capital Alliance",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "6617740c0c1a",
@@ -595,21 +613,9 @@
       "risk": "Medium"
     },
     {
-      "id": "f101dbe3fd6a",
-      "label": "Geregu Power Plc",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
       "id": "4001ece73e38",
       "label": "Hitech Construction Company",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "ebba2aef82e9",
-      "label": "Nigerian National Petroleum Company",
-      "type": "agency",
       "risk": "Low"
     },
     {
@@ -747,6 +753,12 @@
   ],
   "edges": [
     {
+      "id": "599ed5bc3174",
+      "from": "1a17418ea885",
+      "to": "0c2be969618b",
+      "label": "Appointed as President of Nigeria"
+    },
+    {
       "id": "e97ba73b02d6",
       "from": "4ac7eb9bcd15",
       "to": "0c2be969618b",
@@ -765,10 +777,16 @@
       "label": "Appointed as Chairman of the Board"
     },
     {
-      "id": "599ed5bc3174",
-      "from": "1a17418ea885",
-      "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
+      "id": "b326dad6246a",
+      "from": "a4cf80685d2b",
+      "to": "00cfabcba6be",
+      "label": "Appointed as Chief Executive Officer, Airtel Nigeria"
+    },
+    {
+      "id": "e0b1db0d9d6f",
+      "from": "fd75349818f5",
+      "to": "fe0bc9447e28",
+      "label": "Appointed as Director-General"
     },
     {
       "id": "dbfd10e7c919",
@@ -873,22 +891,22 @@
       "label": "Appointed as Independent Non-Executive Director"
     },
     {
-      "id": "5786c4c07519",
-      "from": "2ac37483c11b",
-      "to": "da7e27950c5c",
-      "label": "Appointed as Chief Finance Officer"
-    },
-    {
-      "id": "15aa5dc72e1b",
-      "from": "d1195ad5d3a6",
-      "to": "8aa180ca7dab",
-      "label": "Appointed as Director"
-    },
-    {
       "id": "d87782cfc75d",
       "from": "61c741942f8b",
       "to": "9bd89ed4688b",
       "label": "Significant influence or control"
+    },
+    {
+      "id": "7011cf287de1",
+      "from": "5a734b966b98",
+      "to": "e14e8af661cb",
+      "label": "Ownership of shares >50%"
+    },
+    {
+      "id": "df877872601e",
+      "from": "f354ab2b8271",
+      "to": "e14e8af661cb",
+      "label": "PSC: 31%"
     },
     {
       "id": "ee173444ce0d",
@@ -991,12 +1009,6 @@
       "from": "79b900d59195",
       "to": "3b13d9d7f0f9",
       "label": "PSC: 95%"
-    },
-    {
-      "id": "5baee8b102de",
-      "from": "79b900d59195",
-      "to": "f101dbe3fd6a",
-      "label": "PSC: 77%"
     },
     {
       "id": "47316f2bfc98",

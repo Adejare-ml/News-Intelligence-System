@@ -558,12 +558,12 @@
       "label": "NNPC Gas Marketing Limited"
     },
     {
-      "key": "oando",
-      "label": "Oando Plc"
+      "key": "ntel",
+      "label": "NTEL"
     },
     {
-      "key": "ogun state government",
-      "label": "Ogun State Government"
+      "key": "oando",
+      "label": "Oando Plc"
     },
     {
       "key": "ogunmuyiwa balogun",
@@ -826,6 +826,11 @@
       "weight": 8
     },
     {
+      "a": "airtel",
+      "b": "mtn",
+      "weight": 7
+    },
+    {
       "a": "andy odeh",
       "b": "national petroleum company",
       "weight": 7
@@ -841,17 +846,17 @@
       "weight": 7
     },
     {
-      "a": "airtel",
-      "b": "mtn",
-      "weight": 6
-    },
-    {
       "a": "babajide sanwo olu",
       "b": "lagos state government",
       "weight": 6
     },
     {
       "a": "bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 6
+    },
+    {
+      "a": "bola tinubu",
       "b": "national petroleum company",
       "weight": 6
     },
@@ -866,8 +871,18 @@
       "weight": 6
     },
     {
-      "a": "bola tinubu",
-      "b": "national petroleum company",
+      "a": "communications commission",
+      "b": "mafab communications",
+      "weight": 6
+    },
+    {
+      "a": "communications commission",
+      "b": "mtn",
+      "weight": 6
+    },
+    {
+      "a": "airtel",
+      "b": "communications commission",
       "weight": 5
     },
     {
@@ -883,16 +898,6 @@
     {
       "a": "central bank of",
       "b": "economic and financial crimes commission",
-      "weight": 5
-    },
-    {
-      "a": "communications commission",
-      "b": "mafab communications",
-      "weight": 5
-    },
-    {
-      "a": "communications commission",
-      "b": "mtn",
       "weight": 5
     },
     {
@@ -913,6 +918,11 @@
     {
       "a": "house of representatives",
       "b": "national petroleum company",
+      "weight": 5
+    },
+    {
+      "a": "mafab communications",
+      "b": "mtn",
       "weight": 5
     },
     {
@@ -963,6 +973,11 @@
     {
       "a": "daewoo",
       "b": "sanjiang new future consortium",
+      "weight": 4
+    },
+    {
+      "a": "dangote",
+      "b": "manufacturers association of",
       "weight": 4
     },
     {
@@ -1026,11 +1041,6 @@
       "weight": 4
     },
     {
-      "a": "mafab communications",
-      "b": "mtn",
-      "weight": 4
-    },
-    {
       "a": "mele kyari",
       "b": "national petroleum company",
       "weight": 4
@@ -1062,12 +1072,12 @@
     },
     {
       "a": "airtel",
-      "b": "communications commission",
+      "b": "house of representatives",
       "weight": 3
     },
     {
       "a": "airtel",
-      "b": "house of representatives",
+      "b": "mafab communications",
       "weight": 3
     },
     {
@@ -1246,11 +1256,6 @@
       "weight": 3
     },
     {
-      "a": "dangote",
-      "b": "manufacturers association of",
-      "weight": 3
-    },
-    {
       "a": "dangote refinery",
       "b": "exchange",
       "weight": 3
@@ -1407,17 +1412,17 @@
     },
     {
       "a": "national petroleum company",
-      "b": "ogun state government",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
       "b": "tecnimont",
       "weight": 3
     },
     {
       "a": "national petroleum company",
       "b": "upstream petroleum regulatory commission",
+      "weight": 3
+    },
+    {
+      "a": "national petroleum company",
+      "b": "utm",
       "weight": 3
     },
     {
@@ -1517,7 +1522,7 @@
     },
     {
       "a": "airtel",
-      "b": "mafab communications",
+      "b": "ntel",
       "weight": 2
     },
     {
@@ -1783,6 +1788,11 @@
     {
       "a": "central bank of",
       "b": "the alternative bank",
+      "weight": 2
+    },
+    {
+      "a": "communications commission",
+      "b": "ntel",
       "weight": 2
     },
     {
@@ -2477,11 +2487,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "utm",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
       "b": "utm offshore",
       "weight": 2
     },
@@ -2601,5 +2606,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-30 03:33:31"
+  "generated": "2026-12-30 15:08:31"
 }
