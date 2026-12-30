@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 101,
-  "previous_articles": 140,
+  "recent_articles": 95,
+  "previous_articles": 149,
   "rising": [
     {
       "term": "car",
@@ -58,7 +58,7 @@
       "change": 5
     },
     {
-      "term": "disagree",
+      "term": "ngx",
       "recent": 5,
       "previous": 0,
       "change": 5
@@ -67,9 +67,27 @@
   "falling": [
     {
       "term": "gas",
-      "recent": 6,
-      "previous": 21,
-      "change": -15
+      "recent": 2,
+      "previous": 25,
+      "change": -23
+    },
+    {
+      "term": "nnpc",
+      "recent": 11,
+      "previous": 31,
+      "change": -20
+    },
+    {
+      "term": "first",
+      "recent": 1,
+      "previous": 13,
+      "change": -12
+    },
+    {
+      "term": "nmdpra",
+      "recent": 3,
+      "previous": 14,
+      "change": -11
     },
     {
       "term": "cbn",
@@ -78,7 +96,7 @@
       "change": -11
     },
     {
-      "term": "first",
+      "term": "project",
       "recent": 2,
       "previous": 12,
       "change": -10
@@ -102,27 +120,9 @@
       "change": -8
     },
     {
-      "term": "oil",
-      "recent": 2,
-      "previous": 9,
-      "change": -7
-    },
-    {
-      "term": "refineries",
+      "term": "utm",
       "recent": 1,
       "previous": 8,
-      "change": -7
-    },
-    {
-      "term": "efcc",
-      "recent": 0,
-      "previous": 7,
-      "change": -7
-    },
-    {
-      "term": "first gas",
-      "recent": 0,
-      "previous": 7,
       "change": -7
     }
   ],
@@ -130,12 +130,12 @@
     {
       "category": "Government",
       "recent": 53,
-      "previous": 81
+      "previous": 85
     },
     {
       "category": "Company",
-      "recent": 44,
-      "previous": 35
+      "recent": 38,
+      "previous": 40
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-29 20:50:32"
+  "generated": "2026-12-30 03:33:31"
 }

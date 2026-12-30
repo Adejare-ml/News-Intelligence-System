@@ -943,6 +943,14 @@
       "totals": {}
     },
     {
+      "name": "Hitech Construction Company",
+      "contracts": 2,
+      "undisclosed": 1,
+      "totals": {
+        "USD": 20000000000.0
+      }
+    },
+    {
       "name": "Not Specified",
       "contracts": 2,
       "undisclosed": 2,
@@ -1150,12 +1158,6 @@
     },
     {
       "name": "Government of the United States",
-      "contracts": 1,
-      "undisclosed": 1,
-      "totals": {}
-    },
-    {
-      "name": "Hitech Construction Company",
       "contracts": 1,
       "undisclosed": 1,
       "totals": {}
@@ -1421,5 +1423,5 @@
       }
     }
   ],
-  "generated": "2026-12-29 20:50:32"
+  "generated": "2026-12-30 03:33:31"
 }
