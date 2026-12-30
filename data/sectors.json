@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 130,
-      "mentions": 484,
+      "mentions": 485,
       "risk": {
         "Medium": 38,
         "Low": 57,
@@ -72,7 +72,7 @@
     {
       "industry": "Conglomerate",
       "companies": 11,
-      "mentions": 44,
+      "mentions": 45,
       "risk": {
         "Medium": 5,
         "Low": 3,
@@ -188,6 +188,17 @@
       "inferred": 5
     },
     {
+      "industry": "Construction",
+      "companies": 13,
+      "mentions": 15,
+      "risk": {
+        "Low": 6,
+        "Medium": 4,
+        "High": 3
+      },
+      "inferred": 4
+    },
+    {
       "industry": "Financial Markets",
       "companies": 8,
       "mentions": 15,
@@ -205,17 +216,6 @@
       "risk": {
         "Low": 13,
         "Medium": 1
-      },
-      "inferred": 4
-    },
-    {
-      "industry": "Construction",
-      "companies": 13,
-      "mentions": 14,
-      "risk": {
-        "Low": 6,
-        "Medium": 5,
-        "High": 2
       },
       "inferred": 4
     },
@@ -310,6 +310,17 @@
       "inferred": 0
     },
     {
+      "industry": "Real Estate",
+      "companies": 9,
+      "mentions": 9,
+      "risk": {
+        "Medium": 4,
+        "Low": 4,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Consumer Goods",
       "companies": 2,
       "mentions": 8,
@@ -324,17 +335,6 @@
       "mentions": 8,
       "risk": {
         "Critical": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Real Estate",
-      "companies": 8,
-      "mentions": 8,
-      "risk": {
-        "Medium": 3,
-        "Low": 4,
-        "High": 1
       },
       "inferred": 0
     },
@@ -1486,5 +1486,5 @@
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-29 20:50:32"
+  "generated": "2026-12-30 03:33:31"
 }

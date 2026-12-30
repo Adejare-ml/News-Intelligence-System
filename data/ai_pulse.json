@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-29 20:50:23",
+  "generated": "2026-12-30 03:33:25",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 1794,
+      "likes": 2049,
       "downloads": 0
     },
     {
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "task": "text-generation",
-      "likes": 1298,
+      "likes": 1348,
       "downloads": 19682
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 973,
+      "likes": 1024,
       "downloads": 17366
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2368,
+      "likes": 2422,
       "downloads": 99263
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12265,
+      "likes": 12325,
       "downloads": 600651
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "task": "image-text-to-text",
-      "likes": 3149,
+      "likes": 3182,
       "downloads": 57587
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "task": "image-text-to-text",
-      "likes": 5534,
-      "downloads": 256332
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 718,
+      "likes": 791,
       "downloads": 14764
+    },
+    {
+      "id": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "task": "image-text-to-text",
+      "likes": 691,
+      "downloads": 9351
     }
   ],
   "papers": [
     {
-      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-      "url": "https://huggingface.co/papers/2612.21216",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "url": "https://huggingface.co/papers/2612.32781",
       "upvotes": 1
     },
     {
-      "title": "Social Robots and Loneliness: A Meta-Analysis",
-      "url": "https://huggingface.co/papers/2612.31372",
-      "upvotes": 1
-    },
-    {
-      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-      "url": "https://huggingface.co/papers/2612.42892",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://huggingface.co/papers/2612.43752",
       "upvotes": 0
     },
     {
-      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-      "url": "https://huggingface.co/papers/2612.42984",
+      "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+      "url": "https://huggingface.co/papers/2609.35806",
       "upvotes": 1
     },
     {
-      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-      "url": "https://huggingface.co/papers/2612.37636",
-      "upvotes": 1
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "upvotes": 2
     },
     {
-      "title": "Contextual Person Search with Extended Identity",
-      "url": "https://huggingface.co/papers/2612.44197",
-      "upvotes": 0
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "url": "https://huggingface.co/papers/2612.46070",
+      "upvotes": 6
+    },
+    {
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.37570",
+      "upvotes": 8
     }
   ]
 }

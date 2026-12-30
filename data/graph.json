@@ -19,16 +19,16 @@
       "risk": "Low"
     },
     {
-      "id": "d911eb1cbbc7",
-      "label": "NNPC Limited",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
       "id": "9ed3f0f5bb2d",
       "label": "Dangote Refinery",
       "type": "company",
       "risk": "High"
+    },
+    {
+      "id": "d911eb1cbbc7",
+      "label": "NNPC Limited",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "8580350f87e8",
@@ -121,14 +121,44 @@
       "risk": "High"
     },
     {
-      "id": "38b03bbf0068",
-      "label": "National Assembly",
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
     {
       "id": "0c2be969618b",
       "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9aef00190386",
+      "label": "Lagos State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "5ea527ab97a1",
+      "label": "Lagos State Police Command",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "38b03bbf0068",
+      "label": "National Assembly",
       "type": "agency",
       "risk": "Low"
     },
@@ -169,12 +199,6 @@
       "risk": "Low"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "c06f2d9a3df8",
       "label": "National Insurance Commission",
       "type": "agency",
@@ -183,12 +207,6 @@
     {
       "id": "a10bb5746426",
       "label": "Joint Admissions and Matriculation Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9aef00190386",
-      "label": "Lagos State Government",
       "type": "agency",
       "risk": "Low"
     },
@@ -223,21 +241,21 @@
       "risk": "Low"
     },
     {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "type": "agency",
+      "id": "4ac7eb9bcd15",
+      "label": "Doris Uzoka-Anite",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "7301d85363bc",
-      "label": "Financial Reporting Council of Nigeria",
-      "type": "agency",
+      "id": "292e5aa14acd",
+      "label": "David Umahi",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "85a88efc62db",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
+      "id": "85202a23b64f",
+      "label": "Magnus Abe",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -355,12 +373,6 @@
       "risk": "Low"
     },
     {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "6b0d74b9f649",
       "label": "Christopher Okeke",
       "type": "person",
@@ -433,34 +445,28 @@
       "risk": "Low"
     },
     {
-      "id": "5d5fc3bf5aab",
-      "label": "Bennedikter Molokwu",
-      "type": "person",
-      "risk": "Low"
+      "id": "61c741942f8b",
+      "label": "Gilbert Chagoury",
+      "type": "psc",
+      "risk": "High"
     },
     {
-      "id": "2939e4a33f5d",
-      "label": "Adebowale Oyedeji",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c23cf0c11158",
-      "label": "FirstHoldCo",
+      "id": "9bd89ed4688b",
+      "label": "Chagoury Group",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "b93ea939922f",
-      "label": "Kennedy Onuwa Okwudili",
-      "type": "person",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "6617740c0c1a",
       "label": "Femi Otedola",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "c23cf0c11158",
+      "label": "FirstHoldCo",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "eb5a8434f1bd",
@@ -595,16 +601,10 @@
       "risk": "Medium"
     },
     {
-      "id": "5cf39a3d5076",
-      "label": "Gutsche Family Investments",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "0f3f6a370929",
-      "label": "Coca-Cola HBC",
+      "id": "4001ece73e38",
+      "label": "Hitech Construction Company",
       "type": "company",
-      "risk": "Medium"
+      "risk": "Low"
     },
     {
       "id": "ebba2aef82e9",
@@ -747,6 +747,24 @@
   ],
   "edges": [
     {
+      "id": "e97ba73b02d6",
+      "from": "4ac7eb9bcd15",
+      "to": "0c2be969618b",
+      "label": "Appointed as Minister of State for Budget and Economic Planning"
+    },
+    {
+      "id": "2f70fbbdd580",
+      "from": "292e5aa14acd",
+      "to": "0c2be969618b",
+      "label": "Appointed as Minister of Works"
+    },
+    {
+      "id": "5d5cb2d4e1be",
+      "from": "85202a23b64f",
+      "to": "01391c4b85e7",
+      "label": "Appointed as Chairman of the Board"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
@@ -867,22 +885,10 @@
       "label": "Appointed as Director"
     },
     {
-      "id": "f222e516f079",
-      "from": "5d5fc3bf5aab",
-      "to": "82e3db16dd97",
-      "label": "Appointed as Non-Executive Director"
-    },
-    {
-      "id": "0e0d71981742",
-      "from": "2939e4a33f5d",
-      "to": "c23cf0c11158",
-      "label": "Appointed as Managing Director"
-    },
-    {
-      "id": "e412187f5b93",
-      "from": "b93ea939922f",
-      "to": "7c17db60ccc9",
-      "label": "Appointed as Executive Director"
+      "id": "d87782cfc75d",
+      "from": "61c741942f8b",
+      "to": "9bd89ed4688b",
+      "label": "Significant influence or control"
     },
     {
       "id": "ee173444ce0d",
@@ -993,10 +999,10 @@
       "label": "PSC: 77%"
     },
     {
-      "id": "a3f68a7da220",
-      "from": "5cf39a3d5076",
-      "to": "0f3f6a370929",
-      "label": "PSC: 5.45%"
+      "id": "47316f2bfc98",
+      "from": "4001ece73e38",
+      "to": "0c2be969618b",
+      "label": "Contract Awardee"
     },
     {
       "id": "d06fb26437e6",
