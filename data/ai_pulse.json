@@ -1,60 +1,60 @@
 {
-  "generated": "2026-12-30 20:16:42",
+  "generated": "2026-12-30 22:50:06",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 2908,
+      "likes": 3011,
       "downloads": 0
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 1118,
+      "likes": 1152,
       "downloads": 19361
-    },
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "task": "text-generation",
-      "likes": 1398,
-      "downloads": 23342
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "task": "any-to-any",
-      "likes": 677,
+      "likes": 707,
       "downloads": 702
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "task": "text-generation",
+      "likes": 1416,
+      "downloads": 23342
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12455,
+      "likes": 12478,
       "downloads": 620206
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2489,
+      "likes": 2516,
       "downloads": 106653
     },
     {
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "task": "text-to-video",
-      "likes": 594,
+      "likes": 612,
       "downloads": 1113
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 891,
+      "likes": 906,
       "downloads": 19390
     }
   ],
