@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 157,
+      "total_mentions": 159,
       "points": [
         {
           "week": "2026-09-14",
@@ -91,8 +91,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 35.0,
+          "mentions": 3,
+          "avg_risk": 21.7,
           "max_risk": 35
         }
       ]
@@ -604,7 +604,7 @@
     {
       "key": "bola tinubu",
       "label": "Bola Tinubu",
-      "total_mentions": 35,
+      "total_mentions": 36,
       "points": [
         {
           "week": "2026-09-14",
@@ -674,8 +674,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 4,
-          "avg_risk": 20.0,
+          "mentions": 5,
+          "avg_risk": 19.0,
           "max_risk": 35
         }
       ]
@@ -1719,6 +1719,61 @@
       ]
     },
     {
+      "key": "seplat energy",
+      "label": "Seplat Energy Plc",
+      "total_mentions": 14,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 2,
+          "avg_risk": 50.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 34.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "akwa ibom state government",
       "label": "Akwa Ibom State Government",
       "total_mentions": 13,
@@ -1819,55 +1874,6 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
-        }
-      ]
-    },
-    {
-      "key": "seplat energy",
-      "label": "Seplat Energy Plc",
-      "total_mentions": 13,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 2,
-          "avg_risk": 50.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 34.0,
-          "max_risk": 62
         }
       ]
     },
@@ -2446,6 +2452,49 @@
       ]
     },
     {
+      "key": "festus keyamo",
+      "label": "Festus Keyamo",
+      "total_mentions": 9,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        }
+      ]
+    },
+    {
       "key": "content development and monitoring board",
       "label": "Nigerian Content Development and Monitoring Board",
       "total_mentions": 9,
@@ -2565,43 +2614,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "festus keyamo",
-      "label": "Festus Keyamo",
-      "total_mentions": 8,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
         }
       ]
     },
@@ -3164,6 +3176,25 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
+        }
+      ]
+    },
+    {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited",
+      "total_mentions": 7,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 6,
+          "avg_risk": 22.5,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -3796,15 +3827,21 @@
       ]
     },
     {
-      "key": "utm flng",
-      "label": "UTM FLNG Limited",
+      "key": "utm",
+      "label": "UTM",
       "total_mentions": 6,
       "points": [
         {
           "week": "2026-12-21",
-          "mentions": 6,
-          "avg_risk": 22.5,
-          "max_risk": 30
+          "mentions": 4,
+          "avg_risk": 26.2,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 35
         }
       ]
     },
@@ -4553,25 +4590,6 @@
           "mentions": 1,
           "avg_risk": 62.0,
           "max_risk": 62
-        }
-      ]
-    },
-    {
-      "key": "utm",
-      "label": "UTM",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 4,
-          "avg_risk": 26.2,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
         }
       ]
     },
@@ -6143,6 +6161,31 @@
       ]
     },
     {
+      "key": "bashir bayo ojulari",
+      "label": "Bashir Bayo Ojulari",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "bola ahmed tinubu",
       "label": "Bola Ahmed Tinubu",
       "total_mentions": 3,
@@ -6550,6 +6593,25 @@
           "mentions": 2,
           "avg_risk": 50.0,
           "max_risk": 55
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
+      "key": "julius rone",
+      "label": "Julius Rone",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
         },
         {
           "week": "2026-12-28",
@@ -7194,6 +7256,25 @@
       ]
     },
     {
+      "key": "utm offshore",
+      "label": "UTM Offshore Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "uber",
       "label": "Uber",
       "total_mentions": 3,
@@ -7279,6 +7360,25 @@
           "mentions": 2,
           "avg_risk": 63.5,
           "max_risk": 72
+        }
+      ]
+    },
+    {
+      "key": "xejet",
+      "label": "XEJet",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 32.5,
+          "max_risk": 35
         }
       ]
     },
@@ -7430,6 +7530,25 @@
       ]
     },
     {
+      "key": "african export import bank",
+      "label": "African Export-Import Bank",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "african union",
       "label": "African Union",
       "total_mentions": 2,
@@ -7560,25 +7679,6 @@
           "mentions": 2,
           "avg_risk": 17.5,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "bashir bayo ojulari",
-      "label": "Bashir Bayo Ojulari",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
         }
       ]
     },
@@ -8131,77 +8231,7 @@
           "max_risk": 25
         }
       ]
-    },
-    {
-      "key": "glo",
-      "label": "Glo",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "globacom",
-      "label": "Globacom",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "godswill akpabio",
-      "label": "Godswill Akpabio",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        }
-      ]
-    },
-    {
-      "key": "gombe state government",
-      "label": "Gombe State Government",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        }
-      ]
     }
   ],
-  "generated": "2026-12-30 15:08:31"
+  "generated": "2026-12-30 20:16:49"
 }

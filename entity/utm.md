@@ -2,9 +2,9 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 5 reports tracked by AURA.
+Mentioned in 6 reports tracked by AURA.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 0
 - Recent stories: 2
 - Last seen: 30 Dec 2026
@@ -16,7 +16,7 @@ Mentioned in 5 reports tracked by AURA.
 
 ## Often named with
 
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 3 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 4 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

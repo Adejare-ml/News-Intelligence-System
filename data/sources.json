@@ -2,39 +2,39 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3683,
-      "published": 1706,
-      "filtered": 1977,
+      "total": 3685,
+      "published": 1707,
+      "filtered": 1978,
       "accept_rate": 46,
       "avg_risk": 27.9,
       "engines": {
         "unknown": 963,
         "ollama": 581,
         "nvidia": 15,
-        "claude": 147
+        "claude": 148
       },
       "last_seen": "2026-12-30"
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3490,
-      "published": 1137,
-      "filtered": 2353,
+      "total": 3497,
+      "published": 1138,
+      "filtered": 2359,
       "accept_rate": 33,
       "avg_risk": 30.2,
       "engines": {
         "unknown": 440,
         "ollama": 555,
         "nvidia": 9,
-        "claude": 133
+        "claude": 134
       },
       "last_seen": "2026-12-30"
     },
     {
       "source": "Punch Newspapers",
-      "total": 1484,
+      "total": 1485,
       "published": 493,
-      "filtered": 991,
+      "filtered": 992,
       "accept_rate": 33,
       "avg_risk": 27.3,
       "engines": {
@@ -47,9 +47,9 @@
     },
     {
       "source": "The Punch",
-      "total": 921,
+      "total": 922,
       "published": 436,
-      "filtered": 485,
+      "filtered": 486,
       "accept_rate": 47,
       "avg_risk": 33.0,
       "engines": {
@@ -91,23 +91,23 @@
     },
     {
       "source": "The Eagle Online",
-      "total": 302,
-      "published": 46,
+      "total": 303,
+      "published": 47,
       "filtered": 256,
-      "accept_rate": 15,
+      "accept_rate": 16,
       "avg_risk": 30.4,
       "engines": {
         "ollama": 29,
-        "claude": 17
+        "claude": 18
       },
       "last_seen": "2026-12-30"
     },
     {
       "source": "Vanguard",
-      "total": 286,
+      "total": 288,
       "published": 168,
-      "filtered": 118,
-      "accept_rate": 59,
+      "filtered": 120,
+      "accept_rate": 58,
       "avg_risk": 35.9,
       "engines": {
         "unknown": 79,
@@ -115,7 +115,7 @@
         "nvidia": 4,
         "claude": 13
       },
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "source": "leadership",
@@ -202,9 +202,9 @@
     },
     {
       "source": "legit",
-      "total": 175,
+      "total": 177,
       "published": 27,
-      "filtered": 148,
+      "filtered": 150,
       "accept_rate": 15,
       "avg_risk": 24.4,
       "engines": {
@@ -231,9 +231,9 @@
     },
     {
       "source": "Nairametrics",
-      "total": 146,
+      "total": 147,
       "published": 60,
-      "filtered": 86,
+      "filtered": 87,
       "accept_rate": 41,
       "avg_risk": 30.5,
       "engines": {
@@ -286,9 +286,9 @@
     },
     {
       "source": "premiumtimesng",
-      "total": 59,
+      "total": 60,
       "published": 6,
-      "filtered": 53,
+      "filtered": 54,
       "accept_rate": 10,
       "avg_risk": 21.8,
       "engines": {
@@ -296,7 +296,7 @@
         "ollama": 1,
         "claude": 1
       },
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     {
       "source": "blueprint",
@@ -326,16 +326,16 @@
     },
     {
       "source": "The Guardian",
-      "total": 43,
+      "total": 44,
       "published": 3,
-      "filtered": 40,
+      "filtered": 41,
       "accept_rate": 7,
       "avg_risk": 18.3,
       "engines": {
         "ollama": 1,
         "claude": 2
       },
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "source": "tribuneonlineng",
@@ -645,15 +645,15 @@
     },
     {
       "source": "Central Bank of Nigeria",
-      "total": 8,
+      "total": 9,
       "published": 2,
-      "filtered": 6,
-      "accept_rate": 25,
+      "filtered": 7,
+      "accept_rate": 22,
       "avg_risk": 20.0,
       "engines": {
         "ollama": 2
       },
-      "last_seen": "2026-11-06"
+      "last_seen": "2026-12-30"
     },
     {
       "source": "politicsnigeria",
@@ -965,6 +965,16 @@
       "last_seen": "2026-12-25"
     },
     {
+      "source": "nannews_ng",
+      "total": 4,
+      "published": 0,
+      "filtered": 4,
+      "accept_rate": 0,
+      "avg_risk": null,
+      "engines": {},
+      "last_seen": "2026-12-30"
+    },
+    {
       "source": "quicknews_africa_net",
       "total": 4,
       "published": 2,
@@ -1154,16 +1164,6 @@
       "avg_risk": null,
       "engines": {},
       "last_seen": "2026-08-07"
-    },
-    {
-      "source": "nannews_ng",
-      "total": 3,
-      "published": 0,
-      "filtered": 3,
-      "accept_rate": 0,
-      "avg_risk": null,
-      "engines": {},
-      "last_seen": "2026-12-27"
     },
     {
       "source": "nationaldailyng",
@@ -2853,5 +2853,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2026-12-30 15:08:31"
+  "generated": "2026-12-30 20:16:49"
 }

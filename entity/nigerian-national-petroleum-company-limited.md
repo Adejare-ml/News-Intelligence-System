@@ -11,16 +11,16 @@ Mentioned in 125 reports tracked by AURA.
 
 ## In the news
 
-- [NNPC, Indorama Sign $1.65bn Deal for 1.75MTPA Methanol Plant](https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/) · naijaonpoint\_ng · 24 Dec 2026
+- [NNPC, Indorama Sign $1.65bn Deal for 1.75m Tonnes Methanol Plant](https://www.thisdaylive.com/2026/12/25/nnpc-indorama-sign-1-65bn-deal-for-1-75m-tonnes-methanol-plant/) · ThisDay · 25 Dec 2026
 
 ## Often named with
 
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 14 stories
 - Andy Odeh: 7 stories
+- Bola Tinubu: 7 stories
 - Nigeria Extractive Industries Transparency Initiative: 7 stories
 - Bayo Ojulari: 6 stories
-- Bola Tinubu: 6 stories
-- House of Representatives: 5 stories
+- [Seplat Energy Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/seplat-energy-plc/): 6 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
