@@ -6,7 +6,12 @@ Mentioned in 125 reports tracked by AURA.
 
 - Mentions tracked: 125
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 25 Dec 2026
+
+## In the news
+
+- [NNPC, Indorama Sign $1.65bn Deal for 1.75MTPA Methanol Plant](https://naijaonpoint.com.ng/nnpc-indorama-sign-1-65bn-deal-for-1-75mtpa-methanol-plant/) · naijaonpoint\_ng · 24 Dec 2026
 
 ## Often named with
 
@@ -14,7 +19,7 @@ Mentioned in 125 reports tracked by AURA.
 - Andy Odeh: 7 stories
 - Nigeria Extractive Industries Transparency Initiative: 7 stories
 - Bayo Ojulari: 6 stories
-- Bola Tinubu: 5 stories
+- Bola Tinubu: 6 stories
 - House of Representatives: 5 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
