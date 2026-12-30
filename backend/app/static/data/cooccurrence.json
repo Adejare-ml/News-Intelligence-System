@@ -18,6 +18,10 @@
       "label": "African Democratic Congress"
     },
     {
+      "key": "african export import bank",
+      "label": "African Export-Import Bank"
+    },
+    {
       "key": "afrigo",
       "label": "AfriGO"
     },
@@ -64,6 +68,10 @@
     {
       "key": "babajide sanwo olu",
       "label": "Babajide Sanwo-Olu"
+    },
+    {
+      "key": "bashir bayo ojulari",
+      "label": "Bashir Bayo Ojulari"
     },
     {
       "key": "bashir ojulari",
@@ -686,6 +694,10 @@
       "label": "Seplat Energy Plc"
     },
     {
+      "key": "sepnu",
+      "label": "SEPNU"
+    },
+    {
       "key": "seyi makinde",
       "label": "Seyi Makinde"
     },
@@ -836,6 +848,11 @@
       "weight": 7
     },
     {
+      "a": "bola tinubu",
+      "b": "national petroleum company",
+      "weight": 7
+    },
+    {
       "a": "central bank of",
       "b": "olayemi cardoso",
       "weight": 7
@@ -852,11 +869,6 @@
     },
     {
       "a": "bayo ojulari",
-      "b": "national petroleum company",
-      "weight": 6
-    },
-    {
-      "a": "bola tinubu",
       "b": "national petroleum company",
       "weight": 6
     },
@@ -878,6 +890,11 @@
     {
       "a": "communications commission",
       "b": "mtn",
+      "weight": 6
+    },
+    {
+      "a": "national petroleum company",
+      "b": "seplat energy",
       "weight": 6
     },
     {
@@ -937,7 +954,7 @@
     },
     {
       "a": "national petroleum company",
-      "b": "seplat energy",
+      "b": "utm flng",
       "weight": 5
     },
     {
@@ -1047,7 +1064,7 @@
     },
     {
       "a": "national petroleum company",
-      "b": "utm flng",
+      "b": "utm",
       "weight": 4
     },
     {
@@ -1361,6 +1378,21 @@
       "weight": 3
     },
     {
+      "a": "julius rone",
+      "b": "national petroleum company",
+      "weight": 3
+    },
+    {
+      "a": "julius rone",
+      "b": "seplat energy",
+      "weight": 3
+    },
+    {
+      "a": "julius rone",
+      "b": "utm flng",
+      "weight": 3
+    },
+    {
       "a": "karl toriola",
       "b": "mafab communications",
       "weight": 3
@@ -1422,7 +1454,7 @@
     },
     {
       "a": "national petroleum company",
-      "b": "utm",
+      "b": "utm offshore",
       "weight": 3
     },
     {
@@ -1471,6 +1503,11 @@
       "weight": 3
     },
     {
+      "a": "seplat energy",
+      "b": "utm flng",
+      "weight": 3
+    },
+    {
       "a": "sunbeth treenuts and sesame",
       "b": "uac of",
       "weight": 3
@@ -1493,6 +1530,21 @@
     {
       "a": "african democratic congress",
       "b": "independent national electoral commission",
+      "weight": 2
+    },
+    {
+      "a": "african export import bank",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "african export import bank",
+      "b": "utm flng",
+      "weight": 2
+    },
+    {
+      "a": "african export import bank",
+      "b": "utm offshore",
       "weight": 2
     },
     {
@@ -1643,6 +1695,11 @@
     {
       "a": "axxela",
       "b": "rmb",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "national petroleum company",
       "weight": 2
     },
     {
@@ -2276,21 +2333,6 @@
       "weight": 2
     },
     {
-      "a": "julius rone",
-      "b": "national petroleum company",
-      "weight": 2
-    },
-    {
-      "a": "julius rone",
-      "b": "seplat energy",
-      "weight": 2
-    },
-    {
-      "a": "julius rone",
-      "b": "utm flng",
-      "weight": 2
-    },
-    {
       "a": "karl toriola",
       "b": "mtn",
       "weight": 2
@@ -2486,11 +2528,6 @@
       "weight": 2
     },
     {
-      "a": "national petroleum company",
-      "b": "utm offshore",
-      "weight": 2
-    },
-    {
       "a": "national youth service corps",
       "b": "nnaji",
       "weight": 2
@@ -2576,7 +2613,7 @@
       "weight": 2
     },
     {
-      "a": "seplat energy",
+      "a": "sepnu",
       "b": "utm flng",
       "weight": 2
     },
@@ -2604,7 +2641,12 @@
       "a": "upstream petroleum regulatory authority",
       "b": "warri refining and petrochemical company",
       "weight": 2
+    },
+    {
+      "a": "utm flng",
+      "b": "utm offshore",
+      "weight": 2
     }
   ],
-  "generated": "2026-12-30 15:08:31"
+  "generated": "2026-12-30 20:16:49"
 }
