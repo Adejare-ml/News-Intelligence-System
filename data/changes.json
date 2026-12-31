@@ -1,31 +1,31 @@
 {
   "new_companies": [
-    "Electric Utilities Limited",
-    "NNPC Exploration & Production Limited",
-    "Nigerian data centre and cloud infrastructure providers coalition",
-    "Oando Energy Resources",
-    "Onction Services Limited",
-    "SEPNU (Seplat)",
-    "Trade Watts Energy Solutions",
-    "Utildock Limited"
+    "Chapel Hill Denham Securities Limited",
+    "Fincra Technologies Limited",
+    "Insur Investments Limited",
+    "LeapFrog III Nigeria Insurance Holdings Limited"
   ],
   "new_people": [
-    "Akinbambo Ibidapo-Obe",
-    "Garba Musa Maidoki",
-    "Philip Agbese",
-    "Yakubu Abba"
+    "Babatunde Fajemirokun",
+    "Karima Ola",
+    "Wole Adeleke"
   ],
-  "psc_added": [],
+  "psc_added": [
+    {
+      "person": "Insur Investments Limited",
+      "company": "AIICO Insurance Plc"
+    }
+  ],
   "psc_removed": [],
   "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 8,
-    "new_people": 4,
-    "psc_added": 0,
+    "new_companies": 4,
+    "new_people": 3,
+    "psc_added": 1,
     "psc_removed": 0,
     "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2026-12-31 03:44:16"
+  "generated": "2026-12-31 15:20:13"
 }

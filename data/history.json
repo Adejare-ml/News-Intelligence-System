@@ -1822,17 +1822,17 @@
     },
     {
       "date": "2026-12-31",
-      "runs": 1,
-      "articles": 7,
+      "runs": 2,
+      "articles": 11,
       "high_risk": 1,
       "appointments": 0,
       "procurement": 2,
       "cascade_failures": 0,
-      "candidates": 1055,
-      "rejected": 20,
+      "candidates": 2098,
+      "rejected": 51,
       "undated": 0,
-      "run_seconds": 172
+      "run_seconds": 335
     }
   ],
-  "generated": "2026-12-31 03:44:23"
+  "generated": "2026-12-31 15:20:18"
 }

@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 159,
+      "total_mentions": 160,
       "points": [
         {
           "week": "2026-09-14",
@@ -91,8 +91,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 3,
-          "avg_risk": 21.7,
+          "mentions": 4,
+          "avg_risk": 20.0,
           "max_risk": 35
         }
       ]
@@ -288,7 +288,7 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 106,
+      "total_mentions": 107,
       "points": [
         {
           "week": "2026-09-07",
@@ -382,9 +382,88 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 3,
-          "avg_risk": 30.7,
+          "mentions": 4,
+          "avg_risk": 26.8,
           "max_risk": 72
+        }
+      ]
+    },
+    {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "total_mentions": 39,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 8,
+          "avg_risk": 18.8,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 13.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 9,
+          "avg_risk": 29.7,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 8,
+          "avg_risk": 20.6,
+          "max_risk": 35
         }
       ]
     },
@@ -464,85 +543,6 @@
           "mentions": 2,
           "avg_risk": 30.0,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "total_mentions": 38,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 8,
-          "avg_risk": 18.8,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 13.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 9,
-          "avg_risk": 29.7,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 7,
-          "avg_risk": 21.4,
-          "max_risk": 35
         }
       ]
     },
@@ -1164,7 +1164,7 @@
     {
       "key": "securities and exchange commission",
       "label": "Securities and Exchange Commission, Nigeria",
-      "total_mentions": 19,
+      "total_mentions": 20,
       "points": [
         {
           "week": "2026-09-28",
@@ -1213,6 +1213,61 @@
           "mentions": 5,
           "avg_risk": 31.0,
           "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        }
+      ]
+    },
+    {
+      "key": "exchange",
+      "label": "Nigerian Exchange Limited",
+      "total_mentions": 19,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 3,
+          "avg_risk": 20.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 3,
+          "avg_risk": 41.7,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 36.7,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 4,
+          "avg_risk": 23.8,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 4,
+          "avg_risk": 36.2,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
         }
       ]
     },
@@ -1317,49 +1372,6 @@
           "mentions": 2,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "exchange",
-      "label": "Nigerian Exchange Limited",
-      "total_mentions": 18,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 3,
-          "avg_risk": 20.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 3,
-          "avg_risk": 41.7,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 36.7,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 4,
-          "avg_risk": 23.8,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 4,
-          "avg_risk": 36.2,
-          "max_risk": 40
         }
       ]
     },
@@ -1927,6 +1939,43 @@
       ]
     },
     {
+      "key": "delta state government",
+      "label": "Delta State Government",
+      "total_mentions": 12,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 5,
+          "avg_risk": 23.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "federal airports authority of",
       "label": "Federal Airports Authority of Nigeria",
       "total_mentions": 12,
@@ -1970,46 +2019,9 @@
       ]
     },
     {
-      "key": "delta state government",
-      "label": "Delta State Government",
-      "total_mentions": 11,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 5,
-          "avg_risk": 23.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
       "key": "federal competition and consumer protection commission",
       "label": "Federal Competition and Consumer Protection Commission",
-      "total_mentions": 11,
+      "total_mentions": 12,
       "points": [
         {
           "week": "2026-11-09",
@@ -2034,6 +2046,98 @@
           "mentions": 2,
           "avg_risk": 53.5,
           "max_risk": 72
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        }
+      ]
+    },
+    {
+      "key": "afreximbank",
+      "label": "Afreximbank",
+      "total_mentions": 11,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 80
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "corporate affairs commission",
+      "label": "Corporate Affairs Commission",
+      "total_mentions": 11,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 7,
+          "avg_risk": 22.9,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 85.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -2108,86 +2212,6 @@
           "mentions": 1,
           "avg_risk": 45.0,
           "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "afreximbank",
-      "label": "Afreximbank",
-      "total_mentions": 10,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 45.0,
-          "max_risk": 80
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "corporate affairs commission",
-      "label": "Corporate Affairs Commission",
-      "total_mentions": 10,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 7,
-          "avg_risk": 22.9,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 85.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
         }
       ]
     },
@@ -2513,6 +2537,49 @@
       ]
     },
     {
+      "key": "national insurance commission",
+      "label": "National Insurance Commission",
+      "total_mentions": 9,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 23.5,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 51.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "content development and monitoring board",
       "label": "Nigerian Content Development and Monitoring Board",
       "total_mentions": 9,
@@ -2636,6 +2703,25 @@
       ]
     },
     {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited",
+      "total_mentions": 9,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 6,
+          "avg_risk": 22.5,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "bureau of public procurement",
       "label": "Bureau of Public Procurement",
       "total_mentions": 8,
@@ -2706,49 +2792,6 @@
           "mentions": 4,
           "avg_risk": 12.5,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "national insurance commission",
-      "label": "National Insurance Commission",
-      "total_mentions": 8,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 40.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 23.5,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
         }
       ]
     },
@@ -3008,25 +3051,6 @@
           "mentions": 1,
           "avg_risk": 10.0,
           "max_risk": 10
-        }
-      ]
-    },
-    {
-      "key": "utm flng",
-      "label": "UTM FLNG Limited",
-      "total_mentions": 8,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 6,
-          "avg_risk": 22.5,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
         }
       ]
     },
@@ -4087,6 +4111,31 @@
       ]
     },
     {
+      "key": "bashir bayo ojulari",
+      "label": "Bashir Bayo Ojulari",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "bayelsa state government",
       "label": "Bayelsa State Government",
       "total_mentions": 5,
@@ -4308,6 +4357,25 @@
           "mentions": 2,
           "avg_risk": 30.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "julius rone",
+      "label": "Julius Rone",
+      "total_mentions": 5,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 20
         }
       ]
     },
@@ -4821,31 +4889,6 @@
           "mentions": 3,
           "avg_risk": 45.0,
           "max_risk": 55
-        }
-      ]
-    },
-    {
-      "key": "bashir bayo ojulari",
-      "label": "Bashir Bayo Ojulari",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
         }
       ]
     },
@@ -5391,25 +5434,6 @@
           "mentions": 3,
           "avg_risk": 60.7,
           "max_risk": 72
-        }
-      ]
-    },
-    {
-      "key": "julius rone",
-      "label": "Julius Rone",
-      "total_mentions": 4,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
         }
       ]
     },
@@ -7203,6 +7227,25 @@
       ]
     },
     {
+      "key": "sepnu",
+      "label": "SEPNU",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        }
+      ]
+    },
+    {
       "key": "sunu assurances",
       "label": "SUNU Assurances",
       "total_mentions": 3,
@@ -7250,6 +7293,25 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
+        }
+      ]
+    },
+    {
+      "key": "seplat",
+      "label": "Seplat",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 22.5,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
         }
       ]
     },
@@ -7453,6 +7515,25 @@
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "aiico insurance",
+      "label": "AIICO Insurance Plc",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 40.0,
+          "max_risk": 40
         }
       ]
     },
@@ -7956,6 +8037,19 @@
       ]
     },
     {
+      "key": "cornerstone insurance",
+      "label": "Cornerstone Insurance Plc",
+      "total_mentions": 2,
+      "points": [
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 51.0,
+          "max_risk": 62
+        }
+      ]
+    },
+    {
       "key": "coronation capital mauritius",
       "label": "Coronation Capital (Mauritius) Limited",
       "total_mentions": 2,
@@ -8203,71 +8297,7 @@
           "max_risk": 40
         }
       ]
-    },
-    {
-      "key": "fenog",
-      "label": "Fenog Nigeria Limited",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 35.0,
-          "max_risk": 45
-        }
-      ]
-    },
-    {
-      "key": "financial reporting council",
-      "label": "Financial Reporting Council",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 65.0,
-          "max_risk": 65
-        }
-      ]
-    },
-    {
-      "key": "first bank of",
-      "label": "First Bank of Nigeria Limited",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "first city monument bank",
-      "label": "First City Monument Bank",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2026-12-31 03:44:23"
+  "generated": "2026-12-31 15:20:18"
 }

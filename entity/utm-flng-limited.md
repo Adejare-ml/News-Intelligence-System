@@ -2,9 +2,9 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 9 reports tracked by AURA.
+Mentioned in 10 reports tracked by AURA.
 
-- Mentions tracked: 9
+- Mentions tracked: 10
 - Holdings: 0
 - Recent stories: 1
 - Last seen: 31 Dec 2026
@@ -12,10 +12,6 @@ Mentioned in 9 reports tracked by AURA.
 ## In the news
 
 - [Tinubu Hails Final Investment Decision on $2.5bn NNPC-UTM FLNG, Reaffirms Commitment to Gas Development](https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/) · ThisDay · 31 Dec 2026
-
-## Appointments and departures
-
-- 31 Dec 2026: **Julius Rone**, Managing Director
 
 ---
 
