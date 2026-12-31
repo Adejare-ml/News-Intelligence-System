@@ -1,20 +1,20 @@
 {
   "movers": [
     {
+      "key": "oando",
+      "label": "Oando Plc",
+      "recent_avg": 20.0,
+      "previous_avg": 40.0,
+      "delta": -20.0,
+      "recent_mentions": 2,
+      "previous_mentions": 2
+    },
+    {
       "key": "seplat energy",
       "label": "Seplat Energy",
       "recent_avg": 38.5,
       "previous_avg": 18.8,
       "delta": 19.7,
-      "recent_mentions": 2,
-      "previous_mentions": 4
-    },
-    {
-      "key": "dangote refinery",
-      "label": "Dangote Refinery",
-      "recent_avg": 27.5,
-      "previous_avg": 45.0,
-      "delta": -17.5,
       "recent_mentions": 2,
       "previous_mentions": 4
     },
@@ -28,6 +28,15 @@
       "previous_mentions": 7
     },
     {
+      "key": "federal government of",
+      "label": "Federal Government of Nigeria",
+      "recent_avg": 30.5,
+      "previous_avg": 45.0,
+      "delta": -14.5,
+      "recent_mentions": 4,
+      "previous_mentions": 2
+    },
+    {
       "key": "national insurance commission",
       "label": "National Insurance Commission",
       "recent_avg": 42.0,
@@ -35,6 +44,15 @@
       "delta": 12.0,
       "recent_mentions": 2,
       "previous_mentions": 2
+    },
+    {
+      "key": "national petroleum company",
+      "label": "Nigerian National Petroleum Company Limited",
+      "recent_avg": 22.3,
+      "previous_avg": 33.1,
+      "delta": -10.8,
+      "recent_mentions": 10,
+      "previous_mentions": 23
     },
     {
       "key": "customs service",
@@ -46,15 +64,6 @@
       "previous_mentions": 4
     },
     {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 22.3,
-      "previous_avg": 32.8,
-      "delta": -10.5,
-      "recent_mentions": 10,
-      "previous_mentions": 24
-    },
-    {
       "key": "civil aviation authority",
       "label": "Nigerian Civil Aviation Authority",
       "recent_avg": 30.0,
@@ -64,31 +73,31 @@
       "previous_mentions": 1
     },
     {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "recent_avg": 31.2,
-      "previous_avg": 22.4,
-      "delta": 8.8,
-      "recent_mentions": 4,
-      "previous_mentions": 9
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 18.3,
-      "previous_avg": 26.2,
-      "delta": -7.9,
-      "recent_mentions": 6,
-      "previous_mentions": 4
-    },
-    {
       "key": "communications commission",
       "label": "Nigerian Communications Commission",
       "recent_avg": 27.1,
-      "previous_avg": 20.0,
-      "delta": 7.1,
+      "previous_avg": 17.5,
+      "delta": 9.6,
       "recent_mentions": 7,
-      "previous_mentions": 3
+      "previous_mentions": 2
+    },
+    {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 30.7,
+      "previous_avg": 39.7,
+      "delta": -9.0,
+      "recent_mentions": 3,
+      "previous_mentions": 16
+    },
+    {
+      "key": "nnpc",
+      "label": "NNPC Limited",
+      "recent_avg": 30.6,
+      "previous_avg": 23.4,
+      "delta": 7.2,
+      "recent_mentions": 9,
+      "previous_mentions": 8
     },
     {
       "key": "mtn",
@@ -100,13 +109,13 @@
       "previous_mentions": 2
     },
     {
-      "key": "federal government of",
-      "label": "Federal Government of Nigeria",
-      "recent_avg": 30.5,
-      "previous_avg": 35.0,
-      "delta": -4.5,
-      "recent_mentions": 4,
-      "previous_mentions": 3
+      "key": "financial reporting council of",
+      "label": "Financial Reporting Council of Nigeria",
+      "recent_avg": 15.0,
+      "previous_avg": 10.0,
+      "delta": 5.0,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
       "key": "mafab communications",
@@ -116,6 +125,15 @@
       "delta": 4.0,
       "recent_mentions": 5,
       "previous_mentions": 1
+    },
+    {
+      "key": "delta state government",
+      "label": "Delta State Government",
+      "recent_avg": 25.0,
+      "previous_avg": 21.2,
+      "delta": 3.8,
+      "recent_mentions": 2,
+      "previous_mentions": 4
     },
     {
       "key": "upstream petroleum regulatory commission",
@@ -136,51 +154,33 @@
       "previous_mentions": 1
     },
     {
-      "key": "financial reporting council of",
-      "label": "Financial Reporting Council of Nigeria",
-      "recent_avg": 13.3,
-      "previous_avg": 10.0,
-      "delta": 3.3,
-      "recent_mentions": 3,
-      "previous_mentions": 1
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "recent_avg": 20.6,
+      "previous_avg": 23.3,
+      "delta": -2.7,
+      "recent_mentions": 8,
+      "previous_mentions": 3
+    },
+    {
+      "key": "julius rone",
+      "label": "Julius Rone",
+      "recent_avg": 17.5,
+      "previous_avg": 20.0,
+      "delta": -2.5,
+      "recent_mentions": 2,
+      "previous_mentions": 2
     },
     {
       "key": "utm offshore",
       "label": "UTM Offshore Limited",
-      "recent_avg": 22.5,
+      "recent_avg": 21.7,
       "previous_avg": 20.0,
-      "delta": 2.5,
-      "recent_mentions": 2,
+      "delta": 1.7,
+      "recent_mentions": 3,
       "previous_mentions": 1
-    },
-    {
-      "key": "utm flng",
-      "label": "UTM FLNG Limited",
-      "recent_avg": 22.5,
-      "previous_avg": 21.0,
-      "delta": 1.5,
-      "recent_mentions": 2,
-      "previous_mentions": 5
-    },
-    {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 41.0,
-      "previous_avg": 39.7,
-      "delta": 1.3,
-      "recent_mentions": 2,
-      "previous_mentions": 16
-    },
-    {
-      "key": "utm",
-      "label": "UTM",
-      "recent_avg": 25.0,
-      "previous_avg": 26.2,
-      "delta": -1.2,
-      "recent_mentions": 2,
-      "previous_mentions": 4
     }
   ],
   "window_days": 7,
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:23"
 }
