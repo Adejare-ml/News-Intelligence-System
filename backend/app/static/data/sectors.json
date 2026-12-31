@@ -3,7 +3,7 @@
     {
       "industry": "Oil & Gas",
       "companies": 133,
-      "mentions": 501,
+      "mentions": 505,
       "risk": {
         "Medium": 39,
         "Low": 59,
@@ -15,7 +15,7 @@
     {
       "industry": "Banking",
       "companies": 66,
-      "mentions": 150,
+      "mentions": 151,
       "risk": {
         "Critical": 1,
         "Low": 50,
@@ -48,6 +48,17 @@
       "inferred": 4
     },
     {
+      "industry": "Insurance",
+      "companies": 33,
+      "mentions": 57,
+      "risk": {
+        "Low": 7,
+        "Medium": 3,
+        "High": 23
+      },
+      "inferred": 1
+    },
+    {
       "industry": "Aviation",
       "companies": 21,
       "mentions": 55,
@@ -57,17 +68,6 @@
         "High": 1
       },
       "inferred": 5
-    },
-    {
-      "industry": "Insurance",
-      "companies": 33,
-      "mentions": 55,
-      "risk": {
-        "Low": 7,
-        "Medium": 3,
-        "High": 23
-      },
-      "inferred": 1
     },
     {
       "industry": "Conglomerate",
@@ -81,6 +81,17 @@
       "inferred": 5
     },
     {
+      "industry": "Investment",
+      "companies": 29,
+      "mentions": 37,
+      "risk": {
+        "Low": 18,
+        "Medium": 8,
+        "High": 3
+      },
+      "inferred": 22
+    },
+    {
       "industry": "Technology",
       "companies": 26,
       "mentions": 36,
@@ -90,17 +101,6 @@
         "High": 2
       },
       "inferred": 23
-    },
-    {
-      "industry": "Investment",
-      "companies": 27,
-      "mentions": 35,
-      "risk": {
-        "Low": 18,
-        "Medium": 6,
-        "High": 3
-      },
-      "inferred": 22
     },
     {
       "industry": "Fintech",
@@ -1307,6 +1307,15 @@
       "inferred": 0
     },
     {
+      "industry": "Payment Infrastructure / Fintech",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Personal Care",
       "companies": 1,
       "mentions": 1,
@@ -1415,6 +1424,15 @@
       "inferred": 0
     },
     {
+      "industry": "Stockbroking",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Surveying",
       "companies": 1,
       "mentions": 1,
@@ -1495,5 +1513,5 @@
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-31 03:44:23"
+  "generated": "2026-12-31 15:20:18"
 }

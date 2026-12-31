@@ -1,50 +1,8 @@
 {
   "window_days": 7,
-  "recent_articles": 78,
-  "previous_articles": 166,
+  "recent_articles": 70,
+  "previous_articles": 174,
   "rising": [
-    {
-      "term": "indorama",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
-    {
-      "term": "indorama sign",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
-    {
-      "term": "methanol",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
-    {
-      "term": "methanol plant",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
-    {
-      "term": "nnpc indorama",
-      "recent": 6,
-      "previous": 0,
-      "change": 6
-    },
-    {
-      "term": "plant",
-      "recent": 6,
-      "previous": 1,
-      "change": 5
-    },
-    {
-      "term": "tinubu",
-      "recent": 8,
-      "previous": 4,
-      "change": 4
-    },
     {
       "term": "spectrum",
       "recent": 5,
@@ -62,14 +20,56 @@
       "recent": 4,
       "previous": 0,
       "change": 4
+    },
+    {
+      "term": "jobs",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "month",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "nnpc-utm",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "tinubu hails",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "trial",
+      "recent": 4,
+      "previous": 0,
+      "change": 4
+    },
+    {
+      "term": "tinubu",
+      "recent": 8,
+      "previous": 5,
+      "change": 3
+    },
+    {
+      "term": "ncc",
+      "recent": 5,
+      "previous": 2,
+      "change": 3
     }
   ],
   "falling": [
     {
       "term": "nnpc",
-      "recent": 11,
-      "previous": 28,
-      "change": -17
+      "recent": 7,
+      "previous": 30,
+      "change": -23
     },
     {
       "term": "nmdpra",
@@ -79,21 +79,15 @@
     },
     {
       "term": "gas",
-      "recent": 5,
-      "previous": 19,
-      "change": -14
+      "recent": 6,
+      "previous": 18,
+      "change": -12
     },
     {
       "term": "cbn",
-      "recent": 1,
-      "previous": 14,
-      "change": -13
-    },
-    {
-      "term": "refinery",
       "recent": 2,
-      "previous": 13,
-      "change": -11
+      "previous": 14,
+      "change": -12
     },
     {
       "term": "dangote",
@@ -102,9 +96,9 @@
       "change": -10
     },
     {
-      "term": "targets",
-      "recent": 0,
-      "previous": 10,
+      "term": "refinery",
+      "recent": 2,
+      "previous": 12,
       "change": -10
     },
     {
@@ -124,18 +118,24 @@
       "recent": 0,
       "previous": 9,
       "change": -9
+    },
+    {
+      "term": "targets",
+      "recent": 0,
+      "previous": 9,
+      "change": -9
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 45,
+      "recent": 43,
       "previous": 88
     },
     {
       "category": "Company",
-      "recent": 31,
-      "previous": 52
+      "recent": 25,
+      "previous": 60
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-31 03:44:22"
+  "generated": "2026-12-31 15:20:18"
 }

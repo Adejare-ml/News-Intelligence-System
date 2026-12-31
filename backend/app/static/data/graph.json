@@ -127,14 +127,38 @@
       "risk": "Low"
     },
     {
+      "id": "c06f2d9a3df8",
+      "label": "National Insurance Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "1613f8dac921",
       "label": "House of Representatives",
       "type": "agency",
       "risk": "Low"
     },
     {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "7d0b46bbd4a7",
       "label": "World Bank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "f6ea64bf1db3",
+      "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3933ac79ce03",
+      "label": "Corporate Affairs Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -157,8 +181,20 @@
       "risk": "Low"
     },
     {
+      "id": "cd76249f84cf",
+      "label": "Nigerian Exchange Limited",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "6c86f58ac99d",
       "label": "Nigerian Bulk Electricity Trading Plc",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "10a4c08e9e52",
+      "label": "National Democratic Coalition",
       "type": "agency",
       "risk": "Low"
     },
@@ -205,42 +241,6 @@
       "risk": "Low"
     },
     {
-      "id": "539d727618e7",
-      "label": "International Finance Corporation",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "fe0bc9447e28",
-      "label": "Manufacturers Association of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "5ea527ab97a1",
-      "label": "Lagos State Police Command",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "38b03bbf0068",
-      "label": "National Assembly",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a61e97dc06d8",
-      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "fa6306528d39",
-      "label": "Nigerian Ports Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
       "type": "person",
@@ -253,8 +253,8 @@
       "risk": "Low"
     },
     {
-      "id": "32fde4b6003d",
-      "label": "UTM FLNG Limited",
+      "id": "b9936236eb57",
+      "label": "UTM FLNG",
       "type": "company",
       "risk": "Low"
     },
@@ -262,6 +262,12 @@
       "id": "c0bb480c6bd1",
       "label": "Bashir Bayo Ojulari",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "4311f69c731e",
+      "label": "NNPC Group",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -292,6 +298,48 @@
       "id": "ed34bcfb31a8",
       "label": "Garba Musa Maidoki",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "38b03bbf0068",
+      "label": "National Assembly",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "abfe34a80260",
+      "label": "Wole Adeleke",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "c22f6ecae50f",
+      "label": "Cornerstone Insurance Plc",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "64ffe603064e",
+      "label": "Karima Ola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "1fe1316833c7",
+      "label": "LeapFrog Investments",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "5eaaf011c34e",
+      "label": "Babatunde Fajemirokun",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "b1dd9c02fcea",
+      "label": "AIICO Insurance Plc",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -328,6 +376,12 @@
       "id": "fd75349818f5",
       "label": "Segun Ajayi-Kadir",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fe0bc9447e28",
+      "label": "Manufacturers Association of Nigeria",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -403,28 +457,10 @@
       "risk": "Low"
     },
     {
-      "id": "9e4ed276bed6",
-      "label": "Bala Wunti",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "853be176be4f",
-      "label": "World Energy Council Nigeria Committee",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "f18e034baef5",
-      "label": "Nsor",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "3e2714ff423d",
-      "label": "Reputation Poll International",
-      "type": "company",
-      "risk": "Low"
+      "id": "a7d46efe3af5",
+      "label": "Insur Investments Limited",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "61c741942f8b",
@@ -595,18 +631,6 @@
       "risk": "Medium"
     },
     {
-      "id": "79b900d59195",
-      "label": "MA'AM Energy Limited",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "3b13d9d7f0f9",
-      "label": "Amperion Power Distribution Company Limited",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
       "id": "7113bc8cf218",
       "label": "NNPC Exploration & Production Limited",
       "type": "agency",
@@ -646,12 +670,6 @@
       "id": "35a979b07df2",
       "label": "NNPC/SEPNU joint venture",
       "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "b9936236eb57",
-      "label": "UTM FLNG",
-      "type": "company",
       "risk": "Low"
     },
     {
@@ -765,15 +783,15 @@
       "label": "Appointed as President"
     },
     {
-      "id": "4656c82559a5",
+      "id": "ce7c363e757d",
       "from": "57d26c2c4fb3",
-      "to": "32fde4b6003d",
+      "to": "b9936236eb57",
       "label": "Appointed as Managing Director"
     },
     {
-      "id": "816098e2639e",
+      "id": "5a58a99af9b6",
       "from": "c0bb480c6bd1",
-      "to": "d911eb1cbbc7",
+      "to": "4311f69c731e",
       "label": "Appointed as Group Chief Executive Officer"
     },
     {
@@ -799,6 +817,24 @@
       "from": "ed34bcfb31a8",
       "to": "38b03bbf0068",
       "label": "Appointed as Senator"
+    },
+    {
+      "id": "8a216fdb373e",
+      "from": "abfe34a80260",
+      "to": "c22f6ecae50f",
+      "label": "Appointed as Managing Director, Cornerstone Insurance"
+    },
+    {
+      "id": "9c3b0fd13215",
+      "from": "64ffe603064e",
+      "to": "1fe1316833c7",
+      "label": "Appointed as Partner, LeapFrog Investments"
+    },
+    {
+      "id": "a64081dc1e65",
+      "from": "5eaaf011c34e",
+      "to": "b1dd9c02fcea",
+      "label": "Appointed as Managing Director and Chief Executive Officer"
     },
     {
       "id": "e97ba73b02d6",
@@ -879,22 +915,10 @@
       "label": "Appointed as Executive Vice Chairman, Nigerian Communications Commission"
     },
     {
-      "id": "1f9b439d1315",
-      "from": "9e4ed276bed6",
-      "to": "853be176be4f",
-      "label": "Appointed as Former Managing Director, PPMC; former head, NAPIMS; First CEO, World Energy Council Nigeria committee"
-    },
-    {
-      "id": "6f6d36996ff5",
-      "from": "9e4ed276bed6",
-      "to": "283e1d4aa831",
-      "label": "Appointed as APC gubernatorial aspirant, Bauchi State"
-    },
-    {
-      "id": "4133719c67c4",
-      "from": "f18e034baef5",
-      "to": "3e2714ff423d",
-      "label": "Appointed as Trade and investment columnist"
+      "id": "c88809b16976",
+      "from": "a7d46efe3af5",
+      "to": "b1dd9c02fcea",
+      "label": "PSC: 30.53%"
     },
     {
       "id": "d87782cfc75d",
@@ -1009,12 +1033,6 @@
       "from": "f38bd75574f6",
       "to": "01ccce37119e",
       "label": "PSC: 6.5%"
-    },
-    {
-      "id": "72a094ae713d",
-      "from": "79b900d59195",
-      "to": "3b13d9d7f0f9",
-      "label": "PSC: 95%"
     },
     {
       "id": "1f2baa40cd67",

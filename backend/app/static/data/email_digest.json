@@ -1,40 +1,49 @@
 {
-  "edition": "20261231-14507-preview",
-  "preview": true,
-  "built_at": "2026-12-31 03:44:23",
+  "edition": "20261231-14534",
+  "preview": false,
+  "built_at": "2026-12-31 15:20:18",
   "date": "Thursday 31 December 2026",
   "subject": "AURA alert · Thu 31 Dec · $439m electricity project closes without transmission lines",
-  "preheader": "10 stories, 1 risk alert",
+  "preheader": "13 stories, 1 risk alert",
   "since": "Wed 30 Dec, 16:08 Lagos",
-  "through_id": 14507,
+  "through_id": 14534,
   "stats": {
-    "reports": 12,
-    "stories": 10,
-    "outlets": 7,
+    "reports": 16,
+    "stories": 13,
+    "outlets": 8,
     "risk_alerts": 1,
-    "public_money": 2,
+    "public_money": 3,
     "appointments": 0,
-    "ownership": 0
+    "ownership": 1
   },
   "nothing_in": [
-    "appointments",
-    "ownership and control reports"
+    "appointments"
   ],
   "overview": [
     {
-      "text": "A $439m World Bank-funded Nigeria Electricity Transmission Project closed in June 2026 without completing any of its transmission lines, despite procuring and delivering conductors for a reduced 137-kilometre section.",
+      "text": "A $439m World Bank-funded Nigeria Electricity Transmission Project closed in June 2026 without completing any transmission lines, after the line target was cut in 2022 when right-of-way compensation estimates rose.",
       "card": 1,
       "outlet": "Punch"
     },
     {
-      "text": "President Bola Tinubu hailed the Final Investment Decision on the $2.5 billion NNPC-UTM Floating Liquefied Natural Gas project off Akwa Ibom State, announced at a ceremony held at NNPC Towers.",
+      "text": "Insur Investments Limited, sponsored by Cornerstone Insurance Plc, completed its acquisition of a 30.53% stake in AIICO Insurance Plc from LeapFrog III Nigeria Insurance Holdings Limited.",
       "card": 2,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "President Tinubu hailed the Final Investment Decision on the $2.5 billion NNPC-UTM floating LNG project off Akwa Ibom State, with first gas scheduled for the second quarter of 2031.",
+      "card": 3,
       "outlet": "ThisDay"
     },
     {
-      "text": "President Bola Tinubu has welcomed the $2.5 billion NNPC-UTM floating liquefied natural gas (FLNG) project, saying the facility will create 7,000 jobs.",
-      "card": 3,
+      "text": "Premium Times reported that Tinubu welcomed the NNPC-UTM FLNG project and said it will create 7,000 jobs.",
+      "card": 4,
       "outlet": "Premium Times"
+    },
+    {
+      "text": "Oando Energy Resources and NNPC Exploration & Production Limited signed power purchase agreements with four companies to sell 430 MW from the Okpai Independent Power Plant.",
+      "card": 7,
+      "outlet": "Punch"
     }
   ],
   "insights": [],
@@ -74,6 +83,42 @@
     },
     {
       "n": 2,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 40/100",
+      "headline": "Cornerstone-backed Insur completes acquisition of 30.53% stake in AIICO Insurance",
+      "byline": "Nairametrics · Thu 31 Dec, 13:46 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "Insur Investments Limited, an investment vehicle sponsored by Cornerstone Insurance Plc, has completed the acquisition of a 30.53% stake in AIICO Insurance Plc from LeapFrog III Nigeria Insurance Holdings Limited. The transfer involved 11,173,946,135 ordinary shares and was executed on the floor of the Nigerian Exchange Limited. The deal follows a proposed merger between Cornerstone and AIICO announced in November.",
+      "key_facts": [
+        "Insur Investments Limited acquired a 30.53% stake in AIICO Insurance Plc from LeapFrog III Nigeria Insurance Holdings Limited.",
+        "The transaction involved the transfer of 11,173,946,135 ordinary shares, executed on the NGX floor.",
+        "The proposed Cornerstone-AIICO merger would create a group with combined assets of approximately N858 billion."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The transaction shifts a 30.53% controlling-scale stake in a listed insurer to a Cornerstone-sponsored vehicle, ahead of a proposed merger, making the ultimate beneficial owners of the stake important for ownership transparency."
+      ],
+      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
+      "named": [
+        "Insur Investments Limited",
+        "Cornerstone Insurance Plc",
+        "AIICO Insurance Plc",
+        "LeapFrog III Nigeria Insurance Holdings Limited",
+        "Chapel Hill Denham Securities Limited"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2026/12/31/cornerstone-backed-insur-completes-acquisition-of-30-53-stake-in-aiico-insurance/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "Other",
       "event_type": "Other",
       "flags": [],
@@ -109,7 +154,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 4,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -124,10 +169,11 @@
       "key_facts": [
         "Project is the NNPC-UTM FLNG facility.",
         "Financing is led by the African Export-Import Bank (Afreximbank), alongside a consortium of 11 banks. (The Guardian)",
-        "Commercial gas production is expected to commence in the second quarter of 2031. (The Guardian)"
+        "Commercial gas production is expected to commence in the second quarter of 2031. (The Guardian)",
+        "$2.5bn NNPC-UTM Floating Liquefied Natural Gas project in Akwa Ibom State received final investment decision. (Punch)"
       ],
       "timeline": [
-        "Wed 30 Dec, 13:26 · Punch: “Tinubu hails $2.5bn NNPC-UTM gas deal, projects 7,000 jobs”",
+        "Wed 30 Dec, 13:35 · Punch: “Tinubu hails $2.5bn NNPC-UTM gas deal, projects 7,000 jobs”",
         "Wed 30 Dec, 14:36 · The Guardian: “Tinubu backs $2.5bn gas project as NNPC, UTM secure financing for FLNG facility”",
         "Wed 30 Dec, 18:34 · Premium Times: “Tinubu hails $2.5bn NNPC-UTM FLNG project, says facility will create 7,000 jobs” (lead report)"
       ],
@@ -151,13 +197,13 @@
         },
         {
           "outlet": "Punch",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5CTFBTblhJcFhxS3h1UXZfdEVCVmhJN1lqUDJBT3NNV1FnZU9oUm1QVDNXNEpvSW9EVm5aVlJMb2NDZEV5d1U0eTFpT01HTS1IM3RaSkJSdE1rSkdGOElqNWVGbXBlMVRZNV92VTZHSVNoM0d4RGR2dnFoc1pHY2VB?oc=5"
+          "url": "https://punchng.com/tinubu-hails-2-5bn-nnpc-utm-gas-deal-projects-7000-jobs/"
         }
       ],
       "also_more": 0
     },
     {
-      "n": 4,
+      "n": 5,
       "theme": "Ownership & capital",
       "event_type": "Ownership Change",
       "flags": [],
@@ -183,81 +229,60 @@
       },
       "also_reported": [],
       "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [
-        "Developing"
-      ],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 30/100",
-      "headline": "XEJet crash: Aircraft departed Abuja after reporting technical fault – Keyamo + Video |",
-      "byline": "The Eagle Online · Wed 30 Dec, 13:49 Lagos · latest of 2 reports from 2 outlets",
-      "outlet": "The Eagle Online",
-      "what_happened": "Aviation Minister Festus Keyamo said an XEJet aircraft departed Abuja after reporting a technical fault before it crashed. The Eagle Online published the report with accompanying video. The article text provided contains only the headline and site title, so further details are not available.",
-      "key_facts": [
-        "XEJet aircraft departed Abuja after reporting a technical fault, according to Keyamo.",
-        "XEJet suspended its scheduled flights after a fatal aircraft crash in Owerri. (Premium Times)"
-      ],
-      "timeline": [
-        "Wed 30 Dec, 08:34 · Premium Times: “XEJet suspends scheduled flights after fatal Owerri aircraft crash”",
-        "Wed 30 Dec, 13:49 · The Eagle Online: “XEJet crash: Aircraft departed Abuja after reporting technical fault – Keyamo + Video |” (lead report)"
-      ],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: A crash involving a commercial airline after a reported technical fault raises questions about aviation safety oversight by the regulator and the airline's maintenance practices."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "XEJet",
-        "Festus Keyamo"
-      ],
-      "source": {
-        "outlet": "The Eagle Online",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHFEdUNoT3luM193Zll0ZDlvbG1rX2RyaExsTjFFb0YzYWZOMzRwYzNoZTA0anhIcVNJUFhPM0FwaVJRbWpfZVZWdnZBd1hpTDEwb1hYQUVFb2Z0X2Vfc1YwOGVMd1RxNHVNTFJfRlpiYlYtTjFxSjNXejRYZXpTMWtkbHlqd0ViaHVEdmNpVTBtYm1nWGNXdmlIUG44SVlmWGx6cWVTQVZUSXdQMk5pMw?oc=5"
-      },
-      "also_reported": [
-        {
-          "outlet": "Premium Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT1N1Mnl5NkVfbGxPd29vd3c5VzJLUzU1WUFpYXJYM2c4ck40TG9sOWtaTEJsMjl1N3ViMlQxNmt6Mmd6YWpnamRsNEpabDQ3MHdqOXFVWWpFam96VmxuMDZQa3g1QjAwSlJKZFZib0VKTzQ4QS1CMVdONXhWMExvcGpnQWtjTUZvUEtHRm1rNzkyU0ltb0I0WktwTzlJa1Q2Z3h6STFLQjRXaFRwVEVfSDJ5a2tOMl9VQk5QQ0tYa2J2T1hxQ3I4Q213Yks?oc=5"
-        }
-      ],
-      "also_more": 0
     }
   ],
   "also": [
     {
       "n": 6,
+      "theme": "Other",
+      "text": "Aviation Minister Festus Keyamo said an XEJet aircraft departed Abuja after reporting a technical fault before it crashed.",
+      "outlet": "The Eagle Online",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHFEdUNoT3luM193Zll0ZDlvbG1rX2RyaExsTjFFb0YzYWZOMzRwYzNoZTA0anhIcVNJUFhPM0FwaVJRbWpfZVZWdnZBd1hpTDEwb1hYQUVFb2Z0X2Vfc1YwOGVMd1RxNHVNTFJfRlpiYlYtTjFxSjNXejRYZXpTMWtkbHlqd0ViaHVEdmNpVTBtYm1nWGNXdmlIUG44SVlmWGx6cWVTQVZUSXdQMk5pMw?oc=5"
+    },
+    {
+      "n": 7,
       "theme": "Public money",
       "text": "Oando Energy Resources and NNPC Exploration & Production Limited signed power purchase agreements with four companies to sell 430 MW of electricity from the Okpai Independent Power Plant in Delta State.",
       "outlet": "Punch",
       "url": "https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web"
     },
     {
-      "n": 7,
+      "n": 8,
       "theme": "Ownership & capital",
       "text": "The Federal Government has been urged to scrutinise a reported Chinese takeover of NNPC refineries.",
       "outlet": "Punch",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1dWRHNoUTRnZFZDTXRpQW0xRGNMYmw5d2dSall3ZUQ5dlZmV1kycjJpc1Z1WlZuVHJ4a3lwenlVekdRZTg0YVBxRFY1Sm5mY00zWmVjT2Y5dHd1OTE4TFZ3Q2hrNW05Wnp1d1VPVG96blhHcTFMUUJwdEVIdjdUbzU0eEE5Zw?oc=5"
     },
     {
-      "n": 8,
+      "n": 9,
+      "theme": "Public money",
+      "text": "The National Democratic Coalition (NDC) has demanded full disclosure and an audit of a $20 billion infrastructure portfolio.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSjdoQWoyWV9MNkt0UHk3XzFqcGlQMkJGWXRTSVRJSVBQSWphNGQ4NER6UTdOQXNUVzY0S3VlbnU2b2hoQ2RzdmhWQjFZUmMyVFk1M3VqZF85VFpvbWxRVlpjaU9XWlREUHhOWEdMV19jNTBQRU44NktvQ1FuNUhFUDFMYktrRVNxT2dGMTA0V2NoYzlldkE?oc=5"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "Fincra Technologies Limited has increased its share capital to N20.74 billion, above the CBN's N20 billion minimum for non-bank forex dealers in Category 2.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/31/fincra-raises-share-capital-to-n20-74-billion-in-push-for-cbn-forex-dealer-licence/"
+    },
+    {
+      "n": 11,
       "theme": "Regulation & enforcement",
       "text": "Deputy Spokesperson of the House of Representatives, Philip Agbese, rejected Senator Garba Musa Maidoki's claim that President Bola Tinubu has sold Nigeria's refineries, calling it a misrepresentation of ongoing petroleum sector reforms.",
       "outlet": "blueprint",
       "url": "https://blueprint.ng/maidokis-claims-unfair-to-the-10th-house-of-representatives-misrepresent-refinery-reforms-agbese/"
     },
     {
-      "n": 9,
+      "n": 12,
       "theme": "Regulation & enforcement",
       "text": "Nigeria's data centre and cloud infrastructure providers have reaffirmed their readiness to support financial institutions ahead of the Central Bank of Nigeria's payment data localisation requirements taking effect on January 1, 2027.",
       "outlet": "Vanguard",
       "url": "https://www.vanguardngr.com/2026/12/data-localisation-cloud-infrastructure-operators-back-cbns-jan-1-2027-deadline/"
     },
     {
-      "n": 10,
+      "n": 13,
       "theme": "Other",
       "text": "Cross River State has partnered with the Nigeria First Foundation to create 10,000 agricultural jobs over five years.",
       "outlet": "Vanguard",
@@ -265,10 +290,32 @@
     }
   ],
   "also_more": 0,
-  "psc": [],
+  "psc": [
+    {
+      "text": "Insur Investments Limited reported as holding 30.53% of AIICO Insurance Plc; previous holder reported as LeapFrog III Nigeria Insurance Holdings Limited",
+      "outlet": "Nairametrics",
+      "date": "Thu 31 Dec",
+      "url": "https://nairametrics.com/2026/12/31/cornerstone-backed-insur-completes-acquisition-of-30-53-stake-in-aiico-insurance/",
+      "confidence": "Full article"
+    }
+  ],
   "psc_more": 0,
-  "psc_keys": [],
+  "psc_keys": [
+    "insur investments limited|aiico insurance|https://nairametrics.com/2026/12/31/cornerstone-backed-insur-completes-acquisition-of-30-53-stake-in-aiico-insurance/"
+  ],
   "terms": [
+    {
+      "term": "PSC",
+      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
+    },
+    {
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NGX",
+      "meaning": "Nigerian Exchange, the Lagos stock market"
+    },
     {
       "term": "NNPC",
       "meaning": "Nigerian National Petroleum Company"
@@ -282,11 +329,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 0
+    "insights_dropped": 2
   },
   "site": "https://auranews.pages.dev"
 }

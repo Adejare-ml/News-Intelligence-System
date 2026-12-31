@@ -122,6 +122,10 @@
       "label": "Nigerian Content Development and Monitoring Board"
     },
     {
+      "key": "cornerstone insurance",
+      "label": "Cornerstone Insurance Plc"
+    },
+    {
       "key": "coronation capital mauritius",
       "label": "Coronation Capital (Mauritius) Limited"
     },
@@ -690,6 +694,10 @@
       "label": "Senate of Nigeria"
     },
     {
+      "key": "seplat",
+      "label": "Seplat"
+    },
+    {
       "key": "seplat energy",
       "label": "Seplat Energy Plc"
     },
@@ -835,6 +843,11 @@
     {
       "a": "exchange",
       "b": "securities and exchange commission",
+      "weight": 9
+    },
+    {
+      "a": "bola tinubu",
+      "b": "national petroleum company",
       "weight": 8
     },
     {
@@ -844,11 +857,6 @@
     },
     {
       "a": "andy odeh",
-      "b": "national petroleum company",
-      "weight": 7
-    },
-    {
-      "a": "bola tinubu",
       "b": "national petroleum company",
       "weight": 7
     },
@@ -893,8 +901,18 @@
       "weight": 6
     },
     {
+      "a": "delta state government",
+      "b": "utm flng",
+      "weight": 6
+    },
+    {
       "a": "national petroleum company",
       "b": "seplat energy",
+      "weight": 6
+    },
+    {
+      "a": "national petroleum company",
+      "b": "utm flng",
       "weight": 6
     },
     {
@@ -924,7 +942,7 @@
     },
     {
       "a": "delta state government",
-      "b": "utm flng",
+      "b": "national petroleum company",
       "weight": 5
     },
     {
@@ -938,8 +956,18 @@
       "weight": 5
     },
     {
+      "a": "federal competition and consumer protection commission",
+      "b": "securities and exchange commission",
+      "weight": 5
+    },
+    {
       "a": "house of representatives",
       "b": "national petroleum company",
+      "weight": 5
+    },
+    {
+      "a": "julius rone",
+      "b": "utm flng",
       "weight": 5
     },
     {
@@ -955,11 +983,6 @@
     {
       "a": "national petroleum company",
       "b": "sanjiang new future consortium",
-      "weight": 5
-    },
-    {
-      "a": "national petroleum company",
-      "b": "utm flng",
       "weight": 5
     },
     {
@@ -1009,7 +1032,7 @@
     },
     {
       "a": "delta state government",
-      "b": "national petroleum company",
+      "b": "julius rone",
       "weight": 4
     },
     {
@@ -1018,8 +1041,8 @@
       "weight": 4
     },
     {
-      "a": "federal competition and consumer protection commission",
-      "b": "securities and exchange commission",
+      "a": "exchange",
+      "b": "federal competition and consumer protection commission",
       "weight": 4
     },
     {
@@ -1059,7 +1082,7 @@
     },
     {
       "a": "julius rone",
-      "b": "utm flng",
+      "b": "national petroleum company",
       "weight": 4
     },
     {
@@ -1168,8 +1191,33 @@
       "weight": 3
     },
     {
+      "a": "bashir bayo ojulari",
+      "b": "bola tinubu",
+      "weight": 3
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "julius rone",
+      "weight": 3
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 3
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "utm flng",
+      "weight": 3
+    },
+    {
       "a": "bayo ojulari",
       "b": "seplat energy",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "julius rone",
       "weight": 3
     },
     {
@@ -1180,6 +1228,11 @@
     {
       "a": "bola tinubu",
       "b": "nnpc",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "utm flng",
       "weight": 3
     },
     {
@@ -1314,11 +1367,6 @@
     },
     {
       "a": "delta state government",
-      "b": "julius rone",
-      "weight": 3
-    },
-    {
-      "a": "delta state government",
       "b": "utm offshore",
       "weight": 3
     },
@@ -1335,11 +1383,6 @@
     {
       "a": "economic and financial crimes commission",
       "b": "national petroleum company",
-      "weight": 3
-    },
-    {
-      "a": "exchange",
-      "b": "federal competition and consumer protection commission",
       "weight": 3
     },
     {
@@ -1400,11 +1443,6 @@
     {
       "a": "inyang ekwo",
       "b": "manufacturers association of",
-      "weight": 3
-    },
-    {
-      "a": "julius rone",
-      "b": "national petroleum company",
       "weight": 3
     },
     {
@@ -1528,6 +1566,11 @@
       "weight": 3
     },
     {
+      "a": "sepnu",
+      "b": "utm flng",
+      "weight": 3
+    },
+    {
       "a": "sunbeth treenuts and sesame",
       "b": "uac of",
       "weight": 3
@@ -1544,7 +1587,32 @@
     },
     {
       "a": "afreximbank",
+      "b": "bashir bayo ojulari",
+      "weight": 2
+    },
+    {
+      "a": "afreximbank",
+      "b": "bola tinubu",
+      "weight": 2
+    },
+    {
+      "a": "afreximbank",
       "b": "dangote",
+      "weight": 2
+    },
+    {
+      "a": "afreximbank",
+      "b": "delta state government",
+      "weight": 2
+    },
+    {
+      "a": "afreximbank",
+      "b": "julius rone",
+      "weight": 2
+    },
+    {
+      "a": "afreximbank",
+      "b": "utm flng",
       "weight": 2
     },
     {
@@ -1724,17 +1792,7 @@
     },
     {
       "a": "bashir bayo ojulari",
-      "b": "bola tinubu",
-      "weight": 2
-    },
-    {
-      "a": "bashir bayo ojulari",
-      "b": "julius rone",
-      "weight": 2
-    },
-    {
-      "a": "bashir bayo ojulari",
-      "b": "national petroleum company",
+      "b": "delta state government",
       "weight": 2
     },
     {
@@ -1744,7 +1802,7 @@
     },
     {
       "a": "bashir bayo ojulari",
-      "b": "utm flng",
+      "b": "sepnu",
       "weight": 2
     },
     {
@@ -1799,6 +1857,11 @@
     },
     {
       "a": "bola tinubu",
+      "b": "delta state government",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
       "b": "house of representatives",
       "weight": 2
     },
@@ -1809,12 +1872,7 @@
     },
     {
       "a": "bola tinubu",
-      "b": "julius rone",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
-      "b": "utm flng",
+      "b": "sepnu",
       "weight": 2
     },
     {
@@ -1930,6 +1988,11 @@
     {
       "a": "content development and monitoring board",
       "b": "upstream petroleum regulatory commission",
+      "weight": 2
+    },
+    {
+      "a": "cornerstone insurance",
+      "b": "national insurance commission",
       "weight": 2
     },
     {
@@ -2065,6 +2128,11 @@
     {
       "a": "deloitte",
       "b": "ogunmuyiwa balogun",
+      "weight": 2
+    },
+    {
+      "a": "delta state government",
+      "b": "seplat",
       "weight": 2
     },
     {
@@ -2394,6 +2462,11 @@
     },
     {
       "a": "julius rone",
+      "b": "sepnu",
+      "weight": 2
+    },
+    {
+      "a": "julius rone",
       "b": "utm offshore",
       "weight": 2
     },
@@ -2584,6 +2657,16 @@
     },
     {
       "a": "national petroleum company",
+      "b": "seplat",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
+      "b": "sepnu",
+      "weight": 2
+    },
+    {
+      "a": "national petroleum company",
       "b": "totalenergies",
       "weight": 2
     },
@@ -2678,7 +2761,7 @@
       "weight": 2
     },
     {
-      "a": "sepnu",
+      "a": "seplat",
       "b": "utm flng",
       "weight": 2
     },
@@ -2708,5 +2791,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-31 03:44:23"
+  "generated": "2026-12-31 15:20:18"
 }
