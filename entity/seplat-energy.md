@@ -5,7 +5,6 @@ Company or body
 1 reported holder with significant control.
 
 - Holdings: 1
-- Recent stories: 1
 
 ## Who is reported to control it
 
@@ -13,10 +12,6 @@ Company or body
   Reported by [Nairametrics](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/) and 1 more, not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
-
-## In the news
-
-- [Otedola, Dangote, Elumelu lead wave of insider share buys in 2026](https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/) · Nairametrics · 26 Dec 2026
 
 ## Appointments and departures
 

@@ -2,6 +2,21 @@
   "alerts": [
     {
       "date": "2026-12-31",
+      "title": "NDC to Tinubu: Open the Books on Chagoury",
+      "url": "https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/",
+      "source": "ThisDay",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Hitech Construction",
+        "Nigeria Democratic Congress",
+        "Bola Tinubu",
+        "Doris Uzoka-Anite",
+        "Sam Omale"
+      ]
+    },
+    {
+      "date": "2026-12-31",
       "title": "$439m electricity project closes without transmission lines",
       "url": "https://punchng.com/439m-electricity-project-closes-without-transmission-lines/",
       "source": "The Punch",
@@ -1540,5 +1555,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-31 15:20:18"
+  "generated": "2026-12-31 20:36:41"
 }
