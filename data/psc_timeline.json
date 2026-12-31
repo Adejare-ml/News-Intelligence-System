@@ -132,6 +132,20 @@
       "intermediates": []
     },
     {
+      "person": "Insur Investments Limited",
+      "company": "AIICO Insurance Plc",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "pct": 30.53
+        }
+      ],
+      "change": 0.0,
+      "intermediates": [
+        "Sponsored by Cornerstone Insurance Plc"
+      ]
+    },
+    {
       "person": "International Finance Corporation",
       "company": "Quickmart",
       "points": [
@@ -322,5 +336,5 @@
       ]
     }
   ],
-  "generated": "2026-12-31 03:44:23"
+  "generated": "2026-12-31 15:20:18"
 }

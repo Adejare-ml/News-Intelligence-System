@@ -28,7 +28,6 @@ Stories in the last 90 days that named both. Being named together is not a repor
 
 ## Appointments and departures
 
-- 31 Dec 2026: **Bashir Bayo Ojulari**, Group Chief Executive Officer
 - 31 Dec 2026: **Yakubu Abba**, Chief Gas and Power Investment Officer, NNPC Limited
 - 24 Dec 2026: **Andy Odeh**, Chief Corporate Communications Officer
 
