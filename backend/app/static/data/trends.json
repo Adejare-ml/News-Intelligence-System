@@ -1,18 +1,24 @@
 {
   "window_days": 7,
-  "recent_articles": 70,
-  "previous_articles": 174,
+  "recent_articles": 74,
+  "previous_articles": 173,
   "rising": [
+    {
+      "term": "begins",
+      "recent": 5,
+      "previous": 0,
+      "change": 5
+    },
+    {
+      "term": "tinubu",
+      "recent": 9,
+      "previous": 5,
+      "change": 4
+    },
     {
       "term": "spectrum",
       "recent": 5,
       "previous": 1,
-      "change": 4
-    },
-    {
-      "term": "begins",
-      "recent": 4,
-      "previous": 0,
       "change": 4
     },
     {
@@ -52,12 +58,6 @@
       "change": 4
     },
     {
-      "term": "tinubu",
-      "recent": 8,
-      "previous": 5,
-      "change": 3
-    },
-    {
       "term": "ncc",
       "recent": 5,
       "previous": 2,
@@ -67,9 +67,9 @@
   "falling": [
     {
       "term": "nnpc",
-      "recent": 7,
+      "recent": 6,
       "previous": 30,
-      "change": -23
+      "change": -24
     },
     {
       "term": "nmdpra",
@@ -78,16 +78,16 @@
       "change": -15
     },
     {
-      "term": "gas",
-      "recent": 6,
-      "previous": 18,
-      "change": -12
-    },
-    {
       "term": "cbn",
       "recent": 2,
       "previous": 14,
       "change": -12
+    },
+    {
+      "term": "gas",
+      "recent": 6,
+      "previous": 17,
+      "change": -11
     },
     {
       "term": "dangote",
@@ -129,25 +129,25 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 43,
+      "recent": 47,
       "previous": 88
     },
     {
       "category": "Company",
       "recent": 25,
-      "previous": 60
+      "previous": 59
     },
     {
       "category": "Legal",
-      "recent": 2,
+      "recent": 1,
       "previous": 24
     },
     {
       "category": "Other",
-      "recent": 0,
+      "recent": 1,
       "previous": 2
     }
   ],
   "social": [],
-  "generated": "2026-12-31 15:20:18"
+  "generated": "2026-12-31 20:36:41"
 }

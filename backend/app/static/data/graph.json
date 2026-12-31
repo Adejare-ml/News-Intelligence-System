@@ -133,6 +133,12 @@
       "risk": "Low"
     },
     {
+      "id": "0c2be969618b",
+      "label": "Federal Government of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "1613f8dac921",
       "label": "House of Representatives",
       "type": "agency",
@@ -153,6 +159,30 @@
     {
       "id": "f6ea64bf1db3",
       "label": "Federal Competition and Consumer Protection Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "88ddee7fc08f",
+      "label": "Gombe State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "0b13ce42ec66",
+      "label": "Nigeria Democratic Congress",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "95368915b67a",
+      "label": "Bureau of Public Procurement",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7df4f2c032cf",
+      "label": "Office of the Attorney-General of the Federation",
       "type": "agency",
       "risk": "Low"
     },
@@ -199,44 +229,14 @@
       "risk": "Low"
     },
     {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "id": "73aca2c39880",
+      "label": "Central Results Delivery Coordination Unit",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "0c2be969618b",
-      "label": "Federal Government of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9aef00190386",
-      "label": "Lagos State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "ebba2aef82e9",
-      "label": "Nigerian National Petroleum Company",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "7f002a16ab95",
-      "label": "Cross River State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "782563a7c2d7",
-      "label": "Nigerian Communications Commission",
+      "id": "0b7e2c68551a",
+      "label": "Federal Medical Centre, Kumo",
       "type": "agency",
       "risk": "Low"
     },
@@ -268,6 +268,12 @@
       "id": "4311f69c731e",
       "label": "NNPC Group",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "4ac7eb9bcd15",
+      "label": "Doris Uzoka-Anite",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -343,8 +349,38 @@
       "risk": "Low"
     },
     {
-      "id": "4ac7eb9bcd15",
-      "label": "Doris Uzoka-Anite",
+      "id": "8ee9fa6f080d",
+      "label": "Chijioke-Adindu Ijeoma",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f3a36c299474",
+      "label": "George Akume",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "666b0ef0d61a",
+      "label": "Sam Omale",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "faf949dddcb9",
+      "label": "Mohammed Fawu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "4da4f1e97dc3",
+      "label": "Prof. Danladi Bojude",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "0f1561679f74",
+      "label": "Inuwa Yahaya",
       "type": "person",
       "risk": "Low"
     },
@@ -358,6 +394,12 @@
       "id": "85202a23b64f",
       "label": "Magnus Abe",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -415,48 +457,6 @@
       "risk": "Low"
     },
     {
-      "id": "505497f11f7f",
-      "label": "Maidoki",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "192f6d006f12",
-      "label": "Ogbonna Chukwumerije",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d6934bd6b22a",
-      "label": "Universal Insurance Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "92e2c039cffd",
-      "label": "Rakiya Opemi Yusuf",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1356ca5ae07e",
-      "label": "Kashifu Inuwa Abdullahi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "a75518830b0f",
-      "label": "National Information Technology Development Agency",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "4a4d852638d2",
-      "label": "Aminu Maida",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "a7d46efe3af5",
       "label": "Insur Investments Limited",
       "type": "psc",
@@ -467,6 +467,12 @@
       "label": "Gilbert Chagoury",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "c15a6abe6f6b",
+      "label": "Hitech Construction",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "9bd89ed4688b",
@@ -631,6 +637,12 @@
       "risk": "Medium"
     },
     {
+      "id": "a3b409f760d2",
+      "label": "Chagoury-linked firms (allegedly, including Hitech Construction)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "7113bc8cf218",
       "label": "NNPC Exploration & Production Limited",
       "type": "agency",
@@ -646,6 +658,18 @@
       "id": "4001ece73e38",
       "label": "Hitech Construction Company",
       "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "782563a7c2d7",
+      "label": "Nigerian Communications Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
+      "type": "agency",
       "risk": "Low"
     },
     {
@@ -780,7 +804,7 @@
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President"
+      "label": "Appointed as President of Nigeria"
     },
     {
       "id": "ce7c363e757d",
@@ -793,6 +817,12 @@
       "from": "c0bb480c6bd1",
       "to": "4311f69c731e",
       "label": "Appointed as Group Chief Executive Officer"
+    },
+    {
+      "id": "e97ba73b02d6",
+      "from": "4ac7eb9bcd15",
+      "to": "0c2be969618b",
+      "label": "Appointed as Minister of State for Budget and Economic Planning"
     },
     {
       "id": "e65fcc571e23",
@@ -837,10 +867,40 @@
       "label": "Appointed as Managing Director and Chief Executive Officer"
     },
     {
-      "id": "e97ba73b02d6",
-      "from": "4ac7eb9bcd15",
+      "id": "ad0018e3ced6",
+      "from": "8ee9fa6f080d",
+      "to": "95368915b67a",
+      "label": "Appointed as Head of Press and Public Relations, Bureau of Public Procurement"
+    },
+    {
+      "id": "be40db9ccf19",
+      "from": "f3a36c299474",
       "to": "0c2be969618b",
-      "label": "Appointed as Minister of State for Budget and Economic Planning"
+      "label": "Appointed as Secretary to the Government of the Federation"
+    },
+    {
+      "id": "947a636c4b77",
+      "from": "666b0ef0d61a",
+      "to": "0b13ce42ec66",
+      "label": "Appointed as Deputy Spokesperson, NDC"
+    },
+    {
+      "id": "ca07a6d4f498",
+      "from": "faf949dddcb9",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Commissioner for Housing and Urban Development"
+    },
+    {
+      "id": "5cc18c5bb2b4",
+      "from": "4da4f1e97dc3",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Commissioner for Health"
+    },
+    {
+      "id": "e03114dadcab",
+      "from": "0f1561679f74",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Governor"
     },
     {
       "id": "2f70fbbdd580",
@@ -885,40 +945,16 @@
       "label": "Appointed as Chief Executive"
     },
     {
-      "id": "9c34c6ee03d5",
-      "from": "afe57bb608e3",
-      "to": "fd7d1376d4af",
-      "label": "Appointed as Chief Executive Officer, MTN Nigeria"
-    },
-    {
-      "id": "3ffb33636746",
-      "from": "192f6d006f12",
-      "to": "d6934bd6b22a",
-      "label": "Appointed as Partner, Pinheiro LP (receiver/provisional liquidator)"
-    },
-    {
-      "id": "05b55d92f23f",
-      "from": "92e2c039cffd",
-      "to": "4c7e8211e98f",
-      "label": "Appointed as Director of Payments System Supervision, Central Bank of Nigeria"
-    },
-    {
-      "id": "4e664b888d9c",
-      "from": "1356ca5ae07e",
-      "to": "a75518830b0f",
-      "label": "Appointed as Director-General, National Information Technology Development Agency"
-    },
-    {
-      "id": "fa4ea831bb45",
-      "from": "4a4d852638d2",
-      "to": "782563a7c2d7",
-      "label": "Appointed as Executive Vice Chairman, Nigerian Communications Commission"
-    },
-    {
       "id": "c88809b16976",
       "from": "a7d46efe3af5",
       "to": "b1dd9c02fcea",
       "label": "PSC: 30.53%"
+    },
+    {
+      "id": "e9418bdee64a",
+      "from": "61c741942f8b",
+      "to": "c15a6abe6f6b",
+      "label": ""
     },
     {
       "id": "d87782cfc75d",
@@ -1029,10 +1065,10 @@
       "label": "PSC: 83.5%"
     },
     {
-      "id": "8a7b0c62892b",
-      "from": "f38bd75574f6",
-      "to": "01ccce37119e",
-      "label": "PSC: 6.5%"
+      "id": "408feff901ef",
+      "from": "a3b409f760d2",
+      "to": "0c2be969618b",
+      "label": "Contract Awardee"
     },
     {
       "id": "1f2baa40cd67",

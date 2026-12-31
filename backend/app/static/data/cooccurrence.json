@@ -314,6 +314,10 @@
       "label": "Heirs Energies Limited"
     },
     {
+      "key": "hitech construction",
+      "label": "Hitech Construction"
+    },
+    {
       "key": "house of representatives",
       "label": "House of Representatives"
     },
@@ -1862,6 +1866,11 @@
     },
     {
       "a": "bola tinubu",
+      "b": "hitech construction",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
       "b": "house of representatives",
       "weight": 2
     },
@@ -2791,5 +2800,5 @@
       "weight": 2
     }
   ],
-  "generated": "2026-12-31 15:20:18"
+  "generated": "2026-12-31 20:36:41"
 }

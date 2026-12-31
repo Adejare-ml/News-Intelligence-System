@@ -190,11 +190,11 @@
     {
       "industry": "Construction",
       "companies": 13,
-      "mentions": 15,
+      "mentions": 16,
       "risk": {
         "Low": 6,
-        "Medium": 4,
-        "High": 3
+        "Medium": 3,
+        "High": 4
       },
       "inferred": 4
     },
@@ -1513,5 +1513,5 @@
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-31 15:20:18"
+  "generated": "2026-12-31 20:36:41"
 }
