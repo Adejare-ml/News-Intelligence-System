@@ -6,9 +6,12 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 28 Jul 2026
 
-AURA has no recent reporting on House yet.
+## In the news
+
+- [Maidoki’s claims unfair to the 10th House of Representatives, misrepresent refinery reforms](https://blueprint.ng/maidokis-claims-unfair-to-the-10th-house-of-representatives-misrepresent-refinery-reforms-agbese/) · Agbese · 30 Dec 2026
 
 ---
 

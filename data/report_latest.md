@@ -1,33 +1,33 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-30 22:49:33 (UTC)
-**Run Window:** 2026-12-30, all runs to 22:49 (run 4 of the day)
+**Generated on:** 2026-12-31 03:43:56 (UTC)
+**Run Window:** 2026-12-31, all runs to 03:43 (run 1 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 17
+- **Total Articles Processed:** 7
 - **High Risk Signals:** 1
 - **Appointments Logged:** 0
-- **Procurement Awards:** 3
+- **Procurement Awards:** 2
 
 ---
 
-# Executive Intelligence Summary: Nigerian Corporate Transparency and MDAs
-**Report date:** 30 December 2026 | **Coverage:** all articles published on 30 December 2026 up to 22:49 (run 4 of the day)
+# Executive Intelligence Summary: Nigerian Corporate Transparency & MDAs
+**Report date:** 31 December 2026 | **Coverage:** all articles published on 31 December 2026 up to 03:43 (run 1 of the day)
 
 ### Key Developments
-- **FirstHoldCo:** Femi Otedola reportedly acquired N12.63 billion worth of FirstHoldCo shares. The report is headline-based and gives no stake size or filing details. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekxMYXc5T2pvdE9mcnVwOVZxY1dqMGFDM2FoQWt0U0lvU2lpcU9GV3ExQU1UQ09PQUZObFQwZ3FXLXB2U2pSVm5PWHJYNGJKVjJXdHd4TnFkaVoyUE9GQUlKcGdxOXVkUTZYSUNrWWNJQU5xamtYMkhTYkdYU1dKeG1MQmpoSXVkNFZoWV9OX2xsSEhfaFUxR3ZQYVgzSkF6WmZ4ejVPcnJLX3NVMnF2R29PQWRRT3VHNmlsUnA0THAxdzA?oc=5))  
-- **NNPC-UTM FLNG:** Tinubu backed the $2.5 billion project in Akwa Ibom after its Final Investment Decision. Afreximbank leads financing with 11 banks, and gas production is expected in Q2 2031. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSy1KUHBZTFBOWkpXR2VsUFRsNzdaUVZXMXNJVHI2OFRHTWtEWlJ1TG1JV1hFeUotZ0F2ZVhPRTFCY3RGMUE1RWM1TmV4YWV1b0ZlaUtKYmVNSzVNMkk1UjdiUkJ5Zk1kdU12Qkg1emg4UlBwNzdVbVFmckNIcVpOWUxzMk1PaHVDSWZ2ZUlnYVZmMklTT2pZaHAxWkZMUHVseF92WUlR?oc=5))  
-- **Ogoni oil:** NUPRC board chair Magnus Abe said exploration will resume after the 2027 elections. ([Punch](https://punchng.com/ogoni-oil-exploration-to-resume-after-2027-polls-nuprc-chair/?utm_source=rss.punchng.com&utm_medium=web))  
-- **Customs recovers N54b outstanding revenue in two months**. The Nigeria Customs Service has recovered N54 billion in outstanding revenue over a two-month period. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMipgFBVV95cUxObGNxSUNsTkQxazh2aVlCLWFMRlF6VFlJVjJyRVNHa2ZQMjI0U3VPSkdoTHBhelI1VGJxdlFJOXp3Zm5SUWJBdTF6QWNVUFlldENUMk9nakw5TWZGeGFyV2hyZktjMlVCaGdsYVRUSERnLWhMYUw1d1djMnU3NVdfOGtfRFUydS1mX3RxWE1ILXRtNTBpdFM0TVlOM0g1Ujc1U3NGTURn?oc=5))  
+- **NNPC-UTM FLNG:** President Tinubu hailed the Final Investment Decision on the $2.5bn project off Akwa Ibom. Partners are NNPC Limited, UTM FLNG Limited and Delta State Government. Afreximbank is leading an 11-bank financing consortium, and first gas is targeted for Q2 2031. The article does not disclose ownership shares or beneficial owners. ([ThisDay](https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/))  
+- **FG urged to scrutinise Chinese takeover of NNPC refineries**. The Federal Government has been urged to scrutinise a reported Chinese takeover of NNPC refineries. ([Punch Newspapers](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1dWRHNoUTRnZFZDTXRpQW0xRGNMYmw5d2dSall3ZUQ5dlZmV1kycjJpc1Z1WlZuVHJ4a3lwenlVekdRZTg0YVBxRFY1Sm5mY00zWmVjT2Y5dHd1OTE4TFZ3Q2hrNW05Wnp1d1VPVG96blhHcTFMUUJwdEVIdjdUbzU0eEE5Zw?oc=5))  
+- **Refinery sale dispute:** House Deputy Spokesperson Philip Agbese rejected Senator Maidoki's claim that the refineries were sold. He described the arrangement as NNPC working with prospective technical equity partners. ([blueprint](https://blueprint.ng/maidokis-claims-unfair-to-the-10th-house-of-representatives-misrepresent-refinery-reforms-agbese/))  
+- **CBN data localisation:** Cloud and data-centre operators back the 1 January 2027 payment data localisation deadline. ([Vanguard](https://www.vanguardngr.com/2026/12/data-localisation-cloud-infrastructure-operators-back-cbns-jan-1-2027-deadline/))  
 
 ### High Risk Alerts
-No high-risk items today.
+- **$439m electricity project closes without transmission lines**. A $439m World Bank-funded Nigeria Electricity Transmission Project closed in June 2026 without completing any of its transmission lines, despite procuring and delivering conductors for a reduced 137-kilometre section. ([The Punch](https://punchng.com/439m-electricity-project-closes-without-transmission-lines/))  
 
 ### Beneficial Ownership & PSC Disclosures
-- The register holds no verified significant-control entries in today's coverage, so no holders, percentages or filing statuses can be reported. The Otedola/FirstHoldCo and Yum! Brands/Food Concepts transactions are ownership changes, but neither carries a verified PSC record. ([Nairametrics](https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/))  
+Nothing to report here today.
 
 ### Procurement & Board Changes
-- **Tinubu hails $2.5bn NNPC-UTM gas deal, projects 7,000 jobs**. President Bola Tinubu has welcomed a $2.5 billion gas deal between the Nigerian National Petroleum Company (NNPC) and UTM, which is projected to create 7,000 jobs. ([Punch Newspapers](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5CTFBTblhJcFhxS3h1UXZfdEVCVmhJN1lqUDJBT3NNV1FnZU9oUm1QVDNXNEpvSW9EVm5aVlJMb2NDZEV5d1U0eTFpT01HTS1IM3RaSkJSdE1rSkdGOElqNWVGbXBlMVRZNV92VTZHSVNoM0d4RGR2dnFoc1pHY2VB?oc=5))  
-- **Airtel secures NCC approval for 20MHz NTEL spectrum acquisition**. Airtel Nigeria has received final NCC approval to acquire 20MHz of spectrum previously assigned to NATCOM Development and Investment Limited, the operator of NTEL. ([Nairametrics](https://nairametrics.com/2026/12/30/airtel-secures-ncc-approval-for-20mhz-ntel-spectrum-acquisition/))  
+- **Oando, NNPC partner to sell 430MW electricity**. Oando Energy Resources and NNPC Exploration & Production Limited signed power purchase agreements with four companies to sell 430 MW of electricity from the Okpai Independent Power Plant in Delta State. ([Punch](https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Transmission project procurement:** Conductors for the 137km Lokoja-Okeagbe 132kV line were procured and delivered but not installed. The project commissioned 9.92 million kVA of transformer capacity, 110% of the revised target. No contractor was named. ([The Punch](https://punchng.com/439m-electricity-project-closes-without-transmission-lines/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*

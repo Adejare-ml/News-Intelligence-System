@@ -2,11 +2,11 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 130,
-      "mentions": 491,
+      "companies": 133,
+      "mentions": 501,
       "risk": {
         "Medium": 39,
-        "Low": 56,
+        "Low": 59,
         "Critical": 2,
         "High": 33
       },
@@ -14,22 +14,22 @@
     },
     {
       "industry": "Banking",
-      "companies": 65,
-      "mentions": 147,
+      "companies": 66,
+      "mentions": 150,
       "risk": {
         "Critical": 1,
         "Low": 50,
-        "High": 2,
+        "High": 3,
         "Medium": 12
       },
       "inferred": 21
     },
     {
       "industry": "General",
-      "companies": 99,
-      "mentions": 116,
+      "companies": 102,
+      "mentions": 119,
       "risk": {
-        "Low": 78,
+        "Low": 81,
         "Critical": 3,
         "High": 7,
         "Medium": 11
@@ -38,11 +38,11 @@
     },
     {
       "industry": "Telecoms",
-      "companies": 27,
-      "mentions": 107,
+      "companies": 28,
+      "mentions": 108,
       "risk": {
         "Medium": 10,
-        "Low": 16,
+        "Low": 17,
         "High": 1
       },
       "inferred": 4
@@ -135,6 +135,16 @@
       "inferred": 9
     },
     {
+      "industry": "Power",
+      "companies": 17,
+      "mentions": 25,
+      "risk": {
+        "Low": 14,
+        "High": 3
+      },
+      "inferred": 15
+    },
+    {
       "industry": "Energy",
       "companies": 15,
       "mentions": 24,
@@ -146,22 +156,12 @@
       "inferred": 0
     },
     {
-      "industry": "Power",
-      "companies": 16,
-      "mentions": 24,
-      "risk": {
-        "Low": 13,
-        "High": 3
-      },
-      "inferred": 14
-    },
-    {
       "industry": "Financial Services",
-      "companies": 10,
-      "mentions": 23,
+      "companies": 9,
+      "mentions": 21,
       "risk": {
         "Medium": 3,
-        "High": 4,
+        "High": 3,
         "Low": 3
       },
       "inferred": 0
@@ -1488,12 +1488,12 @@
     }
   ],
   "classified": {
-    "inferred": 171,
-    "company_no_sector": 9,
+    "inferred": 172,
+    "company_no_sector": 12,
     "public": 193,
     "civil": 148,
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:23"
 }

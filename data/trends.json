@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 75,
-  "previous_articles": 169,
+  "recent_articles": 78,
+  "previous_articles": 166,
   "rising": [
     {
       "term": "indorama",
@@ -40,6 +40,18 @@
       "change": 5
     },
     {
+      "term": "tinubu",
+      "recent": 8,
+      "previous": 4,
+      "change": 4
+    },
+    {
+      "term": "spectrum",
+      "recent": 5,
+      "previous": 1,
+      "change": 4
+    },
+    {
       "term": "begins",
       "recent": 4,
       "previous": 0,
@@ -50,32 +62,14 @@
       "recent": 4,
       "previous": 0,
       "change": 4
-    },
-    {
-      "term": "month",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "sign deal",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
     }
   ],
   "falling": [
     {
       "term": "nnpc",
-      "recent": 8,
+      "recent": 11,
       "previous": 28,
-      "change": -20
-    },
-    {
-      "term": "gas",
-      "recent": 4,
-      "previous": 20,
-      "change": -16
+      "change": -17
     },
     {
       "term": "nmdpra",
@@ -84,10 +78,10 @@
       "change": -15
     },
     {
-      "term": "refinery",
-      "recent": 2,
-      "previous": 15,
-      "change": -13
+      "term": "gas",
+      "recent": 5,
+      "previous": 19,
+      "change": -14
     },
     {
       "term": "cbn",
@@ -96,19 +90,31 @@
       "change": -13
     },
     {
-      "term": "project",
+      "term": "refinery",
+      "recent": 2,
+      "previous": 13,
+      "change": -11
+    },
+    {
+      "term": "dangote",
       "recent": 3,
       "previous": 13,
       "change": -10
     },
     {
-      "term": "dangote",
+      "term": "targets",
+      "recent": 0,
+      "previous": 10,
+      "change": -10
+    },
+    {
+      "term": "lagos",
       "recent": 4,
       "previous": 13,
       "change": -9
     },
     {
-      "term": "lagos",
+      "term": "project",
       "recent": 4,
       "previous": 13,
       "change": -9
@@ -118,24 +124,18 @@
       "recent": 0,
       "previous": 9,
       "change": -9
-    },
-    {
-      "term": "first",
-      "recent": 1,
-      "previous": 9,
-      "change": -8
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 44,
-      "previous": 89
+      "recent": 45,
+      "previous": 88
     },
     {
       "category": "Company",
-      "recent": 29,
-      "previous": 54
+      "recent": 31,
+      "previous": 52
     },
     {
       "category": "Legal",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:22"
 }

@@ -288,7 +288,7 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 105,
+      "total_mentions": 106,
       "points": [
         {
           "week": "2026-09-07",
@@ -382,8 +382,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 2,
-          "avg_risk": 41.0,
+          "mentions": 3,
+          "avg_risk": 30.7,
           "max_risk": 72
         }
       ]
@@ -468,6 +468,152 @@
       ]
     },
     {
+      "key": "bola tinubu",
+      "label": "Bola Tinubu",
+      "total_mentions": 38,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 8,
+          "avg_risk": 18.8,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 13.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 9,
+          "avg_risk": 29.7,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 7,
+          "avg_risk": 21.4,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "house of representatives",
+      "label": "House of Representatives",
+      "total_mentions": 38,
+      "points": [
+        {
+          "week": "2026-09-14",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 2,
+          "avg_risk": 70.0,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 2,
+          "avg_risk": 42.5,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 5,
+          "avg_risk": 20.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 9,
+          "avg_risk": 30.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 9,
+          "avg_risk": 30.0,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 5,
+          "avg_risk": 35.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "midstream and downstream petroleum regulatory authority",
       "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
       "total_mentions": 38,
@@ -541,142 +687,69 @@
       ]
     },
     {
-      "key": "house of representatives",
-      "label": "House of Representatives",
+      "key": "nnpc",
+      "label": "NNPC Limited",
       "total_mentions": 37,
       "points": [
         {
           "week": "2026-09-14",
-          "mentions": 1,
+          "mentions": 2,
           "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 2,
-          "avg_risk": 70.0,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
+          "max_risk": 20
         },
         {
           "week": "2026-10-12",
-          "mentions": 5,
-          "avg_risk": 20.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 9,
-          "avg_risk": 30.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 9,
-          "avg_risk": 30.0,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 5,
-          "avg_risk": 35.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "total_mentions": 36,
-      "points": [
-        {
-          "week": "2026-09-14",
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
         },
         {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 2,
-          "avg_risk": 42.5,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 8,
-          "avg_risk": 18.8,
-          "max_risk": 30
-        },
-        {
           "week": "2026-11-02",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
+          "mentions": 3,
+          "avg_risk": 28.3,
           "max_risk": 35
         },
         {
+          "week": "2026-11-09",
+          "mentions": 5,
+          "avg_risk": 34.0,
+          "max_risk": 55
+        },
+        {
           "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 25.0,
+          "mentions": 3,
+          "avg_risk": 20.0,
           "max_risk": 25
         },
         {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 13.5,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 9,
-          "avg_risk": 29.7,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
+          "week": "2026-11-23",
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
         },
         {
+          "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 4,
+          "avg_risk": 23.8,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 9,
+          "avg_risk": 23.6,
+          "max_risk": 55
+        },
+        {
           "week": "2026-12-28",
-          "mentions": 5,
-          "avg_risk": 19.0,
-          "max_risk": 35
+          "mentions": 8,
+          "avg_risk": 31.2,
+          "max_risk": 55
         }
       ]
     },
@@ -902,73 +975,6 @@
           "mentions": 1,
           "avg_risk": 15.0,
           "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "nnpc",
-      "label": "NNPC Limited",
-      "total_mentions": 32,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 3,
-          "avg_risk": 28.3,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 5,
-          "avg_risk": 34.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 3,
-          "avg_risk": 20.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 4,
-          "avg_risk": 23.8,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 9,
-          "avg_risk": 23.6,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 3,
-          "avg_risk": 33.3,
-          "max_risk": 55
         }
       ]
     },
@@ -1964,6 +1970,43 @@
       ]
     },
     {
+      "key": "delta state government",
+      "label": "Delta State Government",
+      "total_mentions": 11,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 3,
+          "avg_risk": 16.7,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 5,
+          "avg_risk": 23.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "federal competition and consumer protection commission",
       "label": "Federal Competition and Consumer Protection Commission",
       "total_mentions": 11,
@@ -2069,6 +2112,55 @@
       ]
     },
     {
+      "key": "afreximbank",
+      "label": "Afreximbank",
+      "total_mentions": 10,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 80
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 12.5,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "corporate affairs commission",
       "label": "Corporate Affairs Commission",
       "total_mentions": 10,
@@ -2096,37 +2188,6 @@
           "mentions": 1,
           "avg_risk": 62.0,
           "max_risk": 62
-        }
-      ]
-    },
-    {
-      "key": "delta state government",
-      "label": "Delta State Government",
-      "total_mentions": 10,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 3,
-          "avg_risk": 16.7,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 5,
-          "avg_risk": 23.0,
-          "max_risk": 30
         }
       ]
     },
@@ -2294,49 +2355,6 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "afreximbank",
-      "label": "Afreximbank",
-      "total_mentions": 9,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 45.0,
-          "max_risk": 80
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 12.5,
-          "max_risk": 15
         }
       ]
     },
@@ -2540,6 +2558,43 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "oando",
+      "label": "Oando Plc",
+      "total_mentions": 9,
+      "points": [
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 3,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 40.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 25
         }
       ]
     },
@@ -2957,6 +3012,25 @@
       ]
     },
     {
+      "key": "utm flng",
+      "label": "UTM FLNG Limited",
+      "total_mentions": 8,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 6,
+          "avg_risk": 22.5,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "bua",
       "label": "BUA Group",
       "total_mentions": 7,
@@ -3106,37 +3180,6 @@
       ]
     },
     {
-      "key": "oando",
-      "label": "Oando Plc",
-      "total_mentions": 7,
-      "points": [
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 3,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 40.0,
-          "max_risk": 45
-        }
-      ]
-    },
-    {
       "key": "ojulari",
       "label": "Ojulari",
       "total_mentions": 7,
@@ -3176,25 +3219,6 @@
           "mentions": 1,
           "avg_risk": 25.0,
           "max_risk": 25
-        }
-      ]
-    },
-    {
-      "key": "utm flng",
-      "label": "UTM FLNG Limited",
-      "total_mentions": 7,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 6,
-          "avg_risk": 22.5,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
         }
       ]
     },
@@ -3908,6 +3932,37 @@
       ]
     },
     {
+      "key": "world bank",
+      "label": "World Bank",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-09-28",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 3,
+          "avg_risk": 23.3,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        }
+      ]
+    },
+    {
       "key": "abia state government",
       "label": "Abia State Government",
       "total_mentions": 5,
@@ -4613,31 +4668,6 @@
       ]
     },
     {
-      "key": "world bank",
-      "label": "World Bank",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-09-28",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 3,
-          "avg_risk": 23.3,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "abubakar malami",
       "label": "Abubakar Malami",
       "total_mentions": 4,
@@ -4791,6 +4821,31 @@
           "mentions": 3,
           "avg_risk": 45.0,
           "max_risk": 55
+        }
+      ]
+    },
+    {
+      "key": "bashir bayo ojulari",
+      "label": "Bashir Bayo Ojulari",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 25.0,
+          "max_risk": 25
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
         }
       ]
     },
@@ -5336,6 +5391,25 @@
           "mentions": 3,
           "avg_risk": 60.7,
           "max_risk": 72
+        }
+      ]
+    },
+    {
+      "key": "julius rone",
+      "label": "Julius Rone",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
         }
       ]
     },
@@ -5960,6 +6034,25 @@
       ]
     },
     {
+      "key": "utm offshore",
+      "label": "UTM Offshore Limited",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 2,
+          "avg_risk": 25.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        }
+      ]
+    },
+    {
       "key": "uche nnaji",
       "label": "Uche Nnaji",
       "total_mentions": 4,
@@ -6157,31 +6250,6 @@
           "mentions": 3,
           "avg_risk": 68.3,
           "max_risk": 75
-        }
-      ]
-    },
-    {
-      "key": "bashir bayo ojulari",
-      "label": "Bashir Bayo Ojulari",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
         }
       ]
     },
@@ -6593,25 +6661,6 @@
           "mentions": 2,
           "avg_risk": 50.0,
           "max_risk": 55
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
-      "key": "julius rone",
-      "label": "Julius Rone",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
         },
         {
           "week": "2026-12-28",
@@ -7256,21 +7305,21 @@
       ]
     },
     {
-      "key": "utm offshore",
-      "label": "UTM Offshore Limited",
+      "key": "transmission company of",
+      "label": "Transmission Company of Nigeria",
       "total_mentions": 3,
       "points": [
         {
-          "week": "2026-12-21",
+          "week": "2026-11-02",
           "mentions": 2,
-          "avg_risk": 25.0,
-          "max_risk": 30
+          "avg_risk": 15.0,
+          "max_risk": 15
         },
         {
           "week": "2026-12-28",
           "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
+          "avg_risk": 45.0,
+          "max_risk": 45
         }
       ]
     },
@@ -8218,26 +8267,7 @@
           "max_risk": 20
         }
       ]
-    },
-    {
-      "key": "firstholdco",
-      "label": "FirstHoldCo Plc",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 62.0,
-          "max_risk": 62
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 55.0,
-          "max_risk": 55
-        }
-      ]
     }
   ],
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:23"
 }

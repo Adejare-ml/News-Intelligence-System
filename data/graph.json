@@ -19,16 +19,16 @@
       "risk": "Low"
     },
     {
-      "id": "9ed3f0f5bb2d",
-      "label": "Dangote Refinery",
-      "type": "company",
-      "risk": "High"
-    },
-    {
       "id": "d911eb1cbbc7",
       "label": "NNPC Limited",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "9ed3f0f5bb2d",
+      "label": "Dangote Refinery",
+      "type": "company",
+      "risk": "High"
     },
     {
       "id": "8580350f87e8",
@@ -121,14 +121,50 @@
       "risk": "High"
     },
     {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
+      "id": "1613f8dac921",
+      "label": "House of Representatives",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7d0b46bbd4a7",
+      "label": "World Bank",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6eac15c47af6",
+      "label": "NNPC",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "bfc1f02f682e",
+      "label": "Delta State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3b41237fb8e0",
+      "label": "Transmission Company of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6c86f58ac99d",
+      "label": "Nigerian Bulk Electricity Trading Plc",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -205,42 +241,6 @@
       "risk": "Low"
     },
     {
-      "id": "e5c0e655148a",
-      "label": "Nigerian Civil Aviation Authority",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "88ddee7fc08f",
-      "label": "Gombe State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "6eac15c47af6",
-      "label": "NNPC",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "c06f2d9a3df8",
-      "label": "National Insurance Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a10bb5746426",
-      "label": "Joint Admissions and Matriculation Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "a75518830b0f",
-      "label": "National Information Technology Development Agency",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
       "type": "person",
@@ -261,6 +261,36 @@
     {
       "id": "c0bb480c6bd1",
       "label": "Bashir Bayo Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "c54adedb2916",
+      "label": "Akinbambo Ibidapo-Obe",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d711b6f5a556",
+      "label": "Oando Energy Resources",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "ddbe321ea7f7",
+      "label": "Yakubu Abba",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "ed033a9e0de0",
+      "label": "Philip Agbese",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "ed34bcfb31a8",
+      "label": "Garba Musa Maidoki",
       "type": "person",
       "risk": "Low"
     },
@@ -361,6 +391,12 @@
       "risk": "Low"
     },
     {
+      "id": "a75518830b0f",
+      "label": "National Information Technology Development Agency",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "4a4d852638d2",
       "label": "Aminu Maida",
       "type": "person",
@@ -387,48 +423,6 @@
     {
       "id": "3e2714ff423d",
       "label": "Reputation Poll International",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "3e45c1f8a33f",
-      "label": "Heineken Lokpobiri",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "fcc3d69557a3",
-      "label": "Federal Ministry of Petroleum Resources",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "df87bf11b5a1",
-      "label": "Taiwo Oyedele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "17f2fd4a31b6",
-      "label": "Nigeria Customs Service Board",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "7b77e420ae5b",
-      "label": "Abdullahi Maiwada",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "6b0d74b9f649",
-      "label": "Christopher Okeke",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "686b21d53042",
-      "label": "Seplat Energy",
       "type": "company",
       "risk": "Low"
     },
@@ -479,6 +473,12 @@
       "label": "Tony Elumelu",
       "type": "psc",
       "risk": "High"
+    },
+    {
+      "id": "686b21d53042",
+      "label": "Seplat Energy",
+      "type": "company",
+      "risk": "Medium"
     },
     {
       "id": "77c793dd24f7",
@@ -605,6 +605,18 @@
       "label": "Amperion Power Distribution Company Limited",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "7113bc8cf218",
+      "label": "NNPC Exploration & Production Limited",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "d366c3ea1da3",
+      "label": "Onction Services Limited, Electric Utilities Limited, Trade Watts Energy Solutions, Utildock Limited",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "4001ece73e38",
@@ -765,6 +777,30 @@
       "label": "Appointed as Group Chief Executive Officer"
     },
     {
+      "id": "e65fcc571e23",
+      "from": "c54adedb2916",
+      "to": "d711b6f5a556",
+      "label": "Appointed as General Manager, Commercial, Oando Energy Resources"
+    },
+    {
+      "id": "ee6b83d19c0b",
+      "from": "ddbe321ea7f7",
+      "to": "d911eb1cbbc7",
+      "label": "Appointed as Chief Gas and Power Investment Officer, NNPC Limited"
+    },
+    {
+      "id": "b8391808ca26",
+      "from": "ed033a9e0de0",
+      "to": "1613f8dac921",
+      "label": "Appointed as Deputy Spokesperson, House of Representatives"
+    },
+    {
+      "id": "15f50cc967b2",
+      "from": "ed34bcfb31a8",
+      "to": "38b03bbf0068",
+      "label": "Appointed as Senator"
+    },
+    {
       "id": "e97ba73b02d6",
       "from": "4ac7eb9bcd15",
       "to": "0c2be969618b",
@@ -859,30 +895,6 @@
       "from": "f18e034baef5",
       "to": "3e2714ff423d",
       "label": "Appointed as Trade and investment columnist"
-    },
-    {
-      "id": "adc38c9f0fd4",
-      "from": "3e45c1f8a33f",
-      "to": "fcc3d69557a3",
-      "label": "Appointed as Minister of State for Petroleum Resources (Oil)"
-    },
-    {
-      "id": "ed4276ef276d",
-      "from": "df87bf11b5a1",
-      "to": "17f2fd4a31b6",
-      "label": "Appointed as Minister of Finance and Coordinating Minister of the Economy"
-    },
-    {
-      "id": "614fdaf03a07",
-      "from": "7b77e420ae5b",
-      "to": "9ff00c51bfd3",
-      "label": "Appointed as National Public Relations Officer"
-    },
-    {
-      "id": "7128550db371",
-      "from": "6b0d74b9f649",
-      "to": "686b21d53042",
-      "label": "Appointed as Non-Executive Director"
     },
     {
       "id": "d87782cfc75d",
@@ -1003,6 +1015,12 @@
       "from": "79b900d59195",
       "to": "3b13d9d7f0f9",
       "label": "PSC: 95%"
+    },
+    {
+      "id": "1f2baa40cd67",
+      "from": "d366c3ea1da3",
+      "to": "7113bc8cf218",
+      "label": "Contract Awardee"
     },
     {
       "id": "47316f2bfc98",

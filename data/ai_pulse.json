@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-30 22:50:06",
+  "generated": "2026-12-31 03:44:18",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 3011,
+      "likes": 3176,
       "downloads": 0
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 1152,
+      "likes": 1183,
       "downloads": 19361
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "task": "any-to-any",
-      "likes": 707,
+      "likes": 769,
       "downloads": 702
-    },
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "task": "text-generation",
-      "likes": 1416,
-      "downloads": 23342
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12478,
+      "likes": 12519,
       "downloads": 620206
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2516,
+      "likes": 2547,
       "downloads": 106653
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "task": "text-generation",
+      "likes": 1433,
+      "downloads": 23342
     },
     {
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "task": "text-to-video",
-      "likes": 612,
+      "likes": 635,
       "downloads": 1113
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 906,
+      "likes": 936,
       "downloads": 19390
     }
   ],
   "papers": [
     {
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "url": "https://huggingface.co/papers/2612.45362",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "upvotes": 6
+    },
+    {
+      "title": "OCR Without Neural Nets",
+      "url": "https://huggingface.co/papers/2612.47867",
       "upvotes": 3
     },
     {
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "url": "https://huggingface.co/papers/2612.45578",
+      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+      "url": "https://huggingface.co/papers/2612.44220",
+      "upvotes": 1
+    },
+    {
+      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+      "url": "https://huggingface.co/papers/2612.28931",
       "upvotes": 2
     },
     {
-      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "url": "https://huggingface.co/papers/2606.31093",
-      "upvotes": 0
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
+      "upvotes": 3
     },
     {
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "url": "https://huggingface.co/papers/2612.46239",
-      "upvotes": 9
-    },
-    {
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "url": "https://huggingface.co/papers/2612.41409",
-      "upvotes": 10
-    },
-    {
-      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-      "url": "https://huggingface.co/papers/2612.42257",
-      "upvotes": 2
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.44628",
+      "upvotes": 1
     }
   ]
 }

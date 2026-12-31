@@ -6,12 +6,7 @@ Mentioned in 125 reports tracked by AURA.
 
 - Mentions tracked: 125
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 25 Dec 2026
-
-## In the news
-
-- [NNPC, Indorama Sign $1.65bn Deal for 1.75m Tonnes Methanol Plant](https://www.thisdaylive.com/2026/12/25/nnpc-indorama-sign-1-65bn-deal-for-1-75m-tonnes-methanol-plant/) · ThisDay · 25 Dec 2026
 
 ## Often named with
 
