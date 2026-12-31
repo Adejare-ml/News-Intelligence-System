@@ -1819,7 +1819,20 @@
       "rejected": 103,
       "undated": 0,
       "run_seconds": 579
+    },
+    {
+      "date": "2026-12-31",
+      "runs": 1,
+      "articles": 7,
+      "high_risk": 1,
+      "appointments": 0,
+      "procurement": 2,
+      "cascade_failures": 0,
+      "candidates": 1055,
+      "rejected": 20,
+      "undated": 0,
+      "run_seconds": 172
     }
   ],
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:23"
 }

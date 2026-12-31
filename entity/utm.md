@@ -11,8 +11,8 @@ Mentioned in 6 reports tracked by AURA.
 
 ## In the news
 
+- [Tinubu Hails Final Investment Decision on $2.5bn NNPC-UTM FLNG, Reaffirms Commitment to Gas Development](https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/) · ThisDay · 31 Dec 2026
 - [Tinubu hails $2.5bn NNPC-UTM gas deal, projects 7,000 jobs](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5CTFBTblhJcFhxS3h1UXZfdEVCVmhJN1lqUDJBT3NNV1FnZU9oUm1QVDNXNEpvSW9EVm5aVlJMb2NDZEV5d1U0eTFpT01HTS1IM3RaSkJSdE1rSkdGOElqNWVGbXBlMVRZNV92VTZHSVNoM0d4RGR2dnFoc1pHY2VB?oc=5) · The Punch · 30 Dec 2026
-- [Nigeria investeert 2,3 miljard euro in drijvende lng-installatie](https://businessam.be/nigeria-investeert-23-miljard-euro-in-drijvende-lng-installatie/) · Businessam.be · 24 Dec 2026
 
 ## Contracts in the news
 

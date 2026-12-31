@@ -6,11 +6,12 @@ Mentioned in 42 reports tracked by AURA.
 
 - Mentions tracked: 42
 - Holdings: 0
-- Recent stories: 1
+- Recent stories: 2
 - Last seen: 31 Jul 2026
 
 ## In the news
 
+- [Data localisation: Cloud infrastructure operators back CBN’s Jan 1, 2027 deadline](https://www.vanguardngr.com/2026/12/data-localisation-cloud-infrastructure-operators-back-cbns-jan-1-2027-deadline/) · Vanguard · 30 Dec 2026
 - [Nigeria Moves to Secure Financial Data as CBN Inspects Local Centres](https://www.thisdaylive.com/2026/12/28/nigeria-moves-to-secure-financial-data-as-cbn-inspects-local-centres/) · ThisDay · 28 Dec 2026
 
 ---

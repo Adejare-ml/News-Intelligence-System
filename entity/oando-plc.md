@@ -2,13 +2,16 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 8 reports tracked by AURA.
+Mentioned in 10 reports tracked by AURA.
 
-- Mentions tracked: 8
+- Mentions tracked: 10
 - Holdings: 0
-- Last seen: 23 Dec 2026
+- Recent stories: 1
+- Last seen: 31 Dec 2026
 
-AURA has no recent reporting on Oando Plc yet.
+## In the news
+
+- [Oando, NNPC partner to sell 430MW electricity](https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 31 Dec 2026
 
 ---
 

@@ -1,48 +1,115 @@
 {
-  "edition": "20261230-14487-preview",
+  "edition": "20261231-14507-preview",
   "preview": true,
-  "built_at": "2026-12-30 22:50:18",
-  "date": "Wednesday 30 December 2026",
-  "subject": "AURA · Wed 30 Dec · Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
-  "preheader": "4 stories, 0 risk alerts",
+  "built_at": "2026-12-31 03:44:23",
+  "date": "Thursday 31 December 2026",
+  "subject": "AURA alert · Thu 31 Dec · $439m electricity project closes without transmission lines",
+  "preheader": "10 stories, 1 risk alert",
   "since": "Wed 30 Dec, 16:08 Lagos",
-  "through_id": 14487,
+  "through_id": 14507,
   "stats": {
-    "reports": 5,
-    "stories": 4,
-    "outlets": 4,
-    "risk_alerts": 0,
-    "public_money": 0,
+    "reports": 12,
+    "stories": 10,
+    "outlets": 7,
+    "risk_alerts": 1,
+    "public_money": 2,
     "appointments": 0,
     "ownership": 0
   },
   "nothing_in": [
-    "risk alerts",
-    "public-money decisions",
     "appointments",
     "ownership and control reports"
   ],
   "overview": [
     {
-      "text": "President Bola Tinubu has welcomed the $2.5 billion NNPC-UTM floating liquefied natural gas (FLNG) project, saying the facility will create 7,000 jobs.",
+      "text": "A $439m World Bank-funded Nigeria Electricity Transmission Project closed in June 2026 without completing any of its transmission lines, despite procuring and delivering conductors for a reduced 137-kilometre section.",
       "card": 1,
-      "outlet": "Premium Times"
+      "outlet": "Punch"
     },
     {
-      "text": "Femi Otedola has acquired N12.63 billion worth of shares in FirstHoldCo, according to a Premium Times Nigeria report.",
+      "text": "President Bola Tinubu hailed the Final Investment Decision on the $2.5 billion NNPC-UTM Floating Liquefied Natural Gas project off Akwa Ibom State, announced at a ceremony held at NNPC Towers.",
       "card": 2,
-      "outlet": "Premium Times"
+      "outlet": "ThisDay"
     },
     {
-      "text": "Aviation Minister Festus Keyamo said an XEJet aircraft departed Abuja after reporting a technical fault before it crashed.",
+      "text": "President Bola Tinubu has welcomed the $2.5 billion NNPC-UTM floating liquefied natural gas (FLNG) project, saying the facility will create 7,000 jobs.",
       "card": 3,
-      "outlet": "The Eagle Online"
+      "outlet": "Premium Times"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 45/100",
+      "headline": "$439m electricity project closes without transmission lines",
+      "byline": "Punch · Wed 30 Dec, 02:02 Lagos",
+      "outlet": "Punch",
+      "what_happened": "A $439m World Bank-funded Nigeria Electricity Transmission Project closed in June 2026 without completing any of its transmission lines, despite procuring and delivering conductors for a reduced 137-kilometre section. The line target was cut in 2022 after estimated compensation for right-of-way rose from $4m to about $134m, which the client could not finance.",
+      "key_facts": [
+        "The project commissioned 9.92 million kVA of transformer capacity, 110 per cent of the revised target of 9.05 million KVA."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The project shows public World Bank funds being spent on materials and equipment while the associated transmission lines remain uninstalled, with conductors still in storage at the site. Responsibility for installation has been transferred to the Transmission Company of Nigeria, whose work remains outstanding."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Transmission Company of Nigeria",
+        "World Bank"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/439m-electricity-project-closes-without-transmission-lines/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Other",
+      "event_type": "Other",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Tinubu Hails Final Investment Decision on $2.5bn NNPC-UTM FLNG, Reaffirms Commitment to Gas Development",
+      "byline": "ThisDay · Thu 31 Dec, 04:22 Lagos",
+      "outlet": "ThisDay",
+      "what_happened": "President Bola Tinubu hailed the Final Investment Decision on the $2.5 billion NNPC-UTM Floating Liquefied Natural Gas project off Akwa Ibom State, announced at a ceremony held at NNPC Towers. The project is expected to produce 1.8 million tonnes of LNG and natural gas liquids annually, with first gas scheduled for the second quarter of 2031.",
+      "key_facts": [
+        "The $2.5 billion FLNG project is a partnership involving NNPC Limited, UTM FLNG Limited, and Delta State Government.",
+        "Afreximbank is leading a consortium of 11 banks to finance the $2.5 billion project.",
+        "The facility will process approximately 200 million standard cubic feet of gas daily from the Yoho Field, operated by SEPNU (Seplat)."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The project is a major state-linked gas investment involving NNPC Limited and a financing consortium led by Afreximbank, bringing significant public and private capital into Nigeria's gas sector. The article does not disclose ownership shares or beneficial owners of the partner companies."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "NNPC Limited",
+        "UTM FLNG Limited",
+        "UTM Offshore",
+        "SEPNU (Seplat)",
+        "Afreximbank"
+      ],
+      "source": {
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -90,7 +157,7 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 4,
       "theme": "Ownership & capital",
       "event_type": "Ownership Change",
       "flags": [],
@@ -118,7 +185,7 @@
       "also_more": 0
     },
     {
-      "n": 3,
+      "n": 5,
       "theme": "Other",
       "event_type": "Other",
       "flags": [
@@ -158,38 +225,45 @@
         }
       ],
       "also_more": 0
-    },
-    {
-      "n": 4,
-      "theme": "Other",
-      "event_type": "Other",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Cross River partners Nigeria First Foundation to create 10,000 Agro jobs in five years",
-      "byline": "Vanguard · Wed 30 Dec, 21:22 Lagos",
-      "outlet": "Vanguard",
-      "what_happened": "Cross River State has partnered with the Nigeria First Foundation to create 10,000 agricultural jobs over five years.",
-      "key_facts": [],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The article describes a state government partnership on agricultural employment, with no ownership, control or procurement disclosure reported."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Cross River State Government",
-        "Nigeria First Foundation"
-      ],
-      "source": {
-        "outlet": "Vanguard",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFJzM0tzcWZrRm5GZUdDd3NjVFhibDlyUTlBMHJ3QV9ZV3F1QXdDbEVCT0NPMGJCZTM2YnZoY1c0NWdpbWJsUGw2R2daU1BoeFpmQUcySEV2dk56Sk5ubkFKQWM0SmIyakJUZXlVcnVJTmJBekRWM1JNOWZZRzhhUmZMRlRPVFFvMXBwSFBETjdmclRWcXJ0bm5JaUswajR2U1kzWXNPamZhaHo0QzdhTE1TT1owdFJ2M0pvencxSdIBxAFBVV95cUxQT2ZQeVl5MmdKS1NvRmhtQXZIVVllN0dJUzRMYTJ0WV9kQlh2U1lsODRSNDRSUEQ5Vl91ZnNYbG8tM3laX3Z4THBCbDBVczVmVFhtQzFLZ01kS0g3REJHaEswLTZKOFVFUGxJOTRZaG5NQ1ZiU0Z0LVVBV0E3ZEFoaC1zcGVMNl9xV0Vaa3A1b3BQbExOLW14UUxvU01veklCY044WHpZTlAxbUttOEJMYjhlbHYtSUtYZWdIRS1uc29qMHZP?oc=5"
-      },
-      "also_reported": [],
-      "also_more": 0
     }
   ],
-  "also": [],
+  "also": [
+    {
+      "n": 6,
+      "theme": "Public money",
+      "text": "Oando Energy Resources and NNPC Exploration & Production Limited signed power purchase agreements with four companies to sell 430 MW of electricity from the Okpai Independent Power Plant in Delta State.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "n": 7,
+      "theme": "Ownership & capital",
+      "text": "The Federal Government has been urged to scrutinise a reported Chinese takeover of NNPC refineries.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1dWRHNoUTRnZFZDTXRpQW0xRGNMYmw5d2dSall3ZUQ5dlZmV1kycjJpc1Z1WlZuVHJ4a3lwenlVekdRZTg0YVBxRFY1Sm5mY00zWmVjT2Y5dHd1OTE4TFZ3Q2hrNW05Wnp1d1VPVG96blhHcTFMUUJwdEVIdjdUbzU0eEE5Zw?oc=5"
+    },
+    {
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "Deputy Spokesperson of the House of Representatives, Philip Agbese, rejected Senator Garba Musa Maidoki's claim that President Bola Tinubu has sold Nigeria's refineries, calling it a misrepresentation of ongoing petroleum sector reforms.",
+      "outlet": "blueprint",
+      "url": "https://blueprint.ng/maidokis-claims-unfair-to-the-10th-house-of-representatives-misrepresent-refinery-reforms-agbese/"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "Nigeria's data centre and cloud infrastructure providers have reaffirmed their readiness to support financial institutions ahead of the Central Bank of Nigeria's payment data localisation requirements taking effect on January 1, 2027.",
+      "outlet": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/data-localisation-cloud-infrastructure-operators-back-cbns-jan-1-2027-deadline/"
+    },
+    {
+      "n": 10,
+      "theme": "Other",
+      "text": "Cross River State has partnered with the Nigeria First Foundation to create 10,000 agricultural jobs over five years.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFJzM0tzcWZrRm5GZUdDd3NjVFhibDlyUTlBMHJ3QV9ZV3F1QXdDbEVCT0NPMGJCZTM2YnZoY1c0NWdpbWJsUGw2R2daU1BoeFpmQUcySEV2dk56Sk5ubkFKQWM0SmIyakJUZXlVcnVJTmJBekRWM1JNOWZZRzhhUmZMRlRPVFFvMXBwSFBETjdmclRWcXJ0bm5JaUswajR2U1kzWXNPamZhaHo0QzdhTE1TT1owdFJ2M0pvencxSdIBxAFBVV95cUxQT2ZQeVl5MmdKS1NvRmhtQXZIVVllN0dJUzRMYTJ0WV9kQlh2U1lsODRSNDRSUEQ5Vl91ZnNYbG8tM3laX3Z4THBCbDBVczVmVFhtQzFLZ01kS0g3REJHaEswLTZKOFVFUGxJOTRZaG5NQ1ZiU0Z0LVVBV0E3ZEFoaC1zcGVMNl9xV0Vaa3A1b3BQbExOLW14UUxvU01veklCY044WHpZTlAxbUttOEJMYjhlbHYtSUtYZWdIRS1uc29qMHZP?oc=5"
+    }
+  ],
   "also_more": 0,
   "psc": [],
   "psc_more": 0,

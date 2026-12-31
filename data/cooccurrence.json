@@ -923,6 +923,11 @@
       "weight": 5
     },
     {
+      "a": "delta state government",
+      "b": "utm flng",
+      "weight": 5
+    },
+    {
       "a": "effiong okon",
       "b": "seplat energy",
       "weight": 5
@@ -1008,11 +1013,6 @@
       "weight": 4
     },
     {
-      "a": "delta state government",
-      "b": "utm flng",
-      "weight": 4
-    },
-    {
       "a": "economic and financial crimes commission",
       "b": "nasir el rufai",
       "weight": 4
@@ -1058,6 +1058,11 @@
       "weight": 4
     },
     {
+      "a": "julius rone",
+      "b": "utm flng",
+      "weight": 4
+    },
+    {
       "a": "mele kyari",
       "b": "national petroleum company",
       "weight": 4
@@ -1065,6 +1070,11 @@
     {
       "a": "national petroleum company",
       "b": "utm",
+      "weight": 4
+    },
+    {
+      "a": "nnpc",
+      "b": "oando",
       "weight": 4
     },
     {
@@ -1165,6 +1175,11 @@
     {
       "a": "bola tinubu",
       "b": "national assembly",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "nnpc",
       "weight": 3
     },
     {
@@ -1298,6 +1313,16 @@
       "weight": 3
     },
     {
+      "a": "delta state government",
+      "b": "julius rone",
+      "weight": 3
+    },
+    {
+      "a": "delta state government",
+      "b": "utm offshore",
+      "weight": 3
+    },
+    {
       "a": "department of state services",
       "b": "economic and financial crimes commission",
       "weight": 3
@@ -1385,11 +1410,6 @@
     {
       "a": "julius rone",
       "b": "seplat energy",
-      "weight": 3
-    },
-    {
-      "a": "julius rone",
-      "b": "utm flng",
       "weight": 3
     },
     {
@@ -1510,6 +1530,11 @@
     {
       "a": "sunbeth treenuts and sesame",
       "b": "uac of",
+      "weight": 3
+    },
+    {
+      "a": "utm flng",
+      "b": "utm offshore",
       "weight": 3
     },
     {
@@ -1699,7 +1724,32 @@
     },
     {
       "a": "bashir bayo ojulari",
+      "b": "bola tinubu",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "julius rone",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
       "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "nnpc",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "utm flng",
+      "weight": 2
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "utm offshore",
       "weight": 2
     },
     {
@@ -1749,7 +1799,27 @@
     },
     {
       "a": "bola tinubu",
+      "b": "house of representatives",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
       "b": "ibom deep seaport",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
+      "b": "julius rone",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
+      "b": "utm flng",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
+      "b": "utm offshore",
       "weight": 2
     },
     {
@@ -1999,17 +2069,7 @@
     },
     {
       "a": "delta state government",
-      "b": "julius rone",
-      "weight": 2
-    },
-    {
-      "a": "delta state government",
       "b": "seplat energy",
-      "weight": 2
-    },
-    {
-      "a": "delta state government",
-      "b": "utm offshore",
       "weight": 2
     },
     {
@@ -2333,6 +2393,11 @@
       "weight": 2
     },
     {
+      "a": "julius rone",
+      "b": "utm offshore",
+      "weight": 2
+    },
+    {
       "a": "karl toriola",
       "b": "mtn",
       "weight": 2
@@ -2544,7 +2609,7 @@
     },
     {
       "a": "nnpc",
-      "b": "oando",
+      "b": "utm flng",
       "weight": 2
     },
     {
@@ -2641,12 +2706,7 @@
       "a": "upstream petroleum regulatory authority",
       "b": "warri refining and petrochemical company",
       "weight": 2
-    },
-    {
-      "a": "utm flng",
-      "b": "utm offshore",
-      "weight": 2
     }
   ],
-  "generated": "2026-12-30 22:50:18"
+  "generated": "2026-12-31 03:44:23"
 }
