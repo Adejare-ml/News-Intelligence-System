@@ -1,6 +1,42 @@
 {
   "alerts": [
     {
+      "date": "2027-01-01",
+      "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
+      "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Punch",
+      "risk_score": 78,
+      "risk_level": "High",
+      "entities": [
+        "Nigeria Extractive Industries Transparency Initiative",
+        "NNPC Limited",
+        "Nigerian Upstream Petroleum Regulatory Commission",
+        "Nigeria Revenue Service",
+        "Nigeria Customs Service",
+        "Nigerian Content Development and Monitoring Board",
+        "Niger Delta Development Commission",
+        "Musa Sarkin Adar"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Abuja runway: How N45bn project ballooned to N400bn",
+      "url": "https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/",
+      "source": "The Punch",
+      "risk_score": 62,
+      "risk_level": "High",
+      "entities": [
+        "Nnamdi Azikiwe International Airport",
+        "China Civil Engineering Construction Corporation",
+        "Julius Berger",
+        "Federal Ministry of Aviation and Aerospace Development",
+        "Festus Keyamo",
+        "Bola Tinubu",
+        "Hadi Sirika",
+        "Babatunde Omotoba"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "title": "NDC to Tinubu: Open the Books on Chagoury",
       "url": "https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/",
@@ -1555,5 +1591,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2026-12-31 20:36:41"
+  "generated": "2027-01-01 03:51:00"
 }

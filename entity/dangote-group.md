@@ -18,7 +18,6 @@ Mentioned in 20 reports tracked by AURA.
 - [BUA Group](https://adejare-ml.github.io/News-Intelligence-System/entity/bua-group/): 5 stories
 - Central Bank of Nigeria: 4 stories
 - [Manufacturers Association of Nigeria](https://adejare-ml.github.io/News-Intelligence-System/entity/manufacturers-association-of-nigeria/): 4 stories
-- Afreximbank: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

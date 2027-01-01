@@ -6,9 +6,12 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
+- Recent stories: 1
 - Last seen: 1 Aug 2026
 
-AURA has no recent reporting on NIMASA yet.
+## In the news
+
+- [NIMASA Set to Strengthen Offshore Waste Reception Facility, Regulatory Compliance](https://www.thisdaylive.com/2027/01/01/nimasa-set-to-strengthen-offshore-waste-reception-facility-regulatory-compliance/) · ThisDay · 31 Dec 2026
 
 ---
 

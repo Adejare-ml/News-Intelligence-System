@@ -4,10 +4,10 @@ Company or body · Oil & Gas
 
 2 reported holders with significant control.
 
-- Mentions tracked: 22
+- Mentions tracked: 23
 - Holdings: 2
 - Recent stories: 1
-- Last seen: 1 Dec 2026
+- Last seen: 1 Jan 2027
 
 ## Who is reported to control it
 
@@ -20,7 +20,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
-- [Dangote Refinery, Others Push New Listings on NGX to N84tn](https://www.thisdaylive.com/2026/12/28/dangote-refinery-others-push-new-listings-on-ngx-to-n84tn/) · ThisDay · 28 Dec 2026
+- [Tackle petrol affordability challenges, marketers tell Tinubu](https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/) · The Punch · 31 Dec 2026
 
 ## Often named with
 

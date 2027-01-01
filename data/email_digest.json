@@ -1,18 +1,18 @@
 {
-  "edition": "20261231-14566-preview",
+  "edition": "20270101-14606-preview",
   "preview": true,
-  "built_at": "2026-12-31 20:36:41",
-  "date": "Thursday 31 December 2026",
-  "subject": "AURA alert · Thu 31 Dec · NDC to Tinubu: Open the Books on Chagoury",
-  "preheader": "Also: Budget extension: BPP warns MDAs against procurement violations · 6 stories, 1 risk alert",
+  "built_at": "2027-01-01 03:51:01",
+  "date": "Friday 1 January 2027",
+  "subject": "AURA alert · Fri 1 Jan · Abuja runway: How N45bn project ballooned to N400bn",
+  "preheader": "Also: Nigeria loses N15.32tn amid extractive sector revenue discrepancies · 13 stories, 3 risk alerts",
   "since": "Thu 31 Dec, 16:20 Lagos",
-  "through_id": 14566,
+  "through_id": 14606,
   "stats": {
-    "reports": 6,
-    "stories": 6,
-    "outlets": 5,
-    "risk_alerts": 1,
-    "public_money": 1,
+    "reports": 15,
+    "stories": 13,
+    "outlets": 6,
+    "risk_alerts": 3,
+    "public_money": 4,
     "appointments": 0,
     "ownership": 1
   },
@@ -21,25 +21,100 @@
   ],
   "overview": [
     {
-      "text": "The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury.",
+      "text": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified about N15.32tn in potentially unremitted or unreconciled extractive sector revenue across three audit reports covering 2024.",
       "card": 1,
-      "outlet": "ThisDay"
+      "outlet": "Punch"
     },
     {
-      "text": "The Bureau of Public Procurement warned ministries, departments and agencies against procurement violations after the 2026 capital budget implementation period was extended to March 2027.",
+      "text": "The Federal Government has reportedly approved construction of a second runway at Nnamdi Azikiwe International Airport, Abuja, with Minister of Aviation Festus Keyamo putting the projected cost at about N400bn.",
       "card": 2,
       "outlet": "Punch"
     },
     {
-      "text": "The Gombe State Government has approved N10.29 billion for the renovation, construction and upgrading of Dukku, Billiri and Deba General Hospitals.",
+      "text": "The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury.",
       "card": 3,
-      "outlet": "Nairametrics"
+      "outlet": "ThisDay"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Public money",
+      "event_type": "Audit",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 78/100",
+      "headline": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
+      "byline": "Punch · Fri 1 Jan, 01:39 Lagos",
+      "outlet": "Punch",
+      "what_happened": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified about N15.32tn in potentially unremitted or unreconciled extractive sector revenue across three audit reports covering 2024. The largest component is a N9.91tn gap between revenue generated and remitted to the Federation Account, driven mainly by unremitted NNPC Limited dividends and royalty obligations.",
+      "key_facts": [
+        "NEITI identified a N9.91tn gap between N40.14tn generated and N30.23tn remitted to the Federation Account in 2024.",
+        "NNPC Limited failed to remit N4.09tn in declared dividends for the 2024 financial year.",
+        "NEITI identified $3.67bn in unresolved oil and gas payment discrepancies, approximately N5.41tn at N1,473.76 to the dollar.",
+        "NEITI identified N4.09bn in unreconciled solid minerals transactions and N7.3bn in statutory liabilities owed by 809 mining companies."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Nigeria Extractive Industries Transparency Initiative",
+        "NNPC Limited",
+        "Nigerian Upstream Petroleum Regulatory Commission",
+        "Nigeria Revenue Service",
+        "Nigeria Customs Service"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
+      "theme": "Public money",
+      "event_type": "Procurement",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 62/100",
+      "headline": "Abuja runway: How N45bn project ballooned to N400bn",
+      "byline": "Punch · Thu 31 Dec, 00:08 Lagos",
+      "outlet": "Punch",
+      "what_happened": "The Federal Government has reportedly approved construction of a second runway at Nnamdi Azikiwe International Airport, Abuja, with Minister of Aviation Festus Keyamo putting the projected cost at about N400bn.",
+      "key_facts": [
+        "Keyamo announced at the Nigeria Aircraft Acquisition and Investment Summit 2026 that President Bola Tinubu approved the second runway.",
+        "A variation demand of N532bn emerged, which Keyamo described as untenable during National Assembly budget defence sessions in early 2025.",
+        "In June 2020, the Federal Executive Council approved N1.7bn for consultancy services on design and pre-contract activities for the runway."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The project's shifting cost figures, disputed contract values and unexplained funding arrangements bear directly on the use of public funds and on whether the government can account for the billions committed."
+      ],
+      "ownership_caveat": "",
+      "named": [
+        "Nnamdi Azikiwe International Airport",
+        "China Civil Engineering Construction Corporation",
+        "Julius Berger",
+        "Federal Ministry of Aviation and Aerospace Development",
+        "Festus Keyamo"
+      ],
+      "source": {
+        "outlet": "Punch",
+        "url": "https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 3,
       "theme": "Regulation & enforcement",
       "event_type": "Corruption",
       "flags": [
@@ -73,131 +148,79 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 4,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
-      "flags": [],
+      "flags": [
+        "Developing"
+      ],
       "alert": false,
       "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "Budget extension: BPP warns MDAs against procurement violations",
-      "byline": "Punch · Thu 31 Dec, 20:13 Lagos",
-      "outlet": "Punch",
-      "what_happened": "The Bureau of Public Procurement warned ministries, departments and agencies against procurement violations after the 2026 capital budget implementation period was extended to March 2027. A circular signed by Secretary to the Government of the Federation George Akume reiterated that awarding contracts without a procurement plan is a criminal offence.",
-      "key_facts": [
-        "Awarding a contract or signing a contract agreement without a procurement plan constitutes a criminal offence, punishable by up to three years' imprisonment or a N10m fine.",
-        "The 2026 capital budget implementation period was extended to March 2027.",
-        "Contracts for goods and services valued at N5bn and above, and works worth N10bn and above, require Federal Executive Council approval and a BPP certificate of no objection.",
-        "The circular, dated October 15, 2026, was signed by Secretary to the Government of the Federation George Akume."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The rules tighten how public contracts are approved and recorded, with MDAs required to publish awards monthly and submit records to the BPP and National Assembly committees. These measures are aimed at accountability for public money."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Bureau of Public Procurement",
-        "Office of the Attorney-General of the Federation",
-        "Central Results Delivery Coordination Unit",
-        "Chijioke-Adindu Ijeoma",
-        "George Akume"
-      ],
-      "source": {
-        "outlet": "Punch",
-        "url": "https://punchng.com/budget-extension-bpp-warns-mdas-against-procurement-violations/?utm_source=rss.punchng.com&utm_medium=web"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 3,
-      "theme": "Public money",
-      "event_type": "Procurement",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "Gombe approves N10.29 billion to upgrade Dukku, Billiri, Deba hospitals",
-      "byline": "Nairametrics · Thu 31 Dec, 09:31 Lagos",
+      "headline": "BREAKING: CBN extends payment data localisation deadline to Sept 2027",
+      "byline": "Nairametrics · Fri 1 Jan, 01:22 Lagos · latest of 2 reports from 2 outlets",
       "outlet": "Nairametrics",
-      "what_happened": "The Gombe State Government has approved N10.29 billion for the renovation, construction and upgrading of Dukku, Billiri and Deba General Hospitals. Commissioner for Housing and Urban Development Mohammed Fawu said contracts were awarded at the end of a State Executive Council meeting, with works expected to finish within 16 weeks.",
+      "what_happened": "The Central Bank of Nigeria has extended the payment transaction data localisation deadline for banks, fintechs and other payment service providers by nine months, from January 1, 2027 to September 30, 2027. The CBN said the extension followed a readiness assessment showing uneven preparedness across the industry.",
       "key_facts": [
-        "Gombe State Government approved N10.29 billion for upgrading Dukku, Billiri and Deba General Hospitals.",
-        "Mohammed Fawu, Commissioner for Housing and Urban Development, disclosed the approval at the State Executive Council meeting.",
-        "The projects are expected to be completed within 16 weeks.",
-        "The council awarded contracts for the renovation, construction and upgrading of the three facilities."
+        "The CBN moved the payment data localisation compliance date from January 1, 2027 to September 30, 2027.",
+        "The extension was announced in a statement dated December 31, 2026, signed by Michael Akuka.",
+        "Only 59% of surveyed financial institutions were ready or likely to complete migration before the original deadline.",
+        "The CBN extended the payment transaction data localisation deadline by nine months. (Vanguard)"
       ],
-      "timeline": [],
+      "timeline": [
+        "Thu 31 Dec, 22:23 · Vanguard: “CBN extends data localisation deadline to September 2027”",
+        "Fri 1 Jan, 01:22 · Nairametrics: “BREAKING: CBN extends payment data localisation deadline to Sept 2027” (lead report)"
+      ],
       "headline_only": false,
       "analysis": [],
       "ownership_caveat": "",
       "named": [
-        "Gombe State Government",
-        "Federal Medical Centre, Kumo",
-        "Federal University of Kashere",
-        "Lincoln University Malaysia",
-        "Gombe State University"
+        "Central Bank of Nigeria",
+        "National Information Technology Development Agency",
+        "Africa Hyperscalers",
+        "Michael Akuka"
       ],
       "source": {
         "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2026/12/31/gombe-approves-n10-29-billion-to-upgrade-dukku-billiri-deba-hospitals/"
+        "url": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/"
       },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 4,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
-      "flags": [],
-      "alert": false,
-      "risk": "",
-      "headline": "BPP directs MDAs to conclude 2026 capital projects procurement by March 2027",
-      "byline": "The Guardian · Thu 31 Dec, 19:19 Lagos",
-      "outlet": "The Guardian",
-      "what_happened": "The Bureau of Public Procurement (BPP) has directed Ministries, Departments and Agencies (MDAs) to conclude procurement for their 2026 capital projects by March 2027. The directive sets a deadline for completing the procurement process for capital projects budgeted for 2026.",
-      "key_facts": [
-        "BPP directed MDAs to conclude 2026 capital projects procurement by March 2027."
+      "also_reported": [
+        {
+          "outlet": "Vanguard",
+          "url": "https://www.vanguardngr.com/2026/12/cbn-extends-data-localisation-deadline-to-september-2027/"
+        }
       ],
-      "timeline": [],
-      "headline_only": true,
-      "analysis": [
-        "Why it matters: The deadline sets a timeline for MDAs to award public capital contracts, which affects companies bidding for government infrastructure and other capital work."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Bureau of Public Procurement"
-      ],
-      "source": {
-        "outlet": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVU9sVTNJTG9sLVp1dmRudjNlQTMzYTFaaXdJTFpYS1I0c2ZadXJ4UkNJQUZrbXdpU2JYOWJtcldJQThERS1ZdHBlRTJhRV9tN2pjdEZHUVJkUklPbVNUNDEtaDg0S2pXeGVrQTA4dlRleXAtRHZtenJZeTFoMHFmT1RvS3VVTjNIZ0tFSzcwQk5yblNqd0tYUzZ3cW45aG8xWEtZLWxoSzNGN293YnJac2djdUpjcFdQTDFIZGI3NG82SzJxQkhpeVFB?oc=5"
-      },
-      "also_reported": [],
       "also_more": 0
     },
     {
       "n": 5,
-      "theme": "Regulation & enforcement",
-      "event_type": "Policy",
+      "theme": "Public money",
+      "event_type": "Procurement",
       "flags": [],
       "alert": false,
-      "risk": "",
-      "headline": "FG begins second ₦50,000 payment to vulnerable Nigerians",
-      "byline": "Punch · Thu 31 Dec, 20:55 Lagos",
+      "risk": "AURA risk rating: Medium · 35/100",
+      "headline": "Gombe approves recruitment of 5,243 civil servants, N52.4bn road projects",
+      "byline": "Punch · Wed 30 Dec, 21:38 Lagos",
       "outlet": "Punch",
-      "what_happened": "The Federal Government has begun a second round of ₦50,000 payments to vulnerable Nigerians. The announcement was reported by Punch Newspapers, with no further details provided in the available text.",
-      "key_facts": [],
+      "what_happened": "The Gombe State Executive Council approved the recruitment of 5,243 civil servants and the upgrade of three general hospitals at a combined cost of approximately N9.6bn.",
+      "key_facts": [
+        "Three general hospitals in Billiri, Dukku and Deba to be upgraded at a combined cost of approximately N9.6bn."
+      ],
       "timeline": [],
-      "headline_only": true,
+      "headline_only": false,
       "analysis": [
-        "Why it matters: The article reports a federal cash transfer programme for vulnerable citizens, which involves public money, but it gives no detail on agencies, beneficiary numbers or total amounts."
+        "Why it matters: The article reports large public road and hospital contracts in Gombe State, making the awards and their contractors relevant to public money oversight. The contract details it gives are useful for tracking the beneficiaries of state spending."
       ],
       "ownership_caveat": "",
       "named": [
-        "Federal Government of Nigeria"
+        "Gombe State Government",
+        "Ministry of Works and Infrastructure",
+        "CCECC Nigeria Limited",
+        "Maritalia Nigeria Limited",
+        "Muhammadu Yahaya"
       ],
       "source": {
         "outlet": "Punch",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV25rS25rUzl2MVNEZjM1dDNGMVdNVWlxWFozLUZyTGNfQ2FNYjJXMmQ3eEUxazhXV3gxamk1SUxHUUpxOFRBaEdhWEY0THRDc0ZhSU00eXVMWWdlcEhLSkYzV0VwMi10c1dudmNob0wtcnlLNWh6VXFWX21rY0dMbzl3VG9CMFlVOTVHUA?oc=5"
+        "url": "https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/"
       },
       "also_reported": [],
       "also_more": 0
@@ -206,10 +229,59 @@
   "also": [
     {
       "n": 6,
+      "theme": "Regulation & enforcement",
+      "text": "The Bureau of Public Procurement warned MDAs against procurement breaches after the 2026 capital budget implementation period was extended to March 2027.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/bpp-warns-mdas-against-procurement-breaches-in-2026-budget/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "n": 7,
+      "theme": "Other",
+      "text": "Tackle petrol affordability challenges, marketers tell Tinubu",
+      "outlet": "Punch",
+      "url": "https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/"
+    },
+    {
+      "n": 8,
+      "theme": "Public money",
+      "text": "The Gombe State Government has approved N10.29 billion for the renovation, construction and upgrading of Dukku, Billiri and Deba General Hospitals.",
+      "outlet": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/31/gombe-approves-n10-29-billion-to-upgrade-dukku-billiri-deba-hospitals/"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "The Bureau of Public Procurement (BPP) has directed Ministries, Departments and Agencies (MDAs) to conclude procurement for their 2026 capital projects by March 2027.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVU9sVTNJTG9sLVp1dmRudjNlQTMzYTFaaXdJTFpYS1I0c2ZadXJ4UkNJQUZrbXdpU2JYOWJtcldJQThERS1ZdHBlRTJhRV9tN2pjdEZHUVJkUklPbVNUNDEtaDg0S2pXeGVrQTA4dlRleXAtRHZtenJZeTFoMHFmT1RvS3VVTjNIZ0tFSzcwQk5yblNqd0tYUzZ3cW45aG8xWEtZLWxoSzNGN293YnJac2djdUpjcFdQTDFIZGI3NG82SzJxQkhpeVFB?oc=5"
+    },
+    {
+      "n": 10,
+      "theme": "Regulation & enforcement",
+      "text": "The Federal Government has begun a second round of ₦50,000 payments to vulnerable Nigerians.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV25rS25rUzl2MVNEZjM1dDNGMVdNVWlxWFozLUZyTGNfQ2FNYjJXMmQ3eEUxazhXV3gxamk1SUxHUUpxOFRBaEdhWEY0THRDc0ZhSU00eXVMWWdlcEhLSkYzV0VwMi10c1dudmNob0wtcnlLNWh6VXFWX21rY0dMbzl3VG9CMFlVOTVHUA?oc=5"
+    },
+    {
+      "n": 11,
       "theme": "Business",
       "text": "Nigerian stocks recorded their strongest performance in 19 years, yielding 52.3%.",
       "outlet": "Premium Times",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPelppdWxTUmwxbFJuUlZkdW1GTlh5M1RTQ1JpcVdLVnhkRENOQm5Ka2F1eUVrWFdMS3Q2eGJlYUFrUkN1eXBvQzVUWmxPOEp2NkhrR0tlVl9uOURoWjlHQVRtZUtkWmFZbEFWZDBaalhlWGpWejZIa1JNZEZBc0ZLZXRjVEdudlYwSjlIQ2ZKdmhCNVhKRU1JeUZrNXdxTEFzN0ZIQnBHU3JicFhoYWh6aEdzSzBSX1FJSVNzcDc1eDZsMWQxT1NHVGF1cmdyZGtsa3JvRHpmM1k?oc=5"
+    },
+    {
+      "n": 12,
+      "theme": "Other",
+      "text": "Kano APC chieftain Dr Musa Illiyasu Kwankwaso has commended President Bola Tinubu over the proposed ₦3.2 trillion Niger-Atlantic Gateway Project, which is captured in the 2027 Appropriation Bill.",
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczA1ckdoc2pQTkYtLWRaZFlOcU9QdkQzZ1Y2UFp2dVVKSVVmbWNyN3RmNXcyMUducmZJeVJJVFMxQ0pUNzJlUmF6T2ZhRTc2aFQzcE9SRlhuaFA2MG9zaF9QRzA3OXJNdzJNS0IzbFA3QXZMV3l5X2dsOEVBU3BXYklfcXNtV1JpY0J5NTlxVnRiME1vYWFDNXhDdlRhMDFBVFJ5eWVPU2l0NXU2UGlyNGlGNVNDdw?oc=5"
+    },
+    {
+      "n": 13,
+      "theme": "Regulation & enforcement",
+      "text": "The Nigerian Maritime Administration and Safety Agency (NIMASA) has pledged to strengthen implementation of MARPOL 73/78 and improve the effectiveness of Offshore Waste Reception Facilities across Nigeria's maritime domain.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2027/01/01/nimasa-set-to-strengthen-offshore-waste-reception-facility-regulatory-compliance/"
     }
   ],
   "also_more": 0,
@@ -238,6 +310,18 @@
     {
       "term": "BPP",
       "meaning": "Bureau of Public Procurement, which regulates federal contracts"
+    },
+    {
+      "term": "CBN",
+      "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
+    },
+    {
+      "term": "NIMASA",
+      "meaning": "Nigerian Maritime Administration and Safety Agency"
     },
     {
       "term": "AURA risk rating",
