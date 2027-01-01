@@ -2,11 +2,11 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 133,
-      "mentions": 510,
+      "companies": 134,
+      "mentions": 514,
       "risk": {
-        "Medium": 40,
-        "Low": 58,
+        "Medium": 39,
+        "Low": 60,
         "Critical": 2,
         "High": 33
       },
@@ -26,10 +26,10 @@
     },
     {
       "industry": "General",
-      "companies": 102,
-      "mentions": 119,
+      "companies": 104,
+      "mentions": 121,
       "risk": {
-        "Low": 81,
+        "Low": 83,
         "Critical": 3,
         "High": 7,
         "Medium": 11
@@ -83,13 +83,13 @@
     {
       "industry": "Investment",
       "companies": 29,
-      "mentions": 37,
+      "mentions": 36,
       "risk": {
         "Low": 18,
         "Medium": 8,
         "High": 3
       },
-      "inferred": 22
+      "inferred": 23
     },
     {
       "industry": "Technology",
@@ -136,10 +136,10 @@
     },
     {
       "industry": "Power",
-      "companies": 17,
-      "mentions": 25,
+      "companies": 18,
+      "mentions": 26,
       "risk": {
-        "Low": 14,
+        "Low": 15,
         "High": 3
       },
       "inferred": 15
@@ -156,6 +156,17 @@
       "inferred": 0
     },
     {
+      "industry": "Construction",
+      "companies": 16,
+      "mentions": 21,
+      "risk": {
+        "Low": 5,
+        "High": 6,
+        "Medium": 5
+      },
+      "inferred": 2
+    },
+    {
       "industry": "Financial Services",
       "companies": 9,
       "mentions": 21,
@@ -165,17 +176,6 @@
         "Low": 3
       },
       "inferred": 0
-    },
-    {
-      "industry": "Construction",
-      "companies": 15,
-      "mentions": 20,
-      "risk": {
-        "Low": 4,
-        "High": 6,
-        "Medium": 5
-      },
-      "inferred": 2
     },
     {
       "industry": "Media",
@@ -463,6 +463,15 @@
       "inferred": 0
     },
     {
+      "industry": "Investment Holding",
+      "companies": 1,
+      "mentions": 4,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Legal",
       "companies": 2,
       "mentions": 4,
@@ -571,6 +580,15 @@
       "mentions": 3,
       "risk": {
         "Low": 3
+      },
+      "inferred": 0
+    },
+    {
+      "industry": "Energy Investment",
+      "companies": 1,
+      "mentions": 3,
+      "risk": {
+        "Medium": 1
       },
       "inferred": 0
     },
@@ -1542,12 +1560,12 @@
     }
   ],
   "classified": {
-    "inferred": 170,
+    "inferred": 171,
     "company_no_sector": 12,
     "public": 193,
     "civil": 148,
     "not_entity": 357,
-    "unresolved": 90
+    "unresolved": 92
   },
-  "generated": "2027-01-01 03:51:00"
+  "generated": "2027-01-01 15:53:03"
 }

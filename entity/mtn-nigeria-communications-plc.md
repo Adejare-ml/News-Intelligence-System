@@ -6,12 +6,7 @@ Mentioned in 6 reports tracked by AURA.
 
 - Mentions tracked: 6
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 29 Dec 2026
-
-## In the news
-
-- [NCC Grants Final Approval for the Transfer of MAFAB’s 2.1GHz, 3.5GHz Spectrum to MTN](https://www.thisdaylive.com/2026/12/29/ncc-grants-final-approval-for-the-transfer-of-mafabs-2-1ghz-3-5ghz-spectrum-to-mtn/) · ThisDay · 29 Dec 2026
 
 ## Often named with
 

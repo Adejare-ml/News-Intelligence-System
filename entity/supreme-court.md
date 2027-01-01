@@ -11,7 +11,7 @@ Mentioned in 5 reports tracked by AURA.
 
 ## In the news
 
-- [Underage admission: JAMB challenges Appeal Court ruling at Supreme Court](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbl9YbExUMDFhN01iU0plR1Zrd3Vja1UyVjlqc0NmaUJ6Q1NmV0t6QVVKSmRWSVlXLXlobWJVSHBqelR4MDRQV1ZicENySUtyZFR3S0ZPSmJuN2M2ZlQyZmxwdE5NcVhndXVGSmdRV3VYQi1FX2FFOTV3dkRYa0k1MjhDcnlTZTJiQWZ3MnRjVXpId0gyNU55bVdaMWhjaGdnT3hfLQ?oc=5) · The Guardian Nigeria · 28 Dec 2026
+- [Appeal Court Discharges Former Benue Governor Suswam in Alleged N3.1bn Fraud](https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/) · ThisDay · 1 Jan 2027
 
 ---
 

@@ -3,7 +3,7 @@
     {
       "key": "national petroleum company",
       "label": "Nigerian National Petroleum Company Limited",
-      "total_mentions": 160,
+      "total_mentions": 161,
       "points": [
         {
           "week": "2026-09-14",
@@ -91,8 +91,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 4,
-          "avg_risk": 20.0,
+          "mentions": 5,
+          "avg_risk": 23.0,
           "max_risk": 35
         }
       ]
@@ -100,7 +100,7 @@
     {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
-      "total_mentions": 135,
+      "total_mentions": 136,
       "points": [
         {
           "week": "2026-09-07",
@@ -194,93 +194,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 6,
-          "avg_risk": 27.8,
-          "max_risk": 72
-        }
-      ]
-    },
-    {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "total_mentions": 110,
-      "points": [
-        {
-          "week": "2026-09-07",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-09-14",
-          "mentions": 21,
-          "avg_risk": 40.5,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 9,
-          "avg_risk": 51.7,
-          "max_risk": 75
-        },
-        {
-          "week": "2026-09-28",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 6,
-          "avg_risk": 46.7,
-          "max_risk": 65
-        },
-        {
-          "week": "2026-10-12",
-          "mentions": 18,
-          "avg_risk": 57.2,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 10,
-          "avg_risk": 60.0,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 18,
-          "avg_risk": 55.3,
-          "max_risk": 85
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 6,
-          "avg_risk": 50.0,
-          "max_risk": 70
-        },
-        {
-          "week": "2026-11-09",
-          "mentions": 8,
-          "avg_risk": 54.9,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-11-23",
-          "mentions": 2,
-          "avg_risk": 40.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 4,
-          "avg_risk": 62.2,
-          "max_risk": 72
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 5,
-          "avg_risk": 45.8,
+          "mentions": 7,
+          "avg_risk": 25.3,
           "max_risk": 72
         }
       ]
@@ -288,7 +203,7 @@
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria",
-      "total_mentions": 109,
+      "total_mentions": 111,
       "points": [
         {
           "week": "2026-09-07",
@@ -382,9 +297,100 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 6,
-          "avg_risk": 26.2,
+          "mentions": 8,
+          "avg_risk": 26.5,
           "max_risk": 72
+        }
+      ]
+    },
+    {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "total_mentions": 111,
+      "points": [
+        {
+          "week": "2026-09-07",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-09-14",
+          "mentions": 21,
+          "avg_risk": 40.5,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-09-21",
+          "mentions": 9,
+          "avg_risk": 51.7,
+          "max_risk": 75
+        },
+        {
+          "week": "2026-09-28",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 6,
+          "avg_risk": 46.7,
+          "max_risk": 65
+        },
+        {
+          "week": "2026-10-12",
+          "mentions": 18,
+          "avg_risk": 57.2,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 10,
+          "avg_risk": 60.0,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 18,
+          "avg_risk": 55.3,
+          "max_risk": 85
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 6,
+          "avg_risk": 50.0,
+          "max_risk": 70
+        },
+        {
+          "week": "2026-11-09",
+          "mentions": 8,
+          "avg_risk": 54.9,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-11-23",
+          "mentions": 2,
+          "avg_risk": 40.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 4,
+          "avg_risk": 62.2,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 5,
+          "avg_risk": 45.8,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
         }
       ]
     },
@@ -1517,6 +1523,61 @@
       ]
     },
     {
+      "key": "seplat energy",
+      "label": "Seplat Energy Plc",
+      "total_mentions": 16,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 2,
+          "avg_risk": 15.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 1,
+          "avg_risk": 10.0,
+          "max_risk": 10
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 2,
+          "avg_risk": 50.0,
+          "max_risk": 55
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 17.5,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 3,
+          "avg_risk": 34.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 35.0,
+          "max_risk": 55
+        }
+      ]
+    },
+    {
       "key": "upstream petroleum regulatory commission",
       "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "total_mentions": 15,
@@ -1792,61 +1853,6 @@
       ]
     },
     {
-      "key": "seplat energy",
-      "label": "Seplat Energy Plc",
-      "total_mentions": 14,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 2,
-          "avg_risk": 15.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 1,
-          "avg_risk": 10.0,
-          "max_risk": 10
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 2,
-          "avg_risk": 50.0,
-          "max_risk": 55
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 17.5,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 3,
-          "avg_risk": 34.0,
-          "max_risk": 62
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        }
-      ]
-    },
-    {
       "key": "akwa ibom state government",
       "label": "Akwa Ibom State Government",
       "total_mentions": 13,
@@ -1947,6 +1953,49 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "bureau of public procurement",
+      "label": "Bureau of Public Procurement",
+      "total_mentions": 12,
+      "points": [
+        {
+          "week": "2026-09-21",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-10-05",
+          "mentions": 3,
+          "avg_risk": 25.0,
+          "max_risk": 40
+        },
+        {
+          "week": "2026-10-26",
+          "mentions": 2,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-02",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 15.0,
+          "max_risk": 15
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 4,
+          "avg_risk": 27.5,
+          "max_risk": 35
         }
       ]
     },
@@ -2113,49 +2162,6 @@
           "mentions": 2,
           "avg_risk": 17.5,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "bureau of public procurement",
-      "label": "Bureau of Public Procurement",
-      "total_mentions": 11,
-      "points": [
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-10-05",
-          "mentions": 3,
-          "avg_risk": 25.0,
-          "max_risk": 40
-        },
-        {
-          "week": "2026-10-26",
-          "mentions": 2,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-02",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-12-28",
-          "mentions": 3,
-          "avg_risk": 28.3,
-          "max_risk": 35
         }
       ]
     },
@@ -3413,6 +3419,43 @@
       ]
     },
     {
+      "key": "effiong okon",
+      "label": "Effiong Okon",
+      "total_mentions": 6,
+      "points": [
+        {
+          "week": "2026-10-19",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-11-30",
+          "mentions": 2,
+          "avg_risk": 30.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 20.0,
+          "max_risk": 20
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
+        }
+      ]
+    },
+    {
       "key": "ekiti state government",
       "label": "Ekiti State Government",
       "total_mentions": 6,
@@ -4334,37 +4377,6 @@
       ]
     },
     {
-      "key": "effiong okon",
-      "label": "Effiong Okon",
-      "total_mentions": 5,
-      "points": [
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-11-16",
-          "mentions": 1,
-          "avg_risk": 45.0,
-          "max_risk": 45
-        },
-        {
-          "week": "2026-11-30",
-          "mentions": 2,
-          "avg_risk": 30.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
       "key": "federal bureau of investigation",
       "label": "Federal Bureau of Investigation",
       "total_mentions": 5,
@@ -5072,6 +5084,31 @@
       ]
     },
     {
+      "key": "dele oyewale",
+      "label": "Dele Oyewale",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 2,
+          "avg_risk": 48.5,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 1,
+          "avg_risk": 72.0,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
+        }
+      ]
+    },
+    {
       "key": "development bank of",
       "label": "Development Bank of Nigeria",
       "total_mentions": 4,
@@ -5429,6 +5466,31 @@
       ]
     },
     {
+      "key": "heirs",
+      "label": "Heirs Holdings Limited",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 55
+        }
+      ]
+    },
+    {
       "key": "independent national electoral commission inec",
       "label": "Independent National Electoral Commission (INEC)",
       "total_mentions": 4,
@@ -5596,6 +5658,25 @@
           "mentions": 1,
           "avg_risk": 20.0,
           "max_risk": 20
+        }
+      ]
+    },
+    {
+      "key": "michael akuka",
+      "label": "Michael Akuka",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-23",
+          "mentions": 1,
+          "avg_risk": 30.0,
+          "max_risk": 30
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 3,
+          "avg_risk": 30.0,
+          "max_risk": 35
         }
       ]
     },
@@ -6012,6 +6093,25 @@
       ]
     },
     {
+      "key": "port harcourt refinery",
+      "label": "Port Harcourt Refinery",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-12-14",
+          "mentions": 3,
+          "avg_risk": 50.7,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
       "key": "rmb",
       "label": "RMB Nigeria",
       "total_mentions": 4,
@@ -6218,6 +6318,31 @@
         },
         {
           "week": "2026-11-30",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        }
+      ]
+    },
+    {
+      "key": "warri refinery",
+      "label": "Warri Refinery",
+      "total_mentions": 4,
+      "points": [
+        {
+          "week": "2026-11-09",
+          "mentions": 1,
+          "avg_risk": 35.0,
+          "max_risk": 35
+        },
+        {
+          "week": "2026-12-14",
+          "mentions": 2,
+          "avg_risk": 63.5,
+          "max_risk": 72
+        },
+        {
+          "week": "2026-12-28",
           "mentions": 1,
           "avg_risk": 35.0,
           "max_risk": 35
@@ -6520,25 +6645,6 @@
       ]
     },
     {
-      "key": "dele oyewale",
-      "label": "Dele Oyewale",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 2,
-          "avg_risk": 48.5,
-          "max_risk": 62
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 1,
-          "avg_risk": 72.0,
-          "max_risk": 72
-        }
-      ]
-    },
-    {
       "key": "deloitte",
       "label": "Deloitte",
       "total_mentions": 3,
@@ -6731,6 +6837,31 @@
           "mentions": 1,
           "avg_risk": 62.0,
           "max_risk": 62
+        }
+      ]
+    },
+    {
+      "key": "heirs energies",
+      "label": "Heirs Energies Limited",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-11-16",
+          "mentions": 1,
+          "avg_risk": 45.0,
+          "max_risk": 45
+        },
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 1,
+          "avg_risk": 55.0,
+          "max_risk": 55
         }
       ]
     },
@@ -7324,19 +7455,6 @@
       ]
     },
     {
-      "key": "port harcourt refinery",
-      "label": "Port Harcourt Refinery",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-12-14",
-          "mentions": 3,
-          "avg_risk": 50.7,
-          "max_risk": 72
-        }
-      ]
-    },
-    {
       "key": "presco",
       "label": "Presco Plc",
       "total_mentions": 3,
@@ -7496,6 +7614,25 @@
       ]
     },
     {
+      "key": "tony elumelu",
+      "label": "Tony Elumelu",
+      "total_mentions": 3,
+      "points": [
+        {
+          "week": "2026-12-21",
+          "mentions": 1,
+          "avg_risk": 62.0,
+          "max_risk": 62
+        },
+        {
+          "week": "2026-12-28",
+          "mentions": 2,
+          "avg_risk": 45.0,
+          "max_risk": 55
+        }
+      ]
+    },
+    {
       "key": "transmission company of",
       "label": "Transmission Company of Nigeria",
       "total_mentions": 3,
@@ -7581,25 +7718,6 @@
           "mentions": 3,
           "avg_risk": 16.7,
           "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "warri refinery",
-      "label": "Warri Refinery",
-      "total_mentions": 3,
-      "points": [
-        {
-          "week": "2026-11-09",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        },
-        {
-          "week": "2026-12-14",
-          "mentions": 2,
-          "avg_risk": 63.5,
-          "max_risk": 72
         }
       ]
     },
@@ -8293,83 +8411,7 @@
           "max_risk": 85
         }
       ]
-    },
-    {
-      "key": "ebonyi state government",
-      "label": "Ebonyi State Government",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-09-14",
-          "mentions": 1,
-          "avg_risk": 15.0,
-          "max_risk": 15
-        },
-        {
-          "week": "2026-09-21",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
-    },
-    {
-      "key": "emomotimi agama",
-      "label": "Emomotimi Agama",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-11-30",
-          "mentions": 1,
-          "avg_risk": 25.0,
-          "max_risk": 25
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "enugu air",
-      "label": "Enugu Air",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 30.0,
-          "max_risk": 30
-        },
-        {
-          "week": "2026-12-21",
-          "mentions": 1,
-          "avg_risk": 35.0,
-          "max_risk": 35
-        }
-      ]
-    },
-    {
-      "key": "enugu state house of assembly",
-      "label": "Enugu State House of Assembly",
-      "total_mentions": 2,
-      "points": [
-        {
-          "week": "2026-10-05",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        },
-        {
-          "week": "2026-10-19",
-          "mentions": 1,
-          "avg_risk": 20.0,
-          "max_risk": 20
-        }
-      ]
     }
   ],
-  "generated": "2027-01-01 03:51:00"
+  "generated": "2027-01-01 15:53:03"
 }

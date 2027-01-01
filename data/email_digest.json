@@ -1,39 +1,42 @@
 {
-  "edition": "20270101-14606-preview",
-  "preview": true,
-  "built_at": "2027-01-01 03:51:01",
+  "edition": "20270101-14646",
+  "preview": false,
+  "built_at": "2027-01-01 15:53:03",
   "date": "Friday 1 January 2027",
   "subject": "AURA alert · Fri 1 Jan · Abuja runway: How N45bn project ballooned to N400bn",
-  "preheader": "Also: Nigeria loses N15.32tn amid extractive sector revenue discrepancies · 13 stories, 3 risk alerts",
+  "preheader": "Also: Nigeria loses N15.32tn amid extractive sector revenue discrepancies · 21 stories, 3 risk alerts",
   "since": "Thu 31 Dec, 16:20 Lagos",
-  "through_id": 14606,
+  "through_id": 14646,
   "stats": {
-    "reports": 15,
-    "stories": 13,
+    "reports": 26,
+    "stories": 21,
     "outlets": 6,
     "risk_alerts": 3,
     "public_money": 4,
-    "appointments": 0,
-    "ownership": 1
+    "appointments": 1,
+    "ownership": 3
   },
-  "nothing_in": [
-    "appointments"
-  ],
+  "nothing_in": [],
   "overview": [
     {
-      "text": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified about N15.32tn in potentially unremitted or unreconciled extractive sector revenue across three audit reports covering 2024.",
-      "card": 1,
-      "outlet": "Punch"
-    },
-    {
-      "text": "The Federal Government has reportedly approved construction of a second runway at Nnamdi Azikiwe International Airport, Abuja, with Minister of Aviation Festus Keyamo putting the projected cost at about N400bn.",
+      "text": "Punch reports the Federal Government approved a second runway at Abuja's airport, with Minister Festus Keyamo putting the projected cost at about N400bn.",
       "card": 2,
       "outlet": "Punch"
     },
     {
-      "text": "The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury.",
-      "card": 3,
-      "outlet": "ThisDay"
+      "text": "Tony Elumelu has assumed office as Seplat Energy Chairman, succeeding Senator Udoma Udo Udoma. Heirs Group entities have raised their combined shareholding in Seplat to 22.05%.",
+      "card": 4,
+      "outlet": "Nairametrics"
+    },
+    {
+      "text": "A coalition has backed NNPC's proposed equity partnership for the Port Harcourt and Warri refineries, per Vanguard's headline.",
+      "card": 10,
+      "outlet": "Vanguard"
+    },
+    {
+      "text": "Gombe State Government approved N10.29 billion to upgrade Dukku, Billiri and Deba General Hospitals, with works expected to finish within 16 weeks.",
+      "card": 13,
+      "outlet": "Nairametrics"
     }
   ],
   "insights": [],
@@ -149,143 +152,173 @@
     },
     {
       "n": 4,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [],
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Tony Elumelu assumes role as Seplat Energy Chairman",
+      "byline": "Nairametrics · Fri 1 Jan, 16:02 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "Tony Elumelu has assumed office as Chairman of the Board of Directors of Seplat Energy Plc, succeeding Senator Udoma Udo Udoma. The appointment took effect on January 1, 2027, following Seplat's June 2026 announcement. Heirs Group entities have also raised their combined shareholding in Seplat to 22.05%.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The rising Heirs Group stake, now combined at 22.05%, and the chairmanship held by its founder show concentrated ownership and board influence in a major indigenous oil and gas producer, which is relevant to beneficial-ownership transparency."
+      ],
+      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
+      "named": [
+        "Seplat Energy Plc",
+        "Heirs Energies",
+        "Heirs Holdings",
+        "Tony Elumelu",
+        "Udoma Udo Udoma"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 5,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
         "Developing"
       ],
       "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "BREAKING: CBN extends payment data localisation deadline to Sept 2027",
-      "byline": "Nairametrics · Fri 1 Jan, 01:22 Lagos · latest of 2 reports from 2 outlets",
-      "outlet": "Nairametrics",
-      "what_happened": "The Central Bank of Nigeria has extended the payment transaction data localisation deadline for banks, fintechs and other payment service providers by nine months, from January 1, 2027 to September 30, 2027. The CBN said the extension followed a readiness assessment showing uneven preparedness across the industry.",
+      "risk": "",
+      "headline": "CBN Extends Payment Data Localisation Deadline to September 30, 2027",
+      "byline": "ThisDay · Fri 1 Jan, 08:38 Lagos · latest of 4 reports from 4 outlets",
+      "outlet": "ThisDay",
+      "what_happened": "The Central Bank of Nigeria has extended the deadline for financial institutions and payment service providers to comply with its payment transaction data localisation requirements from January 1, 2027, to September 30, 2027. The CBN said compliance verification will begin October 1, 2027, with sanctions for institutions that fail to meet the requirements.",
       "key_facts": [
-        "The CBN moved the payment data localisation compliance date from January 1, 2027 to September 30, 2027.",
-        "The extension was announced in a statement dated December 31, 2026, signed by Michael Akuka.",
-        "Only 59% of surveyed financial institutions were ready or likely to complete migration before the original deadline.",
-        "The CBN extended the payment transaction data localisation deadline by nine months. (Vanguard)"
+        "The CBN moved the payment transaction data localisation deadline from January 1, 2027, to September 30, 2027, a nine-month extension.",
+        "The Ultimate Beneficial Ownership disclosure and market structure requirements, including the December 31, 2026 market structure deadline, remain in force.",
+        "Extension covers banks and payment service providers yet to migrate transaction data to Nigeria. (The Guardian)",
+        "Ultimate beneficial ownership disclosure and market structure requirements remain unchanged. (The Guardian)"
       ],
       "timeline": [
         "Thu 31 Dec, 22:23 · Vanguard: “CBN extends data localisation deadline to September 2027”",
-        "Fri 1 Jan, 01:22 · Nairametrics: “BREAKING: CBN extends payment data localisation deadline to Sept 2027” (lead report)"
+        "Fri 1 Jan, 01:22 · Nairametrics: “BREAKING: CBN extends payment data localisation deadline to Sept 2027”",
+        "Fri 1 Jan, 04:39 · The Guardian: “CBN extends banks, fintechs’ data localisation deadline by nine months”",
+        "Fri 1 Jan, 08:38 · ThisDay: “CBN Extends Payment Data Localisation Deadline to September 30, 2027” (lead report)"
       ],
       "headline_only": false,
       "analysis": [],
       "ownership_caveat": "",
       "named": [
         "Central Bank of Nigeria",
-        "National Information Technology Development Agency",
-        "Africa Hyperscalers",
         "Michael Akuka"
       ],
       "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/"
+        "outlet": "ThisDay",
+        "url": "https://www.thisdaylive.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/"
       },
       "also_reported": [
         {
-          "outlet": "Vanguard",
-          "url": "https://www.vanguardngr.com/2026/12/cbn-extends-data-localisation-deadline-to-september-2027/"
+          "outlet": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWYtZWV6Wl9QSk84MWJidTZFbUNwZ0Rod3lEektvekNrUVlWX0pNRUc3bU5KZlN1WDF5a0ltS0tvaFhuZlA3Y09XclZKdkhrTklGdU54dE9sbTNESDEwYzNwczM5MFRJeWxlX0Zsd1BCS3FkMjBXRWx5aEZHbmlGTHU1RktuelhrMXlfUVREd1N3cEp3RXV2NWtR?oc=5"
+        },
+        {
+          "outlet": "Nairametrics",
+          "url": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/"
         }
       ],
-      "also_more": 0
-    },
-    {
-      "n": 5,
-      "theme": "Public money",
-      "event_type": "Procurement",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 35/100",
-      "headline": "Gombe approves recruitment of 5,243 civil servants, N52.4bn road projects",
-      "byline": "Punch · Wed 30 Dec, 21:38 Lagos",
-      "outlet": "Punch",
-      "what_happened": "The Gombe State Executive Council approved the recruitment of 5,243 civil servants and the upgrade of three general hospitals at a combined cost of approximately N9.6bn.",
-      "key_facts": [
-        "Three general hospitals in Billiri, Dukku and Deba to be upgraded at a combined cost of approximately N9.6bn."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The article reports large public road and hospital contracts in Gombe State, making the awards and their contractors relevant to public money oversight. The contract details it gives are useful for tracking the beneficiaries of state spending."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Gombe State Government",
-        "Ministry of Works and Infrastructure",
-        "CCECC Nigeria Limited",
-        "Maritalia Nigeria Limited",
-        "Muhammadu Yahaya"
-      ],
-      "source": {
-        "outlet": "Punch",
-        "url": "https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/"
-      },
-      "also_reported": [],
-      "also_more": 0
+      "also_more": 1
     }
   ],
   "also": [
     {
       "n": 6,
-      "theme": "Regulation & enforcement",
-      "text": "The Bureau of Public Procurement warned MDAs against procurement breaches after the 2026 capital budget implementation period was extended to March 2027.",
+      "theme": "People",
+      "text": "Tony Elumelu will take over as Chairman of Seplat Energy Plc on January 1, 2027, following the retirement of Senator Udoma Udo Udoma, who chaired the board since April 2024.",
       "outlet": "Punch",
-      "url": "https://punchng.com/bpp-warns-mdas-against-procurement-breaches-in-2026-budget/?utm_source=rss.punchng.com&utm_medium=web"
+      "url": "https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/"
     },
     {
       "n": 7,
+      "theme": "Public money",
+      "text": "The Gombe State Executive Council approved the recruitment of 5,243 civil servants and the upgrade of three general hospitals at a combined cost of approximately N9.6bn.",
+      "outlet": "Punch",
+      "url": "https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/"
+    },
+    {
+      "n": 8,
+      "theme": "Regulation & enforcement",
+      "text": "The Bureau of Public Procurement (BPP) has warned Ministries, Departments and Agencies (MDAs) against procurement violations as implementation of the 2026 budget extends into 2027.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWZydFVOa3AwWFl0bXRyTFlDZkhKNWZJVWh5LTJ0b0cyZXQ5N1dNOWVhd1gtQ210YjV6SXVINnZKUFRzR0ZrakkyeXhhNmlENjY3Z2hWc2VpT3hSWERyQVBwMTNaXzlnXzVWQ0hNZnYtTE1FWFhISC1LR1dDQ1QxR0RYcXZKaTJYc040Z1BxTnBlVE1ITjIzcWE1Tm16NGNSYTFVTE80bGlkcG9JZmllQVpCVU5UWmItWVl3cW94R09XbnFpWkE1ai1ob2QwZzU2UlhIQ3ZtNDkwN1JkLXJ3WnI5MA?oc=5"
+    },
+    {
+      "n": 9,
+      "theme": "Regulation & enforcement",
+      "text": "The Court of Appeal in Abuja has discharged and acquitted former Benue State Governor Gabriel Suswam of charges alleging diversion of N3.1 billion in public funds.",
+      "outlet": "ThisDay",
+      "url": "https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/"
+    },
+    {
+      "n": 10,
+      "theme": "Ownership & capital",
+      "text": "A coalition has publicly backed the Nigerian National Petroleum Company's (NNPC) proposed equity partnership for the Port Harcourt and Warri refineries.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMFpOZzVfQnQxSHB2Yms0b19SYXk1NlZSaWE4Q1VQWFJXbWM0elF0d3k3X2RJNWRYZW1mWnowcmt3THdqRHFUMVpoeDhHTmVhUFV2SVFueHpCNlBwMTVQWVpVeVZqLURycUxEQkd2bWhidTg0d3VzX0VPQTA3RDAyR3B2eHV4emtZS05EZkRGVWhPMWIyaDRRQ2V1THBXODdyTUdBZ0d5QzRSUmI0cmdoNUZTU2QyaTdHc2p2Wk1n0gHDAUFVX3lxTFA4bFl6S2t0NGdFOUhrNDF6aTU1N3Jtczc3eU1CcjRscG1HZDNfeUpCZGVidGhXSjNiMTJ6QzRyWEJ6LTVwcGlyam1nNmcwbGJrMkstUEdyQVZYTThZVUxsbFFRVUd4ejF6X1JEck9zYzdVckVOYjhaUzhPR2JZWUtla3ZCRlZMTkdzeGZ0N3FCdGkxQk0xQnNEU2E3NWVpZ3RCSkJ6Y0hNeEk0U2Q5ZlNrcnVrNld2bXdMV1UzTG9mWGZPcw?oc=5"
+    },
+    {
+      "n": 11,
+      "theme": "Regulation & enforcement",
+      "text": "The Court of Appeal has cleared former Benue State governor Gabriel Suswam of a N3.1 billion fraud conviction, according to Premium Times Nigeria.",
+      "outlet": "Premium Times",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORExZYUVtS3d0eFplSjA0YmRLUU1XT1B0WXluOWFfRG9CaVhrVXAybUxOWDZSNko0LTB3dnBqMGxWamM0ZkdXSmlyZUlNbUxEekdGM2czNHNSd1dNUDV0Mk5OX2puQ2VrdEdhSVEtYzdhTFpfdlQ0bzI3WUN1X0VBRTJtMjJVejM4NzVlZU9LbmxnM3o2YmxKVnBkYlVDX0Y1R241ZlRlRkxmSk9hbUxOaEFRWVVXYzBuUm9fZzZ3T0l3QkIxWkVIeVctdVJlbkZNYWlVYVYtMG5KQ1dwalNINU92MkFqd3hHR0Fwa1lsbjE5RWM?oc=5"
+    },
+    {
+      "n": 12,
       "theme": "Other",
       "text": "Tackle petrol affordability challenges, marketers tell Tinubu",
       "outlet": "Punch",
       "url": "https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/"
     },
     {
-      "n": 8,
+      "n": 13,
       "theme": "Public money",
       "text": "The Gombe State Government has approved N10.29 billion for the renovation, construction and upgrading of Dukku, Billiri and Deba General Hospitals.",
       "outlet": "Nairametrics",
       "url": "https://nairametrics.com/2026/12/31/gombe-approves-n10-29-billion-to-upgrade-dukku-billiri-deba-hospitals/"
     },
     {
-      "n": 9,
-      "theme": "Regulation & enforcement",
-      "text": "The Bureau of Public Procurement (BPP) has directed Ministries, Departments and Agencies (MDAs) to conclude procurement for their 2026 capital projects by March 2027.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVU9sVTNJTG9sLVp1dmRudjNlQTMzYTFaaXdJTFpYS1I0c2ZadXJ4UkNJQUZrbXdpU2JYOWJtcldJQThERS1ZdHBlRTJhRV9tN2pjdEZHUVJkUklPbVNUNDEtaDg0S2pXeGVrQTA4dlRleXAtRHZtenJZeTFoMHFmT1RvS3VVTjNIZ0tFSzcwQk5yblNqd0tYUzZ3cW45aG8xWEtZLWxoSzNGN293YnJac2djdUpjcFdQTDFIZGI3NG82SzJxQkhpeVFB?oc=5"
-    },
-    {
-      "n": 10,
-      "theme": "Regulation & enforcement",
-      "text": "The Federal Government has begun a second round of ₦50,000 payments to vulnerable Nigerians.",
-      "outlet": "Punch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV25rS25rUzl2MVNEZjM1dDNGMVdNVWlxWFozLUZyTGNfQ2FNYjJXMmQ3eEUxazhXV3gxamk1SUxHUUpxOFRBaEdhWEY0THRDc0ZhSU00eXVMWWdlcEhLSkYzV0VwMi10c1dudmNob0wtcnlLNWh6VXFWX21rY0dMbzl3VG9CMFlVOTVHUA?oc=5"
-    },
-    {
-      "n": 11,
-      "theme": "Business",
-      "text": "Nigerian stocks recorded their strongest performance in 19 years, yielding 52.3%.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPelppdWxTUmwxbFJuUlZkdW1GTlh5M1RTQ1JpcVdLVnhkRENOQm5Ka2F1eUVrWFdMS3Q2eGJlYUFrUkN1eXBvQzVUWmxPOEp2NkhrR0tlVl9uOURoWjlHQVRtZUtkWmFZbEFWZDBaalhlWGpWejZIa1JNZEZBc0ZLZXRjVEdudlYwSjlIQ2ZKdmhCNVhKRU1JeUZrNXdxTEFzN0ZIQnBHU3JicFhoYWh6aEdzSzBSX1FJSVNzcDc1eDZsMWQxT1NHVGF1cmdyZGtsa3JvRHpmM1k?oc=5"
-    },
-    {
-      "n": 12,
+      "n": 14,
       "theme": "Other",
-      "text": "Kano APC chieftain Dr Musa Illiyasu Kwankwaso has commended President Bola Tinubu over the proposed ₦3.2 trillion Niger-Atlantic Gateway Project, which is captured in the 2027 Appropriation Bill.",
-      "outlet": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczA1ckdoc2pQTkYtLWRaZFlOcU9QdkQzZ1Y2UFp2dVVKSVVmbWNyN3RmNXcyMUducmZJeVJJVFMxQ0pUNzJlUmF6T2ZhRTc2aFQzcE9SRlhuaFA2MG9zaF9QRzA3OXJNdzJNS0IzbFA3QXZMV3l5X2dsOEVBU3BXYklfcXNtV1JpY0J5NTlxVnRiME1vYWFDNXhDdlRhMDFBVFJ5eWVPU2l0NXU2UGlyNGlGNVNDdw?oc=5"
+      "text": "Agilitee, Treadway, CRCC and Kaks are reported to be set to construct a 4,000MW floating power project in Lagos.",
+      "outlet": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRW8yeTlxSXVWT0dGZnR6WERhT0h3Y2I2QXRMb3JvOGlDSEdsS1FVTzc0U2VOUGlTNjZMZjVyY2l4eWRJdHFmdFNXWXFobGNpUjdhdDVnM1IzVXpHMlU5WngxYlh1U3EtQ3U4cXoxX0JrUm1aU2JKZG91VDFrVWRDaTIzYU5QcDBCZERYUy16NXBLeFZLc1YwV3U5M0hjVXZMVlFFdU9ZWXQwWVlBTGlVOVU4NNIBuAFBVV95cUxOcVdnUEJJMHgzMlZMSkwyb05aajBlU0s3TUdyb0dSdEtQU2xKTDhYUEFPVzVSbC0zNlV3UnVHRE9tMUVFNG1pVURZdW81X184ckRaTkFEdzh1ZFR1ZVV0TkZRRG1OWlJMSkZUWnFuMlRMSmwyT3VkZ3VwVHBqejIxNGc2a1ZIc0RyM0VPLXB1c0Rsenh1aVJPbTRuY2FBbV9iUlVBV1ZTWkx1OWpuY25kX0pGU2NTQncy?oc=5"
     },
     {
-      "n": 13,
-      "theme": "Regulation & enforcement",
-      "text": "The Nigerian Maritime Administration and Safety Agency (NIMASA) has pledged to strengthen implementation of MARPOL 73/78 and improve the effectiveness of Offshore Waste Reception Facilities across Nigeria's maritime domain.",
-      "outlet": "ThisDay",
-      "url": "https://www.thisdaylive.com/2027/01/01/nimasa-set-to-strengthen-offshore-waste-reception-facility-regulatory-compliance/"
+      "n": 15,
+      "theme": "Other",
+      "text": "ExxonMobil is targeting production of over 70,000 barrels per day from Nigeria's Usan oilfield, according to a Punch Newspapers report.",
+      "outlet": "Punch",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnk1X0JCa05YT2RjeHY3V3FqV29vdWJrUEJYandPN3g1WktxSkw1eXlnNFhyclVXNld5OWlsamRoZDN6bndlOFJLYkVtSmR6QXd4YkhCM1ExUHlBQk8wNnE1bEpHdEtkVlR0QlA0bldIXzJxbExzN1Q1dk94aVNvdm40dGM?oc=5"
     }
   ],
-  "also_more": 0,
+  "also_more": 6,
   "psc": [
+    {
+      "text": "Tony Elumelu reported as holding 20.07% of Seplat Energy Plc",
+      "outlet": "Punch",
+      "date": "Fri 1 Jan",
+      "url": "https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/",
+      "confidence": "Full article"
+    },
+    {
+      "text": "Tony Elumelu reported as holding 22.05% of Seplat Energy Plc",
+      "outlet": "Nairametrics",
+      "date": "Fri 1 Jan",
+      "url": "https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/",
+      "confidence": "Full article"
+    },
     {
       "text": "Gilbert Chagoury reported to control Hitech Construction",
       "outlet": "ThisDay",
@@ -296,7 +329,9 @@
   ],
   "psc_more": 0,
   "psc_keys": [
-    "gilbert chagoury|hitech construction|https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/"
+    "gilbert chagoury|hitech construction|https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/",
+    "tony elumelu|seplat|https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/",
+    "tony elumelu|seplat|https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/"
   ],
   "terms": [
     {
@@ -316,14 +351,6 @@
       "meaning": "Central Bank of Nigeria"
     },
     {
-      "term": "NNPC",
-      "meaning": "Nigerian National Petroleum Company"
-    },
-    {
-      "term": "NIMASA",
-      "meaning": "Nigerian Maritime Administration and Safety Agency"
-    },
-    {
       "term": "AURA risk rating",
       "meaning": "a 0–100 model score of governance and compliance relevance; not a finding of wrongdoing, not a credit or investment rating"
     }
@@ -332,11 +359,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
-    "overview_dropped": 0,
-    "insights_dropped": 0
+    "overview_dropped": 1,
+    "insights_dropped": 3
   },
   "site": "https://auranews.pages.dev"
 }

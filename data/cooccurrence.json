@@ -662,10 +662,6 @@
       "label": "Oyo State Government"
     },
     {
-      "key": "paga",
-      "label": "Paga"
-    },
-    {
       "key": "peeyush karnani",
       "label": "Peeyush Karnani"
     },
@@ -782,10 +778,6 @@
       "label": "Taraba State Government"
     },
     {
-      "key": "tayo oviosu",
-      "label": "Tayo Oviosu"
-    },
-    {
       "key": "tech revolution africa",
       "label": "Tech Revolution Africa"
     },
@@ -802,6 +794,10 @@
       "label": "The Alternative Bank Limited"
     },
     {
+      "key": "tony elumelu",
+      "label": "Tony Elumelu"
+    },
+    {
       "key": "totalenergies",
       "label": "TotalEnergies"
     },
@@ -816,6 +812,10 @@
     {
       "key": "uche nnaji",
       "label": "Uche Nnaji"
+    },
+    {
+      "key": "udoma udo udoma",
+      "label": "Udoma Udo Udoma"
     },
     {
       "key": "united airlines",
@@ -856,6 +856,10 @@
     {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
+    },
+    {
+      "key": "warri refinery",
+      "label": "Warri Refinery"
     },
     {
       "key": "warri refining and petrochemical company",
@@ -934,6 +938,11 @@
       "weight": 6
     },
     {
+      "a": "effiong okon",
+      "b": "seplat energy",
+      "weight": 6
+    },
+    {
       "a": "national petroleum company",
       "b": "seplat energy",
       "weight": 6
@@ -976,11 +985,6 @@
     {
       "a": "delta state government",
       "b": "national petroleum company",
-      "weight": 5
-    },
-    {
-      "a": "effiong okon",
-      "b": "seplat energy",
       "weight": 5
     },
     {
@@ -1039,6 +1043,11 @@
       "weight": 4
     },
     {
+      "a": "central bank of",
+      "b": "michael akuka",
+      "weight": 4
+    },
+    {
       "a": "coronation insurance",
       "b": "coronation registrars",
       "weight": 4
@@ -1056,6 +1065,11 @@
     {
       "a": "dangote petroleum refinery",
       "b": "exchange ngx",
+      "weight": 4
+    },
+    {
+      "a": "dele oyewale",
+      "b": "economic and financial crimes commission",
       "weight": 4
     },
     {
@@ -1091,6 +1105,11 @@
     {
       "a": "gas aggregation company",
       "b": "manish mundra",
+      "weight": 4
+    },
+    {
+      "a": "heirs",
+      "b": "seplat energy",
       "weight": 4
     },
     {
@@ -1394,11 +1413,6 @@
       "weight": 3
     },
     {
-      "a": "dele oyewale",
-      "b": "economic and financial crimes commission",
-      "weight": 3
-    },
-    {
       "a": "deloitte",
       "b": "inyang ekwo",
       "weight": 3
@@ -1471,6 +1485,21 @@
     {
       "a": "gas aggregation company",
       "b": "national petroleum company",
+      "weight": 3
+    },
+    {
+      "a": "heirs",
+      "b": "heirs energies",
+      "weight": 3
+    },
+    {
+      "a": "heirs",
+      "b": "tony elumelu",
+      "weight": 3
+    },
+    {
+      "a": "heirs energies",
+      "b": "seplat energy",
       "weight": 3
     },
     {
@@ -1555,6 +1584,11 @@
     },
     {
       "a": "national petroleum company",
+      "b": "port harcourt refinery",
+      "weight": 3
+    },
+    {
+      "a": "national petroleum company",
       "b": "tecnimont",
       "weight": 3
     },
@@ -1589,6 +1623,11 @@
       "weight": 3
     },
     {
+      "a": "port harcourt refinery",
+      "b": "warri refinery",
+      "weight": 3
+    },
+    {
       "a": "port harcourt refining company",
       "b": "sanjiang new future consortium",
       "weight": 3
@@ -1611,6 +1650,11 @@
     {
       "a": "securities and exchange commission",
       "b": "uac of",
+      "weight": 3
+    },
+    {
+      "a": "seplat energy",
+      "b": "tony elumelu",
       "weight": 3
     },
     {
@@ -2030,11 +2074,6 @@
     },
     {
       "a": "central bank of",
-      "b": "michael akuka",
-      "weight": 2
-    },
-    {
-      "a": "central bank of",
       "b": "murtala mohammed",
       "weight": 2
     },
@@ -2300,7 +2339,22 @@
     },
     {
       "a": "effiong okon",
+      "b": "heirs",
+      "weight": 2
+    },
+    {
+      "a": "effiong okon",
+      "b": "heirs energies",
+      "weight": 2
+    },
+    {
+      "a": "effiong okon",
       "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "effiong okon",
+      "b": "udoma udo udoma",
       "weight": 2
     },
     {
@@ -2470,17 +2524,17 @@
     },
     {
       "a": "heirs",
-      "b": "heirs energies",
-      "weight": 2
-    },
-    {
-      "a": "heirs",
-      "b": "seplat energy",
+      "b": "udoma udo udoma",
       "weight": 2
     },
     {
       "a": "heirs energies",
-      "b": "seplat energy",
+      "b": "tony elumelu",
+      "weight": 2
+    },
+    {
+      "a": "heirs energies",
+      "b": "udoma udo udoma",
       "weight": 2
     },
     {
@@ -2765,11 +2819,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "port harcourt refinery",
-      "weight": 2
-    },
-    {
-      "a": "national petroleum company",
       "b": "renaissance africa energy company",
       "weight": 2
     },
@@ -2799,6 +2848,11 @@
       "weight": 2
     },
     {
+      "a": "national petroleum company",
+      "b": "warri refinery",
+      "weight": 2
+    },
+    {
       "a": "national youth service corps",
       "b": "nnaji",
       "weight": 2
@@ -2812,57 +2866,7 @@
       "a": "nicon insurance",
       "b": "reinsurance corporation",
       "weight": 2
-    },
-    {
-      "a": "niger delta development commission",
-      "b": "revenue service",
-      "weight": 2
-    },
-    {
-      "a": "niger delta development commission",
-      "b": "upstream petroleum regulatory commission",
-      "weight": 2
-    },
-    {
-      "a": "nnpc",
-      "b": "upstream petroleum regulatory commission",
-      "weight": 2
-    },
-    {
-      "a": "nnpc",
-      "b": "utm flng",
-      "weight": 2
-    },
-    {
-      "a": "olamide olajolo",
-      "b": "securities and exchange commission",
-      "weight": 2
-    },
-    {
-      "a": "olusegun ayo omosehin",
-      "b": "reinsurance",
-      "weight": 2
-    },
-    {
-      "a": "oyo state government",
-      "b": "seyi makinde",
-      "weight": 2
-    },
-    {
-      "a": "paga",
-      "b": "tayo oviosu",
-      "weight": 2
-    },
-    {
-      "a": "peeyush karnani",
-      "b": "securities and exchange commission",
-      "weight": 2
-    },
-    {
-      "a": "peeyush karnani",
-      "b": "sunbeth agro holdco",
-      "weight": 2
     }
   ],
-  "generated": "2027-01-01 03:51:00"
+  "generated": "2027-01-01 15:53:03"
 }

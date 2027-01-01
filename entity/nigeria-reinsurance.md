@@ -12,7 +12,6 @@ Mentioned in 6 reports tracked by AURA.
 
 - National Insurance Commission (NAICOM): 3 stories
 - [NICON Insurance Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nicon-insurance-limited/): 3 stories
-- Olusegun Ayo Omosehin: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

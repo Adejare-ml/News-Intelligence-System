@@ -139,6 +139,12 @@
       "risk": "Low"
     },
     {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "4c7e8211e98f",
       "label": "Central Bank of Nigeria",
       "type": "agency",
@@ -159,6 +165,12 @@
     {
       "id": "85a88efc62db",
       "label": "Nigeria Extractive Industries Transparency Initiative",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "ebba2aef82e9",
+      "label": "Nigerian National Petroleum Company",
       "type": "agency",
       "risk": "Low"
     },
@@ -229,21 +241,15 @@
       "risk": "Low"
     },
     {
-      "id": "4d9eb2ed10fc",
-      "label": "Nnamdi Azikiwe International Airport",
-      "type": "agency",
+      "id": "18bc77b97b9c",
+      "label": "Festus Keyamo",
+      "type": "person",
       "risk": "Low"
     },
     {
       "id": "95d781a28ec9",
       "label": "Federal Ministry of Aviation and Aerospace Development",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "18bc77b97b9c",
-      "label": "Festus Keyamo",
-      "type": "person",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -265,6 +271,24 @@
       "risk": "Low"
     },
     {
+      "id": "261b654580ee",
+      "label": "Effiong Okon",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "33e047d24b95",
+      "label": "Dele Oyewale",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f7e371365a45",
+      "label": "Udoma Udo Udoma",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "b67679a30898",
       "label": "Michael Akuka",
       "type": "person",
@@ -273,6 +297,12 @@
     {
       "id": "83fc0363b9ff",
       "label": "Musa Sarkin Adar",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "eb5a8434f1bd",
+      "label": "Tony Elumelu",
       "type": "person",
       "risk": "Low"
     },
@@ -361,86 +391,38 @@
       "risk": "Low"
     },
     {
-      "id": "57d26c2c4fb3",
-      "label": "Julius Rone",
+      "id": "342c87f7690a",
+      "label": "Suswam",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "b9936236eb57",
-      "label": "UTM FLNG",
+      "id": "35405b8705f2",
+      "label": "Gabriel Suswam",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "23cd33f022ff",
+      "label": "Benue State Government",
       "type": "company",
       "risk": "Low"
     },
     {
-      "id": "c0bb480c6bd1",
-      "label": "Bashir Bayo Ojulari",
+      "id": "6e1abf45985e",
+      "label": "Omodachi Okolobia",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "4311f69c731e",
-      "label": "NNPC Group",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "4ac7eb9bcd15",
-      "label": "Doris Uzoka-Anite",
+      "id": "5bc9ec32c60c",
+      "label": "Mohammed Ambi-Usi Danjuma",
       "type": "person",
       "risk": "Low"
     },
     {
-      "id": "c54adedb2916",
-      "label": "Akinbambo Ibidapo-Obe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d711b6f5a556",
-      "label": "Oando Energy Resources",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "ddbe321ea7f7",
-      "label": "Yakubu Abba",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "ed033a9e0de0",
-      "label": "Philip Agbese",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1613f8dac921",
-      "label": "House of Representatives",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "ed34bcfb31a8",
-      "label": "Garba Musa Maidoki",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "38b03bbf0068",
-      "label": "National Assembly",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "abfe34a80260",
-      "label": "Wole Adeleke",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c22f6ecae50f",
-      "label": "Cornerstone Insurance Plc",
+      "id": "d2c280c1bb5b",
+      "label": "Court of Appeal, Abuja",
       "type": "company",
       "risk": "Low"
     },
@@ -503,12 +485,6 @@
       "label": "FirstHoldCo",
       "type": "company",
       "risk": "Medium"
-    },
-    {
-      "id": "eb5a8434f1bd",
-      "label": "Tony Elumelu",
-      "type": "psc",
-      "risk": "High"
     },
     {
       "id": "686b21d53042",
@@ -625,12 +601,6 @@
       "risk": "Medium"
     },
     {
-      "id": "7442ddb46b4f",
-      "label": "Amperion Power Distribution Company Ltd",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
       "id": "55f9249be55b",
       "label": "Ministry of Works and Infrastructure, Gombe State",
       "type": "agency",
@@ -685,12 +655,6 @@
       "risk": "Low"
     },
     {
-      "id": "ebba2aef82e9",
-      "label": "Nigerian National Petroleum Company",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "62a60d6a1a0b",
       "label": "Indorama",
       "type": "company",
@@ -712,6 +676,12 @@
       "id": "35a979b07df2",
       "label": "NNPC/SEPNU joint venture",
       "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "b9936236eb57",
+      "label": "UTM FLNG",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -819,16 +789,40 @@
       "label": "Appointed as Former Minister of Aviation"
     },
     {
+      "id": "f4c2e44d8180",
+      "from": "261b654580ee",
+      "to": "fed919ff18b8",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
+      "id": "b5cda71eebf2",
+      "from": "33e047d24b95",
+      "to": "0bcaaf453cd3",
+      "label": "Appointed as Spokesperson"
+    },
+    {
+      "id": "17816f594e47",
+      "from": "f7e371365a45",
+      "to": "fed919ff18b8",
+      "label": "Appointed as Chairman of the Board of Directors"
+    },
+    {
       "id": "5687f9554f3f",
       "from": "b67679a30898",
       "to": "4c7e8211e98f",
-      "label": "Appointed as Director of Corporate Communications and Investor Relations Department"
+      "label": "Appointed as Director, Corporate Communications and Investor Relations Department, CBN"
     },
     {
       "id": "fc32d7724bd4",
       "from": "83fc0363b9ff",
       "to": "85a88efc62db",
       "label": "Appointed as Executive Secretary, NEITI"
+    },
+    {
+      "id": "23b330ed9cf3",
+      "from": "eb5a8434f1bd",
+      "to": "fed919ff18b8",
+      "label": "Appointed as Chairman (incoming)"
     },
     {
       "id": "ad0018e3ced6",
@@ -903,52 +897,28 @@
       "label": "Appointed as PETROAN National Public Relations Officer"
     },
     {
-      "id": "ce7c363e757d",
-      "from": "57d26c2c4fb3",
-      "to": "b9936236eb57",
-      "label": "Appointed as Managing Director"
+      "id": "828be91cf289",
+      "from": "35405b8705f2",
+      "to": "23cd33f022ff",
+      "label": "Appointed as Former Governor of Benue State"
     },
     {
-      "id": "5a58a99af9b6",
-      "from": "c0bb480c6bd1",
-      "to": "4311f69c731e",
-      "label": "Appointed as Group Chief Executive Officer"
+      "id": "99f07678f6b1",
+      "from": "6e1abf45985e",
+      "to": "23cd33f022ff",
+      "label": "Appointed as Former Commissioner of Finance, Benue State"
     },
     {
-      "id": "e97ba73b02d6",
-      "from": "4ac7eb9bcd15",
-      "to": "0c2be969618b",
-      "label": "Appointed as Minister of State for Budget and Economic Planning"
+      "id": "f76e7db5761d",
+      "from": "5bc9ec32c60c",
+      "to": "d2c280c1bb5b",
+      "label": "Appointed as Justice, Court of Appeal"
     },
     {
-      "id": "e65fcc571e23",
-      "from": "c54adedb2916",
-      "to": "d711b6f5a556",
-      "label": "Appointed as General Manager, Commercial, Oando Energy Resources"
-    },
-    {
-      "id": "ee6b83d19c0b",
-      "from": "ddbe321ea7f7",
-      "to": "d911eb1cbbc7",
-      "label": "Appointed as Chief Gas and Power Investment Officer, NNPC Limited"
-    },
-    {
-      "id": "b8391808ca26",
-      "from": "ed033a9e0de0",
-      "to": "1613f8dac921",
-      "label": "Appointed as Deputy Spokesperson, House of Representatives"
-    },
-    {
-      "id": "15f50cc967b2",
-      "from": "ed34bcfb31a8",
-      "to": "38b03bbf0068",
-      "label": "Appointed as Senator"
-    },
-    {
-      "id": "8a216fdb373e",
-      "from": "abfe34a80260",
-      "to": "c22f6ecae50f",
-      "label": "Appointed as Managing Director, Cornerstone Insurance"
+      "id": "849ad516e0fb",
+      "from": "eb5a8434f1bd",
+      "to": "fed919ff18b8",
+      "label": "PSC: 22.05%"
     },
     {
       "id": "c88809b16976",
@@ -1057,18 +1027,6 @@
       "from": "7726be4beb32",
       "to": "7d890603e2a1",
       "label": "Right to acquire minority shareholdings under scheme of arrangement"
-    },
-    {
-      "id": "6baa7a987838",
-      "from": "6617740c0c1a",
-      "to": "7442ddb46b4f",
-      "label": "PSC: 95%"
-    },
-    {
-      "id": "b42222bf292e",
-      "from": "77c793dd24f7",
-      "to": "01ccce37119e",
-      "label": "PSC: 83.5%"
     },
     {
       "id": "a8e7177e622b",
