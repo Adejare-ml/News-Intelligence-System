@@ -3,10 +3,10 @@
     {
       "industry": "Oil & Gas",
       "companies": 133,
-      "mentions": 505,
+      "mentions": 510,
       "risk": {
-        "Medium": 39,
-        "Low": 59,
+        "Medium": 40,
+        "Low": 58,
         "Critical": 2,
         "High": 33
       },
@@ -167,6 +167,17 @@
       "inferred": 0
     },
     {
+      "industry": "Construction",
+      "companies": 15,
+      "mentions": 20,
+      "risk": {
+        "Low": 4,
+        "High": 6,
+        "Medium": 5
+      },
+      "inferred": 2
+    },
+    {
       "industry": "Media",
       "companies": 18,
       "mentions": 20,
@@ -186,17 +197,6 @@
         "Medium": 1
       },
       "inferred": 5
-    },
-    {
-      "industry": "Construction",
-      "companies": 13,
-      "mentions": 16,
-      "risk": {
-        "Low": 6,
-        "Medium": 3,
-        "High": 4
-      },
-      "inferred": 4
     },
     {
       "industry": "Financial Markets",
@@ -911,6 +911,15 @@
       "inferred": 0
     },
     {
+      "industry": "Cloud & Data Centre Services",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Construction & Engineering",
       "companies": 1,
       "mentions": 1,
@@ -1199,6 +1208,15 @@
       "inferred": 0
     },
     {
+      "industry": "Marine Services",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Maritime Logistics",
       "companies": 1,
       "mentions": 1,
@@ -1406,6 +1424,15 @@
       "inferred": 0
     },
     {
+      "industry": "Security",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Medium": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Security/Surveillance",
       "companies": 1,
       "mentions": 1,
@@ -1503,15 +1530,24 @@
         "Low": 1
       },
       "inferred": 0
+    },
+    {
+      "industry": "Waste Management",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
     }
   ],
   "classified": {
-    "inferred": 172,
+    "inferred": 170,
     "company_no_sector": 12,
     "public": 193,
     "civil": 148,
     "not_entity": 357,
     "unresolved": 90
   },
-  "generated": "2026-12-31 20:36:41"
+  "generated": "2027-01-01 03:51:00"
 }

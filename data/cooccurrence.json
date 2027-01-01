@@ -106,12 +106,24 @@
       "label": "BUA Foods Plc"
     },
     {
+      "key": "bureau of public procurement",
+      "label": "Bureau of Public Procurement"
+    },
+    {
       "key": "cardoso",
       "label": "Cardoso"
     },
     {
       "key": "central bank of",
       "label": "Central Bank of Nigeria"
+    },
+    {
+      "key": "central results delivery coordination unit",
+      "label": "Central Results Delivery Coordination Unit"
+    },
+    {
+      "key": "chijioke adindu ijeoma",
+      "label": "Chijioke-Adindu Ijeoma"
     },
     {
       "key": "communications commission",
@@ -246,6 +258,10 @@
       "label": "Federal Competition and Consumer Protection Commission"
     },
     {
+      "key": "federal executive council",
+      "label": "Federal Executive Council"
+    },
+    {
       "key": "federal government of",
       "label": "Federal Government of Nigeria"
     },
@@ -272,6 +288,10 @@
     {
       "key": "gas aggregation company",
       "label": "Gas Aggregation Company Nigeria Limited"
+    },
+    {
+      "key": "george akume",
+      "label": "George Akume"
     },
     {
       "key": "geregu power",
@@ -466,6 +486,10 @@
       "label": "Meter Acquisition Fund"
     },
     {
+      "key": "michael akuka",
+      "label": "Michael Akuka"
+    },
+    {
       "key": "microsoft",
       "label": "Microsoft"
     },
@@ -488,6 +512,10 @@
     {
       "key": "murtala mohammed",
       "label": "Murtala Mohammed"
+    },
+    {
+      "key": "musa sarkin adar",
+      "label": "Musa Sarkin Adar"
     },
     {
       "key": "mutiu sunmonu",
@@ -562,6 +590,10 @@
       "label": "NICON Insurance Limited"
     },
     {
+      "key": "niger delta development commission",
+      "label": "Niger Delta Development Commission"
+    },
+    {
       "key": "nnaji",
       "label": "Nnaji"
     },
@@ -580,6 +612,10 @@
     {
       "key": "oando",
       "label": "Oando Plc"
+    },
+    {
+      "key": "office of the attorney general of the federation",
+      "label": "Office of the Attorney General of the Federation"
     },
     {
       "key": "ogunmuyiwa balogun",
@@ -722,10 +758,6 @@
       "label": "Socio-Economic Rights and Accountability Project"
     },
     {
-      "key": "stallion",
-      "label": "Stallion Group"
-    },
-    {
       "key": "standards organisation of",
       "label": "Standards Organisation of Nigeria"
     },
@@ -790,10 +822,6 @@
       "label": "United Nigeria Airlines"
     },
     {
-      "key": "united bank for africa",
-      "label": "United Bank for Africa Plc"
-    },
-    {
       "key": "university of nsukka",
       "label": "University of Nigeria, Nsukka"
     },
@@ -828,10 +856,6 @@
     {
       "key": "vision gas and power",
       "label": "Vision Gas and Power Limited"
-    },
-    {
-      "key": "warri refinery",
-      "label": "Warri Refinery"
     },
     {
       "key": "warri refining and petrochemical company",
@@ -925,6 +949,11 @@
       "weight": 5
     },
     {
+      "a": "bola tinubu",
+      "b": "federal government of",
+      "weight": 5
+    },
+    {
       "a": "bua",
       "b": "central bank of",
       "weight": 5
@@ -998,11 +1027,6 @@
       "a": "port harcourt refining company",
       "b": "warri refining and petrochemical company",
       "weight": 5
-    },
-    {
-      "a": "bola tinubu",
-      "b": "federal government of",
-      "weight": 4
     },
     {
       "a": "central bank of",
@@ -1301,6 +1325,11 @@
     },
     {
       "a": "central bank of",
+      "b": "national information technology development agency",
+      "weight": 3
+    },
+    {
+      "a": "central bank of",
       "b": "national petroleum company",
       "weight": 3
     },
@@ -1310,6 +1339,11 @@
       "weight": 3
     },
     {
+      "a": "content development and monitoring board",
+      "b": "upstream petroleum regulatory commission",
+      "weight": 3
+    },
+    {
       "a": "coronation insurance",
       "b": "exchange",
       "weight": 3
@@ -1327,6 +1361,11 @@
     {
       "a": "coronation registrars",
       "b": "olamide olajolo",
+      "weight": 3
+    },
+    {
+      "a": "customs service",
+      "b": "revenue service",
       "weight": 3
     },
     {
@@ -1402,6 +1441,11 @@
     {
       "a": "exchange",
       "b": "uac of",
+      "weight": 3
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "revenue service",
       "weight": 3
     },
     {
@@ -1491,6 +1535,11 @@
     },
     {
       "a": "mele kyari",
+      "b": "nnpc",
+      "weight": 3
+    },
+    {
+      "a": "midstream and downstream petroleum regulatory authority",
       "b": "nnpc",
       "weight": 3
     },
@@ -1597,11 +1646,6 @@
     {
       "a": "afreximbank",
       "b": "bola tinubu",
-      "weight": 2
-    },
-    {
-      "a": "afreximbank",
-      "b": "dangote",
       "weight": 2
     },
     {
@@ -1866,6 +1910,11 @@
     },
     {
       "a": "bola tinubu",
+      "b": "federal executive council",
+      "weight": 2
+    },
+    {
+      "a": "bola tinubu",
       "b": "hitech construction",
       "weight": 2
     },
@@ -1940,6 +1989,26 @@
       "weight": 2
     },
     {
+      "a": "bureau of public procurement",
+      "b": "central results delivery coordination unit",
+      "weight": 2
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "chijioke adindu ijeoma",
+      "weight": 2
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "george akume",
+      "weight": 2
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "office of the attorney general of the federation",
+      "weight": 2
+    },
+    {
       "a": "central bank of",
       "b": "damian dodo",
       "weight": 2
@@ -1961,12 +2030,12 @@
     },
     {
       "a": "central bank of",
-      "b": "murtala mohammed",
+      "b": "michael akuka",
       "weight": 2
     },
     {
       "a": "central bank of",
-      "b": "national information technology development agency",
+      "b": "murtala mohammed",
       "weight": 2
     },
     {
@@ -1985,8 +2054,38 @@
       "weight": 2
     },
     {
+      "a": "central results delivery coordination unit",
+      "b": "chijioke adindu ijeoma",
+      "weight": 2
+    },
+    {
+      "a": "central results delivery coordination unit",
+      "b": "george akume",
+      "weight": 2
+    },
+    {
+      "a": "central results delivery coordination unit",
+      "b": "office of the attorney general of the federation",
+      "weight": 2
+    },
+    {
+      "a": "chijioke adindu ijeoma",
+      "b": "george akume",
+      "weight": 2
+    },
+    {
+      "a": "chijioke adindu ijeoma",
+      "b": "office of the attorney general of the federation",
+      "weight": 2
+    },
+    {
       "a": "communications commission",
       "b": "ntel",
+      "weight": 2
+    },
+    {
+      "a": "content development and monitoring board",
+      "b": "extractive industries transparency initiative",
       "weight": 2
     },
     {
@@ -1996,7 +2095,12 @@
     },
     {
       "a": "content development and monitoring board",
-      "b": "upstream petroleum regulatory commission",
+      "b": "niger delta development commission",
+      "weight": 2
+    },
+    {
+      "a": "content development and monitoring board",
+      "b": "revenue service",
       "weight": 2
     },
     {
@@ -2046,12 +2150,12 @@
     },
     {
       "a": "customs service",
-      "b": "midstream and downstream petroleum regulatory authority",
+      "b": "extractive industries transparency initiative",
       "weight": 2
     },
     {
       "a": "customs service",
-      "b": "revenue service",
+      "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
@@ -2256,7 +2360,17 @@
     },
     {
       "a": "extractive industries transparency initiative",
-      "b": "revenue service",
+      "b": "musa sarkin adar",
+      "weight": 2
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "niger delta development commission",
+      "weight": 2
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "upstream petroleum regulatory commission",
       "weight": 2
     },
     {
@@ -2307,6 +2421,11 @@
     {
       "a": "fortis global insurance",
       "b": "lasaco assurance",
+      "weight": 2
+    },
+    {
+      "a": "george akume",
+      "b": "office of the attorney general of the federation",
       "weight": 2
     },
     {
@@ -2566,11 +2685,6 @@
     },
     {
       "a": "midstream and downstream petroleum regulatory authority",
-      "b": "nnpc",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream petroleum regulatory authority",
       "b": "port harcourt refining company",
       "weight": 2
     },
@@ -2700,6 +2814,21 @@
       "weight": 2
     },
     {
+      "a": "niger delta development commission",
+      "b": "revenue service",
+      "weight": 2
+    },
+    {
+      "a": "niger delta development commission",
+      "b": "upstream petroleum regulatory commission",
+      "weight": 2
+    },
+    {
+      "a": "nnpc",
+      "b": "upstream petroleum regulatory commission",
+      "weight": 2
+    },
+    {
       "a": "nnpc",
       "b": "utm flng",
       "weight": 2
@@ -2733,72 +2862,7 @@
       "a": "peeyush karnani",
       "b": "sunbeth agro holdco",
       "weight": 2
-    },
-    {
-      "a": "peeyush karnani",
-      "b": "sunbeth treenuts and sesame",
-      "weight": 2
-    },
-    {
-      "a": "peeyush karnani",
-      "b": "uac of",
-      "weight": 2
-    },
-    {
-      "a": "port harcourt refinery",
-      "b": "warri refinery",
-      "weight": 2
-    },
-    {
-      "a": "port harcourt refining company",
-      "b": "tecnimont",
-      "weight": 2
-    },
-    {
-      "a": "port harcourt refining company",
-      "b": "upstream petroleum regulatory authority",
-      "weight": 2
-    },
-    {
-      "a": "sanjiang chemicals",
-      "b": "sanjiang new future consortium",
-      "weight": 2
-    },
-    {
-      "a": "securities and exchange commission",
-      "b": "sunbeth agro holdco",
-      "weight": 2
-    },
-    {
-      "a": "seplat",
-      "b": "utm flng",
-      "weight": 2
-    },
-    {
-      "a": "stallion",
-      "b": "united bank for africa",
-      "weight": 2
-    },
-    {
-      "a": "sunbeth agro holdco",
-      "b": "sunbeth treenuts and sesame",
-      "weight": 2
-    },
-    {
-      "a": "sunbeth agro holdco",
-      "b": "uac of",
-      "weight": 2
-    },
-    {
-      "a": "tecnimont",
-      "b": "warri refining and petrochemical company",
-      "weight": 2
-    },
-    {
-      "a": "upstream petroleum regulatory authority",
-      "b": "warri refining and petrochemical company",
-      "weight": 2
     }
   ],
-  "generated": "2026-12-31 20:36:41"
+  "generated": "2027-01-01 03:51:00"
 }

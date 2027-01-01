@@ -10,6 +10,7 @@ Mentioned in 11 reports tracked by AURA.
 
 ## Appointments and departures
 
+- 1 Jan 2027: **Musa Illiyasu Kwankwaso**, APC chieftain, Kano State
 - 27 Dec 2026: **Bala Wunti**, APC gubernatorial aspirant, Bauchi State
 - 29 Oct 2026: **Uzodimma**, Senatorial Candidate (resignation)
 - 29 Oct 2026: **Okorocha**, Senatorial Candidate (appointment)

@@ -2,15 +2,17 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 40 reports tracked by AURA.
+Mentioned in 42 reports tracked by AURA.
 
-- Mentions tracked: 40
+- Mentions tracked: 42
 - Holdings: 0
-- Recent stories: 3
+- Recent stories: 5
 - Last seen: 29 Dec 2026
 
 ## In the news
 
+- [Tackle petrol affordability challenges, marketers tell Tinubu](https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/) · The Punch · 31 Dec 2026
+- [Nigeria loses N15.32tn amid extractive sector revenue discrepancies](https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 1 Jan 2027
 - [Maidoki’s claims unfair to the 10th House of Representatives, misrepresent refinery reforms](https://blueprint.ng/maidokis-claims-unfair-to-the-10th-house-of-representatives-misrepresent-refinery-reforms-agbese/) · Agbese · 30 Dec 2026
 - [Tinubu Hails Final Investment Decision on $2.5bn NNPC-UTM FLNG, Reaffirms Commitment to Gas Development](https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/) · ThisDay · 31 Dec 2026
 - [Oando, NNPC partner to sell 430MW electricity](https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web) · Punch · 31 Dec 2026

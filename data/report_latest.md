@@ -1,36 +1,38 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2026-12-31 20:35:59 (UTC)
-**Run Window:** 2026-12-31, all runs to 20:35 (run 3 of the day)
+**Generated on:** 2027-01-01 03:50:25 (UTC)
+**Run Window:** 2027-01-01, all runs to 03:50 (run 1 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 17
+- **Total Articles Processed:** 9
 - **High Risk Signals:** 2
 - **Appointments Logged:** 0
-- **Procurement Awards:** 4
+- **Procurement Awards:** 2
 
 ---
 
-# Executive Intelligence Summary: Nigerian Corporate Transparency, PSC and MDA Watch
-**Report date:** 31 December 2026 | **Coverage:** All articles published on 31 December 2026 up to 20:35 (run 3 of the day)
+# Executive Intelligence Summary: 1 January 2027
+
+**Coverage:** All articles published on 2027-01-01 up to 03:50 (run 1 of the day). Eight articles were reviewed.
 
 ### Key Developments
-- **Deadline reported separately:** The Guardian carried a headline-only report that MDAs must conclude 2026 capital procurement by March 2027. ([The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVU9sVTNJTG9sLVp1dmRudjNlQTMzYTFaaXdJTFpYS1I0c2ZadXJ4UkNJQUZrbXdpU2JYOWJtcldJQThERS1ZdHBlRTJhRV9tN2pjdEZHUVJkUklPbVNUNDEtaDg0S2pXeGVrQTA4dlRleXAtRHZtenJZeTFoMHFmT1RvS3VVTjNIZ0tFSzcwQk5yblNqd0tYUzZ3cW45aG8xWEtZLWxoSzNGN293YnJac2djdUpjcFdQTDFIZGI3NG82SzJxQkhpeVFB?oc=5))  
-- **Insurance consolidation:** Insur Investments Limited, sponsored by Cornerstone Insurance, completed its acquisition of a 30.53% stake in AIICO Insurance from LeapFrog III. The deal precedes a proposed merger with combined assets of about N858 billion. ([Nairametrics](https://nairametrics.com/2026/12/31/cornerstone-backed-insur-completes-acquisition-of-30-53-stake-in-aiico-insurance/))  
-- **Gas and power:** The $2.5bn NNPC-UTM FLNG project reached final investment decision, with Afreximbank leading an 11-bank consortium. Separately, Oando and NNPC E&P signed agreements to sell 430MW from the Okpai plant. ([ThisDay](https://www.thisdaylive.com/2026/12/31/tinubu-hails-final-investment-decision-on-2-5bn-nnpc-utm-flng-reaffirms-commitment-to-gas-development/))  
-- **Fincra capital raise:** Share capital rose to N20.74 billion, above the CBN's N20 billion minimum for non-bank forex dealers. ([Nairametrics](https://nairametrics.com/2026/12/31/fincra-raises-share-capital-to-n20-74-billion-in-push-for-cbn-forex-dealer-licence/))  
-- **2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3%**. Nigerian stocks recorded their strongest performance in 19 years, yielding 52.3%. ([Premium Times Nigeria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPelppdWxTUmwxbFJuUlZkdW1GTlh5M1RTQ1JpcVdLVnhkRENOQm5Ka2F1eUVrWFdMS3Q2eGJlYUFrUkN1eXBvQzVUWmxPOEp2NkhrR0tlVl9uOURoWjlHQVRtZUtkWmFZbEFWZDBaalhlWGpWejZIa1JNZEZBc0ZLZXRjVEdudlYwSjlIQ2ZKdmhCNVhKRU1JeUZrNXdxTEFzN0ZIQnBHU3JicFhoYWh6aEdzSzBSX1FJSVNzcDc1eDZsMWQxT1NHVGF1cmdyZGtsa3JvRHpmM1k?oc=5))  
+
+- **Procurement controls:** The BPP warned MDAs that awarding a contract without a procurement plan is a criminal offence. Works contracts of N10bn and above, and goods and services contracts of N5bn and above, need FEC approval and a BPP no-objection certificate. The 2026 capital budget implementation period now runs to March 2027. ([Punch](https://punchng.com/bpp-warns-mdas-against-procurement-breaches-in-2026-budget/?utm_source=rss.punchng.com&utm_medium=web))  
+- **CBN data localisation:** The CBN moved the payment data localisation deadline from 1 January 2027 to 30 September 2027. Sanctions-based verification begins 1 October 2027. Only 59% of surveyed institutions were ready for the original date. ([Nairametrics](https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/))  
+- **Other items:** NIMASA pledged stronger MARPOL compliance. Kwankwaso endorsed the proposed N3.2tn Niger-Atlantic Gateway project, which has no reported contractor or award. ([ThisDay](https://www.thisdaylive.com/2027/01/01/nimasa-set-to-strengthen-offshore-waste-reception-facility-regulatory-compliance/))  
 
 ### High Risk Alerts
-- **NDC to Tinubu: Open the Books on Chagoury**. The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury. ([ThisDay](https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/))  
+
+- **Extractive revenue leakage (risk 78):** NEITI identified $3.67bn (about N5.41tn) in unresolved oil and gas payment discrepancies. It also found N7.3bn in statutory liabilities owed by 809 mining companies and N4.09bn in unreconciled solid minerals transactions. ([Punch](https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Abuja second runway (risk 62):** The cost grew from N45bn in 2009 to a projected N400bn. A N532bn variation demand was disputed, a contractor withdrew, and no detailed cost breakdown has been provided. ([The Punch](https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/))  
 
 ### Beneficial Ownership & PSC Disclosures
-- **NDC to Tinubu: Open the Books on Chagoury**. The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury. ([ThisDay](https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/))  
+
+- No verified significant-control holdings appear in today's data, so there are no holders, percentages or pending filings to report. The PETROAN article mentions a proposed equity split, but it carries no verified PSC record. ([The Punch](https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/))  
 
 ### Procurement & Board Changes
-- **Gombe hospitals:** The state approved N10.29 billion for upgrading Dukku, Billiri and Deba General Hospitals, with a 16-week completion target. No contractor was named. ([nairametrics](https://nairametrics.com/2026/12/31/gombe-approves-n10-29-billion-to-upgrade-dukku-billiri-deba-hospitals/))  
-- **Federal approval thresholds:** Goods and services contracts of N5bn and above, and works of N10bn and above, require FEC approval and a BPP certificate of no objection. MDAs must publish awards monthly. ([Punch](https://punchng.com/budget-extension-bpp-warns-mdas-against-procurement-violations/?utm_source=rss.punchng.com&utm_medium=web))  
-- **NDC to Tinubu: Open the Books on Chagoury**. The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury. ([ThisDay](https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/))  
-- **Okpai power deal:** The agreements are expected to yield about $210m annually over 10 years, with commercial operations targeted for February 2027. ([Punch](https://punchng.com/oando-nnpc-partner-to-sell-430mw-electricity/?utm_source=rss.punchng.com&utm_medium=web))  
+
+- **Abuja runway:** The Federal Ministry of Aviation and Aerospace Development is the procuring agency. CCECC is named as contractor, with a projected cost of N400bn and a N532bn variation demand. Minister Keyamo announced that President Tinubu approved the project. ([The Punch](https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/))  
+- **Gombe roads:** The State Executive Council approved three road projects worth N52.37bn. These include N49bn for reconstruction of the Dukku-Wawa-Biri-Wuro Bapparu Road, awarded to CCECC Nigeria Limited. Maritalia Nigeria Limited is also named. The council also approved 5,243 civil service recruits and the upgrade of three hospitals at about N9.6bn. ([The Punch](https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*

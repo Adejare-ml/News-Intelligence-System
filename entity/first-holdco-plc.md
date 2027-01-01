@@ -6,12 +6,9 @@ Mentioned in 20 reports tracked by AURA.
 
 - Mentions tracked: 20
 - Holdings: 0
-- Recent stories: 1
 - Last seen: 23 Oct 2026
 
-## In the news
-
-- [Dangote Refinery, Others Push New Listings on NGX to N84tn](https://www.thisdaylive.com/2026/12/28/dangote-refinery-others-push-new-listings-on-ngx-to-n84tn/) · ThisDay · 28 Dec 2026
+AURA has no recent reporting on First HoldCo Plc yet.
 
 ---
 
