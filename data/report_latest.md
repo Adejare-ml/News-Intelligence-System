@@ -1,38 +1,35 @@
 # PSC & Company Daily Intelligence Report
-**Generated on:** 2027-01-01 03:50:25 (UTC)
-**Run Window:** 2027-01-01, all runs to 03:50 (run 1 of the day)
+**Generated on:** 2027-01-01 15:52:26 (UTC)
+**Run Window:** 2027-01-01, all runs to 15:52 (run 2 of the day)
 
 ## Summary Statistics
-- **Total Articles Processed:** 9
+- **Total Articles Processed:** 20
 - **High Risk Signals:** 2
-- **Appointments Logged:** 0
+- **Appointments Logged:** 1
 - **Procurement Awards:** 2
 
 ---
 
-# Executive Intelligence Summary: 1 January 2027
-
-**Coverage:** All articles published on 2027-01-01 up to 03:50 (run 1 of the day). Eight articles were reviewed.
+# Executive Intelligence Summary: Nigerian Corporate Transparency & MDA Watch
+**Report date:** 1 January 2027 | **Coverage:** all articles published on 1 January 2027 up to 15:52 (run 2 of the day)
 
 ### Key Developments
-
-- **Procurement controls:** The BPP warned MDAs that awarding a contract without a procurement plan is a criminal offence. Works contracts of N10bn and above, and goods and services contracts of N5bn and above, need FEC approval and a BPP no-objection certificate. The 2026 capital budget implementation period now runs to March 2027. ([Punch](https://punchng.com/bpp-warns-mdas-against-procurement-breaches-in-2026-budget/?utm_source=rss.punchng.com&utm_medium=web))  
-- **CBN data localisation:** The CBN moved the payment data localisation deadline from 1 January 2027 to 30 September 2027. Sanctions-based verification begins 1 October 2027. Only 59% of surveyed institutions were ready for the original date. ([Nairametrics](https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/))  
-- **Other items:** NIMASA pledged stronger MARPOL compliance. Kwankwaso endorsed the proposed N3.2tn Niger-Atlantic Gateway project, which has no reported contractor or award. ([ThisDay](https://www.thisdaylive.com/2027/01/01/nimasa-set-to-strengthen-offshore-waste-reception-facility-regulatory-compliance/))  
+- **CBN data localisation:** The deadline moved from 1 January to 30 September 2027. Verification starts 1 October, with sanctions for non-compliance. Ultimate beneficial ownership (UBO) disclosure and market structure requirements are unchanged. ([ThisDay](https://www.thisdaylive.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/))  
+- **Coalition backs NNPC’s proposed equity partnership for Port Harcourt, Warri refineries**. A coalition has publicly backed the Nigerian National Petroleum Company's (NNPC) proposed equity partnership for the Port Harcourt and Warri refineries. ([Vanguard News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMFpOZzVfQnQxSHB2Yms0b19SYXk1NlZSaWE4Q1VQWFJXbWM0elF0d3k3X2RJNWRYZW1mWnowcmt3THdqRHFUMVpoeDhHTmVhUFV2SVFueHpCNlBwMTVQWVpVeVZqLURycUxEQkd2bWhidTg0d3VzX0VPQTA3RDAyR3B2eHV4emtZS05EZkRGVWhPMWIyaDRRQ2V1THBXODdyTUdBZ0d5QzRSUmI0cmdoNUZTU2QyaTdHc2p2Wk1n0gHDAUFVX3lxTFA4bFl6S2t0NGdFOUhrNDF6aTU1N3Jtczc3eU1CcjRscG1HZDNfeUpCZGVidGhXSjNiMTJ6QzRyWEJ6LTVwcGlyam1nNmcwbGJrMkstUEdyQVZYTThZVUxsbFFRVUd4ejF6X1JEck9zYzdVckVOYjhaUzhPR2JZWUtla3ZCRlZMTkdzeGZ0N3FCdGkxQk0xQnNEU2E3NWVpZ3RCSkJ6Y0hNeEk0U2Q5ZlNrcnVrNld2bXdMV1UzTG9mWGZPcw?oc=5))  
+- **ExxonMobil eyes over 70,000bpd from Nigeria’s Usan oilfield**. ExxonMobil is targeting production of over 70,000 barrels per day from Nigeria's Usan oilfield, according to a Punch Newspapers report. ([Punch Newspapers](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnk1X0JCa05YT2RjeHY3V3FqV29vdWJrUEJYandPN3g1WktxSkw1eXlnNFhyclVXNld5OWlsamRoZDN6bndlOFJLYkVtSmR6QXd4YkhCM1ExUHlBQk8wNnE1bEpHdEtkVlR0QlA0bldIXzJxbExzN1Q1dk94aVNvdm40dGM?oc=5))  
 
 ### High Risk Alerts
-
-- **Extractive revenue leakage (risk 78):** NEITI identified $3.67bn (about N5.41tn) in unresolved oil and gas payment discrepancies. It also found N7.3bn in statutory liabilities owed by 809 mining companies and N4.09bn in unreconciled solid minerals transactions. ([Punch](https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web))  
-- **Abuja second runway (risk 62):** The cost grew from N45bn in 2009 to a projected N400bn. A N532bn variation demand was disputed, a contractor withdrew, and no detailed cost breakdown has been provided. ([The Punch](https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/))  
+- **Nigeria loses N15.32tn amid extractive sector revenue discrepancies**. The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified about N15.32tn in potentially unremitted or unreconciled extractive sector revenue across three audit reports covering 2024. ([Punch](https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web))  
 
 ### Beneficial Ownership & PSC Disclosures
-
-- No verified significant-control holdings appear in today's data, so there are no holders, percentages or pending filings to report. The PETROAN article mentions a proposed equity split, but it carries no verified PSC record. ([The Punch](https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/))  
+- **Tony Elumelu, Seplat Energy Plc:** 22.05%, held **indirectly** through Heirs Energies and Heirs Holdings. The change type is "updated". PEP status: No. No regulatory filing reference is given, so the filing status is unconfirmed. ([Nairametrics](https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/))  
+- **Tony Elumelu, Seplat Energy Plc (second record):** 20.07%, held **indirectly** through Heirs Holdings. The change type is "disclosed". PEP status: No. No filing reference is given. ([The Punch](https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/))  
 
 ### Procurement & Board Changes
-
-- **Abuja runway:** The Federal Ministry of Aviation and Aerospace Development is the procuring agency. CCECC is named as contractor, with a projected cost of N400bn and a N532bn variation demand. Minister Keyamo announced that President Tinubu approved the project. ([The Punch](https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/))  
-- **Gombe roads:** The State Executive Council approved three road projects worth N52.37bn. These include N49bn for reconstruction of the Dukku-Wawa-Biri-Wuro Bapparu Road, awarded to CCECC Nigeria Limited. Maritalia Nigeria Limited is also named. The council also approved 5,243 civil service recruits and the upgrade of three hospitals at about N9.6bn. ([The Punch](https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/))  
+- **BPP circular:** The 2026 capital budget implementation period was extended to March 2027. Awarding a contract without a procurement plan is a criminal offence, punishable by up to three years' imprisonment or a N10m fine. ([Punch](https://punchng.com/bpp-warns-mdas-against-procurement-breaches-in-2026-budget/?utm_source=rss.punchng.com&utm_medium=web))  
+- **Federal Government guidelines:** MDAs were directed to comply strictly with the Public Procurement Act, 2007. ([Vanguard](https://www.vanguardngr.com/2027/01/fg-introduces-new-procurement-guidelines/))  
+- **Seplat board:** Udoma Udo Udoma retired as chairman on 31 December 2026. Roger Brown stepped down as CEO on 31 July 2026 and was succeeded by Effiong Okon on 1 August 2026. ([The Punch](https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/))  
+- **Suswam case:** The appellate panel held that former Finance Commissioner Omodachi Okolobia still has a case to answer on counts 8 to 11. ([ThisDay](https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/))  
 
 ---
 *Report compiled cloud-based by AURA Intelligence Scheduler (engine: claude).*
