@@ -3,29 +3,29 @@
     {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
-      "recent_avg": 25.3,
+      "recent_avg": 26.5,
       "previous_avg": 55.0,
-      "delta": -29.7,
-      "recent_mentions": 7,
+      "delta": -28.5,
+      "recent_mentions": 8,
       "previous_mentions": 1
-    },
-    {
-      "key": "customs service",
-      "label": "Nigeria Customs Service",
-      "recent_avg": 51.7,
-      "previous_avg": 22.5,
-      "delta": 29.2,
-      "recent_mentions": 3,
-      "previous_mentions": 6
     },
     {
       "key": "national insurance commission",
       "label": "National Insurance Commission",
       "recent_avg": 51.0,
-      "previous_avg": 27.3,
-      "delta": 23.7,
+      "previous_avg": 23.5,
+      "delta": 27.5,
       "recent_mentions": 2,
-      "previous_mentions": 3
+      "previous_mentions": 2
+    },
+    {
+      "key": "customs service",
+      "label": "Nigeria Customs Service",
+      "recent_avg": 51.7,
+      "previous_avg": 26.0,
+      "delta": 25.7,
+      "recent_mentions": 3,
+      "previous_mentions": 5
     },
     {
       "key": "seplat energy",
@@ -55,15 +55,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "economic and financial crimes commission",
-      "label": "Economic and Financial Crimes Commission",
-      "recent_avg": 35.0,
-      "previous_avg": 53.2,
-      "delta": -18.2,
-      "recent_mentions": 2,
-      "previous_mentions": 6
-    },
-    {
       "key": "lagos state government",
       "label": "Lagos State Government",
       "recent_avg": 30.0,
@@ -71,15 +62,6 @@
       "delta": 17.1,
       "recent_mentions": 2,
       "previous_mentions": 7
-    },
-    {
-      "key": "central bank of",
-      "label": "Central Bank of Nigeria",
-      "recent_avg": 26.5,
-      "previous_avg": 39.7,
-      "delta": -13.2,
-      "recent_mentions": 8,
-      "previous_mentions": 16
     },
     {
       "key": "nnpc",
@@ -100,6 +82,15 @@
       "previous_mentions": 1
     },
     {
+      "key": "central bank of",
+      "label": "Central Bank of Nigeria",
+      "recent_avg": 26.3,
+      "previous_avg": 37.7,
+      "delta": -11.4,
+      "recent_mentions": 9,
+      "previous_mentions": 15
+    },
+    {
       "key": "extractive industries transparency initiative",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "recent_avg": 70.0,
@@ -114,7 +105,7 @@
       "recent_avg": 35.0,
       "previous_avg": 45.0,
       "delta": -10.0,
-      "recent_mentions": 2,
+      "recent_mentions": 3,
       "previous_mentions": 1
     },
     {
@@ -145,6 +136,15 @@
       "previous_mentions": 1
     },
     {
+      "key": "economic and financial crimes commission",
+      "label": "Economic and Financial Crimes Commission",
+      "recent_avg": 41.7,
+      "previous_avg": 49.8,
+      "delta": -8.1,
+      "recent_mentions": 3,
+      "previous_mentions": 5
+    },
+    {
       "key": "utm offshore",
       "label": "UTM Offshore Limited",
       "recent_avg": 17.5,
@@ -152,15 +152,6 @@
       "delta": -7.5,
       "recent_mentions": 2,
       "previous_mentions": 2
-    },
-    {
-      "key": "bola tinubu",
-      "label": "Bola Tinubu",
-      "recent_avg": 29.5,
-      "previous_avg": 23.3,
-      "delta": 6.2,
-      "recent_mentions": 11,
-      "previous_mentions": 3
     },
     {
       "key": "mtn",
@@ -179,8 +170,17 @@
       "delta": -5.8,
       "recent_mentions": 3,
       "previous_mentions": 6
+    },
+    {
+      "key": "delta state government",
+      "label": "Delta State Government",
+      "recent_avg": 17.5,
+      "previous_avg": 23.0,
+      "delta": -5.5,
+      "recent_mentions": 2,
+      "previous_mentions": 5
     }
   ],
   "window_days": 7,
-  "generated": "2027-01-01 15:53:03"
+  "generated": "2027-01-01 20:54:04"
 }
