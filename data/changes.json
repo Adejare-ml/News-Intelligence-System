@@ -1,40 +1,19 @@
 {
-  "new_companies": [
-    "Agilitee",
-    "Benue Investment and Property Company Limited",
-    "CRCC",
-    "ExxonMobil",
-    "Kaks",
-    "Treadway",
-    "Usan oilfield"
-  ],
+  "new_companies": [],
   "new_people": [
-    "Engr. Effiong Okon",
-    "Gabriel Suswam",
-    "Mohammed Ambi-Usi Danjuma",
-    "Omodachi Okolobia",
-    "Roger Brown",
-    "Senator Udoma Udo Udoma",
-    "Suswam"
+    "Dapo Abiodun"
   ],
   "psc_added": [],
   "psc_removed": [],
-  "psc_changed": [
-    {
-      "person": "Tony Elumelu",
-      "company": "Seplat Energy Plc",
-      "from": 22.05,
-      "to": 20.07
-    }
-  ],
+  "psc_changed": [],
   "new_high_risk": [],
   "counts": {
-    "new_companies": 7,
-    "new_people": 7,
+    "new_companies": 0,
+    "new_people": 1,
     "psc_added": 0,
     "psc_removed": 0,
-    "psc_changed": 1,
+    "psc_changed": 0,
     "new_high_risk": 0
   },
-  "generated": "2027-01-01 15:52:52"
+  "generated": "2027-01-01 20:53:56"
 }

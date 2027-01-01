@@ -11,7 +11,7 @@ Mentioned in 5 reports tracked by AURA.
 
 ## In the news
 
-- [Appeal Court Discharges Former Benue Governor Suswam in Alleged N3.1bn Fraud](https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/) · ThisDay · 1 Jan 2027
+- [Alleged ₦3.1bn Fraud: EFCC Heads To Supreme Court As Appeal Court Acquits Suswam](https://www.naijanews.com/2027/01/01/alleged-%E2%82%A63-1bn-fraud-efcc-heads-to-supreme-court-as-appeal-court-acquits-suswam/) · naijanews · 1 Jan 2027
 
 ---
 

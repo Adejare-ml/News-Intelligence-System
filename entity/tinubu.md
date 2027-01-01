@@ -6,7 +6,7 @@ Mentioned in 11 reports tracked by AURA.
 
 - Mentions tracked: 11
 - Holdings: 0
-- Recent stories: 7
+- Recent stories: 6
 - Last seen: 1 Aug 2026
 
 ## In the news

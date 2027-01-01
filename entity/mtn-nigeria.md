@@ -6,13 +6,12 @@ Mentioned in 28 reports tracked by AURA.
 
 - Mentions tracked: 28
 - Holdings: 0
-- Recent stories: 2
+- Recent stories: 1
 - Last seen: 30 Dec 2026
 
 ## In the news
 
 - [Airtel secures NCC approval for 20MHz NTEL spectrum acquisition](https://nairametrics.com/2026/12/30/airtel-secures-ncc-approval-for-20mhz-ntel-spectrum-acquisition/) · Nairametrics · 30 Dec 2026
-- [NCC clears MTN Nigeria's N754bn Mafab spectrum deal covering all 36 states](https://www.legit.ng/business-economy/technology/1749064-mtn-nigeria-ncc-approval-buy-mafabs-5g-spectrum-n754-billion-deal/) · legit · 29 Dec 2026
 
 ## Often named with
 
