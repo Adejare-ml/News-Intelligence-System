@@ -1,29 +1,40 @@
 {
-  "new_companies": [],
+  "new_companies": [
+    "Africa Hyperscalers",
+    "African Circle Pollution Management Limited",
+    "CCECC Nigeria Limited",
+    "Maritalia Nigeria Limited",
+    "Tantita Security Services Limited",
+    "XPO Marine Services Limited"
+  ],
   "new_people": [
-    "Chijioke-Adindu Ijeoma",
-    "George Akume",
-    "Inuwa Yahaya",
-    "Mohammed Fawu",
-    "Prof. Danladi Bojude",
-    "Sam Omale"
+    "Abubakar Danjuma Umar",
+    "Babatunde Omotoba",
+    "Billy Gillis-Harry",
+    "Dayo Mobereola",
+    "Fatai Taiye",
+    "Muazu Shehu",
+    "Muhammadu Yahaya",
+    "Musa Illiyasu Kwankwaso",
+    "Shehu Abdullahi"
   ],
-  "psc_added": [
-    {
-      "person": "Gilbert Chagoury",
-      "company": "Hitech Construction"
-    }
-  ],
+  "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [],
+  "new_high_risk": [
+    {
+      "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
+      "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
+      "risk": 78.0
+    }
+  ],
   "counts": {
-    "new_companies": 0,
-    "new_people": 6,
-    "psc_added": 1,
+    "new_companies": 6,
+    "new_people": 9,
+    "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 0
+    "new_high_risk": 1
   },
-  "generated": "2026-12-31 20:36:32"
+  "generated": "2027-01-01 03:50:53"
 }

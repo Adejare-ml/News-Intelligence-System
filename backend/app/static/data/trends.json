@@ -1,8 +1,14 @@
 {
   "window_days": 7,
-  "recent_articles": 74,
-  "previous_articles": 173,
+  "recent_articles": 77,
+  "previous_articles": 172,
   "rising": [
+    {
+      "term": "tinubu",
+      "recent": 11,
+      "previous": 4,
+      "change": 7
+    },
     {
       "term": "begins",
       "recent": 5,
@@ -10,9 +16,9 @@
       "change": 5
     },
     {
-      "term": "tinubu",
-      "recent": 9,
-      "previous": 5,
+      "term": "hails",
+      "recent": 5,
+      "previous": 1,
       "change": 4
     },
     {
@@ -56,20 +62,14 @@
       "recent": 4,
       "previous": 0,
       "change": 4
-    },
-    {
-      "term": "ncc",
-      "recent": 5,
-      "previous": 2,
-      "change": 3
     }
   ],
   "falling": [
     {
       "term": "nnpc",
-      "recent": 6,
+      "recent": 5,
       "previous": 30,
-      "change": -24
+      "change": -25
     },
     {
       "term": "nmdpra",
@@ -79,15 +79,9 @@
     },
     {
       "term": "cbn",
-      "recent": 2,
+      "recent": 4,
       "previous": 14,
-      "change": -12
-    },
-    {
-      "term": "gas",
-      "recent": 6,
-      "previous": 17,
-      "change": -11
+      "change": -10
     },
     {
       "term": "dangote",
@@ -102,13 +96,19 @@
       "change": -10
     },
     {
-      "term": "lagos",
-      "recent": 4,
-      "previous": 13,
+      "term": "sign",
+      "recent": 0,
+      "previous": 10,
+      "change": -10
+    },
+    {
+      "term": "gas",
+      "recent": 6,
+      "previous": 15,
       "change": -9
     },
     {
-      "term": "project",
+      "term": "lagos",
       "recent": 4,
       "previous": 13,
       "change": -9
@@ -129,18 +129,18 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 47,
+      "recent": 51,
       "previous": 88
     },
     {
       "category": "Company",
-      "recent": 25,
-      "previous": 59
+      "recent": 24,
+      "previous": 60
     },
     {
       "category": "Legal",
       "recent": 1,
-      "previous": 24
+      "previous": 22
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2026-12-31 20:36:41"
+  "generated": "2027-01-01 03:51:00"
 }

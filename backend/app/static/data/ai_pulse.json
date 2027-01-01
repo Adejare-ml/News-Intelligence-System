@@ -1,93 +1,93 @@
 {
-  "generated": "2026-12-31 20:36:34",
+  "generated": "2027-01-01 03:50:54",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 3684,
+      "likes": 3767,
       "downloads": 0
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "task": "any-to-any",
-      "likes": 936,
+      "likes": 967,
       "downloads": 3182
-    },
-    {
-      "id": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "task": "text-generation",
-      "likes": 1231,
-      "downloads": 21384
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12649,
+      "likes": 12689,
       "downloads": 639930
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "task": "text-generation",
+      "likes": 1245,
+      "downloads": 21384
     },
     {
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "task": "text-to-video",
-      "likes": 678,
+      "likes": 689,
       "downloads": 1919
-    },
-    {
-      "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "task": "image-text-to-text",
-      "likes": 2600,
-      "downloads": 115570
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 1002,
+      "likes": 1018,
       "downloads": 22587
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "task": "image-text-to-text",
+      "likes": 2611,
+      "downloads": 115570
     },
     {
       "id": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "task": "image-text-to-text",
-      "likes": 664,
+      "likes": 669,
       "downloads": 7607
     }
   ],
   "papers": [
     {
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "url": "https://huggingface.co/papers/2612.47693",
-      "upvotes": 0
-    },
-    {
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "url": "https://huggingface.co/papers/2612.49042",
-      "upvotes": 0
-    },
-    {
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "url": "https://huggingface.co/papers/2612.29415",
-      "upvotes": 0
-    },
-    {
-      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-      "url": "https://huggingface.co/papers/2612.44631",
-      "upvotes": 0
-    },
-    {
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "url": "https://huggingface.co/papers/2612.46643",
-      "upvotes": 2
-    },
-    {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "url": "https://huggingface.co/papers/2612.41457",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
       "upvotes": 4
+    },
+    {
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "upvotes": 1
+    },
+    {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "upvotes": 1
+    },
+    {
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.45789",
+      "upvotes": 0
+    },
+    {
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "upvotes": 1
+    },
+    {
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "url": "https://huggingface.co/papers/2612.36047",
+      "upvotes": 0
     }
   ]
 }

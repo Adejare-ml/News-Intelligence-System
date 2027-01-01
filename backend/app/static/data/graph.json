@@ -13,16 +13,16 @@
       "risk": "Critical"
     },
     {
-      "id": "e534e0dfb211",
-      "label": "CBN",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
       "id": "d911eb1cbbc7",
       "label": "NNPC Limited",
       "type": "company",
       "risk": "Medium"
+    },
+    {
+      "id": "e534e0dfb211",
+      "label": "CBN",
+      "type": "company",
+      "risk": "Low"
     },
     {
       "id": "9ed3f0f5bb2d",
@@ -121,14 +121,26 @@
       "risk": "High"
     },
     {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
+      "id": "94829950b1b7",
+      "label": "North-East Development Commission",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "c06f2d9a3df8",
-      "label": "National Insurance Commission",
+      "id": "c25544734c7e",
+      "label": "Nigerian Content Development and Monitoring Board",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -139,26 +151,38 @@
       "risk": "Low"
     },
     {
-      "id": "1613f8dac921",
-      "label": "House of Representatives",
+      "id": "bbdd3227478f",
+      "label": "Niger Delta Development Commission",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "0ea00150bb02",
-      "label": "Securities and Exchange Commission",
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "7d0b46bbd4a7",
-      "label": "World Bank",
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "f6ea64bf1db3",
-      "label": "Federal Competition and Consumer Protection Commission",
+      "id": "a61e97dc06d8",
+      "label": "Nigerian Midstream and Downstream Petroleum Regulatory Authority",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7f50eb5ca259",
+      "label": "Yobe State Government",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "387e8dea8fb6",
+      "label": "Nigerian Maritime Administration and Safety Agency",
       "type": "agency",
       "risk": "Low"
     },
@@ -169,14 +193,14 @@
       "risk": "Low"
     },
     {
-      "id": "0b13ce42ec66",
-      "label": "Nigeria Democratic Congress",
+      "id": "95368915b67a",
+      "label": "Bureau of Public Procurement",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "95368915b67a",
-      "label": "Bureau of Public Procurement",
+      "id": "71c59636e7a3",
+      "label": "Federal Executive Council",
       "type": "agency",
       "risk": "Low"
     },
@@ -187,44 +211,14 @@
       "risk": "Low"
     },
     {
-      "id": "3933ac79ce03",
-      "label": "Corporate Affairs Commission",
+      "id": "3a855b071fef",
+      "label": "Nigeria Revenue Service",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "6eac15c47af6",
-      "label": "NNPC",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "bfc1f02f682e",
-      "label": "Delta State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "3b41237fb8e0",
-      "label": "Transmission Company of Nigeria",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "cd76249f84cf",
-      "label": "Nigerian Exchange Limited",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "6c86f58ac99d",
-      "label": "Nigerian Bulk Electricity Trading Plc",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "10a4c08e9e52",
-      "label": "National Democratic Coalition",
+      "id": "a75518830b0f",
+      "label": "National Information Technology Development Agency",
       "type": "agency",
       "risk": "Low"
     },
@@ -235,14 +229,134 @@
       "risk": "Low"
     },
     {
-      "id": "0b7e2c68551a",
-      "label": "Federal Medical Centre, Kumo",
+      "id": "4d9eb2ed10fc",
+      "label": "Nnamdi Azikiwe International Airport",
       "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "95d781a28ec9",
+      "label": "Federal Ministry of Aviation and Aerospace Development",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "18bc77b97b9c",
+      "label": "Festus Keyamo",
+      "type": "person",
       "risk": "Low"
     },
     {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "4b80ca311098",
+      "label": "Hadi Sirika",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "8ad929872c06",
+      "label": "Federal Ministry of Aviation",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "b67679a30898",
+      "label": "Michael Akuka",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "83fc0363b9ff",
+      "label": "Musa Sarkin Adar",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "8ee9fa6f080d",
+      "label": "Chijioke-Adindu Ijeoma",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f3a36c299474",
+      "label": "George Akume",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "0ae4d85f7a18",
+      "label": "Babatunde Omotoba",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "54c0f843b522",
+      "label": "Muhammadu Yahaya",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "9c6b7a0e75a1",
+      "label": "Muazu Shehu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "47933af40239",
+      "label": "Shehu Abdullahi",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "fe97c213cdfa",
+      "label": "Musa Illiyasu Kwankwaso",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "55322a992b40",
+      "label": "Dayo Mobereola",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "6cb7a08f9437",
+      "label": "Fatai Taiye",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "15da834c8467",
+      "label": "Abubakar Danjuma Umar",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "10727d6e953c",
+      "label": "African Circle Pollution Management Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "21f99e825443",
+      "label": "Billy Gillis-Harry",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "21c1e1321f0a",
+      "label": "Petroleum Products Retail Outlets Owners Association of Nigeria",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "3c3d9823f557",
+      "label": "Joseph Obele",
       "type": "person",
       "risk": "Low"
     },
@@ -301,6 +415,12 @@
       "risk": "Low"
     },
     {
+      "id": "1613f8dac921",
+      "label": "House of Representatives",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "ed34bcfb31a8",
       "label": "Garba Musa Maidoki",
       "type": "person",
@@ -325,142 +445,16 @@
       "risk": "Low"
     },
     {
-      "id": "64ffe603064e",
-      "label": "Karima Ola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "1fe1316833c7",
-      "label": "LeapFrog Investments",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "5eaaf011c34e",
-      "label": "Babatunde Fajemirokun",
-      "type": "person",
-      "risk": "Low"
+      "id": "a7d46efe3af5",
+      "label": "Insur Investments Limited",
+      "type": "psc",
+      "risk": "High"
     },
     {
       "id": "b1dd9c02fcea",
       "label": "AIICO Insurance Plc",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "8ee9fa6f080d",
-      "label": "Chijioke-Adindu Ijeoma",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f3a36c299474",
-      "label": "George Akume",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "666b0ef0d61a",
-      "label": "Sam Omale",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "faf949dddcb9",
-      "label": "Mohammed Fawu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "4da4f1e97dc3",
-      "label": "Prof. Danladi Bojude",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "0f1561679f74",
-      "label": "Inuwa Yahaya",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "292e5aa14acd",
-      "label": "David Umahi",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "85202a23b64f",
-      "label": "Magnus Abe",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "a4cf80685d2b",
-      "label": "Dinesh Balsingh",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "00cfabcba6be",
-      "label": "Airtel Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "fd75349818f5",
-      "label": "Segun Ajayi-Kadir",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "fe0bc9447e28",
-      "label": "Manufacturers Association of Nigeria",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "18bc77b97b9c",
-      "label": "Festus Keyamo",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "c3873ece9e31",
-      "label": "Uto Ukpanah",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "fd7d1376d4af",
-      "label": "MTN Nigeria Communications Plc",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "faacb8dfad85",
-      "label": "Agbese",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "afe57bb608e3",
-      "label": "Karl Toriola",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "a7d46efe3af5",
-      "label": "Insur Investments Limited",
-      "type": "psc",
-      "risk": "High"
+      "risk": "Medium"
     },
     {
       "id": "61c741942f8b",
@@ -637,6 +631,30 @@
       "risk": "Medium"
     },
     {
+      "id": "55f9249be55b",
+      "label": "Ministry of Works and Infrastructure, Gombe State",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "6364bdceb272",
+      "label": "CCECC Nigeria Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "baf6989fe0cd",
+      "label": "Federal Government of Nigeria (Federal Ministry of Aviation and Aerospace Development)",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "276ded96d9f2",
+      "label": "China Civil Engineering Construction Corporation (CCECC)",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
       "id": "a3b409f760d2",
       "label": "Chagoury-linked firms (allegedly, including Hitech Construction)",
       "type": "company",
@@ -697,8 +715,8 @@
       "risk": "Low"
     },
     {
-      "id": "71c59636e7a3",
-      "label": "Federal Executive Council",
+      "id": "6eac15c47af6",
+      "label": "NNPC",
       "type": "agency",
       "risk": "Low"
     },
@@ -775,36 +793,114 @@
       "risk": "Low"
     },
     {
-      "id": "bbdd3227478f",
-      "label": "Niger Delta Development Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "ad9545949768",
       "label": "Construction firm (unnamed in article)",
-      "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "a5443515f025",
-      "label": "Nigerian Electricity Regulatory Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0c25b2dab487",
-      "label": "Eligible Local Meter Manufacturers and Assemblers (LMMAs) and Meter Asset Providers (MAPs)",
       "type": "company",
       "risk": "Low"
     }
   ],
   "edges": [
     {
+      "id": "6b3fcf8a0e89",
+      "from": "18bc77b97b9c",
+      "to": "95d781a28ec9",
+      "label": "Appointed as Minister of Aviation and Aerospace Development"
+    },
+    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
-      "label": "Appointed as President of Nigeria"
+      "label": "Appointed as President"
+    },
+    {
+      "id": "3a7bc85f8491",
+      "from": "4b80ca311098",
+      "to": "8ad929872c06",
+      "label": "Appointed as Former Minister of Aviation"
+    },
+    {
+      "id": "5687f9554f3f",
+      "from": "b67679a30898",
+      "to": "4c7e8211e98f",
+      "label": "Appointed as Director of Corporate Communications and Investor Relations Department"
+    },
+    {
+      "id": "fc32d7724bd4",
+      "from": "83fc0363b9ff",
+      "to": "85a88efc62db",
+      "label": "Appointed as Executive Secretary, NEITI"
+    },
+    {
+      "id": "ad0018e3ced6",
+      "from": "8ee9fa6f080d",
+      "to": "95368915b67a",
+      "label": "Appointed as Head of Press and Public Relations, Bureau of Public Procurement"
+    },
+    {
+      "id": "be40db9ccf19",
+      "from": "f3a36c299474",
+      "to": "0c2be969618b",
+      "label": "Appointed as Secretary to the Government of the Federation"
+    },
+    {
+      "id": "8710937e5f0d",
+      "from": "0ae4d85f7a18",
+      "to": "8ad929872c06",
+      "label": "Appointed as Former Minister of Aviation"
+    },
+    {
+      "id": "d27266cfc8ff",
+      "from": "54c0f843b522",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Governor of Gombe State"
+    },
+    {
+      "id": "49f48c724939",
+      "from": "9c6b7a0e75a1",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Head of Civil Service"
+    },
+    {
+      "id": "9c2586fd9bdb",
+      "from": "47933af40239",
+      "to": "88ddee7fc08f",
+      "label": "Appointed as Commissioner for Works and Infrastructure"
+    },
+    {
+      "id": "72d21f7d3c5c",
+      "from": "fe97c213cdfa",
+      "to": "283e1d4aa831",
+      "label": "Appointed as APC chieftain, Kano State"
+    },
+    {
+      "id": "87120060c361",
+      "from": "55322a992b40",
+      "to": "387e8dea8fb6",
+      "label": "Appointed as Director General, NIMASA"
+    },
+    {
+      "id": "9922b6ab3960",
+      "from": "6cb7a08f9437",
+      "to": "387e8dea8fb6",
+      "label": "Appointed as Executive Director, Operations, NIMASA"
+    },
+    {
+      "id": "428b92feeec6",
+      "from": "15da834c8467",
+      "to": "10727d6e953c",
+      "label": "Appointed as Managing Director"
+    },
+    {
+      "id": "a93d6056580f",
+      "from": "21f99e825443",
+      "to": "21c1e1321f0a",
+      "label": "Appointed as PETROAN National President"
+    },
+    {
+      "id": "d671c086d83b",
+      "from": "3c3d9823f557",
+      "to": "21c1e1321f0a",
+      "label": "Appointed as PETROAN National Public Relations Officer"
     },
     {
       "id": "ce7c363e757d",
@@ -853,96 +949,6 @@
       "from": "abfe34a80260",
       "to": "c22f6ecae50f",
       "label": "Appointed as Managing Director, Cornerstone Insurance"
-    },
-    {
-      "id": "9c3b0fd13215",
-      "from": "64ffe603064e",
-      "to": "1fe1316833c7",
-      "label": "Appointed as Partner, LeapFrog Investments"
-    },
-    {
-      "id": "a64081dc1e65",
-      "from": "5eaaf011c34e",
-      "to": "b1dd9c02fcea",
-      "label": "Appointed as Managing Director and Chief Executive Officer"
-    },
-    {
-      "id": "ad0018e3ced6",
-      "from": "8ee9fa6f080d",
-      "to": "95368915b67a",
-      "label": "Appointed as Head of Press and Public Relations, Bureau of Public Procurement"
-    },
-    {
-      "id": "be40db9ccf19",
-      "from": "f3a36c299474",
-      "to": "0c2be969618b",
-      "label": "Appointed as Secretary to the Government of the Federation"
-    },
-    {
-      "id": "947a636c4b77",
-      "from": "666b0ef0d61a",
-      "to": "0b13ce42ec66",
-      "label": "Appointed as Deputy Spokesperson, NDC"
-    },
-    {
-      "id": "ca07a6d4f498",
-      "from": "faf949dddcb9",
-      "to": "88ddee7fc08f",
-      "label": "Appointed as Commissioner for Housing and Urban Development"
-    },
-    {
-      "id": "5cc18c5bb2b4",
-      "from": "4da4f1e97dc3",
-      "to": "88ddee7fc08f",
-      "label": "Appointed as Commissioner for Health"
-    },
-    {
-      "id": "e03114dadcab",
-      "from": "0f1561679f74",
-      "to": "88ddee7fc08f",
-      "label": "Appointed as Governor"
-    },
-    {
-      "id": "2f70fbbdd580",
-      "from": "292e5aa14acd",
-      "to": "0c2be969618b",
-      "label": "Appointed as Minister of Works"
-    },
-    {
-      "id": "5d5cb2d4e1be",
-      "from": "85202a23b64f",
-      "to": "01391c4b85e7",
-      "label": "Appointed as Chairman of the Board"
-    },
-    {
-      "id": "b326dad6246a",
-      "from": "a4cf80685d2b",
-      "to": "00cfabcba6be",
-      "label": "Appointed as Chief Executive Officer, Airtel Nigeria"
-    },
-    {
-      "id": "e0b1db0d9d6f",
-      "from": "fd75349818f5",
-      "to": "fe0bc9447e28",
-      "label": "Appointed as Director-General"
-    },
-    {
-      "id": "b92c9b78a9a2",
-      "from": "18bc77b97b9c",
-      "to": "0c2be969618b",
-      "label": "Appointed as Minister of Aviation and Aerospace Development"
-    },
-    {
-      "id": "dbfd10e7c919",
-      "from": "c3873ece9e31",
-      "to": "fd7d1376d4af",
-      "label": "Appointed as Company Secretary, MTN Nigeria"
-    },
-    {
-      "id": "0a95bbd80576",
-      "from": "afe57bb608e3",
-      "to": "dce5a31d3181",
-      "label": "Appointed as Chief Executive"
     },
     {
       "id": "c88809b16976",
@@ -1065,6 +1071,18 @@
       "label": "PSC: 83.5%"
     },
     {
+      "id": "a8e7177e622b",
+      "from": "6364bdceb272",
+      "to": "55f9249be55b",
+      "label": "Contract Awardee"
+    },
+    {
+      "id": "8c407ceeb3f0",
+      "from": "276ded96d9f2",
+      "to": "baf6989fe0cd",
+      "label": "Contract Awardee"
+    },
+    {
       "id": "408feff901ef",
       "from": "a3b409f760d2",
       "to": "0c2be969618b",
@@ -1170,12 +1188,6 @@
       "id": "fb12cd682afe",
       "from": "ad9545949768",
       "to": "bbdd3227478f",
-      "label": "Contract Awardee"
-    },
-    {
-      "id": "df014c224990",
-      "from": "0c25b2dab487",
-      "to": "a5443515f025",
       "label": "Contract Awardee"
     }
   ]
