@@ -1,189 +1,93 @@
 {
-  "edition": "20270101-14646",
-  "preview": false,
-  "built_at": "2027-01-01 15:53:03",
+  "edition": "20270101-14679-preview",
+  "preview": true,
+  "built_at": "2027-01-01 20:54:04",
   "date": "Friday 1 January 2027",
-  "subject": "AURA alert · Fri 1 Jan · Abuja runway: How N45bn project ballooned to N400bn",
-  "preheader": "Also: Nigeria loses N15.32tn amid extractive sector revenue discrepancies · 21 stories, 3 risk alerts",
-  "since": "Thu 31 Dec, 16:20 Lagos",
-  "through_id": 14646,
+  "subject": "AURA · Fri 1 Jan · Abiodun appoints seven new Permanent Secretaries",
+  "preheader": "3 stories, 0 risk alerts",
+  "since": "Fri 1 Jan, 16:53 Lagos",
+  "through_id": 14679,
   "stats": {
-    "reports": 26,
-    "stories": 21,
-    "outlets": 6,
-    "risk_alerts": 3,
-    "public_money": 4,
+    "reports": 4,
+    "stories": 3,
+    "outlets": 3,
+    "risk_alerts": 0,
+    "public_money": 0,
     "appointments": 1,
-    "ownership": 3
+    "ownership": 0
   },
-  "nothing_in": [],
+  "nothing_in": [
+    "risk alerts",
+    "public-money decisions",
+    "ownership and control reports"
+  ],
   "overview": [
     {
-      "text": "Punch reports the Federal Government approved a second runway at Abuja's airport, with Minister Festus Keyamo putting the projected cost at about N400bn.",
+      "text": "The Economic and Financial Crimes Commission (EFCC) has said it will appeal to the Supreme Court after the Court of Appeal in Abuja discharged and acquitted former Benue State Governor Gabriel Suswam over an alleged ₦3.1 billion fraud.",
+      "card": 1,
+      "outlet": "naijanews"
+    },
+    {
+      "text": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment firms to localise transaction data to September 2027.",
       "card": 2,
-      "outlet": "Punch"
+      "outlet": "premiumtimesng"
     },
     {
-      "text": "Tony Elumelu has assumed office as Seplat Energy Chairman, succeeding Senator Udoma Udo Udoma. Heirs Group entities have raised their combined shareholding in Seplat to 22.05%.",
-      "card": 4,
-      "outlet": "Nairametrics"
-    },
-    {
-      "text": "A coalition has backed NNPC's proposed equity partnership for the Port Harcourt and Warri refineries, per Vanguard's headline.",
-      "card": 10,
+      "text": "Ogun State Governor Dapo Abiodun has appointed seven new Permanent Secretaries, according to the article headline.",
+      "card": 3,
       "outlet": "Vanguard"
-    },
-    {
-      "text": "Gombe State Government approved N10.29 billion to upgrade Dukku, Billiri and Deba General Hospitals, with works expected to finish within 16 weeks.",
-      "card": 13,
-      "outlet": "Nairametrics"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
-      "theme": "Public money",
-      "event_type": "Audit",
+      "theme": "Regulation & enforcement",
+      "event_type": "Corruption",
       "flags": [
-        "Alert"
+        "Developing"
       ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 78/100",
-      "headline": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
-      "byline": "Punch · Fri 1 Jan, 01:39 Lagos",
-      "outlet": "Punch",
-      "what_happened": "The Nigeria Extractive Industries Transparency Initiative (NEITI) has identified about N15.32tn in potentially unremitted or unreconciled extractive sector revenue across three audit reports covering 2024. The largest component is a N9.91tn gap between revenue generated and remitted to the Federation Account, driven mainly by unremitted NNPC Limited dividends and royalty obligations.",
+      "alert": false,
+      "risk": "AURA risk rating: Medium · 55/100",
+      "headline": "Alleged ₦3.1bn Fraud: EFCC Heads To Supreme Court As Appeal Court Acquits Suswam",
+      "byline": "naijanews · Fri 1 Jan, 09:46 Lagos · latest of 2 reports from 2 outlets",
+      "outlet": "naijanews",
+      "what_happened": "The Economic and Financial Crimes Commission (EFCC) has said it will appeal to the Supreme Court after the Court of Appeal in Abuja discharged and acquitted former Benue State Governor Gabriel Suswam over an alleged ₦3.1 billion fraud.",
       "key_facts": [
-        "NEITI identified a N9.91tn gap between N40.14tn generated and N30.23tn remitted to the Federation Account in 2024.",
-        "NNPC Limited failed to remit N4.09tn in declared dividends for the 2024 financial year.",
-        "NEITI identified $3.67bn in unresolved oil and gas payment discrepancies, approximately N5.41tn at N1,473.76 to the dollar.",
-        "NEITI identified N4.09bn in unreconciled solid minerals transactions and N7.3bn in statutory liabilities owed by 809 mining companies."
+        "The Court of Appeal, Abuja, discharged and acquitted former Benue State Governor Gabriel Suswam over an alleged ₦3.1 billion fraud.",
+        "The ₦3.1 billion was allegedly diverted from proceeds of the sale of shares belonging to Benue State government.",
+        "The Court of Appeal held that Okolobia has a case to answer on counts eight, nine, 10 and 11.",
+        "The Court of Appeal, Abuja discharged and acquitted former Benue Governor Gabriel Suswam on alleged diversion of N3.1 billion in public funds. (ThisDay)"
       ],
-      "timeline": [],
+      "timeline": [
+        "Fri 1 Jan, 08:44 · ThisDay: “Appeal Court Discharges Former Benue Governor Suswam in Alleged N3.1bn Fraud”",
+        "Fri 1 Jan, 09:46 · naijanews: “Alleged ₦3.1bn Fraud: EFCC Heads To Supreme Court As Appeal Court Acquits Suswam” (lead report)"
+      ],
       "headline_only": false,
-      "analysis": [],
+      "analysis": [
+        "Court outcome as reported by naijanews; AURA has not checked court records."
+      ],
       "ownership_caveat": "",
       "named": [
-        "Nigeria Extractive Industries Transparency Initiative",
-        "NNPC Limited",
-        "Nigerian Upstream Petroleum Regulatory Commission",
-        "Nigeria Revenue Service",
-        "Nigeria Customs Service"
+        "Economic and Financial Crimes Commission",
+        "Benue Investment and Property Company Limited",
+        "Gabriel Suswam",
+        "Omodachi Okolobia"
       ],
       "source": {
-        "outlet": "Punch",
-        "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web"
+        "outlet": "naijanews",
+        "url": "https://www.naijanews.com/2027/01/01/alleged-%E2%82%A63-1bn-fraud-efcc-heads-to-supreme-court-as-appeal-court-acquits-suswam/"
       },
-      "also_reported": [],
+      "also_reported": [
+        {
+          "outlet": "ThisDay",
+          "url": "https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/"
+        }
+      ],
       "also_more": 0
     },
     {
       "n": 2,
-      "theme": "Public money",
-      "event_type": "Procurement",
-      "flags": [
-        "Alert"
-      ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 62/100",
-      "headline": "Abuja runway: How N45bn project ballooned to N400bn",
-      "byline": "Punch · Thu 31 Dec, 00:08 Lagos",
-      "outlet": "Punch",
-      "what_happened": "The Federal Government has reportedly approved construction of a second runway at Nnamdi Azikiwe International Airport, Abuja, with Minister of Aviation Festus Keyamo putting the projected cost at about N400bn.",
-      "key_facts": [
-        "Keyamo announced at the Nigeria Aircraft Acquisition and Investment Summit 2026 that President Bola Tinubu approved the second runway.",
-        "A variation demand of N532bn emerged, which Keyamo described as untenable during National Assembly budget defence sessions in early 2025.",
-        "In June 2020, the Federal Executive Council approved N1.7bn for consultancy services on design and pre-contract activities for the runway."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The project's shifting cost figures, disputed contract values and unexplained funding arrangements bear directly on the use of public funds and on whether the government can account for the billions committed."
-      ],
-      "ownership_caveat": "",
-      "named": [
-        "Nnamdi Azikiwe International Airport",
-        "China Civil Engineering Construction Corporation",
-        "Julius Berger",
-        "Federal Ministry of Aviation and Aerospace Development",
-        "Festus Keyamo"
-      ],
-      "source": {
-        "outlet": "Punch",
-        "url": "https://punchng.com/abuja-runway-how-n45bn-project-ballooned-to-n400bn/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 3,
-      "theme": "Regulation & enforcement",
-      "event_type": "Corruption",
-      "flags": [
-        "Alert"
-      ],
-      "alert": true,
-      "risk": "AURA risk rating: High · 62/100",
-      "headline": "NDC to Tinubu: Open the Books on Chagoury",
-      "byline": "ThisDay · Thu 31 Dec, 19:16 Lagos",
-      "outlet": "ThisDay",
-      "what_happened": "The opposition Nigeria Democratic Congress (NDC) has demanded that President Bola Tinubu publish contracts, loan agreements and ownership records behind a $20 billion infrastructure portfolio allegedly linked to businessman Gilbert Chagoury. The party rejected the Federal Government's description of the concerns as disinformation and called for an independent audit.",
-      "key_facts": [
-        "NDC demands publication of CAC filings, beneficial ownership records and board structures of Hitech Construction and Chagoury-linked firms holding federal contracts."
-      ],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [],
-      "ownership_caveat": "",
-      "named": [
-        "Hitech Construction",
-        "Nigeria Democratic Congress",
-        "Bola Tinubu",
-        "Doris Uzoka-Anite",
-        "Sam Omale"
-      ],
-      "source": {
-        "outlet": "ThisDay",
-        "url": "https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 4,
-      "theme": "Ownership & capital",
-      "event_type": "Ownership Change",
-      "flags": [],
-      "alert": false,
-      "risk": "AURA risk rating: Medium · 55/100",
-      "headline": "Tony Elumelu assumes role as Seplat Energy Chairman",
-      "byline": "Nairametrics · Fri 1 Jan, 16:02 Lagos",
-      "outlet": "Nairametrics",
-      "what_happened": "Tony Elumelu has assumed office as Chairman of the Board of Directors of Seplat Energy Plc, succeeding Senator Udoma Udo Udoma. The appointment took effect on January 1, 2027, following Seplat's June 2026 announcement. Heirs Group entities have also raised their combined shareholding in Seplat to 22.05%.",
-      "key_facts": [],
-      "timeline": [],
-      "headline_only": false,
-      "analysis": [
-        "Why it matters: The rising Heirs Group stake, now combined at 22.05%, and the chairmanship held by its founder show concentrated ownership and board influence in a major indigenous oil and gas producer, which is relevant to beneficial-ownership transparency."
-      ],
-      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
-      "named": [
-        "Seplat Energy Plc",
-        "Heirs Energies",
-        "Heirs Holdings",
-        "Tony Elumelu",
-        "Udoma Udo Udoma"
-      ],
-      "source": {
-        "outlet": "Nairametrics",
-        "url": "https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/"
-      },
-      "also_reported": [],
-      "also_more": 0
-    },
-    {
-      "n": 5,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
@@ -191,160 +95,83 @@
       ],
       "alert": false,
       "risk": "",
-      "headline": "CBN Extends Payment Data Localisation Deadline to September 30, 2027",
-      "byline": "ThisDay · Fri 1 Jan, 08:38 Lagos · latest of 4 reports from 4 outlets",
-      "outlet": "ThisDay",
-      "what_happened": "The Central Bank of Nigeria has extended the deadline for financial institutions and payment service providers to comply with its payment transaction data localisation requirements from January 1, 2027, to September 30, 2027. The CBN said compliance verification will begin October 1, 2027, with sanctions for institutions that fail to meet the requirements.",
+      "headline": "CBN extends deadline for banks, payment firms to localise transaction data to September 2027",
+      "byline": "premiumtimesng · Fri 1 Jan, 09:47 Lagos · latest of 5 reports from 5 outlets",
+      "outlet": "premiumtimesng",
+      "what_happened": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment firms to localise transaction data to September 2027. The full details of the extension were not available in the source text.",
       "key_facts": [
-        "The CBN moved the payment transaction data localisation deadline from January 1, 2027, to September 30, 2027, a nine-month extension.",
-        "The Ultimate Beneficial Ownership disclosure and market structure requirements, including the December 31, 2026 market structure deadline, remain in force.",
-        "Extension covers banks and payment service providers yet to migrate transaction data to Nigeria. (The Guardian)",
-        "Ultimate beneficial ownership disclosure and market structure requirements remain unchanged. (The Guardian)"
+        "The CBN extended the deadline for banks and payment firms to localise transaction data to September 2027.",
+        "The CBN moved the payment transaction data localisation deadline from January 1, 2027, to September 30, 2027, a nine-month extension. (ThisDay)",
+        "The Ultimate Beneficial Ownership disclosure and market structure requirements, including the December 31, 2026 market structure deadline, remain in force. (ThisDay)",
+        "Extension covers banks and payment service providers yet to migrate transaction data to Nigeria. (The Guardian)"
       ],
       "timeline": [
-        "Thu 31 Dec, 22:23 · Vanguard: “CBN extends data localisation deadline to September 2027”",
         "Fri 1 Jan, 01:22 · Nairametrics: “BREAKING: CBN extends payment data localisation deadline to Sept 2027”",
         "Fri 1 Jan, 04:39 · The Guardian: “CBN extends banks, fintechs’ data localisation deadline by nine months”",
-        "Fri 1 Jan, 08:38 · ThisDay: “CBN Extends Payment Data Localisation Deadline to September 30, 2027” (lead report)"
+        "Fri 1 Jan, 08:38 · ThisDay: “CBN Extends Payment Data Localisation Deadline to September 30, 2027”",
+        "Fri 1 Jan, 09:47 · premiumtimesng: “CBN extends deadline for banks, payment firms to localise transaction data to September 2027” (lead report)"
       ],
-      "headline_only": false,
-      "analysis": [],
+      "headline_only": true,
+      "analysis": [
+        "Why it matters: The extended deadline gives banks and payment firms until September 2027 to localise transaction data, which affects how these regulated companies store and manage customer transaction records."
+      ],
       "ownership_caveat": "",
       "named": [
-        "Central Bank of Nigeria",
-        "Michael Akuka"
+        "Central Bank of Nigeria"
       ],
       "source": {
-        "outlet": "ThisDay",
-        "url": "https://www.thisdaylive.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/"
+        "outlet": "premiumtimesng",
+        "url": "https://www.premiumtimesng.com/business/business-news/936219-cbn-extends-deadline-for-banks-payment-firms-to-localise-transaction-data-to-september-2027.html"
       },
       "also_reported": [
         {
-          "outlet": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWYtZWV6Wl9QSk84MWJidTZFbUNwZ0Rod3lEektvekNrUVlWX0pNRUc3bU5KZlN1WDF5a0ltS0tvaFhuZlA3Y09XclZKdkhrTklGdU54dE9sbTNESDEwYzNwczM5MFRJeWxlX0Zsd1BCS3FkMjBXRWx5aEZHbmlGTHU1RktuelhrMXlfUVREd1N3cEp3RXV2NWtR?oc=5"
+          "outlet": "ThisDay",
+          "url": "https://www.thisdaylive.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/"
         },
         {
-          "outlet": "Nairametrics",
-          "url": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/"
+          "outlet": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWYtZWV6Wl9QSk84MWJidTZFbUNwZ0Rod3lEektvekNrUVlWX0pNRUc3bU5KZlN1WDF5a0ltS0tvaFhuZlA3Y09XclZKdkhrTklGdU54dE9sbTNESDEwYzNwczM5MFRJeWxlX0Zsd1BCS3FkMjBXRWx5aEZHbmlGTHU1RktuelhrMXlfUVREd1N3cEp3RXV2NWtR?oc=5"
         }
       ],
-      "also_more": 1
-    }
-  ],
-  "also": [
+      "also_more": 2
+    },
     {
-      "n": 6,
+      "n": 3,
       "theme": "People",
-      "text": "Tony Elumelu will take over as Chairman of Seplat Energy Plc on January 1, 2027, following the retirement of Senator Udoma Udo Udoma, who chaired the board since April 2024.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/"
-    },
-    {
-      "n": 7,
-      "theme": "Public money",
-      "text": "The Gombe State Executive Council approved the recruitment of 5,243 civil servants and the upgrade of three general hospitals at a combined cost of approximately N9.6bn.",
-      "outlet": "Punch",
-      "url": "https://punchng.com/gombe-approves-recruitment-of-5243-civil-servants-n52-4bn-road-projects/"
-    },
-    {
-      "n": 8,
-      "theme": "Regulation & enforcement",
-      "text": "The Bureau of Public Procurement (BPP) has warned Ministries, Departments and Agencies (MDAs) against procurement violations as implementation of the 2026 budget extends into 2027.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWZydFVOa3AwWFl0bXRyTFlDZkhKNWZJVWh5LTJ0b0cyZXQ5N1dNOWVhd1gtQ210YjV6SXVINnZKUFRzR0ZrakkyeXhhNmlENjY3Z2hWc2VpT3hSWERyQVBwMTNaXzlnXzVWQ0hNZnYtTE1FWFhISC1LR1dDQ1QxR0RYcXZKaTJYc040Z1BxTnBlVE1ITjIzcWE1Tm16NGNSYTFVTE80bGlkcG9JZmllQVpCVU5UWmItWVl3cW94R09XbnFpWkE1ai1ob2QwZzU2UlhIQ3ZtNDkwN1JkLXJ3WnI5MA?oc=5"
-    },
-    {
-      "n": 9,
-      "theme": "Regulation & enforcement",
-      "text": "The Court of Appeal in Abuja has discharged and acquitted former Benue State Governor Gabriel Suswam of charges alleging diversion of N3.1 billion in public funds.",
-      "outlet": "ThisDay",
-      "url": "https://www.thisdaylive.com/2027/01/01/appeal-court-discharges-former-benue-governor-suswam-in-alleged-n3-1bn-fraud/"
-    },
-    {
-      "n": 10,
-      "theme": "Ownership & capital",
-      "text": "A coalition has publicly backed the Nigerian National Petroleum Company's (NNPC) proposed equity partnership for the Port Harcourt and Warri refineries.",
+      "event_type": "Appointment",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "Abiodun appoints seven new Permanent Secretaries",
+      "byline": "Vanguard · Fri 1 Jan, 09:46 Lagos",
       "outlet": "Vanguard",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMFpOZzVfQnQxSHB2Yms0b19SYXk1NlZSaWE4Q1VQWFJXbWM0elF0d3k3X2RJNWRYZW1mWnowcmt3THdqRHFUMVpoeDhHTmVhUFV2SVFueHpCNlBwMTVQWVpVeVZqLURycUxEQkd2bWhidTg0d3VzX0VPQTA3RDAyR3B2eHV4emtZS05EZkRGVWhPMWIyaDRRQ2V1THBXODdyTUdBZ0d5QzRSUmI0cmdoNUZTU2QyaTdHc2p2Wk1n0gHDAUFVX3lxTFA4bFl6S2t0NGdFOUhrNDF6aTU1N3Jtczc3eU1CcjRscG1HZDNfeUpCZGVidGhXSjNiMTJ6QzRyWEJ6LTVwcGlyam1nNmcwbGJrMkstUEdyQVZYTThZVUxsbFFRVUd4ejF6X1JEck9zYzdVckVOYjhaUzhPR2JZWUtla3ZCRlZMTkdzeGZ0N3FCdGkxQk0xQnNEU2E3NWVpZ3RCSkJ6Y0hNeEk0U2Q5ZlNrcnVrNld2bXdMV1UzTG9mWGZPcw?oc=5"
-    },
-    {
-      "n": 11,
-      "theme": "Regulation & enforcement",
-      "text": "The Court of Appeal has cleared former Benue State governor Gabriel Suswam of a N3.1 billion fraud conviction, according to Premium Times Nigeria.",
-      "outlet": "Premium Times",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORExZYUVtS3d0eFplSjA0YmRLUU1XT1B0WXluOWFfRG9CaVhrVXAybUxOWDZSNko0LTB3dnBqMGxWamM0ZkdXSmlyZUlNbUxEekdGM2czNHNSd1dNUDV0Mk5OX2puQ2VrdEdhSVEtYzdhTFpfdlQ0bzI3WUN1X0VBRTJtMjJVejM4NzVlZU9LbmxnM3o2YmxKVnBkYlVDX0Y1R241ZlRlRkxmSk9hbUxOaEFRWVVXYzBuUm9fZzZ3T0l3QkIxWkVIeVctdVJlbkZNYWlVYVYtMG5KQ1dwalNINU92MkFqd3hHR0Fwa1lsbjE5RWM?oc=5"
-    },
-    {
-      "n": 12,
-      "theme": "Other",
-      "text": "Tackle petrol affordability challenges, marketers tell Tinubu",
-      "outlet": "Punch",
-      "url": "https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/"
-    },
-    {
-      "n": 13,
-      "theme": "Public money",
-      "text": "The Gombe State Government has approved N10.29 billion for the renovation, construction and upgrading of Dukku, Billiri and Deba General Hospitals.",
-      "outlet": "Nairametrics",
-      "url": "https://nairametrics.com/2026/12/31/gombe-approves-n10-29-billion-to-upgrade-dukku-billiri-deba-hospitals/"
-    },
-    {
-      "n": 14,
-      "theme": "Other",
-      "text": "Agilitee, Treadway, CRCC and Kaks are reported to be set to construct a 4,000MW floating power project in Lagos.",
-      "outlet": "Vanguard",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRW8yeTlxSXVWT0dGZnR6WERhT0h3Y2I2QXRMb3JvOGlDSEdsS1FVTzc0U2VOUGlTNjZMZjVyY2l4eWRJdHFmdFNXWXFobGNpUjdhdDVnM1IzVXpHMlU5WngxYlh1U3EtQ3U4cXoxX0JrUm1aU2JKZG91VDFrVWRDaTIzYU5QcDBCZERYUy16NXBLeFZLc1YwV3U5M0hjVXZMVlFFdU9ZWXQwWVlBTGlVOVU4NNIBuAFBVV95cUxOcVdnUEJJMHgzMlZMSkwyb05aajBlU0s3TUdyb0dSdEtQU2xKTDhYUEFPVzVSbC0zNlV3UnVHRE9tMUVFNG1pVURZdW81X184ckRaTkFEdzh1ZFR1ZVV0TkZRRG1OWlJMSkZUWnFuMlRMSmwyT3VkZ3VwVHBqejIxNGc2a1ZIc0RyM0VPLXB1c0Rsenh1aVJPbTRuY2FBbV9iUlVBV1ZTWkx1OWpuY25kX0pGU2NTQncy?oc=5"
-    },
-    {
-      "n": 15,
-      "theme": "Other",
-      "text": "ExxonMobil is targeting production of over 70,000 barrels per day from Nigeria's Usan oilfield, according to a Punch Newspapers report.",
-      "outlet": "Punch",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnk1X0JCa05YT2RjeHY3V3FqV29vdWJrUEJYandPN3g1WktxSkw1eXlnNFhyclVXNld5OWlsamRoZDN6bndlOFJLYkVtSmR6QXd4YkhCM1ExUHlBQk8wNnE1bEpHdEtkVlR0QlA0bldIXzJxbExzN1Q1dk94aVNvdm40dGM?oc=5"
+      "what_happened": "Ogun State Governor Dapo Abiodun has appointed seven new Permanent Secretaries, according to the article headline. The full details are available only to paid subscribers.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Ogun State Government",
+        "Dapo Abiodun"
+      ],
+      "source": {
+        "outlet": "Vanguard",
+        "url": "https://www.vanguardngr.com/2027/01/abiodun-appoints-seven-new-permanent-secretaries/"
+      },
+      "also_reported": [],
+      "also_more": 0
     }
   ],
-  "also_more": 6,
-  "psc": [
-    {
-      "text": "Tony Elumelu reported as holding 20.07% of Seplat Energy Plc",
-      "outlet": "Punch",
-      "date": "Fri 1 Jan",
-      "url": "https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/",
-      "confidence": "Full article"
-    },
-    {
-      "text": "Tony Elumelu reported as holding 22.05% of Seplat Energy Plc",
-      "outlet": "Nairametrics",
-      "date": "Fri 1 Jan",
-      "url": "https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/",
-      "confidence": "Full article"
-    },
-    {
-      "text": "Gilbert Chagoury reported to control Hitech Construction",
-      "outlet": "ThisDay",
-      "date": "Thu 31 Dec",
-      "url": "https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/",
-      "confidence": "Full article"
-    }
-  ],
+  "also": [],
+  "also_more": 0,
+  "psc": [],
   "psc_more": 0,
-  "psc_keys": [
-    "gilbert chagoury|hitech construction|https://www.thisdaylive.com/2026/12/31/ndc-to-tinubu-open-the-books-on-chagoury/",
-    "tony elumelu|seplat|https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/",
-    "tony elumelu|seplat|https://punchng.com/elumelu-to-take-over-as-seplat-chairman-as-ex-chair-retires/"
-  ],
+  "psc_keys": [],
   "terms": [
     {
-      "term": "PSC",
-      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
-    },
-    {
-      "term": "CAC",
-      "meaning": "Corporate Affairs Commission, Nigeria's company registry"
-    },
-    {
-      "term": "BPP",
-      "meaning": "Bureau of Public Procurement, which regulates federal contracts"
+      "term": "EFCC",
+      "meaning": "Economic and Financial Crimes Commission"
     },
     {
       "term": "CBN",
@@ -359,11 +186,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": "claude"
+    "digest": ""
   },
   "health": {
-    "overview_dropped": 1,
-    "insights_dropped": 3
+    "overview_dropped": 0,
+    "insights_dropped": 0
   },
   "site": "https://auranews.pages.dev"
 }
