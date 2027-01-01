@@ -1,40 +1,40 @@
 {
   "new_companies": [
-    "Africa Hyperscalers",
-    "African Circle Pollution Management Limited",
-    "CCECC Nigeria Limited",
-    "Maritalia Nigeria Limited",
-    "Tantita Security Services Limited",
-    "XPO Marine Services Limited"
+    "Agilitee",
+    "Benue Investment and Property Company Limited",
+    "CRCC",
+    "ExxonMobil",
+    "Kaks",
+    "Treadway",
+    "Usan oilfield"
   ],
   "new_people": [
-    "Abubakar Danjuma Umar",
-    "Babatunde Omotoba",
-    "Billy Gillis-Harry",
-    "Dayo Mobereola",
-    "Fatai Taiye",
-    "Muazu Shehu",
-    "Muhammadu Yahaya",
-    "Musa Illiyasu Kwankwaso",
-    "Shehu Abdullahi"
+    "Engr. Effiong Okon",
+    "Gabriel Suswam",
+    "Mohammed Ambi-Usi Danjuma",
+    "Omodachi Okolobia",
+    "Roger Brown",
+    "Senator Udoma Udo Udoma",
+    "Suswam"
   ],
   "psc_added": [],
   "psc_removed": [],
-  "psc_changed": [],
-  "new_high_risk": [
+  "psc_changed": [
     {
-      "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
-      "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
-      "risk": 78.0
+      "person": "Tony Elumelu",
+      "company": "Seplat Energy Plc",
+      "from": 22.05,
+      "to": 20.07
     }
   ],
+  "new_high_risk": [],
   "counts": {
-    "new_companies": 6,
-    "new_people": 9,
+    "new_companies": 7,
+    "new_people": 7,
     "psc_added": 0,
     "psc_removed": 0,
-    "psc_changed": 0,
-    "new_high_risk": 1
+    "psc_changed": 1,
+    "new_high_risk": 0
   },
-  "generated": "2027-01-01 03:50:53"
+  "generated": "2027-01-01 15:52:52"
 }

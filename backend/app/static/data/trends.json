@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 77,
-  "previous_articles": 172,
+  "recent_articles": 84,
+  "previous_articles": 166,
   "rising": [
     {
       "term": "tinubu",
@@ -10,7 +10,31 @@
       "change": 7
     },
     {
+      "term": "abuja",
+      "recent": 6,
+      "previous": 1,
+      "change": 5
+    },
+    {
+      "term": "data",
+      "recent": 6,
+      "previous": 1,
+      "change": 5
+    },
+    {
       "term": "begins",
+      "recent": 5,
+      "previous": 0,
+      "change": 5
+    },
+    {
+      "term": "data localisation",
+      "recent": 5,
+      "previous": 0,
+      "change": 5
+    },
+    {
+      "term": "deadline",
       "recent": 5,
       "previous": 0,
       "change": 5
@@ -18,49 +42,25 @@
     {
       "term": "hails",
       "recent": 5,
-      "previous": 1,
-      "change": 4
+      "previous": 0,
+      "change": 5
     },
     {
-      "term": "spectrum",
+      "term": "localisation",
+      "recent": 5,
+      "previous": 0,
+      "change": 5
+    },
+    {
+      "term": "budget",
       "recent": 5,
       "previous": 1,
       "change": 4
     },
     {
-      "term": "begins month",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "jobs",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "month",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "nnpc-utm",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "tinubu hails",
-      "recent": 4,
-      "previous": 0,
-      "change": 4
-    },
-    {
-      "term": "trial",
-      "recent": 4,
-      "previous": 0,
+      "term": "extends",
+      "recent": 5,
+      "previous": 1,
       "change": 4
     }
   ],
@@ -68,8 +68,8 @@
     {
       "term": "nnpc",
       "recent": 5,
-      "previous": 30,
-      "change": -25
+      "previous": 29,
+      "change": -24
     },
     {
       "term": "nmdpra",
@@ -78,39 +78,27 @@
       "change": -15
     },
     {
-      "term": "cbn",
-      "recent": 4,
-      "previous": 14,
-      "change": -10
-    },
-    {
-      "term": "dangote",
-      "recent": 3,
-      "previous": 13,
-      "change": -10
-    },
-    {
-      "term": "refinery",
-      "recent": 2,
-      "previous": 12,
-      "change": -10
-    },
-    {
       "term": "sign",
       "recent": 0,
       "previous": 10,
       "change": -10
     },
     {
-      "term": "gas",
-      "recent": 6,
-      "previous": 15,
+      "term": "deal",
+      "recent": 4,
+      "previous": 13,
       "change": -9
     },
     {
-      "term": "lagos",
-      "recent": 4,
-      "previous": 13,
+      "term": "dangote",
+      "recent": 3,
+      "previous": 12,
+      "change": -9
+    },
+    {
+      "term": "refinery",
+      "recent": 2,
+      "previous": 11,
       "change": -9
     },
     {
@@ -124,23 +112,35 @@
       "recent": 0,
       "previous": 9,
       "change": -9
+    },
+    {
+      "term": "cbn",
+      "recent": 6,
+      "previous": 14,
+      "change": -8
+    },
+    {
+      "term": "lagos",
+      "recent": 5,
+      "previous": 13,
+      "change": -8
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 51,
-      "previous": 88
+      "recent": 53,
+      "previous": 86
     },
     {
       "category": "Company",
-      "recent": 24,
-      "previous": 60
+      "recent": 27,
+      "previous": 58
     },
     {
       "category": "Legal",
-      "recent": 1,
-      "previous": 22
+      "recent": 3,
+      "previous": 20
     },
     {
       "category": "Other",
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2027-01-01 03:51:00"
+  "generated": "2027-01-01 15:53:02"
 }
