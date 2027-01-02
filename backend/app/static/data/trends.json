@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "recent_articles": 88,
-  "previous_articles": 161,
+  "recent_articles": 89,
+  "previous_articles": 159,
   "rising": [
     {
       "term": "tinubu",
@@ -10,13 +10,37 @@
       "change": 8
     },
     {
+      "term": "budget",
+      "recent": 7,
+      "previous": 1,
+      "change": 6
+    },
+    {
       "term": "data",
       "recent": 7,
       "previous": 1,
       "change": 6
     },
     {
+      "term": "procurement",
+      "recent": 7,
+      "previous": 1,
+      "change": 6
+    },
+    {
+      "term": "bpp",
+      "recent": 6,
+      "previous": 0,
+      "change": 6
+    },
+    {
       "term": "deadline",
+      "recent": 6,
+      "previous": 0,
+      "change": 6
+    },
+    {
+      "term": "mdas",
       "recent": 6,
       "previous": 0,
       "change": 6
@@ -28,37 +52,13 @@
       "change": 5
     },
     {
-      "term": "budget",
-      "recent": 6,
-      "previous": 1,
-      "change": 5
-    },
-    {
       "term": "extends",
       "recent": 6,
       "previous": 1,
       "change": 5
     },
     {
-      "term": "procurement",
-      "recent": 6,
-      "previous": 1,
-      "change": 5
-    },
-    {
       "term": "begins",
-      "recent": 5,
-      "previous": 0,
-      "change": 5
-    },
-    {
-      "term": "bpp",
-      "recent": 5,
-      "previous": 0,
-      "change": 5
-    },
-    {
-      "term": "cbn extends",
       "recent": 5,
       "previous": 0,
       "change": 5
@@ -129,8 +129,8 @@
   "categories": [
     {
       "category": "Government",
-      "recent": 56,
-      "previous": 82
+      "recent": 57,
+      "previous": 81
     },
     {
       "category": "Company",
@@ -145,9 +145,9 @@
     {
       "category": "Other",
       "recent": 1,
-      "previous": 2
+      "previous": 1
     }
   ],
   "social": [],
-  "generated": "2027-01-01 20:54:04"
+  "generated": "2027-01-02 03:24:50"
 }
