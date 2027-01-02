@@ -26,10 +26,10 @@
     },
     {
       "industry": "General",
-      "companies": 104,
-      "mentions": 121,
+      "companies": 105,
+      "mentions": 122,
       "risk": {
-        "Low": 83,
+        "Low": 84,
         "Critical": 3,
         "High": 7,
         "Medium": 11
@@ -849,6 +849,15 @@
       "inferred": 0
     },
     {
+      "industry": "Asset Management",
+      "companies": 1,
+      "mentions": 1,
+      "risk": {
+        "Low": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Aviation Services",
       "companies": 1,
       "mentions": 1,
@@ -1566,7 +1575,7 @@
     "public": 193,
     "civil": 148,
     "not_entity": 357,
-    "unresolved": 92
+    "unresolved": 93
   },
-  "generated": "2027-01-02 14:31:17"
+  "generated": "2027-01-02 18:59:27"
 }

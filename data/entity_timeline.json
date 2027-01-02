@@ -1176,7 +1176,7 @@
     {
       "key": "securities and exchange commission",
       "label": "Securities and Exchange Commission, Nigeria",
-      "total_mentions": 20,
+      "total_mentions": 21,
       "points": [
         {
           "week": "2026-09-28",
@@ -1228,8 +1228,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 40.0,
+          "mentions": 2,
+          "avg_risk": 30.0,
           "max_risk": 40
         }
       ]
@@ -1237,7 +1237,7 @@
     {
       "key": "exchange",
       "label": "Nigerian Exchange Limited",
-      "total_mentions": 19,
+      "total_mentions": 20,
       "points": [
         {
           "week": "2026-09-14",
@@ -1277,8 +1277,8 @@
         },
         {
           "week": "2026-12-28",
-          "mentions": 1,
-          "avg_risk": 40.0,
+          "mentions": 2,
+          "avg_risk": 22.5,
           "max_risk": 40
         }
       ]
@@ -8425,5 +8425,5 @@
       ]
     }
   ],
-  "generated": "2027-01-02 14:31:17"
+  "generated": "2027-01-02 18:59:27"
 }
