@@ -1,6 +1,22 @@
 {
   "alerts": [
     {
+      "date": "2027-01-02",
+      "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
+      "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/",
+      "source": "The Punch",
+      "risk_score": 72,
+      "risk_level": "High",
+      "entities": [
+        "Nigerian National Petroleum Company Limited",
+        "Nigerian Upstream Petroleum Regulatory Commission",
+        "Nigeria Revenue Service",
+        "Nigeria Customs Service",
+        "Nigeria Extractive Industries Transparency Initiative",
+        "Musa Sarkin Adar"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
       "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
@@ -1591,5 +1607,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2027-01-01 20:54:04"
+  "generated": "2027-01-02 03:24:50"
 }
