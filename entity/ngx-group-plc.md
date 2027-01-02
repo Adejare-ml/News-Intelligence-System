@@ -8,11 +8,7 @@ Mentioned in 5 reports tracked by AURA.
 - Holdings: 0
 - Last seen: 2 Dec 2026
 
-## Often named with
-
-- Nairobi Securities Exchange: 2 stories
-
-Stories in the last 90 days that named both. Being named together is not a reported link.
+AURA has no recent reporting on NGX Group Plc yet.
 
 ---
 

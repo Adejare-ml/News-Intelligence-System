@@ -2,18 +2,18 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 126 reports tracked by AURA.
+Mentioned in 127 reports tracked by AURA.
 
-- Mentions tracked: 126
+- Mentions tracked: 127
 - Holdings: 0
-- Last seen: 31 Dec 2026
+- Last seen: 2 Jan 2027
 
 ## Often named with
 
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 14 stories
 - Bola Tinubu: 8 stories
+- Nigeria Extractive Industries Transparency Initiative: 8 stories
 - Andy Odeh: 7 stories
-- Nigeria Extractive Industries Transparency Initiative: 7 stories
 - Bayo Ojulari: 6 stories
 - [Seplat Energy Plc](https://adejare-ml.github.io/News-Intelligence-System/entity/seplat-energy-plc/): 6 stories
 

@@ -121,6 +121,48 @@
       "risk": "High"
     },
     {
+      "id": "01391c4b85e7",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "85a88efc62db",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "9ff00c51bfd3",
+      "label": "Nigeria Customs Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "95368915b67a",
+      "label": "Bureau of Public Procurement",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "7df4f2c032cf",
+      "label": "Office of the Attorney-General of the Federation",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "3a855b071fef",
+      "label": "Nigeria Revenue Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "73aca2c39880",
+      "label": "Central Results Delivery Coordination Unit",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "94829950b1b7",
       "label": "North-East Development Commission",
       "type": "agency",
@@ -129,12 +171,6 @@
     {
       "id": "c25544734c7e",
       "label": "Nigerian Content Development and Monitoring Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "01391c4b85e7",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
       "type": "agency",
       "risk": "Low"
     },
@@ -163,20 +199,8 @@
       "risk": "Low"
     },
     {
-      "id": "85a88efc62db",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "ebba2aef82e9",
       "label": "Nigerian National Petroleum Company",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "9ff00c51bfd3",
-      "label": "Nigeria Customs Service",
       "type": "agency",
       "risk": "Low"
     },
@@ -211,33 +235,33 @@
       "risk": "Low"
     },
     {
-      "id": "95368915b67a",
-      "label": "Bureau of Public Procurement",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "71c59636e7a3",
       "label": "Federal Executive Council",
       "type": "agency",
       "risk": "Low"
     },
     {
-      "id": "7df4f2c032cf",
-      "label": "Office of the Attorney-General of the Federation",
-      "type": "agency",
+      "id": "1a17418ea885",
+      "label": "Bola Tinubu",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "3a855b071fef",
-      "label": "Nigeria Revenue Service",
-      "type": "agency",
+      "id": "83fc0363b9ff",
+      "label": "Musa Sarkin Adar",
+      "type": "person",
       "risk": "Low"
     },
     {
-      "id": "a75518830b0f",
-      "label": "National Information Technology Development Agency",
-      "type": "agency",
+      "id": "8ee9fa6f080d",
+      "label": "Chijioke-Adindu Ijeoma",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f3a36c299474",
+      "label": "George Akume",
+      "type": "person",
       "risk": "Low"
     },
     {
@@ -250,12 +274,6 @@
       "id": "95d781a28ec9",
       "label": "Federal Ministry of Aviation and Aerospace Development",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "1a17418ea885",
-      "label": "Bola Tinubu",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -295,26 +313,8 @@
       "risk": "Low"
     },
     {
-      "id": "83fc0363b9ff",
-      "label": "Musa Sarkin Adar",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
       "id": "eb5a8434f1bd",
       "label": "Tony Elumelu",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "8ee9fa6f080d",
-      "label": "Chijioke-Adindu Ijeoma",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "f3a36c299474",
-      "label": "George Akume",
       "type": "person",
       "risk": "Low"
     },
@@ -771,16 +771,34 @@
   ],
   "edges": [
     {
-      "id": "6b3fcf8a0e89",
-      "from": "18bc77b97b9c",
-      "to": "95d781a28ec9",
-      "label": "Appointed as Minister of Aviation and Aerospace Development"
-    },
-    {
       "id": "599ed5bc3174",
       "from": "1a17418ea885",
       "to": "0c2be969618b",
       "label": "Appointed as President"
+    },
+    {
+      "id": "fc32d7724bd4",
+      "from": "83fc0363b9ff",
+      "to": "85a88efc62db",
+      "label": "Appointed as Executive Secretary"
+    },
+    {
+      "id": "ad0018e3ced6",
+      "from": "8ee9fa6f080d",
+      "to": "95368915b67a",
+      "label": "Appointed as Head of Press and Public Relations, Bureau of Public Procurement"
+    },
+    {
+      "id": "be40db9ccf19",
+      "from": "f3a36c299474",
+      "to": "0c2be969618b",
+      "label": "Appointed as Secretary to the Government of the Federation"
+    },
+    {
+      "id": "6b3fcf8a0e89",
+      "from": "18bc77b97b9c",
+      "to": "95d781a28ec9",
+      "label": "Appointed as Minister of Aviation and Aerospace Development"
     },
     {
       "id": "3a7bc85f8491",
@@ -813,28 +831,10 @@
       "label": "Appointed as Director, Corporate Communications and Investor Relations Department, CBN"
     },
     {
-      "id": "fc32d7724bd4",
-      "from": "83fc0363b9ff",
-      "to": "85a88efc62db",
-      "label": "Appointed as Executive Secretary, NEITI"
-    },
-    {
       "id": "23b330ed9cf3",
       "from": "eb5a8434f1bd",
       "to": "fed919ff18b8",
       "label": "Appointed as Chairman (incoming)"
-    },
-    {
-      "id": "ad0018e3ced6",
-      "from": "8ee9fa6f080d",
-      "to": "95368915b67a",
-      "label": "Appointed as Head of Press and Public Relations, Bureau of Public Procurement"
-    },
-    {
-      "id": "be40db9ccf19",
-      "from": "f3a36c299474",
-      "to": "0c2be969618b",
-      "label": "Appointed as Secretary to the Government of the Federation"
     },
     {
       "id": "8710937e5f0d",

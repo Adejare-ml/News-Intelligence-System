@@ -10,6 +10,15 @@
       "previous_mentions": 1
     },
     {
+      "key": "upstream petroleum regulatory commission",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "recent_avg": 43.8,
+      "previous_avg": 16.0,
+      "delta": 27.8,
+      "recent_mentions": 4,
+      "previous_mentions": 2
+    },
+    {
       "key": "national insurance commission",
       "label": "National Insurance Commission",
       "recent_avg": 51.0,
@@ -21,11 +30,11 @@
     {
       "key": "customs service",
       "label": "Nigeria Customs Service",
-      "recent_avg": 51.7,
-      "previous_avg": 26.0,
-      "delta": 25.7,
+      "recent_avg": 55.0,
+      "previous_avg": 32.0,
+      "delta": 23.0,
       "recent_mentions": 3,
-      "previous_mentions": 5
+      "previous_mentions": 6
     },
     {
       "key": "seplat energy",
@@ -46,15 +55,6 @@
       "previous_mentions": 2
     },
     {
-      "key": "upstream petroleum regulatory commission",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "recent_avg": 34.3,
-      "previous_avg": 16.0,
-      "delta": 18.3,
-      "recent_mentions": 3,
-      "previous_mentions": 2
-    },
-    {
       "key": "lagos state government",
       "label": "Lagos State Government",
       "recent_avg": 30.0,
@@ -62,6 +62,24 @@
       "delta": 17.1,
       "recent_mentions": 2,
       "previous_mentions": 7
+    },
+    {
+      "key": "extractive industries transparency initiative",
+      "label": "Nigeria Extractive Industries Transparency Initiative",
+      "recent_avg": 75.0,
+      "previous_avg": 60.2,
+      "delta": 14.8,
+      "recent_mentions": 2,
+      "previous_mentions": 4
+    },
+    {
+      "key": "revenue service",
+      "label": "Nigeria Revenue Service",
+      "recent_avg": 75.0,
+      "previous_avg": 62.0,
+      "delta": 13.0,
+      "recent_mentions": 2,
+      "previous_mentions": 1
     },
     {
       "key": "nnpc",
@@ -91,21 +109,12 @@
       "previous_mentions": 15
     },
     {
-      "key": "extractive industries transparency initiative",
-      "label": "Nigeria Extractive Industries Transparency Initiative",
-      "recent_avg": 70.0,
-      "previous_avg": 59.7,
-      "delta": 10.3,
-      "recent_mentions": 2,
-      "previous_mentions": 3
-    },
-    {
       "key": "office of the attorney general of the federation",
       "label": "Office of the Attorney General of the Federation",
       "recent_avg": 35.0,
       "previous_avg": 45.0,
       "delta": -10.0,
-      "recent_mentions": 3,
+      "recent_mentions": 4,
       "previous_mentions": 1
     },
     {
@@ -116,15 +125,6 @@
       "delta": 9.6,
       "recent_mentions": 7,
       "previous_mentions": 2
-    },
-    {
-      "key": "national petroleum company",
-      "label": "Nigerian National Petroleum Company Limited",
-      "recent_avg": 21.7,
-      "previous_avg": 30.3,
-      "delta": -8.6,
-      "recent_mentions": 6,
-      "previous_mentions": 27
     },
     {
       "key": "bashir bayo ojulari",
@@ -182,5 +182,5 @@
     }
   ],
   "window_days": 7,
-  "generated": "2027-01-01 20:54:04"
+  "generated": "2027-01-02 03:24:50"
 }

@@ -530,16 +530,8 @@
       "label": "Mutiu Sunmonu"
     },
     {
-      "key": "nairobi securities exchange",
-      "label": "Nairobi Securities Exchange"
-    },
-    {
       "key": "nasir el rufai",
       "label": "Nasir El-Rufai"
-    },
-    {
-      "key": "national agency for food and drug administration and control",
-      "label": "National Agency for Food and Drug Administration and Control"
     },
     {
       "key": "national assembly",
@@ -576,10 +568,6 @@
     {
       "key": "ng eagle",
       "label": "NG Eagle"
-    },
-    {
-      "key": "ngx",
-      "label": "NGX Group Plc"
     },
     {
       "key": "ngx regco",
@@ -742,10 +730,6 @@
       "label": "Socio-Economic Rights and Accountability Project"
     },
     {
-      "key": "standards organisation of",
-      "label": "Standards Organisation of Nigeria"
-    },
-    {
       "key": "state security service",
       "label": "State Security Service"
     },
@@ -863,6 +847,11 @@
       "weight": 8
     },
     {
+      "a": "extractive industries transparency initiative",
+      "b": "national petroleum company",
+      "weight": 8
+    },
+    {
       "a": "airtel",
       "b": "mtn",
       "weight": 7
@@ -875,11 +864,6 @@
     {
       "a": "central bank of",
       "b": "olayemi cardoso",
-      "weight": 7
-    },
-    {
-      "a": "extractive industries transparency initiative",
-      "b": "national petroleum company",
       "weight": 7
     },
     {
@@ -1013,6 +997,26 @@
       "weight": 5
     },
     {
+      "a": "bureau of public procurement",
+      "b": "central results delivery coordination unit",
+      "weight": 4
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "chijioke adindu ijeoma",
+      "weight": 4
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "george akume",
+      "weight": 4
+    },
+    {
+      "a": "bureau of public procurement",
+      "b": "office of the attorney general of the federation",
+      "weight": 4
+    },
+    {
       "a": "central bank of",
       "b": "dangote",
       "weight": 4
@@ -1028,8 +1032,38 @@
       "weight": 4
     },
     {
+      "a": "central results delivery coordination unit",
+      "b": "chijioke adindu ijeoma",
+      "weight": 4
+    },
+    {
+      "a": "central results delivery coordination unit",
+      "b": "george akume",
+      "weight": 4
+    },
+    {
+      "a": "central results delivery coordination unit",
+      "b": "office of the attorney general of the federation",
+      "weight": 4
+    },
+    {
+      "a": "chijioke adindu ijeoma",
+      "b": "george akume",
+      "weight": 4
+    },
+    {
+      "a": "chijioke adindu ijeoma",
+      "b": "office of the attorney general of the federation",
+      "weight": 4
+    },
+    {
       "a": "coronation insurance",
       "b": "coronation registrars",
+      "weight": 4
+    },
+    {
+      "a": "customs service",
+      "b": "revenue service",
       "weight": 4
     },
     {
@@ -1068,6 +1102,11 @@
       "weight": 4
     },
     {
+      "a": "extractive industries transparency initiative",
+      "b": "revenue service",
+      "weight": 4
+    },
+    {
       "a": "federal competition and consumer protection commission",
       "b": "uac of",
       "weight": 4
@@ -1085,6 +1124,11 @@
     {
       "a": "gas aggregation company",
       "b": "manish mundra",
+      "weight": 4
+    },
+    {
+      "a": "george akume",
+      "b": "office of the attorney general of the federation",
       "weight": 4
     },
     {
@@ -1115,6 +1159,11 @@
     {
       "a": "mele kyari",
       "b": "national petroleum company",
+      "weight": 4
+    },
+    {
+      "a": "national petroleum company",
+      "b": "upstream petroleum regulatory commission",
       "weight": 4
     },
     {
@@ -1244,6 +1293,26 @@
     },
     {
       "a": "bola tinubu",
+      "b": "bureau of public procurement",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "central results delivery coordination unit",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "chijioke adindu ijeoma",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "george akume",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
       "b": "julius rone",
       "weight": 3
     },
@@ -1255,6 +1324,11 @@
     {
       "a": "bola tinubu",
       "b": "nnpc",
+      "weight": 3
+    },
+    {
+      "a": "bola tinubu",
+      "b": "office of the attorney general of the federation",
       "weight": 3
     },
     {
@@ -1308,26 +1382,6 @@
       "weight": 3
     },
     {
-      "a": "bureau of public procurement",
-      "b": "central results delivery coordination unit",
-      "weight": 3
-    },
-    {
-      "a": "bureau of public procurement",
-      "b": "chijioke adindu ijeoma",
-      "weight": 3
-    },
-    {
-      "a": "bureau of public procurement",
-      "b": "george akume",
-      "weight": 3
-    },
-    {
-      "a": "bureau of public procurement",
-      "b": "office of the attorney general of the federation",
-      "weight": 3
-    },
-    {
       "a": "central bank of",
       "b": "deloitte",
       "weight": 3
@@ -1350,31 +1404,6 @@
     {
       "a": "central bank of",
       "b": "national petroleum company",
-      "weight": 3
-    },
-    {
-      "a": "central results delivery coordination unit",
-      "b": "chijioke adindu ijeoma",
-      "weight": 3
-    },
-    {
-      "a": "central results delivery coordination unit",
-      "b": "george akume",
-      "weight": 3
-    },
-    {
-      "a": "central results delivery coordination unit",
-      "b": "office of the attorney general of the federation",
-      "weight": 3
-    },
-    {
-      "a": "chijioke adindu ijeoma",
-      "b": "george akume",
-      "weight": 3
-    },
-    {
-      "a": "chijioke adindu ijeoma",
-      "b": "office of the attorney general of the federation",
       "weight": 3
     },
     {
@@ -1409,7 +1438,7 @@
     },
     {
       "a": "customs service",
-      "b": "revenue service",
+      "b": "extractive industries transparency initiative",
       "weight": 3
     },
     {
@@ -1484,7 +1513,12 @@
     },
     {
       "a": "extractive industries transparency initiative",
-      "b": "revenue service",
+      "b": "musa sarkin adar",
+      "weight": 3
+    },
+    {
+      "a": "extractive industries transparency initiative",
+      "b": "upstream petroleum regulatory commission",
       "weight": 3
     },
     {
@@ -1510,11 +1544,6 @@
     {
       "a": "gas aggregation company",
       "b": "national petroleum company",
-      "weight": 3
-    },
-    {
-      "a": "george akume",
-      "b": "office of the attorney general of the federation",
       "weight": 3
     },
     {
@@ -1624,11 +1653,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "upstream petroleum regulatory commission",
-      "weight": 3
-    },
-    {
-      "a": "national petroleum company",
       "b": "utm offshore",
       "weight": 3
     },
@@ -1660,6 +1684,11 @@
     {
       "a": "port harcourt refining company",
       "b": "sanjiang new future consortium",
+      "weight": 3
+    },
+    {
+      "a": "revenue service",
+      "b": "upstream petroleum regulatory commission",
       "weight": 3
     },
     {
@@ -1989,21 +2018,6 @@
     },
     {
       "a": "bola tinubu",
-      "b": "bureau of public procurement",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
-      "b": "central results delivery coordination unit",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
-      "b": "chijioke adindu ijeoma",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
       "b": "david umahi",
       "weight": 2
     },
@@ -2019,11 +2033,6 @@
     },
     {
       "a": "bola tinubu",
-      "b": "george akume",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
       "b": "hitech construction",
       "weight": 2
     },
@@ -2035,11 +2044,6 @@
     {
       "a": "bola tinubu",
       "b": "ibom deep seaport",
-      "weight": 2
-    },
-    {
-      "a": "bola tinubu",
-      "b": "office of the attorney general of the federation",
       "weight": 2
     },
     {
@@ -2229,17 +2233,22 @@
     },
     {
       "a": "customs service",
-      "b": "extractive industries transparency initiative",
-      "weight": 2
-    },
-    {
-      "a": "customs service",
       "b": "midstream and downstream petroleum regulatory authority",
       "weight": 2
     },
     {
       "a": "customs service",
+      "b": "musa sarkin adar",
+      "weight": 2
+    },
+    {
+      "a": "customs service",
       "b": "taiwo oyedele",
+      "weight": 2
+    },
+    {
+      "a": "customs service",
+      "b": "upstream petroleum regulatory commission",
       "weight": 2
     },
     {
@@ -2464,17 +2473,7 @@
     },
     {
       "a": "extractive industries transparency initiative",
-      "b": "musa sarkin adar",
-      "weight": 2
-    },
-    {
-      "a": "extractive industries transparency initiative",
       "b": "niger delta development commission",
-      "weight": 2
-    },
-    {
-      "a": "extractive industries transparency initiative",
-      "b": "upstream petroleum regulatory commission",
       "weight": 2
     },
     {
@@ -2828,25 +2827,10 @@
       "weight": 2
     },
     {
-      "a": "mutiu sunmonu",
-      "b": "olamide olajolo",
-      "weight": 2
-    },
-    {
-      "a": "nairobi securities exchange",
-      "b": "ngx",
-      "weight": 2
-    },
-    {
-      "a": "nasir el rufai",
-      "b": "state security service",
-      "weight": 2
-    },
-    {
-      "a": "national agency for food and drug administration and control",
-      "b": "standards organisation of",
+      "a": "musa sarkin adar",
+      "b": "national petroleum company",
       "weight": 2
     }
   ],
-  "generated": "2027-01-01 20:54:04"
+  "generated": "2027-01-02 03:24:50"
 }

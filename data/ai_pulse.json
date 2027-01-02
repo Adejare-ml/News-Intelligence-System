@@ -1,93 +1,93 @@
 {
-  "generated": "2027-01-01 20:53:58",
+  "generated": "2027-01-02 03:24:44",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 4145,
+      "likes": 4259,
       "downloads": 284439
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "task": "any-to-any",
-      "likes": 1048,
+      "likes": 1103,
       "downloads": 6204
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12804,
+      "likes": 12872,
       "downloads": 657885
     },
     {
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "task": "text-to-video",
-      "likes": 733,
+      "likes": 764,
       "downloads": 3198
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 1070,
+      "likes": 1110,
       "downloads": 24637
-    },
-    {
-      "id": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "task": "text-generation",
-      "likes": 1274,
-      "downloads": 22745
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "task": "image-text-to-text",
-      "likes": 5521,
+      "likes": 5559,
       "downloads": 53237403
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "task": "text-generation",
+      "likes": 1301,
+      "downloads": 22745
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2648,
+      "likes": 2692,
       "downloads": 120281
     }
   ],
   "papers": [
     {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "url": "https://huggingface.co/papers/2612.36489",
+      "upvotes": 0
+    },
+    {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "upvotes": 1
+    },
+    {
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "upvotes": 0
+    },
+    {
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "upvotes": 1
+    },
+    {
       "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
       "url": "https://huggingface.co/papers/2612.49973",
-      "upvotes": 2
+      "upvotes": 27
     },
     {
       "title": "MetaEnv: Learning to Build an Agent-Native World",
       "url": "https://huggingface.co/papers/2612.39189",
-      "upvotes": 7
-    },
-    {
-      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-      "url": "https://huggingface.co/papers/2612.48539",
-      "upvotes": 1
-    },
-    {
-      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-      "url": "https://huggingface.co/papers/2612.51060",
-      "upvotes": 2
-    },
-    {
-      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-      "url": "https://huggingface.co/papers/2612.49350",
-      "upvotes": 1
-    },
-    {
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://huggingface.co/papers/2612.49429",
-      "upvotes": 1
+      "upvotes": 42
     }
   ]
 }
