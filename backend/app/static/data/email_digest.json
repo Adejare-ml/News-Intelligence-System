@@ -1,47 +1,87 @@
 {
-  "edition": "20270102-14695-preview",
-  "preview": true,
-  "built_at": "2027-01-02 03:24:50",
+  "edition": "20270102-14713",
+  "preview": false,
+  "built_at": "2027-01-02 14:31:17",
   "date": "Saturday 2 January 2027",
-  "subject": "AURA · Sat 2 Jan · Abiodun appoints seven new Permanent Secretaries",
-  "preheader": "3 stories, 0 risk alerts",
+  "subject": "AURA alert · Sat 2 Jan · 5 stories, 1 risk alert",
+  "preheader": "5 stories, 1 risk alert",
   "since": "Fri 1 Jan, 16:53 Lagos",
-  "through_id": 14695,
+  "through_id": 14713,
   "stats": {
-    "reports": 6,
-    "stories": 3,
-    "outlets": 3,
-    "risk_alerts": 0,
+    "reports": 8,
+    "stories": 5,
+    "outlets": 5,
+    "risk_alerts": 1,
     "public_money": 0,
     "appointments": 1,
-    "ownership": 0
+    "ownership": 1
   },
   "nothing_in": [
-    "risk alerts",
-    "public-money decisions",
-    "ownership and control reports"
+    "public-money decisions"
   ],
   "overview": [
     {
-      "text": "The Economic and Financial Crimes Commission (EFCC) has said it will appeal to the Supreme Court after the Court of Appeal in Abuja discharged and acquitted former Benue State Governor Gabriel Suswam over an alleged ₦3.1 billion fraud.",
+      "text": "Nigeria plans to transfer a 51% equity stake and operational control of the Port Harcourt and Warri refineries to the Sanjiang-New Future Consortium, with NNPC retaining 49%, Nairametrics reports.",
       "card": 1,
-      "outlet": "naijanews"
+      "outlet": "Nairametrics"
     },
     {
-      "text": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment firms to localise transaction data to September 2027.",
-      "card": 2,
+      "text": "The CBN extended the deadline for banks and payment firms to localise transaction data to September 2027, moving it from January 1, 2027 to September 30, 2027.",
+      "card": 3,
       "outlet": "premiumtimesng"
     },
     {
-      "text": "Ogun State Governor Dapo Abiodun has appointed seven new Permanent Secretaries, according to the article headline.",
-      "card": 3,
+      "text": "Ogun State Governor Dapo Abiodun has appointed seven new Permanent Secretaries, according to Vanguard's headline.",
+      "card": 4,
       "outlet": "Vanguard"
+    },
+    {
+      "text": "The CBN has moved to enforce rules on the local storage of payment data, Voice of Nigeria reports.",
+      "card": 5,
+      "outlet": "Voice of Nigeria"
     }
   ],
   "insights": [],
   "cards": [
     {
       "n": 1,
+      "theme": "Ownership & capital",
+      "event_type": "Ownership Change",
+      "flags": [
+        "Alert"
+      ],
+      "alert": true,
+      "risk": "AURA risk rating: High · 78/100",
+      "headline": "NNPC refinery sale: Nigeria risks surrendering national assets without accountability",
+      "byline": "Nairametrics · Sat 2 Jan, 12:29 Lagos",
+      "outlet": "Nairametrics",
+      "what_happened": "Nigeria plans to transfer a 51% equity stake and operational control of the Port Harcourt and Warri refineries to the Sanjiang-New Future Consortium, with NNPC retaining 49%. The article argues the deal lacks publicly disclosed valuation, liability treatment and competitive process, and raises questions about the consortium's principal corporate participant.",
+      "key_facts": [
+        "The Sanjiang-New Future Consortium would acquire a 51% equity stake in the Port Harcourt and Warri refineries, with NNPC retaining 49%.",
+        "NNPC's Group Chief Executive Officer Bashir Bayo Ojulari disclosed N13.2 trillion injected into three refinery subsidiaries between 2023 and 2024."
+      ],
+      "timeline": [],
+      "headline_only": false,
+      "analysis": [
+        "Why it matters: The transfer of majority ownership and operational control of state refineries to a foreign consortium, without disclosed valuation or liability terms, bears directly on public money and transparency over strategic national assets. Disclosure of the consortium's ownership and the due diligence carried out would be…"
+      ],
+      "ownership_caveat": "Ownership details as reported by Nairametrics; not verified with CAC records.",
+      "named": [
+        "Nigerian National Petroleum Company Limited",
+        "Sanjiang-New Future Consortium",
+        "Capitol International Limited",
+        "Sanjiang Chemical Company Limited",
+        "New Future Investment Service Limited"
+      ],
+      "source": {
+        "outlet": "Nairametrics",
+        "url": "https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/"
+      },
+      "also_reported": [],
+      "also_more": 0
+    },
+    {
+      "n": 2,
       "theme": "Regulation & enforcement",
       "event_type": "Corruption",
       "flags": [
@@ -87,7 +127,7 @@
       "also_more": 0
     },
     {
-      "n": 2,
+      "n": 3,
       "theme": "Regulation & enforcement",
       "event_type": "Policy",
       "flags": [
@@ -136,7 +176,7 @@
       "also_more": 2
     },
     {
-      "n": 3,
+      "n": 4,
       "theme": "People",
       "event_type": "Appointment",
       "flags": [],
@@ -161,14 +201,54 @@
       },
       "also_reported": [],
       "also_more": 0
+    },
+    {
+      "n": 5,
+      "theme": "Regulation & enforcement",
+      "event_type": "Policy",
+      "flags": [],
+      "alert": false,
+      "risk": "",
+      "headline": "CBN Moves to Enforce Local Payment Data Rules",
+      "byline": "Voice of Nigeria · Sat 2 Jan, 15:05 Lagos",
+      "outlet": "Voice of Nigeria",
+      "what_happened": "The Central Bank of Nigeria (CBN) has moved to enforce rules on the local storage of payment data. The brief report gives no further detail on the scope, deadlines or affected institutions.",
+      "key_facts": [],
+      "timeline": [],
+      "headline_only": true,
+      "analysis": [],
+      "ownership_caveat": "",
+      "named": [
+        "Central Bank of Nigeria"
+      ],
+      "source": {
+        "outlet": "Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Nb3VUa0d1NFRNQVlSNHpYYzJ2UFl6YlFXTGV5SFh6YjAtX05lanJNTW0tak55S0xoLVpTM2Nlb1A5MER5em9jRlRIYjRvMUVGTFVua0xMZXRVYVh3UEZLYTZ2amlUcldBYUZCR3JYUW9SOGM?oc=5"
+      },
+      "also_reported": [],
+      "also_more": 0
     }
   ],
   "also": [],
   "also_more": 0,
-  "psc": [],
+  "psc": [
+    {
+      "text": "Guan Jianzhong reported as chairman of Sanjiang Chemical Company Limited",
+      "outlet": "Nairametrics",
+      "date": "Sat 2 Jan",
+      "url": "https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/",
+      "confidence": "Full article"
+    }
+  ],
   "psc_more": 0,
-  "psc_keys": [],
+  "psc_keys": [
+    "guan jianzhong|sanjiang chemical|https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/"
+  ],
   "terms": [
+    {
+      "term": "PSC",
+      "meaning": "person with significant control: owns or controls 5% or more of a Nigerian company (CAMA 2020)"
+    },
     {
       "term": "EFCC",
       "meaning": "Economic and Financial Crimes Commission"
@@ -176,6 +256,10 @@
     {
       "term": "CBN",
       "meaning": "Central Bank of Nigeria"
+    },
+    {
+      "term": "NNPC",
+      "meaning": "Nigerian National Petroleum Company"
     },
     {
       "term": "AURA risk rating",
@@ -186,11 +270,11 @@
     "extraction": [
       "claude"
     ],
-    "digest": ""
+    "digest": "claude"
   },
   "health": {
     "overview_dropped": 0,
-    "insights_dropped": 0
+    "insights_dropped": 2
   },
   "site": "https://auranews.pages.dev"
 }

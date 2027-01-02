@@ -1848,17 +1848,17 @@
     },
     {
       "date": "2027-01-02",
-      "runs": 1,
-      "articles": 2,
-      "high_risk": 1,
+      "runs": 2,
+      "articles": 4,
+      "high_risk": 2,
       "appointments": 0,
       "procurement": 0,
       "cascade_failures": 0,
-      "candidates": 1046,
-      "rejected": 17,
+      "candidates": 2081,
+      "rejected": 49,
       "undated": 0,
-      "run_seconds": 81
+      "run_seconds": 241
     }
   ],
-  "generated": "2027-01-02 03:24:50"
+  "generated": "2027-01-02 14:31:17"
 }

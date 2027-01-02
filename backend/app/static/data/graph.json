@@ -127,6 +127,18 @@
       "risk": "Low"
     },
     {
+      "id": "0bcaaf453cd3",
+      "label": "Economic and Financial Crimes Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "4c7e8211e98f",
+      "label": "Central Bank of Nigeria",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "85a88efc62db",
       "label": "Nigeria Extractive Industries Transparency Initiative",
       "type": "agency",
@@ -171,18 +183,6 @@
     {
       "id": "c25544734c7e",
       "label": "Nigerian Content Development and Monitoring Board",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "0bcaaf453cd3",
-      "label": "Economic and Financial Crimes Commission",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "4c7e8211e98f",
-      "label": "Central Bank of Nigeria",
       "type": "agency",
       "risk": "Low"
     },
@@ -247,9 +247,39 @@
       "risk": "Low"
     },
     {
+      "id": "c0bb480c6bd1",
+      "label": "Bashir Bayo Ojulari",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
       "id": "83fc0363b9ff",
       "label": "Musa Sarkin Adar",
       "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "848fbcdb72f3",
+      "label": "Ahmed Dikko",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "d22f1230fd19",
+      "label": "Port Harcourt Refining Company",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "34e541889069",
+      "label": "Jimoh Yisawu",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "7ead61f85e05",
+      "label": "Warri Refinery",
+      "type": "company",
       "risk": "Low"
     },
     {
@@ -397,34 +427,16 @@
       "risk": "Low"
     },
     {
-      "id": "35405b8705f2",
-      "label": "Gabriel Suswam",
-      "type": "person",
-      "risk": "Low"
+      "id": "4590134aca9f",
+      "label": "Guan Jianzhong",
+      "type": "psc",
+      "risk": "High"
     },
     {
-      "id": "23cd33f022ff",
-      "label": "Benue State Government",
+      "id": "b55ceca32fec",
+      "label": "Sanjiang Chemical Company Limited",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "6e1abf45985e",
-      "label": "Omodachi Okolobia",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "5bc9ec32c60c",
-      "label": "Mohammed Ambi-Usi Danjuma",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "d2c280c1bb5b",
-      "label": "Court of Appeal, Abuja",
-      "type": "company",
-      "risk": "Low"
+      "risk": "Medium"
     },
     {
       "id": "a7d46efe3af5",
@@ -579,24 +591,6 @@
     {
       "id": "f02694fc8ed7",
       "label": "Warri Refining and Petrochemical Company",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "d22f1230fd19",
-      "label": "Port Harcourt Refining Company",
-      "type": "company",
-      "risk": "Medium"
-    },
-    {
-      "id": "7726be4beb32",
-      "label": "Coronation Capital (Mauritius) Limited",
-      "type": "psc",
-      "risk": "High"
-    },
-    {
-      "id": "7d890603e2a1",
-      "label": "Coronation Insurance Plc",
       "type": "company",
       "risk": "Medium"
     },
@@ -777,10 +771,28 @@
       "label": "Appointed as President"
     },
     {
+      "id": "4e2bff94f21e",
+      "from": "c0bb480c6bd1",
+      "to": "f38bd75574f6",
+      "label": "Appointed as Group Chief Executive Officer"
+    },
+    {
       "id": "fc32d7724bd4",
       "from": "83fc0363b9ff",
       "to": "85a88efc62db",
       "label": "Appointed as Executive Secretary"
+    },
+    {
+      "id": "dfb59d11773e",
+      "from": "848fbcdb72f3",
+      "to": "d22f1230fd19",
+      "label": "Appointed as Former Managing Director"
+    },
+    {
+      "id": "91ad73b9e52c",
+      "from": "34e541889069",
+      "to": "7ead61f85e05",
+      "label": "Appointed as Former Managing Director"
     },
     {
       "id": "ad0018e3ced6",
@@ -897,22 +909,10 @@
       "label": "Appointed as PETROAN National Public Relations Officer"
     },
     {
-      "id": "828be91cf289",
-      "from": "35405b8705f2",
-      "to": "23cd33f022ff",
-      "label": "Appointed as Former Governor of Benue State"
-    },
-    {
-      "id": "99f07678f6b1",
-      "from": "6e1abf45985e",
-      "to": "23cd33f022ff",
-      "label": "Appointed as Former Finance Commissioner, Benue State"
-    },
-    {
-      "id": "f76e7db5761d",
-      "from": "5bc9ec32c60c",
-      "to": "d2c280c1bb5b",
-      "label": "Appointed as Justice, Court of Appeal"
+      "id": "94266fe2dd24",
+      "from": "4590134aca9f",
+      "to": "b55ceca32fec",
+      "label": "Significant influence or control"
     },
     {
       "id": "849ad516e0fb",
@@ -1021,12 +1021,6 @@
       "from": "7b883f713984",
       "to": "d22f1230fd19",
       "label": "PSC: 51%"
-    },
-    {
-      "id": "28310c0ed538",
-      "from": "7726be4beb32",
-      "to": "7d890603e2a1",
-      "label": "Right to acquire minority shareholdings under scheme of arrangement"
     },
     {
       "id": "a8e7177e622b",

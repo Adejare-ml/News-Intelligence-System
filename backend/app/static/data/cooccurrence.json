@@ -26,6 +26,10 @@
       "label": "AfriGO"
     },
     {
+      "key": "ahmed dikko",
+      "label": "Ahmed Dikko"
+    },
+    {
       "key": "air force",
       "label": "Nigerian Air Force"
     },
@@ -414,6 +418,10 @@
       "label": "Jide Omokore"
     },
     {
+      "key": "jimoh yisawu",
+      "label": "Jimoh Yisawu"
+    },
+    {
       "key": "joint admissions and matriculation board",
       "label": "Joint Admissions and Matriculation Board"
     },
@@ -478,14 +486,6 @@
       "label": "Manufacturers Association of Nigeria"
     },
     {
-      "key": "maritime administration and safety agency",
-      "label": "Nigerian Maritime Administration and Safety Agency"
-    },
-    {
-      "key": "maritime workers union of",
-      "label": "Maritime Workers' Union of Nigeria"
-    },
-    {
       "key": "mele kyari",
       "label": "Mele Kyari"
     },
@@ -500,10 +500,6 @@
     {
       "key": "microsoft",
       "label": "Microsoft"
-    },
-    {
-      "key": "midstream and downstream gas infrastructure fund",
-      "label": "Midstream and Downstream Gas Infrastructure Fund"
     },
     {
       "key": "midstream and downstream petroleum regulatory authority",
@@ -790,10 +786,6 @@
       "label": "University of Nigeria, Nsukka"
     },
     {
-      "key": "ups",
-      "label": "UPS"
-    },
-    {
       "key": "upstream petroleum regulatory authority",
       "label": "Nigerian Upstream Petroleum Regulatory Authority"
     },
@@ -812,10 +804,6 @@
     {
       "key": "utm offshore",
       "label": "UTM Offshore Limited"
-    },
-    {
-      "key": "uto ukpanah",
-      "label": "Uto Ukpanah"
     },
     {
       "key": "vision gas and power",
@@ -913,6 +901,16 @@
     },
     {
       "a": "national petroleum company",
+      "b": "port harcourt refining company",
+      "weight": 6
+    },
+    {
+      "a": "national petroleum company",
+      "b": "sanjiang new future consortium",
+      "weight": 6
+    },
+    {
+      "a": "national petroleum company",
       "b": "seplat energy",
       "weight": 6
     },
@@ -978,16 +976,6 @@
     },
     {
       "a": "national petroleum company",
-      "b": "port harcourt refining company",
-      "weight": 5
-    },
-    {
-      "a": "national petroleum company",
-      "b": "sanjiang new future consortium",
-      "weight": 5
-    },
-    {
-      "a": "national petroleum company",
       "b": "warri refining and petrochemical company",
       "weight": 5
     },
@@ -995,6 +983,11 @@
       "a": "port harcourt refining company",
       "b": "warri refining and petrochemical company",
       "weight": 5
+    },
+    {
+      "a": "bashir bayo ojulari",
+      "b": "national petroleum company",
+      "weight": 4
     },
     {
       "a": "bureau of public procurement",
@@ -1097,6 +1090,11 @@
       "weight": 4
     },
     {
+      "a": "economic and financial crimes commission",
+      "b": "national petroleum company",
+      "weight": 4
+    },
+    {
       "a": "exchange",
       "b": "federal competition and consumer protection commission",
       "weight": 4
@@ -1174,6 +1172,11 @@
     {
       "a": "nnpc",
       "b": "oando",
+      "weight": 4
+    },
+    {
+      "a": "port harcourt refining company",
+      "b": "sanjiang new future consortium",
       "weight": 4
     },
     {
@@ -1274,11 +1277,6 @@
     {
       "a": "bashir bayo ojulari",
       "b": "julius rone",
-      "weight": 3
-    },
-    {
-      "a": "bashir bayo ojulari",
-      "b": "national petroleum company",
       "weight": 3
     },
     {
@@ -1492,11 +1490,6 @@
       "weight": 3
     },
     {
-      "a": "economic and financial crimes commission",
-      "b": "national petroleum company",
-      "weight": 3
-    },
-    {
       "a": "exchange",
       "b": "livestock feeds",
       "weight": 3
@@ -1657,6 +1650,11 @@
       "weight": 3
     },
     {
+      "a": "national petroleum company",
+      "b": "warri refinery",
+      "weight": 3
+    },
+    {
       "a": "national youth service corps",
       "b": "university of nsukka",
       "weight": 3
@@ -1679,11 +1677,6 @@
     {
       "a": "port harcourt refinery",
       "b": "warri refinery",
-      "weight": 3
-    },
-    {
-      "a": "port harcourt refining company",
-      "b": "sanjiang new future consortium",
       "weight": 3
     },
     {
@@ -1794,6 +1787,31 @@
     {
       "a": "afrigo",
       "b": "central bank of",
+      "weight": 2
+    },
+    {
+      "a": "ahmed dikko",
+      "b": "economic and financial crimes commission",
+      "weight": 2
+    },
+    {
+      "a": "ahmed dikko",
+      "b": "jimoh yisawu",
+      "weight": 2
+    },
+    {
+      "a": "ahmed dikko",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "ahmed dikko",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "ahmed dikko",
+      "b": "sanjiang new future consortium",
       "weight": 2
     },
     {
@@ -2358,6 +2376,11 @@
     },
     {
       "a": "economic and financial crimes commission",
+      "b": "jimoh yisawu",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
       "b": "ng eagle",
       "weight": 2
     },
@@ -2378,7 +2401,17 @@
     },
     {
       "a": "economic and financial crimes commission",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
       "b": "revenue mobilisation allocation and fiscal commission",
+      "weight": 2
+    },
+    {
+      "a": "economic and financial crimes commission",
+      "b": "sanjiang new future consortium",
       "weight": 2
     },
     {
@@ -2702,6 +2735,21 @@
       "weight": 2
     },
     {
+      "a": "jimoh yisawu",
+      "b": "national petroleum company",
+      "weight": 2
+    },
+    {
+      "a": "jimoh yisawu",
+      "b": "port harcourt refining company",
+      "weight": 2
+    },
+    {
+      "a": "jimoh yisawu",
+      "b": "sanjiang new future consortium",
+      "weight": 2
+    },
+    {
       "a": "julius rone",
       "b": "sepnu",
       "weight": 2
@@ -2770,67 +2818,7 @@
       "a": "lwazi bam",
       "b": "mtn communications",
       "weight": 2
-    },
-    {
-      "a": "manufacturers association of",
-      "b": "ogunmuyiwa balogun",
-      "weight": 2
-    },
-    {
-      "a": "maritime administration and safety agency",
-      "b": "maritime workers union of",
-      "weight": 2
-    },
-    {
-      "a": "maritime administration and safety agency",
-      "b": "ups",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream gas infrastructure fund",
-      "b": "midstream and downstream petroleum regulatory authority",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream gas infrastructure fund",
-      "b": "nnpc",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "port harcourt refining company",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "upstream petroleum regulatory authority",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "upstream petroleum regulatory commission",
-      "weight": 2
-    },
-    {
-      "a": "midstream and downstream petroleum regulatory authority",
-      "b": "warri refining and petrochemical company",
-      "weight": 2
-    },
-    {
-      "a": "mtn communications",
-      "b": "omatek ventures",
-      "weight": 2
-    },
-    {
-      "a": "mtn communications",
-      "b": "uto ukpanah",
-      "weight": 2
-    },
-    {
-      "a": "musa sarkin adar",
-      "b": "national petroleum company",
-      "weight": 2
     }
   ],
-  "generated": "2027-01-02 03:24:50"
+  "generated": "2027-01-02 14:31:17"
 }
