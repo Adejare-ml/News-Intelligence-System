@@ -1,6 +1,6 @@
 {
   "window_days": 7,
-  "recent_articles": 89,
+  "recent_articles": 90,
   "previous_articles": 158,
   "rising": [
     {
@@ -68,14 +68,14 @@
     {
       "term": "nnpc",
       "recent": 6,
-      "previous": 29,
-      "change": -23
+      "previous": 28,
+      "change": -22
     },
     {
       "term": "nmdpra",
       "recent": 1,
-      "previous": 16,
-      "change": -15
+      "previous": 15,
+      "change": -14
     },
     {
       "term": "dangote",
@@ -85,18 +85,6 @@
     },
     {
       "term": "sign",
-      "recent": 0,
-      "previous": 10,
-      "change": -10
-    },
-    {
-      "term": "nnpc nmdpra",
-      "recent": 0,
-      "previous": 9,
-      "change": -9
-    },
-    {
-      "term": "targets",
       "recent": 0,
       "previous": 9,
       "change": -9
@@ -124,17 +112,29 @@
       "recent": 1,
       "previous": 9,
       "change": -8
+    },
+    {
+      "term": "nnpc nmdpra",
+      "recent": 0,
+      "previous": 8,
+      "change": -8
+    },
+    {
+      "term": "gas",
+      "recent": 6,
+      "previous": 13,
+      "change": -7
     }
   ],
   "categories": [
     {
       "category": "Government",
-      "recent": 57,
+      "recent": 56,
       "previous": 79
     },
     {
       "category": "Company",
-      "recent": 27,
+      "recent": 29,
       "previous": 59
     },
     {
@@ -149,5 +149,5 @@
     }
   ],
   "social": [],
-  "generated": "2027-01-02 14:31:17"
+  "generated": "2027-01-02 18:59:27"
 }

@@ -2,9 +2,9 @@
   "sources": [
     {
       "source": "The Guardian Nigeria News",
-      "total": 3735,
+      "total": 3737,
       "published": 1711,
-      "filtered": 2024,
+      "filtered": 2026,
       "accept_rate": 46,
       "avg_risk": 27.9,
       "engines": {
@@ -17,9 +17,9 @@
     },
     {
       "source": "Premium Times Nigeria",
-      "total": 3522,
+      "total": 3523,
       "published": 1142,
-      "filtered": 2380,
+      "filtered": 2381,
       "accept_rate": 32,
       "avg_risk": 30.2,
       "engines": {
@@ -28,7 +28,7 @@
         "nvidia": 9,
         "claude": 138
       },
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "source": "Punch Newspapers",
@@ -76,9 +76,9 @@
     },
     {
       "source": "Vanguard News",
-      "total": 455,
+      "total": 456,
       "published": 194,
-      "filtered": 261,
+      "filtered": 262,
       "accept_rate": 43,
       "avg_risk": 26.8,
       "engines": {
@@ -91,9 +91,9 @@
     },
     {
       "source": "The Eagle Online",
-      "total": 309,
+      "total": 310,
       "published": 47,
-      "filtered": 262,
+      "filtered": 263,
       "accept_rate": 15,
       "avg_risk": 30.4,
       "engines": {
@@ -119,9 +119,9 @@
     },
     {
       "source": "leadership",
-      "total": 254,
+      "total": 256,
       "published": 51,
-      "filtered": 203,
+      "filtered": 205,
       "accept_rate": 20,
       "avg_risk": 23.3,
       "engines": {
@@ -129,7 +129,7 @@
         "ollama": 15,
         "claude": 1
       },
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "source": "sunnewsonline",
@@ -161,9 +161,9 @@
     },
     {
       "source": "naijaonpoint_ng",
-      "total": 241,
+      "total": 242,
       "published": 60,
-      "filtered": 181,
+      "filtered": 182,
       "accept_rate": 25,
       "avg_risk": 24.1,
       "engines": {
@@ -171,7 +171,7 @@
         "ollama": 14,
         "claude": 3
       },
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "source": "dailypost",
@@ -218,13 +218,13 @@
     },
     {
       "source": "Nairametrics",
-      "total": 166,
-      "published": 65,
+      "total": 167,
+      "published": 66,
       "filtered": 101,
-      "accept_rate": 39,
-      "avg_risk": 31.6,
+      "accept_rate": 40,
+      "avg_risk": 31.4,
       "engines": {
-        "claude": 60,
+        "claude": 61,
         "nvidia": 5
       },
       "last_seen": "2027-01-02"
@@ -245,15 +245,15 @@
     },
     {
       "source": "Voice of Nigeria",
-      "total": 126,
-      "published": 26,
+      "total": 127,
+      "published": 27,
       "filtered": 100,
       "accept_rate": 21,
-      "avg_risk": 18.1,
+      "avg_risk": 17.6,
       "engines": {
         "nvidia": 1,
         "ollama": 11,
-        "claude": 14
+        "claude": 15
       },
       "last_seen": "2027-01-02"
     },
@@ -353,10 +353,10 @@
     },
     {
       "source": "thisdaylive",
-      "total": 42,
+      "total": 43,
       "published": 13,
-      "filtered": 29,
-      "accept_rate": 31,
+      "filtered": 30,
+      "accept_rate": 30,
       "avg_risk": 24.2,
       "engines": {
         "unknown": 5,
@@ -522,15 +522,15 @@
     },
     {
       "source": "pmnewsnigeria",
-      "total": 17,
+      "total": 18,
       "published": 3,
-      "filtered": 14,
-      "accept_rate": 18,
+      "filtered": 15,
+      "accept_rate": 17,
       "avg_risk": 24.0,
       "engines": {
         "unknown": 3
       },
-      "last_seen": "2026-12-20"
+      "last_seen": "2027-01-02"
     },
     {
       "source": "nigerianeye",
@@ -2887,5 +2887,5 @@
       "last_seen": "2026-07-17"
     }
   ],
-  "generated": "2027-01-02 14:31:17"
+  "generated": "2027-01-02 18:59:27"
 }

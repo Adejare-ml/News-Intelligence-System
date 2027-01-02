@@ -1,31 +1,23 @@
 {
   "new_companies": [
-    "Capitol International Limited",
-    "Sanjiang Chemical Company Limited"
+    "Alert Group",
+    "Bucksfield Asset Management Limited"
   ],
-  "new_people": [],
-  "psc_added": [
-    {
-      "person": "Guan Jianzhong",
-      "company": "Sanjiang Chemical Company Limited"
-    }
+  "new_people": [
+    "Dr. Kazeem Olanrewaju",
+    "Olawale George-Taylor"
   ],
+  "psc_added": [],
   "psc_removed": [],
   "psc_changed": [],
-  "new_high_risk": [
-    {
-      "title": "NNPC refinery sale: Nigeria risks surrendering national assets without accountability",
-      "url": "https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/",
-      "risk": 78.0
-    }
-  ],
+  "new_high_risk": [],
   "counts": {
     "new_companies": 2,
-    "new_people": 0,
-    "psc_added": 1,
+    "new_people": 2,
+    "psc_added": 0,
     "psc_removed": 0,
     "psc_changed": 0,
-    "new_high_risk": 1
+    "new_high_risk": 0
   },
-  "generated": "2027-01-02 14:30:56"
+  "generated": "2027-01-02 18:59:20"
 }

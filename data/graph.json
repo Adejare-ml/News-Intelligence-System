@@ -145,6 +145,12 @@
       "risk": "Low"
     },
     {
+      "id": "0ea00150bb02",
+      "label": "Securities and Exchange Commission",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "9ff00c51bfd3",
       "label": "Nigeria Customs Service",
       "type": "agency",
@@ -165,6 +171,12 @@
     {
       "id": "3a855b071fef",
       "label": "Nigeria Revenue Service",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
+      "id": "09f60485afe1",
+      "label": "Nigerian Exchange",
       "type": "agency",
       "risk": "Low"
     },
@@ -229,18 +241,6 @@
       "risk": "Low"
     },
     {
-      "id": "7dc08a8ebfaa",
-      "label": "Ogun State Government",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
-      "id": "71c59636e7a3",
-      "label": "Federal Executive Council",
-      "type": "agency",
-      "risk": "Low"
-    },
-    {
       "id": "1a17418ea885",
       "label": "Bola Tinubu",
       "type": "person",
@@ -291,6 +291,24 @@
     {
       "id": "f3a36c299474",
       "label": "George Akume",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "1eb18b23cc73",
+      "label": "Dr. Kazeem Olanrewaju",
+      "type": "person",
+      "risk": "Low"
+    },
+    {
+      "id": "f69ff891730a",
+      "label": "Bucksfield Asset Management Limited",
+      "type": "company",
+      "risk": "Low"
+    },
+    {
+      "id": "99b032a117ce",
+      "label": "Olawale George-Taylor",
       "type": "person",
       "risk": "Low"
     },
@@ -412,18 +430,6 @@
       "id": "21c1e1321f0a",
       "label": "Petroleum Products Retail Outlets Owners Association of Nigeria",
       "type": "company",
-      "risk": "Low"
-    },
-    {
-      "id": "3c3d9823f557",
-      "label": "Joseph Obele",
-      "type": "person",
-      "risk": "Low"
-    },
-    {
-      "id": "342c87f7690a",
-      "label": "Suswam",
-      "type": "person",
       "risk": "Low"
     },
     {
@@ -685,6 +691,12 @@
       "risk": "Low"
     },
     {
+      "id": "71c59636e7a3",
+      "label": "Federal Executive Council",
+      "type": "agency",
+      "risk": "Low"
+    },
+    {
       "id": "6a3ceb56b18a",
       "label": "Daewoo and Tecnimont (proposed remobilisation)",
       "type": "company",
@@ -807,6 +819,18 @@
       "label": "Appointed as Secretary to the Government of the Federation"
     },
     {
+      "id": "88bc7279a63f",
+      "from": "1eb18b23cc73",
+      "to": "f69ff891730a",
+      "label": "Appointed as Director"
+    },
+    {
+      "id": "b46375902d25",
+      "from": "99b032a117ce",
+      "to": "f69ff891730a",
+      "label": "Appointed as Chief Executive Officer"
+    },
+    {
       "id": "6b3fcf8a0e89",
       "from": "18bc77b97b9c",
       "to": "95d781a28ec9",
@@ -901,12 +925,6 @@
       "from": "21f99e825443",
       "to": "21c1e1321f0a",
       "label": "Appointed as PETROAN National President"
-    },
-    {
-      "id": "d671c086d83b",
-      "from": "3c3d9823f557",
-      "to": "21c1e1321f0a",
-      "label": "Appointed as PETROAN National Public Relations Officer"
     },
     {
       "id": "94266fe2dd24",
