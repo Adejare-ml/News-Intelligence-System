@@ -2,13 +2,13 @@
   "sectors": [
     {
       "industry": "Oil & Gas",
-      "companies": 134,
-      "mentions": 515,
+      "companies": 135,
+      "mentions": 520,
       "risk": {
         "Medium": 39,
         "Low": 60,
         "Critical": 2,
-        "High": 33
+        "High": 34
       },
       "inferred": 17
     },
@@ -83,7 +83,7 @@
     {
       "industry": "Investment",
       "companies": 29,
-      "mentions": 37,
+      "mentions": 38,
       "risk": {
         "Low": 18,
         "Medium": 8,
@@ -260,6 +260,17 @@
       "inferred": 0
     },
     {
+      "industry": "Petrochemicals",
+      "companies": 4,
+      "mentions": 11,
+      "risk": {
+        "Medium": 1,
+        "Low": 2,
+        "High": 1
+      },
+      "inferred": 0
+    },
+    {
       "industry": "Politics",
       "companies": 5,
       "mentions": 11,
@@ -287,16 +298,6 @@
         "High": 1,
         "Medium": 1,
         "Low": 1
-      },
-      "inferred": 0
-    },
-    {
-      "industry": "Petrochemicals",
-      "companies": 3,
-      "mentions": 10,
-      "risk": {
-        "Medium": 1,
-        "Low": 2
       },
       "inferred": 0
     },
@@ -1567,5 +1568,5 @@
     "not_entity": 357,
     "unresolved": 92
   },
-  "generated": "2027-01-02 03:24:50"
+  "generated": "2027-01-02 14:31:17"
 }

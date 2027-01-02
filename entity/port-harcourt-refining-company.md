@@ -4,9 +4,10 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 1
-- Last seen: 24 Dec 2026
+- Recent stories: 1
+- Last seen: 2 Jan 2027
 
 ## Who is reported to control it
 
@@ -15,9 +16,13 @@ Company or body · Oil & Gas
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
+## In the news
+
+- [NNPC refinery sale: Nigeria risks surrendering national assets without accountability](https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/) · Nairametrics · 2 Jan 2027
+
 ## Appointments and departures
 
-- 22 Dec 2026: **Ahmed Dikko**, Former Managing Director, Port Harcourt Refining Company
+- 2 Jan 2027: **Ahmed Dikko**, Former Managing Director
 
 ---
 

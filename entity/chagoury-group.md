@@ -6,7 +6,6 @@ Company or body
 
 - Mentions tracked: 2
 - Holdings: 1
-- Recent stories: 1
 - Last seen: 30 Dec 2026
 
 ## Who is reported to control it
@@ -15,10 +14,6 @@ Company or body
   Reported by [The Punch](https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/), not verified with the CAC register.
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
-
-## In the news
-
-- [FG denies diverting $20bn reserves to Chagoury firms](https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/) · The Punch · 29 Dec 2026
 
 ---
 
