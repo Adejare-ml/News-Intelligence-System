@@ -1,6 +1,15 @@
 {
   "movers": [
     {
+      "key": "upstream petroleum regulatory commission",
+      "label": "Nigerian Upstream Petroleum Regulatory Commission",
+      "recent_avg": 55.0,
+      "previous_avg": 14.0,
+      "delta": 41.0,
+      "recent_mentions": 3,
+      "previous_mentions": 3
+    },
+    {
       "key": "federal government of",
       "label": "Federal Government of Nigeria",
       "recent_avg": 26.5,
@@ -8,15 +17,6 @@
       "delta": -28.5,
       "recent_mentions": 8,
       "previous_mentions": 1
-    },
-    {
-      "key": "upstream petroleum regulatory commission",
-      "label": "Nigerian Upstream Petroleum Regulatory Commission",
-      "recent_avg": 43.8,
-      "previous_avg": 16.0,
-      "delta": 27.8,
-      "recent_mentions": 4,
-      "previous_mentions": 2
     },
     {
       "key": "national insurance commission",
@@ -87,6 +87,15 @@
       "recent_avg": 75.0,
       "previous_avg": 60.2,
       "delta": 14.8,
+      "recent_mentions": 2,
+      "previous_mentions": 4
+    },
+    {
+      "key": "exchange",
+      "label": "Nigerian Exchange Limited",
+      "recent_avg": 22.5,
+      "previous_avg": 36.2,
+      "delta": -13.7,
       "recent_mentions": 2,
       "previous_mentions": 4
     },
@@ -170,17 +179,8 @@
       "delta": 7.0,
       "recent_mentions": 4,
       "previous_mentions": 1
-    },
-    {
-      "key": "mtn",
-      "label": "MTN Nigeria",
-      "recent_avg": 24.0,
-      "previous_avg": 30.0,
-      "delta": -6.0,
-      "recent_mentions": 5,
-      "previous_mentions": 2
     }
   ],
   "window_days": 7,
-  "generated": "2027-01-02 14:31:17"
+  "generated": "2027-01-02 18:59:27"
 }
