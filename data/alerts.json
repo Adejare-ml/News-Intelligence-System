@@ -2,6 +2,27 @@
   "alerts": [
     {
       "date": "2027-01-02",
+      "title": "NNPC refinery sale: Nigeria risks surrendering national assets without accountability",
+      "url": "https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/",
+      "source": "Nairametrics",
+      "risk_score": 78,
+      "risk_level": "High",
+      "entities": [
+        "Nigerian National Petroleum Company Limited",
+        "Sanjiang-New Future Consortium",
+        "Capitol International Limited",
+        "Sanjiang Chemical Company Limited",
+        "New Future Investment Service Limited",
+        "Port Harcourt Refining Company",
+        "Warri Refinery",
+        "Economic and Financial Crimes Commission",
+        "Bashir Bayo Ojulari",
+        "Ahmed Dikko",
+        "Jimoh Yisawu"
+      ]
+    },
+    {
+      "date": "2027-01-02",
       "title": "Nigeria loses N15.32tn amid extractive sector revenue discrepancies",
       "url": "https://punchng.com/nigeria-loses-n15-32tn-amid-extractive-sector-revenue-discrepancies/",
       "source": "The Punch",
@@ -1607,5 +1628,5 @@
     }
   ],
   "window_days": 90,
-  "generated": "2027-01-02 03:24:50"
+  "generated": "2027-01-02 14:31:17"
 }

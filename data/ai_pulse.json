@@ -1,68 +1,68 @@
 {
-  "generated": "2027-01-02 03:24:44",
+  "generated": "2027-01-02 14:30:58",
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "task": "automatic-speech-recognition",
-      "likes": 4259,
-      "downloads": 284439
+      "likes": 4457,
+      "downloads": 391379
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "task": "any-to-any",
-      "likes": 1103,
-      "downloads": 6204
+      "likes": 1146,
+      "downloads": 11573
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "task": "image-text-to-text",
-      "likes": 12872,
-      "downloads": 657885
+      "likes": 12957,
+      "downloads": 687671
     },
     {
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "task": "text-to-video",
-      "likes": 764,
-      "downloads": 3198
+      "likes": 784,
+      "downloads": 3764
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "task": "text-to-speech",
-      "likes": 1110,
-      "downloads": 24637
+      "likes": 1137,
+      "downloads": 27243
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "task": "image-text-to-text",
-      "likes": 5559,
-      "downloads": 53237403
+      "likes": 5596,
+      "downloads": 54443922
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "task": "text-generation",
-      "likes": 1301,
-      "downloads": 22745
+      "likes": 1355,
+      "downloads": 24029
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "task": "image-text-to-text",
-      "likes": 2692,
-      "downloads": 120281
+      "likes": 2716,
+      "downloads": 127356
     }
   ],
   "papers": [
     {
       "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
       "url": "https://huggingface.co/papers/2612.36489",
-      "upvotes": 0
+      "upvotes": 1
     },
     {
       "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
@@ -72,7 +72,7 @@
     {
       "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
       "url": "https://huggingface.co/papers/2612.41929",
-      "upvotes": 0
+      "upvotes": 2
     },
     {
       "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
@@ -82,12 +82,12 @@
     {
       "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
       "url": "https://huggingface.co/papers/2612.49973",
-      "upvotes": 27
+      "upvotes": 30
     },
     {
       "title": "MetaEnv: Learning to Build an Agent-Native World",
       "url": "https://huggingface.co/papers/2612.39189",
-      "upvotes": 42
+      "upvotes": 52
     }
   ]
 }

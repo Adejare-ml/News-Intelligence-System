@@ -4,9 +4,10 @@ Company or body · Oil & Gas
 
 1 reported holder with significant control.
 
-- Mentions tracked: 5
+- Mentions tracked: 6
 - Holdings: 1
-- Last seen: 24 Dec 2026
+- Recent stories: 1
+- Last seen: 2 Jan 2027
 
 ## Who is reported to control it
 
@@ -15,20 +16,24 @@ Company or body · Oil & Gas
 
 Extracted from news reporting by a language model. Not a CAC filing; check the sources before relying on it.
 
+## In the news
+
+- [NNPC refinery sale: Nigeria risks surrendering national assets without accountability](https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/) · Nairametrics · 2 Jan 2027
+
 ## Often named with
 
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 5 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 6 stories
 - [Warri Refining and Petrochemical Company](https://adejare-ml.github.io/News-Intelligence-System/entity/warri-refining-and-petrochemical-company/): 5 stories
-- [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 3 stories
+- [Sanjiang–New Future Consortium](https://adejare-ml.github.io/News-Intelligence-System/entity/sanjiang-new-future-consortium/): 4 stories
+- Ahmed Dikko: 2 stories
 - Andy Odeh: 2 stories
 - [Daewoo](https://adejare-ml.github.io/News-Intelligence-System/entity/daewoo/): 2 stories
-- [Dangote Refinery](https://adejare-ml.github.io/News-Intelligence-System/entity/dangote-refinery/): 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 
 ## Appointments and departures
 
-- 22 Dec 2026: **Ahmed Dikko**, Former Managing Director, Port Harcourt Refining Company
+- 2 Jan 2027: **Ahmed Dikko**, Former Managing Director
 
 ---
 

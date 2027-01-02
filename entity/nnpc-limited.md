@@ -24,7 +24,6 @@ Mentioned in 42 reports tracked by AURA.
 - Mele Kyari: 3 stories
 - Nigerian Midstream and Downstream Petroleum Regulatory Authority: 3 stories
 - Bashir Bayo Ojulari: 2 stories
-- Midstream and Downstream Gas Infrastructure Fund: 2 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
 

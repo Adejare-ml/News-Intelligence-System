@@ -5,7 +5,7 @@ Company or body
 1 reported holder with significant control.
 
 - Holdings: 1
-- Recent stories: 2
+- Recent stories: 3
 
 ## Who is reported to control it
 
@@ -16,6 +16,7 @@ Extracted from news reporting by a language model. Not a CAC filing; check the s
 
 ## In the news
 
+- [NNPC refinery sale: Nigeria risks surrendering national assets without accountability](https://nairametrics.com/2027/01/02/nnpc-refinery-sale-nigeria-risks-surrendering-national-assets-without-accountability/) · Nairametrics · 2 Jan 2027
 - [Coalition backs NNPC’s proposed equity partnership for Port Harcourt, Warri refineries](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMFpOZzVfQnQxSHB2Yms0b19SYXk1NlZSaWE4Q1VQWFJXbWM0elF0d3k3X2RJNWRYZW1mWnowcmt3THdqRHFUMVpoeDhHTmVhUFV2SVFueHpCNlBwMTVQWVpVeVZqLURycUxEQkd2bWhidTg0d3VzX0VPQTA3RDAyR3B2eHV4emtZS05EZkRGVWhPMWIyaDRRQ2V1THBXODdyTUdBZ0d5QzRSUmI0cmdoNUZTU2QyaTdHc2p2Wk1n0gHDAUFVX3lxTFA4bFl6S2t0NGdFOUhrNDF6aTU1N3Jtczc3eU1CcjRscG1HZDNfeUpCZGVidGhXSjNiMTJ6QzRyWEJ6LTVwcGlyam1nNmcwbGJrMkstUEdyQVZYTThZVUxsbFFRVUd4ejF6X1JEck9zYzdVckVOYjhaUzhPR2JZWUtla3ZCRlZMTkdzeGZ0N3FCdGkxQk0xQnNEU2E3NWVpZ3RCSkJ6Y0hNeEk0U2Q5ZlNrcnVrNld2bXdMV1UzTG9mWGZPcw?oc=5) · Vanguard · 1 Jan 2027
 - [Tackle petrol affordability challenges, marketers tell Tinubu](https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/) · The Punch · 31 Dec 2026
 

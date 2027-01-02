@@ -2,19 +2,19 @@
 
 Company or body · Oil & Gas
 
-Mentioned in 7 reports tracked by AURA.
+Mentioned in 8 reports tracked by AURA.
 
-- Mentions tracked: 7
+- Mentions tracked: 8
 - Holdings: 0
 - Last seen: 21 Dec 2026
 
 ## Often named with
 
-- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 5 stories
+- [Nigerian National Petroleum Company Limited](https://adejare-ml.github.io/News-Intelligence-System/entity/nigerian-national-petroleum-company-limited/): 6 stories
 - [Daewoo](https://adejare-ml.github.io/News-Intelligence-System/entity/daewoo/): 4 stories
+- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 4 stories
 - [Tecnimont](https://adejare-ml.github.io/News-Intelligence-System/entity/tecnimont/): 4 stories
 - Andy Odeh: 3 stories
-- [Port Harcourt Refining Company](https://adejare-ml.github.io/News-Intelligence-System/entity/port-harcourt-refining-company/): 3 stories
 - [Warri Refining and Petrochemical Company](https://adejare-ml.github.io/News-Intelligence-System/entity/warri-refining-and-petrochemical-company/): 3 stories
 
 Stories in the last 90 days that named both. Being named together is not a reported link.
